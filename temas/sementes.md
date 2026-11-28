@@ -31,7 +31,8 @@ timestamp: 2026-11-28T01:00:00-03:00
 
 ## 3. Gunad Deltëra
 
-- **Plantio**: L1, Cap. 7 — Koda menciona "Gunad não está"
+- **Plantio**: L1, Cap. 7 — Koda menciona "Gunad não está" (a única menção antes do cap. 52; o autor perguntou em 2026-11-28 se deve haver outra aparição antes da cela: ideia no inbox, recomendação "sim", a decidir)
+- **Germinação no L1**: Cap. 52 — visita Mário na cela, ouve o Evangelho e aprende o hino; Cap. 63 — canta o hino no Garfo
 - **Germinação**: L2 — Aparece como pregador dos becos
 
 ## 4. Layla — A Testemunha Viva

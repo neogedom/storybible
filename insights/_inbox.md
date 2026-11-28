@@ -583,3 +583,17 @@
 - **Capítulos afetados**: 50 (L7 e L52, já com a parte mínima); 58 (se Karrk cobrar o acordo no conselho).
 - **Status**: resolvida em 2026-11-25, a pedido do autor no PR #25 (cap. 50, L53).
 - **Destino**: nenhum; resolvida na rodada de 2026-11-25. Canon do acordo: cap. 48 (a cessão do Reino; outras condições que nem Koda viu).
+
+### 2026-11-28: Uma aparição de Gunad antes da cela do cap. 52 (pergunta do autor, nota do cap. 52, L79)
+
+- **Ideia (uma linha)**: plantar uma aparição curta de Gunad antes da visita à cela, porque até o cap. 52 ele só existe como ausência (cap. 7: "Gunad não está"). A visita deixa de cair do céu e o que ele sabe ("nos becos se diz...") ganha de onde vir: ele canta e ouve nas ruas.
+- **Capítulos afetados**: 50 (a avenida da entrada de Mário, L21 a L27, onde a multidão grita); alternativas: 48 (Nolan chega à Metrópole) e 51 (a balsa de Kate chega à cidade).
+- **Status**: capturada. Pergunta do autor no cap. 52, L79 ("Gunad apareceu só uma vez como menção discreta? Deveríamos ter outra aparição dele antes dessa cena?"). **Recomendação do Claude: sim**, em 2 a 4 linhas, sem fala. Não aplicada: o cap. 50 é capítulo fechado e a ideia muda um capítulo que o autor já revisou, então fica para o autor decidir.
+- **Destino**: decisão do autor; se aceita, pequena inserção no cap. 50 (avenida), no checkpoint de bloco ou antes.
+- **Relação com o cânone**: `personagens/gunad.md` (músico de rua, abdicou antes de Mário chegar, vive nos becos de Gerikhad); cap. 7 (a única menção); cap. 63 (canta o hino "de pé sobre o degrau de uma fonte pública seca"); `personagens/koda.md` (Gunad só descobre a traição do pai no L2, então o que ele sabe da corte no 52 é boato de rua).
+
+1. O que muda? Gunad ganha um primeiro rosto antes da cela. Mário o vê de relance, sem saber quem é, e o reconhece na cela.
+2. Em quais capítulos? Cap. 50, avenida, entre os gritos da multidão (L21 a L27). Mário vai de cabeça baixa, mas o parágrafo da gritaria já lista o que a cidade diz dele; é onde um rapaz que não grita se destaca.
+3. Qual o custo? 2 a 4 linhas no cap. 50 (capítulo fechado: mudança pequena, a regra de 2026-11-21 deixa aplicar com decisão do autor). Nenhuma mudança de arco.
+4. O que paga? O cap. 7 (a menção), o 52 (a visita e a origem do boato que Gunad repete) e o 63 (o hino na fonte seca).
+5. Cena exemplo, depois de "Outros só pediam que resolvesse a fome." no cap. 50: "Junto ao beiral de uma fonte seca, um rapaz de capa curta, com um instrumento de cordas às costas, era o único que não gritava. Olhava. A mula passou, e ele seguiu com os olhos o homem sem botas, sem rir e sem pedir nada."
