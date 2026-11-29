@@ -73,7 +73,7 @@ nação mais poderosa que as anteriores.
 ### A Casa do Grifo (decisão do autor, 2026-11-29)
 
 - **Regência gondoriana.** A Casa do Grifo era a regência de Gondor durante a ocupação do Reino. O brasão é um grifo de asas abertas, visto em portões, selos e arrecadações. Não há grifo literal em Ornick: é emblema.
-- **O nome da guerra.** A Guerra do Grifo tem esse nome porque o Reino a travou contra a regência. O antraz das cartas (cap. 7) atingiu os envolvidos na guerra, tropas gondorianas incluídas (cap. 52, L53; cap. 54, L41). A Casa do Grifo liderava Gondor na época, mas não necessariamente lutava (decisão do autor, 2026-11-29). Os Addorbek ficaram com o campo como heróis (cap. 6).
+- **O nome da guerra.** A Guerra do Grifo tem esse nome porque o Reino a travou contra a regência. O antraz das cartas (cap. 7) atingiu os gondorianos (cap. 52, L53; comentário do autor no PR #29, 2026-11-29; `1ae2c49` no Livro). A referência ao cap. 54, L41 saiu: a passagem não menciona o antraz. A Casa do Grifo liderava Gondor na época, mas não necessariamente lutava (decisão do autor, 2026-11-29). Os Addorbek ficaram com o campo como heróis (cap. 6).
 - **Sem herdeiro no Reino.** Gondor recuou além da divisa do oeste. A regência não deixou sucessor no Reino.
 - **Espólio e memorial.** As 50 cadeiras de carvalho com encosto em asas de grifo (cap. 58) são espólio da guerra, mantidas no salão do Conselho como memorial dos anos de domínio gondoriano.
 - **Os Deltëra.** A frota da regência saiu dos estaleiros da família, que por isso foi tratada como colaboradora na confiscação das terras (ver `personagens/koda.md`).

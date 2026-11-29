@@ -125,6 +125,18 @@ Correções feitas por causa do guardião:
 - `conceitos/milagre.md`: a primeira cura intencional é do cap. 24 (L31 a L41), não do cap. 25. Saiu a citação "agora ou nunca", que não existe no livro. "Você só quer vencer" é do cap. 24, L99. A nota "pode pedir, não dar" era redação do Claude; o verbo agora é "mandar que sarasse" (decisão do autor, `0b63596`).
 - `log.md` e a decisão da rodada diziam que a blasfêmia chega a Mário no cap. 52. Corrigido: é o cap. 54.
 
+## Atualização 4 (2026-11-29, comentários do autor no PR #29, aceitos em lote)
+
+O autor pediu "aceitar tudo" aos cinco comentários de review novos. Aplicados, um commit por trecho, no Livro:
+
+- `1ae2c49`, cap. 52, L53: o antraz atingiu os gondorianos, e não os envolvidos (comentário 4731293372). Atualizados `lugares/gondor.md` e `decisoes/2026-11-29-casa-do-grifo.md`.
+- `4e63f09`, cap. 52, L75: sai "sozinho" da lembrança de Kate (comentário 4731305037). O "sozinho" do cap. 26 continua na cena original.
+- `577c570`, cap. 52, L111: o dilema termina na pergunta de Mário; sai "A oferta continuava de pé, e Mário percebeu que ainda a pesava." (comentário 4731327939). O peso da oferta deixa de ser declarado e fica na pergunta.
+- `78d1789`, cap. 52, L151: "— E depois de morto?" (comentário 4731337268).
+- `524687d`, cap. 56, L27: o edital "confina os humanos que estavam aqui" e "separa a Metrópole do resto do Reino" (comentário 4731346021). A cláusula da Metrópole é canon novo em `conceitos/segregacao.md`; o guardião não foi rodado sobre ela.
+
+**Canon mudado:** o antraz atinge os gondorianos (antes: os envolvidos, tropas gondorianas incluídas). A Segregação separa a Metrópole do resto do Reino.
+
 ## Segunda rodada (2026-11-28): o autor editou o capítulo na `main` e deixou 22 marcadores
 
 > Os PRs #28 (Livro) e #16 (storybible) foram mesclados em 2026-11-27. Depois disso o autor editou o cap. 52 direto no GitHub (sete commits "Atualizar o capitulo52.md", de 27 e 28/11: `6795318`, `0c6d44e`, `7b1b818`, `6242e11`, `071f794`, `b354ff5` e `ede8bd8`), reescreveu trechos e deixou **22 marcadores** `(* ... )` e pediu `/fechar-rodada 52`. Não houve `/revisar-proposta 52`, então a página de decisões não tem cartões do 52: as decisões vêm dos próprios marcadores, que o autor escreveu como perguntas, instruções e fatos. Cada marcador foi respondido com o livro e a storybible (evidência com âncora), e só entrou a correção local; o que depende de gosto ou de canon do autor ficou como **Dúvida**, com o marcador mantido no texto. Âncoras de linha: `Livro 1/capitulo52.md` como estava na `main` em `ede8bd8` (as linhas deslocam depois dos commits abaixo).

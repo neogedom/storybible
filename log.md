@@ -1,5 +1,10 @@
 # Log de Atualizações
 
+## 2026-11-29 (comentários do autor no PR #29 aceitos em lote: cinco trechos)
+
+- Aplicados no Livro (`1ae2c49`, `4e63f09`, `577c570`, `78d1789`, `524687d`): antraz atinge os gondorianos (cap. 52, L53); Kate sem "sozinho" (cap. 52, L75); o dilema termina na pergunta (cap. 52, L111); "E depois de morto?" (cap. 52, L151); o edital separa a Metrópole do resto do Reino e confina "os humanos que estavam aqui" (cap. 56, L27).
+- Canon: o antraz atinge os gondorianos (antes: os envolvidos, tropas gondorianas incluídas); a Segregação separa a Metrópole do resto do Reino (afirmação nova, em `conceitos/segregacao.md`).
+
 ## 2026-11-29 (guardião sobre os trechos dos caps. 50 a 56; aplicação dos aprovados)
 
 - Aplicados no Livro (`a468480`, `55c5b0e`, `740cb79`): cap. 50, L29 (dons como quem reparte pão); cap. 52, L75 (Kate na caverna de Saramant e a vista grossa); a blasfêmia sai do diário (cap. 52, L53 e L55) e Mário a ouve na fala do rei (cap. 54, L49 e L51).
