@@ -17,7 +17,7 @@ Aplicado no Livro em sete commits temáticos: `14086bc` (marcador L79), `b66a648
 | Cartão | Tema | Estado | Commit |
 |---|---|---|---|
 | 01 | glosas do inglês (L27, e depois da citação do L43) | aplicado. A segunda glosa foi para antes da reação de Mário, não depois de L45 (lá diria \"Mais abaixo\" de uma linha que já passou) | `b66a648` |
-| 02 | aparição de Gunad no cap. 50 | aplicado: sem fala e sem nome | `bd3ca1e` |
+| 02 | aparição de Gunad no cap. 50 | aplicado e depois removido a pedido do autor (artificial, 29/11) | `bd3ca1e` e `9def30f`; removido em `a0bd5db` |
 | 03 | reação de Mário ao experimento (chat, 29/11) | aplicado: L31 (o Inquiridor diz "experimento"), L35 (sai a tese e a "Auditoria"), L37 (reação à palavra) | `b66a648` |
 | 04 | bloco "Nós pecadores" (chat: opção C, série de \"o quanto\" corrigida) | aplicado: cláusula sobre a Cruz; uma lista só | `921c5cd` |
 | 05 | L143 (chat: confirmado) | aplicado: \"— E depois de enterrado?\" | `921c5cd` |
@@ -70,20 +70,31 @@ Aplicado no Livro em sete commits temáticos: `14086bc` (marcador L79), `b66a648
 
 O autor comentou 17 trechos no PR depois do fechamento. Aplicado no Livro em cinco commits (`2691c9f`, `d67f9aa`, `9def30f`, `cdc6e52`; o `e8e9792` era da rodada anterior).
 
-- **Cap. 50, L29 (aparição de Gunad, `9def30f`).** "O único que não gritava" era falso: os que só pediam também não gritavam (L27). Mário repara no rapaz porque ele olha para Mário "como quem o media".
+- **Cap. 50, L29 (aparição de Gunad, `9def30f`).** "O único que não gritava" era falso: os que só pediam também não gritavam (L27). Mário repara no rapaz porque ele olha para Mário "como quem o media". **Removida depois, a pedido do autor (`a0bd5db`): ver a Atualização 2.**
 - **Cap. 52, L27, L37, L39, L71, L101 (sugestões do autor, `2691c9f`).** Versões do autor, com "terra seca" no lugar de "pó vermelho" e "queimar a cidade" no lugar de "derrubar as muralhas".
 - **Cap. 52, L53 (sugestão do autor com ressalva, `2691c9f`).** O antraz atingiu os envolvidos, tropas gondorianas incluídas. A Casa do Grifo liderava Gondor, não necessariamente lutava. Sai do texto a expressão que a punha como vítima.
-- **Cap. 52, L55 (texto novo, `d67f9aa`).** Mário descobre, pelo diário, que o rei o queria blasfemando no cadafalso de Gerikhad, em troca da apoteose. Antes, achava que era pelos milagres ou pela fama de Souhma. **Canon novo:** o plano de blasfêmia chega a Mário no cap. 52.
+- **Cap. 52, L55 (texto novo, `d67f9aa`).** Mário descobre, pelo diário, que o rei o queria blasfemando no cadafalso de Gerikhad, em troca da apoteose. Antes, achava que era pelos milagres ou pela fama de Souhma. **Canon novo:** o plano de blasfêmia chega a Mário no cap. 52. **Em reavaliação:** o autor perguntou se a revelação deve sair do cap. 52 (ver a Atualização 2).
 - **Cap. 52, L109 (texto novo, `d67f9aa`).** Depois da fala de Gunad sobre a aia, Mário lembra o juiz da oficina (cap. 44), que acusou Kate, e a oferta de levá-lo vivo ao Conselho sob a custódia da Coroa. Sabe agora que a mesma mão enforcou uma mulher, e a oferta continua de pé: Mário percebe que ainda a pesa. **Para o Garfo (`temas/esquema-l1.md`, "O embate diante do Conselho"):** a recusa diante dos conselheiros é uma escolha, feita com a oferta ainda pesando. A tentação precisa estar escrita antes dela.
 - **Cap. 52, L147 (sugestão do autor, `2691c9f`).** A lista de pecados saiu (o autor autorizou). "Soberano e Todo-Poderoso" ficou como o autor escreveu, mas antecipa a soberania de Deus que a gradação da Providência reserva para o Garfo (`insights/l1-ato3-mario-reconhece-a-providencia-e-a-culpa-de-lucas.md`). Ver a dúvida abaixo.
 - **Cap. 54, L33 e L37 (sugestões do autor, `cdc6e52`).** "Antigo Rei, um monarca homônimo morto há muito tempo": o termo "Primeiro Rei" sai. Ver `personagens/genocydo.md`.
 
 **Dúvidas que continuam abertas:**
-1. **Reconhecimento do rapaz (cap. 52, L87).** Mário ainda não reconhece Gunad na cela. O autor perguntou; a decisão é dele.
+1. **Reconhecimento do rapaz (cap. 52, L87).** Superada: a aparição do cap. 50 saiu (`a0bd5db`), então não há mais o que reconhecer.
 2. **"Soberano e Todo-Poderoso" (cap. 52, L147).** Antecipa a tese do Garfo. Se o autor quiser tirar, é uma troca de duas expressões.
 3. **"Mataram-nO" (cap. 52, L147).** O livro usa "dEle" com E maiúsculo; a forma "nO" é outra convenção. Confirmar.
 4. **Cartões 06, 07, 08 e 34** (ver as dúvidas acima): seguem como estavam.
 5. **Sacerdotes da Metrópole (cap. 52, L101).** A resposta do autor é o Templo de Rifte (Nuh d'Teraghar, cap. 49); o texto ainda diz "os sacerdotes".
+
+## Atualização 2 (2026-11-29, chat, depois do PR)
+
+**Decidido pelo autor**
+
+- **Cap. 50: sai a aparição de Gunad** (`a0bd5db` no Livro). O autor a achou artificial. O parágrafo sai e o capítulo volta ao que era, exceto o L73 ("velho de púrpura"), que fica. Gunad aparece pela primeira vez na cela do cap. 52. O reconhecimento do rapaz (cap. 52, L87) deixa de ser dúvida, e a ideia do inbox fica descartada.
+
+**Perguntas do autor, sem decisão ainda**
+
+1. **Tirar a revelação da blasfêmia do diário (cap. 52, L53 e L55)?** Recomendação do Claude: sim. A revelação já está no cap. 54 (L49), dita pelo rei, com prazo e plateia ("Amanhã... cadafalso de Gerikhad... cinquenta mil homens"), que é a cena mais forte para o choque. No diário ela chega em resumo, e o cap. 52 já carrega a culpa sem fórmula e a Providência. Custo: sai a cláusula final do L53 ("em troca de arrancar do Souhma uma blasfêmia pública diante de todo o reino") e o parágrafo do L55 (texto do Claude); o cap. 54 ganha uma frase de reação de Mário depois do grito do rei, ligando ao boato de Gunad no cap. 52, L109 ("Benjamim quer o seu grito no Garfo do Herege"), que fica.
+2. **Mário e a oferta de Nolan depois da morte da aia (cap. 52, L113).** O autor aprovou os dilemas "salvar os feridos" e "proteger Kate" e perguntou se contrariam as reflexões do pecado. O cap. 50 não tem reflexão sobre o pecado de Mário: tem L29 ("Aquilo não era dele para dar") e L31 (Goiânia). A reflexão está no cap. 52, L61 a L73 (também merecia a forca; a culpa sem fórmula; a Voz muda). "Proteger Kate" não contraria nada. "Salvar os feridos" contraria o L29 do cap. 50 se for Mário curando por decisão própria (milagre não é ferramenta); funciona se vier da mão de Nolan (a lei, a custódia) ou se Mário perceber que a oferta lhe pede tratar o dom como dele. Texto proposto no chat; aguarda confirmação.
 
 ## Segunda rodada (2026-11-28): o autor editou o capítulo na `main` e deixou 22 marcadores
 
