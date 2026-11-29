@@ -12,7 +12,7 @@ timestamp: 2026-07-24T12:00:00-03:00
 
 Koda Deltëra é o Mestre da Moeda do Reino, patriarca da família Deltëra —
 construtores navais que foram os mais ricos do Reino desde Genocydo I. Sua
-família teve terras confiscadas na Guerra do Grifo, e ele nunca perdoou.
+família teve terras confiscadas na Guerra do Grifo, e ele nunca perdoou. Motivo (decisão do autor, 2026-11-29): os estaleiros dos Deltëra construíram a frota da regência gondoriana (a Casa do Grifo, ver `lugares/gondor.md`), e a família foi tratada como colaboradora na confiscação.
 
 ## Motivação Oculta
 
@@ -46,6 +46,7 @@ Alavria.
    que ele ajuda a abrir deixa entrar, junto dos revoltosos, os agentes que
    matam Genocydo e tomam a cidade por dentro
 6. Traição descoberta por Gunad no L2, agora incluindo a morte de Dagmar e do herdeiro (ver 4b)
+   No L1 Gunad **não sabe de nada** (decisão do autor, 2026-11-28, nota do cap. 52, L107): no cap. 52 ele só repete boatos de rua, e a fala em que dizia que o pai queria entregar a cidade aos embaixadores do sul saiu. A cena do cap. 7 (Nolan confere que Gunad não está à mesa antes de falar) já mostra que o pai o mantém fora disso.
 
 ## Transição L1–L2 (decisão do autor, 2026-11-09)
 

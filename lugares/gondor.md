@@ -70,6 +70,15 @@ nação mais poderosa que as anteriores.
 - Foi o pano de fundo do confisco das terras dos Deltëra (base da vingança
   de Koda; ver `lugares/alavria.md`).
 
+### A Casa do Grifo (decisão do autor, 2026-11-29)
+
+- **Regência gondoriana.** A Casa do Grifo era a regência de Gondor durante a ocupação do Reino. O brasão é um grifo de asas abertas, visto em portões, selos e arrecadações. Não há grifo literal em Ornick: é emblema.
+- **O nome da guerra.** A Guerra do Grifo tem esse nome porque o Reino a travou contra a regência. O antraz das cartas (cap. 7) atingiu os gondorianos (cap. 52, L53; comentário do autor no PR #29, 2026-11-29; `1ae2c49` no Livro). A referência ao cap. 54, L41 saiu: a passagem não menciona o antraz. A Casa do Grifo liderava Gondor na época, mas não necessariamente lutava (decisão do autor, 2026-11-29). Os Addorbek ficaram com o campo como heróis (cap. 6).
+- **Sem herdeiro no Reino.** Gondor recuou além da divisa do oeste. A regência não deixou sucessor no Reino.
+- **Espólio e memorial.** As 50 cadeiras de carvalho com encosto em asas de grifo (cap. 58) são espólio da guerra, mantidas no salão do Conselho como memorial dos anos de domínio gondoriano.
+- **Os Deltëra.** A frota da regência saiu dos estaleiros da família, que por isso foi tratada como colaboradora na confiscação das terras (ver `personagens/koda.md`).
+- **Pendente (decisão do autor, 2026-11-29):** se a Casa do Grifo foi extinta ou tem sobreviventes em Gondor. Gancho possível para o L2.
+
 ### A divisa do oeste (decisão do autor, 2026-11-14)
 
 A divisa com o Reino (cap. 17: "fronteira do oeste") atravessa a grande mata de Saramant, no território dos daërunmeges, e desce pela margem oeste do baixo Cran até a costa. A mata passa da divisa e afina do lado de Gondor. Duannis é a cidade de fronteira do Reino. Gondor não é desenhado no mapa; aparece como divisa e seta (`lugares/mapa-do-reino.md`).

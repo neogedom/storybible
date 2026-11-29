@@ -52,6 +52,8 @@ ressurreição é um **atributo em ato**, não resposta a fórmula.
 
 ## Iniciativa humana vs. milagre (canon 2026-08-22 — tensão resolvida)
 
+> **Superado em parte (2026-11-29):** a primeira cura intencional já é do cap. 24 (ver abaixo), e o cap. 56 usa a iniciativa própria como semente da cura a serviço de Nolan. A regra "NUNCA" abaixo vale para o cap. 23.
+
 - **Mário NUNCA opera o milagre por iniciativa teológica.** No cap. 23, ele
   não decide curar: vê a criança e é **movido** — a compaixão desesperada
   (a imagem do irmão, do rapaz da calçada) o empurra antes de qualquer
@@ -71,12 +73,12 @@ ressurreição é um **atributo em ato**, não resposta a fórmula.
 - O contraste cap. 23 / caps. 25 - 26 é o fio teológico do arco: receber vs.
   produzir, graça vs. esforço, ocasião vs. ausência.
 
-### A cura intencional do cap. 25 (canon 2026-08-28)
+### A cura intencional do cap. 24 (canon 2026-08-28; capítulo corrigido em 2026-11-29)
 
-- **Primeira cura por ato de vontade.** No cap. 25, Mário **decide** curar:
-  vê o homem esfaqueado, Kate o olha ("agora ou nunca"), e ele ajoelha-se e
-  **pede** a cura — não como oração submissa, mas como ato de vontade. A
-  cura acontece. A Voz não diz nada.
+- **Primeira cura por ato de vontade.** No cap. 24 (L31 a L41), Mário **decide** curar:
+  Kate o olha sem dizer nada (L31). Ele se ajoelha, "Ele não orou. Não pediu
+  permissão" (L33), e **manda**: "Seja curado" (L37). A cura acontece. A Voz
+  não diz nada.
 - **O silêncio é lido como validação (ironia).** Mário interpreta o silêncio
   da Voz como confirmação do seu caminho — "a teologia basta, não preciso da
   Voz". O leitor sente o desconforto: a ferramenta certa nas mãos erradas.
@@ -84,12 +86,12 @@ ressurreição é um **atributo em ato**, não resposta a fórmula.
   certo.
 - **Não contradiz o canon do cap. 23.** A distinção não é "compaixão vs.
   vontade" como classes opostas, mas a **motivação**: no cap. 23 ele é movido
-  (não consegue não fazer); no cap. 25 ele age de propósito (para provar uma
+  (não consegue não fazer); no cap. 24 ele age de propósito (para provar uma
   tese). O poder continua não sendo "dele" — mas agora ele o usa como
   ferramenta de autovalidação, o que é o germe do risco estrutural (Mário
   usando o dom para provar que não precisa de Deus).
-- **Custo preservado:** a cura funciona, mas o capítulo fecha com a
-  consciência sussurrando "Você só quer vencer". O milagre não o confirma;
+- **Custo preservado:** a cura funciona, mas a consciência sussurra (cap. 24, L99)
+  "Você só quer vencer". O milagre não o confirma;
   expõe a fissura. (Nota: a percepção de Mário sobre o jeito de Kate medir as pessoas — "como quem mede
   uma ferramenta" — saiu do cap. 25 na revisão de 2026-08-30; não entrou no cap. 27 — beat pendente de realocação no L1, decisão no checkpoint de beat: ver [insight](/insights/kate-mede-ferramenta.md).)
 
@@ -251,3 +253,10 @@ pela jurisdição).
 - **Cap. 47, L51:** o calor deixou de brotar das palmas de Mário ("um calor brando que percorreu a perna do garoto"). Pelo cânon "A mão vazia", a mão é ocasião e não canal de poder. **Mesma lógica, resolvida em 2026-11-24 (decisão do autor):** cap. 34, L17, "O calor que correu de seus dedos não queimou" passa a "O calor que correu pelo peito da menina não queimou"; e cap. 47, L67, "as mãos que tinham fechado o osso do rapaz" passa a "as mãos que tinham tocado o osso do rapaz".
 - **Cap. 66, o vão (decisão do autor):** depois da prece de 2 Cr 20, "Mário terminou, e nada respondeu"; o machado de Varek desce, "um palmo, meio palmo", e só então o zumbido para (L23). Antes, o silêncio vinha "instantâneo" e o zumbido se apagava "numa fração de segundo", colados ao fim da prece, como resposta a ela. O vão volta a ser a doutrina: a prece é ocasião, Deus é a causa (L29), a carnificina é sinal (L31 a L39).
 - **Custo (cap. 66):** guerreiros dos Clãs mortos pelas bestas alavrianas, ninguém se ajoelha, terror cósmico em vez de vitória (L41 a L51), e uma coroa que nasce do medo da morte e não de uma fé regenerada (L69; o gesto do conselheiro, em 2026-11-24, desloca o trecho do L67 para o L69).
+
+## Registro de ocorrências: cap. 56 (2026-11-29, decisão do autor)
+
+- **O pedido de Nolan (que Mário cure enquanto prega) "faz sentido" para Mário** (cap. 56, L27 e L31). Paga a semente da cura por iniciativa própria: cap. 24, L31 e L37 ("agir por conta própria"; "Seja curado") e cap. 34, L9 a L15 (ele pede para tocar e cura em série). A tentação é o dom como recurso do Estado (o germe do risco estrutural da "ferramenta de autovalidação", acima). O poder segue não sendo dele: ele manda que sare, como nos caps. 24 e 34 (o verbo foi decidido pelo autor em 2026-11-29) (cap. 50, L29).
+- **Base no cânon:** o Desvanecentismo Concêntrico (os sinais acompanham a Palavra onde ela chega pela primeira vez, mesmo por um portador errado; `decisoes/2026-11-18-l2-milagres-passam-de-mario-a-decian-e-gunad.md`). Fica fora da cabeça de Mário, que era cessacionista (cap. 24, L39), para não entregar a tese do L2. Se Mário aceitasse o pedido, seria o primeiro passo do desvio que, no L2, tira os sinais dele.
+- **Resolvido (2026-11-29, `a468480`):** o cap. 50, L29 passou a "distribuía dons como quem reparte pão".
+- **Resolvido (2026-11-29, `0b63596`):** o cap. 56, L31 diz "mandar que sarasse" e marca como leitura de Mário a causa ("a cura vinha, e ele lia nisso uma prova"), como pede o canon do vão causal. O cap. 56, L51 (`2739b0e`) passa a atribuir o pedido da aia aos becos.

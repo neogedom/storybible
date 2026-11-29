@@ -9,6 +9,8 @@ timestamp: 2026-11-28T01:00:00-03:00
 
 ## Visão Geral
 
+**Nome (decisão do autor, 2026-11-29; cap. 54, L33):** "Genocydo" é homônimo do Antigo Rei, que se chamava Genocydo I. Como os leviantares o tomaram pela reencarnação do Antigo Rei, lhe deram o mesmo nome. Por isso, no cap. 54 o rei diz ser "a reencarnação do Antigo Rei, um monarca homônimo morto há muito tempo". O termo "Primeiro Rei", que estava nesse trecho, sai do livro.
+
 Genocydo (nome real: Mark Kraviam) é o Rei de Ornick. Humano que finge ser a
 reencarnação do verdadeiro Rei leviantar, ele construiu seu poder sobre uma
 mentira: o cristal de quartzo que lhe dá aparência de autoridade divina.

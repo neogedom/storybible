@@ -53,7 +53,7 @@ expandir para o mundo. **A tese é falsificada de novo no L2** (a queda
 constantiniana de Mário — a instituição corrompe o redimido): "não existe
 utopia cristã pela espada governamental".
 
-> ⚠️ Este plano NÃO é conhecido por nenhum personagem no L1. O cap. 49 chegou a ter uma fresta (a Ordem registrara "aonde o caminho dele leva", "passa pelo trono"); ela saiu na revisão do PR #20 (2026-11-20): Nuh só diz que a Ordem cravou diapasões para localizar o Estrangeiro e que o Templo não toma partido de golpe de Estado, e crê que a apoteose de Genocydo é plano de Vonos. O diário (cap. 52) conta a Mário só o experimento com Genocydo.
+> ⚠️ Este plano NÃO é conhecido por nenhum personagem no L1. O cap. 49 chegou a ter uma fresta (a Ordem registrara "aonde o caminho dele leva", "passa pelo trono"); ela saiu na revisão do PR #20 (2026-11-20): Nuh só diz que a Ordem cravou diapasões para localizar o Estrangeiro e que o Templo não toma partido de golpe de Estado, e crê que a apoteose de Genocydo é plano de Vonos. **Atualização (2026-11-29, decisão do autor, [detalhe](../decisoes/2026-11-29-experimento-de-vonos-o-que-kraviam-sabe.md)):** no L1 o "experimento" é só uma palavra. O Inquiridor a disse a Kraviam, que nunca quis saber o que o experimento testava; Mário a lê no diário e não a entende. A tese acima e os detalhes só chegam a Mário no L2, numa conversa com o próprio Vonos. Os trechos do cap. 52 (L35) e do cap. 54 (L33) que recitam a tese ainda serão ajustados a isto.
 
 ## O Sinal
 

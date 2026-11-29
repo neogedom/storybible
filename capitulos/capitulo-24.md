@@ -54,7 +54,7 @@ Uma mulher da barraca de pão (perdeu dois filhos para a Mina) o chama de Souhma
 
 ### Kate
 
-- Olhar basta para Mário agir ("agora ou nunca")
+- Olhar basta para Mário agir (ela o olha sem dizer nada, L31)
 - Pressiona Mário a aceitar as moedas — pragmatismo ("Não podemos perder tempo com orgulho")
 - Se aproxima sem que Mário perceba — a operadora sempre ao lado
 

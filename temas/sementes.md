@@ -31,7 +31,8 @@ timestamp: 2026-11-28T01:00:00-03:00
 
 ## 3. Gunad Deltëra
 
-- **Plantio**: L1, Cap. 7 — Koda menciona "Gunad não está"
+- **Plantio**: L1, Cap. 7 — Koda menciona "Gunad não está" (a única menção antes do cap. 52; o autor perguntou em 2026-11-28 se deve haver outra aparição antes da cela: ideia no inbox, recomendação "sim", a decidir)
+- **Germinação no L1**: Cap. 52 — visita Mário na cela, ouve o Evangelho e aprende o hino; Cap. 63 — canta o hino no Garfo
 - **Germinação**: L2 — Aparece como pregador dos becos
 
 ## 4. Layla — A Testemunha Viva
@@ -396,9 +397,13 @@ timestamp: 2026-11-28T01:00:00-03:00
 
 ## 15. O Diário de Genocydo — a Revelação de Kraviam
 
+> **Cap. 52 (2026-11-28, edição do autor):** o diário traz "Ornick: the place. Also means giant." (L43). Ornick também significa "gigante" em ornickenho; possível semente para o L2, a decidir (`conceitos/glossario.md`).
+
 > **Status (2026-11-20, cap. 49) (aceito pelo autor no chat):** o diário chega a Nolan numa cena de Layla no jardim do palacete, reescrita pelo autor no PR #20: ela o traz por conta própria ("Vim trazer o diário que tanto queria"), Nolan o recusa e depois decide usá-lo com Mário, supondo que Mário o lê (diziam que o Estrangeiro falava aquela língua). A troca por um livro de contas saiu. Nolan manda os dois livros à cela "para saber se os lê" (cap. 49; cap. 50: "dois volumes"). Detalhes em `personagens/layla.md`. Fechado em 2026-11-20: cap. 53, L17 (Layla: o rei não perguntou pelo caderno) e cap. 54, L29 (o rei olha o espaço vazio ao lado da bacia de prata). No cap. 59, L23, Nolan registra "mundo" quando Mário diz "do mesmo mundo" (L19): a aposta no diário se confirma (Mário leu) e o "meu mundo" do cap. 56, L43, vira plantio retroativo (decisão do autor, 2026-11-20).
 
 > **Cap. 52 (2026-11-27, nota do autor aplicada em lote e decisões do autor no chat):** o diário é o **caderno de laboratório** de Kraviam, em **inglês**, reaproveitado como diário no dia da travessia para não esquecer quem era. Ganha quatro trechos "como estão escritos": a primeira noite, em inglês, com a "regra um" e a Bíblia na bolsa; a página seguinte, que descreve o **Inquiridor da cicatriz do lábio** que buscou Kraviam e que Mário reconhece como o mesmo que o buscou (ideia do autor; a capacidade de atravessar é só dele, e a morte dele no cap. 30 fecha a via da Terra (canon fechado em 2026-11-27)); uma lista de palavras de Ornick riscada e corrigida, onde aparece Genocydo, o nome que lhe deram, e Mário percebe que o caderno é do rei; e, anos depois, o ornickenho em páginas inteiras, com a mão escrevendo "o outro" nome. A revelação chega em degraus: a Bíblia (alguém da Terra veio antes, e o sinal de Providência), o nome e o ofício, o mesmo homem que buscou os dois, a língua, o nome do rei, os atos, e no fecho do caderno o espelho com Mário. O diário planta os "quase trinta anos" do cap. 54 (anos de Ornick), e Mário nota que nunca perguntou quanto dura um ano aqui (alerta A12 da cronologia resolvido em 2026-11-27: o ano de Ornick é mais curto; ver a semente #35). Trechos e parágrafo são texto novo, a aprovar pelo autor: `decisoes/2026-11-27-cap52-comentarios-em-lote.md`.
+
+> **Cap. 52 (2026-11-29, decisão do autor, `740cb79` no Livro):** a blasfêmia não está no diário. Mário a ouve pela primeira vez na fala do rei, no cap. 54 (L49); o cap. 52 só guarda o boato do "grito" de Gunad (L109).
 
 - **Plantio**: L1, caps. 10 e 14 — Layla rouba o diário de Genocydo; Nolan o
   queria para subverter o Conselho (obtém tardiamente).

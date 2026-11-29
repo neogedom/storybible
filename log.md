@@ -1,5 +1,55 @@
 # Log de Atualizações
 
+## 2026-11-29 (comentários do autor no PR #29 aceitos em lote: cinco trechos)
+
+- Aplicados no Livro (`1ae2c49`, `4e63f09`, `577c570`, `78d1789`, `524687d`): antraz atinge os gondorianos (cap. 52, L53); Kate sem "sozinho" (cap. 52, L75); o dilema termina na pergunta (cap. 52, L111); "E depois de morto?" (cap. 52, L151); o edital separa a Metrópole do resto do Reino e confina "os humanos que estavam aqui" (cap. 56, L27).
+- Canon: o antraz atinge os gondorianos (antes: os envolvidos, tropas gondorianas incluídas); a Segregação separa a Metrópole do resto do Reino (afirmação nova, em `conceitos/segregacao.md`).
+
+## 2026-11-29 (guardião sobre os trechos dos caps. 50 a 56; aplicação dos aprovados)
+
+- Aplicados no Livro (`a468480`, `55c5b0e`, `740cb79`): cap. 50, L29 (dons como quem reparte pão); cap. 52, L75 (Kate na caverna de Saramant e a vista grossa); a blasfêmia sai do diário (cap. 52, L53 e L55) e Mário a ouve na fala do rei (cap. 54, L49 e L51).
+- Guardião (somente leitura): T1, T3, T4 e T5 OK; T2 OK com ressalva (a apoteose fica sem preço até o cap. 54); T7 CONFLITO (cap. 56, L31: "pedir" contradiz o cap. 24); ressalva em cap. 56, L51 ("a aia implorou por um julgamento", sem fonte no texto). Pendentes de decisão do autor: o verbo de T7 (proposta: "mandar que sarasse") e a atribuição de cap. 56, L51.
+- Correções: `conceitos/milagre.md` datava a cura intencional no cap. 25 (é do cap. 24); a citação "agora ou nunca" não existe no livro.
+- Decisão do autor (chat, 29/11): o cap. 56, L31 passa a "mandar que sarasse" (`0b63596`), e o L51 atribui o pedido da aia aos becos (`2739b0e`). As duas pendências do guardião estão resolvidas.
+
+## 2026-11-29 (comentários do PR #29 sobre o cap. 52)
+
+- Aplicados no Livro (`2691c9f`, `d67f9aa`, `9def30f`, `cdc6e52`): sugestões do autor no cap. 52, cap. 50 e cap. 54; uma reação nova de Mário à blasfêmia (L55) e à oferta de Nolan depois da morte da aia (L113). Detalhe na decisão da rodada, seção "Atualização (2026-11-29, comentários do PR #29)".
+- Canon: o plano de blasfêmia chega a Mário no cap. 54, na fala do rei (corrigido em 2026-11-29: antes se dizia cap. 52, pelo diário). "Genocydo" é homônimo do Antigo Rei (Genocydo I); o termo "Primeiro Rei" sai do livro. A Casa do Grifo liderava Gondor, não necessariamente lutava; o antraz atingiu os envolvidos.
+- Abertas: reconhecimento do rapaz na cela; "Soberano e Todo-Poderoso" (antecipa o Garfo); "Mataram-nO" (convenção).
+- Cap. 50: a aparição de Gunad saiu a pedido do autor (artificial; `a0bd5db` no Livro). Pergunta do autor ainda sem decisão: tirar a revelação da blasfêmia do diário (cap. 52, L53 e L55). Detalhe na decisão da rodada, seção "Atualização 2".
+- Cap. 52, L113: o dilema da oferta de Nolan passou a ser a pregação protegida contra a mão de um assassino (decisão do autor, chat de 29/11; `872ea8e` no Livro). Substitui "salvar os feridos" e "proteger Kate". Risco anotado na decisão: o fim do capítulo pode resolver o dilema cedo demais.
+- Segregação na oferta de Nolan: o autor a vê como o maior bem prático que a recusa custa a Mário; já está no cap. 56, L27 (nada a mudar no L113). Pergunta do autor sem decisão: Mário volta a se preocupar com Kate (cap. 52, L77); recomendação do Claude: sim, com texto proposto na decisão da rodada.
+- Oferta de Nolan: o autor pediu que a permissão para pregar e o desfazer da Segregação venham verbalmente de Nolan (já vêm, no cap. 56, L27) e que o dilema seja aceitar a oferta de um assassino, não a proteção política em si; o L113 do cap. 52 foi ajustado para partir só da fala do cap. 44 (`50b02dc`). Pergunta do autor sobre Mário e Kate respondida (faz sentido, por causa da vista grossa do cap. 44, L83); aguarda o "aplicar".
+- Cap. 56: o pedido de Nolan passou a ser dito (a cura a serviço do Estado enquanto Mário prega), e Mário o considera sensato porque descobriu que cura por iniciativa própria (semente: cap. 24, L31; cap. 34, L9 a L15), decisão do autor, chat de 29/11 (`1e14868` no Livro). Tensão anotada, sem mexer: cap. 50, L29 ("quando e como quisesse").
+
+## 2026-11-29 (fechamento da rodada do cap. 52, `/fechar-rodada 52`)
+
+- Aplicado no Livro em sete commits temáticos (`14086bc` a `e8e9792`): diário e experimento, diálogo com Gunad, estilo, cap. 50 (aparição de Gunad e \"velho de púrpura\"), cap. 54 (a fala do rei sobre o experimento) e as duas sugestões do autor no PR #29. Decisões e dúvidas em `decisoes/2026-11-27-cap52-comentarios-em-lote.md`, seção \"Fechamento\".
+- Canon: o experimento é só uma palavra no L1 (decisão de 29/11, `89e811c`); Casa do Grifo (`lugares/gondor.md`, `personagens/koda.md`); Gunad não sabe da traição do pai.
+- Dúvidas abertas para o autor: \"o Cristo\", Pai e Filho, a dívida com Deus e a culpa pelo irmão (manter), Saramant (confirmar), \"fixar Primeiro Rei\", o reconhecimento do rapaz na cela.
+- Ficha de Gunad: o enforcamento da aia é de cap. 53 (ela é encontrada pendurada), não do cap. 49.
+
+## 2026-11-29 (a Casa do Grifo: regência de Gondor e espólio do Conselho)
+
+- **Decisão do autor (rodada do cap. 52):** a Casa do Grifo é a regência gondoriana da ocupação; o nome da guerra vem do brasão; as 50 cadeiras com asas de grifo (cap. 58) são espólio e memorial do Conselho; a frota da regência saiu dos estaleiros dos Deltëra, que foram tratados como colaboradores. Sobrevivência da casa: decidir depois (gancho L2). Decisão em `decisoes/2026-11-29-casa-do-grifo.md`; canon em `lugares/gondor.md` e `personagens/koda.md`.
+- **A aplicar no Livro (`/fechar-rodada 52`):** cap. 52, L51, "Casa dos Grifos" passa a "Casa do Grifo, a regência gondoriana".
+
+## 2026-11-29 (o experimento de Vonos no L1: Kraviam só ouviu a palavra)
+
+- **Decisão do autor, no chat, ao fechar a rodada do cap. 52:** o Inquiridor mencionou a Kraviam um "experimento", e Kraviam nunca quis saber o que testava. Mário lê a palavra no diário e fica confuso, pode se perguntar o que o experimento fez dele, e pergunta a Kraviam no cap. 54. Só no L2, com o próprio Vonos, ele sabe os detalhes. Decisão em `decisoes/2026-11-29-experimento-de-vonos-o-que-kraviam-sabe.md`; nota da L56 de `conceitos/vonos.md` atualizada.
+- **A aplicar no Livro (`/fechar-rodada 52`):** cap. 52 (L31, L35, L37 e L39) e cap. 54 (L33), onde a tese de Vonos ainda é recitada.
+- **Também decidido no chat (rodada do cap. 52):** L143 vira uma pergunta de Gunad ("E depois de enterrado?"); L141 mantém o bloco "Nós pecadores…" com a cláusula do lado de Deus na Cruz e a série de "o quanto" corrigida. Fica registrado na decisão da rodada quando o lote for aplicado.
+
+## 2026-11-28 (cap. 52: segunda rodada, as notas do autor na `main`)
+
+- Os PRs #28 (Livro) e #16 (storybible) foram mesclados em 2026-11-27. O autor editou o cap. 52 direto na `main` (sete commits "Atualizar o capitulo52.md", de 27 e 28/11), reescreveu trechos e deixou **22 marcadores** `(* ... )`; depois pediu `/fechar-rodada 52`. Não houve `/revisar-proposta 52`, então a página de decisões não tem cartões do 52 e as decisões vêm dos próprios marcadores.
+- **Respondidos e aplicados no Livro** (commits `0140cea`, `6e4a9c3`, `901222c`, `ee31ccf`, `b182f57`, `bf41945` e `2b26f5b`): o que Mário sabe e vê (cantaria, debates em Gus, linchamento da Mina, apoteose, pó vermelho, castelo de quartzo) e o que Gunad sabe e vê (só boato de rua; não sabe da traição do pai; não entende a língua do hino; vira duas folhas da Bíblia antes de dizer que não lê; passa pela fresta da porta).
+- **Canon:** Gunad não sabe da traição de Koda no L1 (`personagens/koda.md`, `personagens/gunad.md`); Ornick também significa "gigante" (lore do autor no diário, `conceitos/glossario.md`); a gradação da Providência fecha com `A palavra do começo da noite voltou. "Providência".` (edição do autor, no lugar de "e desta vez pesou"); o diálogo do Evangelho a Gunad é do autor, com as correções de lógica e de doutrina do consultor teológico ("Deus não é um dos deuses do Limbo", a dívida "não com o templo", "O Credor deu a dívida por paga, e Ele vivia", o crente "ainda vai morrer, mas vai ressuscitar"; `personagens/gunad.md`).
+- **Dúvidas para o autor:** inglês do diário para leitores que não leem inglês, com a recomendação (L25 e L33); outra aparição de Gunad antes do 52 (L79; ideia em `insights/_inbox.md`, recomendação "sim"); a reação de Mário no L37 (texto novo; a pergunta "ele próprio veio pelo mesmo desejo de Vonos?" ficou de fora por `conceitos/vonos.md`, L75); o diálogo do Evangelho (o lado de Deus na Cruz e o bloco "Nós pecadores...", Pai e Filho, o fecho "respondera ao que lhe perguntavam" depois do silêncio de Gunad, o título "o Cristo" que saiu); e o "Benjamim" do cap. 50, L73. Os marcadores L25, L33 e L79 ficam no texto.
+- **Fora desta rodada e não tocado:** o `(* ... )` do cap. 30, L23 ("Matou mais que três?") e o do prólogo, L53 (a sede de sangue de Kate); o cap. 50, L73, que chama de "Benjamim" o velho de púrpura no POV de Mário (sugestão de uma linha na decisão).
+- Atualizados: `decisoes/2026-11-27-cap52-comentarios-em-lote.md` (segunda rodada), `personagens/gunad.md`, `personagens/koda.md`, `conceitos/glossario.md`, `temas/sementes.md` (#3 e #15), `vozes/mario.md` (âncoras do 52), `insights/_inbox.md`, `insights/l1-cap52-gunad-ouve-o-evangelho-completo.md`, `insights/l1-ato3-mario-reconhece-a-providencia-e-a-culpa-de-lucas.md` e `index.md`.
+
 ## 2026-11-27, madrugada (cap. 52, L19: o ano de Ornick mais curto)
 
 - O autor pediu ajuda para resolver o problema da L19 (a conta da época, alerta A12) e escolheu, entre quatro saídas, **"ano de Ornick mais curto"**. Os outros caminhos eram: datas do diário nos anos 90; mundos que não andam juntos (tempo mais rápido em Ornick ou aterrissagem em tempo aleatório); ajustar "quase trinta anos" no cap. 54.

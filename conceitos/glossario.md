@@ -12,7 +12,7 @@ timestamp: 2026-07-24T12:00:00-03:00
 
 | Termo                   | Significado                                                                                                                                                                                                     |
 | ----------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Ornick**              | Mundo onde se passa a história                                                                                                                                                                                  |
+| **Ornick**              | Mundo onde se passa a história. O nome também significa "gigante" em ornickenho (diário de Kraviam, cap. 52, L43: "Ornick: the place. Also means giant."; texto do autor, 2026-11-28). O alcance dessa segunda acepção fica para o L2 |
 | **Terráqueo**           | Humano trazido da Terra para Ornick (Mário, Genocydo/Kraviam) — redimido (Mário) ou não (Kraviam, Nachash) |
 | **Souhma**              | Nome popular ("telefone sem fio") do Estrangeiro profetizado — a entidade mítica com que o povo identifica Mário (e antes, por engano, Kraviam). Correção 2026-08-11 |
 | **Elohins**             | Seres espirituais criadores de Ornick                                                                                                                                                                           |
