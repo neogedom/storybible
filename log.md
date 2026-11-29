@@ -1,5 +1,10 @@
 # Log de Atualizações
 
+## 2026-11-29 (Layla no cap. 50 e ajustes de coerência no cap. 53)
+
+- Aplicados no Livro (`Livro 1/capitulo50.md` e `Livro 1/capitulo53.md`): Layla identificada sem nome no cap. 50 (L55 e L69) como a mais baixa das duas mulheres aos pés do estrado, de olhos cor de âmbar, que estende a taça ao rei; no cap. 53 (L17, L29 e L53), confirmação de que serviu a primeira das três taças na sala de colunas, descida ao burgo baixo após o rei se recolher (justificando a capa de rua e as notícias de Gerdialias e Juleen) e substituição da menção órfã à Torre dos Ventos pelo que viu de perto aos pés do estrado.
+- Atualizados na Story Bible: `personagens/layla.md`, `visuais/layla.md`, `capitulos/capitulo-50.md` e `temas/esquema-l1.md` (visita de Layla à cela marcada como superada).
+
 ## 2026-11-29 (comentários do autor no PR #29 aceitos em lote: cinco trechos)
 
 - Aplicados no Livro (`1ae2c49`, `4e63f09`, `577c570`, `78d1789`, `524687d`): antraz atinge os gondorianos (cap. 52, L53); Kate sem "sozinho" (cap. 52, L75); o dilema termina na pergunta (cap. 52, L111); "E depois de morto?" (cap. 52, L151); o edital separa a Metrópole do resto do Reino e confina "os humanos que estavam aqui" (cap. 56, L27).
