@@ -9,6 +9,7 @@
 - Cap. 52, L113: o dilema da oferta de Nolan passou a ser a pregação protegida contra a mão de um assassino (decisão do autor, chat de 29/11; `872ea8e` no Livro). Substitui "salvar os feridos" e "proteger Kate". Risco anotado na decisão: o fim do capítulo pode resolver o dilema cedo demais.
 - Segregação na oferta de Nolan: o autor a vê como o maior bem prático que a recusa custa a Mário; já está no cap. 56, L27 (nada a mudar no L113). Pergunta do autor sem decisão: Mário volta a se preocupar com Kate (cap. 52, L77); recomendação do Claude: sim, com texto proposto na decisão da rodada.
 - Oferta de Nolan: o autor pediu que a permissão para pregar e o desfazer da Segregação venham verbalmente de Nolan (já vêm, no cap. 56, L27) e que o dilema seja aceitar a oferta de um assassino, não a proteção política em si; o L113 do cap. 52 foi ajustado para partir só da fala do cap. 44 (`50b02dc`). Pergunta do autor sobre Mário e Kate respondida (faz sentido, por causa da vista grossa do cap. 44, L83); aguarda o "aplicar".
+- Cap. 56: o pedido de Nolan passou a ser dito (a cura a serviço do Estado enquanto Mário prega), e Mário o considera sensato porque descobriu que cura por iniciativa própria (semente: cap. 24, L31; cap. 34, L9 a L15), decisão do autor, chat de 29/11 (`1e14868` no Livro). Tensão anotada, sem mexer: cap. 50, L29 ("quando e como quisesse").
 
 ## 2026-11-29 (fechamento da rodada do cap. 52, `/fechar-rodada 52`)
 
