@@ -5,6 +5,7 @@
 - Aplicados no Livro (`a468480`, `55c5b0e`, `740cb79`): cap. 50, L29 (dons como quem reparte pão); cap. 52, L75 (Kate na caverna de Saramant e a vista grossa); a blasfêmia sai do diário (cap. 52, L53 e L55) e Mário a ouve na fala do rei (cap. 54, L49 e L51).
 - Guardião (somente leitura): T1, T3, T4 e T5 OK; T2 OK com ressalva (a apoteose fica sem preço até o cap. 54); T7 CONFLITO (cap. 56, L31: "pedir" contradiz o cap. 24); ressalva em cap. 56, L51 ("a aia implorou por um julgamento", sem fonte no texto). Pendentes de decisão do autor: o verbo de T7 (proposta: "mandar que sarasse") e a atribuição de cap. 56, L51.
 - Correções: `conceitos/milagre.md` datava a cura intencional no cap. 25 (é do cap. 24); a citação "agora ou nunca" não existe no livro.
+- Decisão do autor (chat, 29/11): o cap. 56, L31 passa a "mandar que sarasse" (`0b63596`), e o L51 atribui o pedido da aia aos becos (`2739b0e`). As duas pendências do guardião estão resolvidas.
 
 ## 2026-11-29 (comentários do PR #29 sobre o cap. 52)
 
