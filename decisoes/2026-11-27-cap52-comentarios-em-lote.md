@@ -66,6 +66,25 @@ Aplicado no Livro em sete commits temáticos: `14086bc` (marcador L79), `b66a648
 
 **Pendências adiadas:** nenhuma nova nesta rodada.
 
+## Atualização (2026-11-29, comentários do PR #29)
+
+O autor comentou 17 trechos no PR depois do fechamento. Aplicado no Livro em cinco commits (`2691c9f`, `d67f9aa`, `9def30f`, `cdc6e52`; o `e8e9792` era da rodada anterior).
+
+- **Cap. 50, L29 (aparição de Gunad, `9def30f`).** "O único que não gritava" era falso: os que só pediam também não gritavam (L27). Mário repara no rapaz porque ele olha para Mário "como quem o media".
+- **Cap. 52, L27, L37, L39, L71, L101 (sugestões do autor, `2691c9f`).** Versões do autor, com "terra seca" no lugar de "pó vermelho" e "queimar a cidade" no lugar de "derrubar as muralhas".
+- **Cap. 52, L53 (sugestão do autor com ressalva, `2691c9f`).** O antraz atingiu os envolvidos, tropas gondorianas incluídas. A Casa do Grifo liderava Gondor, não necessariamente lutava. Sai do texto a expressão que a punha como vítima.
+- **Cap. 52, L55 (texto novo, `d67f9aa`).** Mário descobre, pelo diário, que o rei o queria blasfemando no cadafalso de Gerikhad, em troca da apoteose. Antes, achava que era pelos milagres ou pela fama de Souhma. **Canon novo:** o plano de blasfêmia chega a Mário no cap. 52.
+- **Cap. 52, L109 (texto novo, `d67f9aa`).** Depois da fala de Gunad sobre a aia, Mário lembra o juiz da oficina (cap. 44), que acusou Kate, e a oferta de levá-lo vivo ao Conselho sob a custódia da Coroa. Sabe agora que a mesma mão enforcou uma mulher, e a oferta continua de pé: Mário percebe que ainda a pesa. **Para o Garfo (`temas/esquema-l1.md`, "O embate diante do Conselho"):** a recusa diante dos conselheiros é uma escolha, feita com a oferta ainda pesando. A tentação precisa estar escrita antes dela.
+- **Cap. 52, L147 (sugestão do autor, `2691c9f`).** A lista de pecados saiu (o autor autorizou). "Soberano e Todo-Poderoso" ficou como o autor escreveu, mas antecipa a soberania de Deus que a gradação da Providência reserva para o Garfo (`insights/l1-ato3-mario-reconhece-a-providencia-e-a-culpa-de-lucas.md`). Ver a dúvida abaixo.
+- **Cap. 54, L33 e L37 (sugestões do autor, `cdc6e52`).** "Antigo Rei, um monarca homônimo morto há muito tempo": o termo "Primeiro Rei" sai. Ver `personagens/genocydo.md`.
+
+**Dúvidas que continuam abertas:**
+1. **Reconhecimento do rapaz (cap. 52, L87).** Mário ainda não reconhece Gunad na cela. O autor perguntou; a decisão é dele.
+2. **"Soberano e Todo-Poderoso" (cap. 52, L147).** Antecipa a tese do Garfo. Se o autor quiser tirar, é uma troca de duas expressões.
+3. **"Mataram-nO" (cap. 52, L147).** O livro usa "dEle" com E maiúsculo; a forma "nO" é outra convenção. Confirmar.
+4. **Cartões 06, 07, 08 e 34** (ver as dúvidas acima): seguem como estavam.
+5. **Sacerdotes da Metrópole (cap. 52, L101).** A resposta do autor é o Templo de Rifte (Nuh d'Teraghar, cap. 49); o texto ainda diz "os sacerdotes".
+
 ## Segunda rodada (2026-11-28): o autor editou o capítulo na `main` e deixou 22 marcadores
 
 > Os PRs #28 (Livro) e #16 (storybible) foram mesclados em 2026-11-27. Depois disso o autor editou o cap. 52 direto no GitHub (sete commits "Atualizar o capitulo52.md", de 27 e 28/11: `6795318`, `0c6d44e`, `7b1b818`, `6242e11`, `071f794`, `b354ff5` e `ede8bd8`), reescreveu trechos e deixou **22 marcadores** `(* ... )` e pediu `/fechar-rodada 52`. Não houve `/revisar-proposta 52`, então a página de decisões não tem cartões do 52: as decisões vêm dos próprios marcadores, que o autor escreveu como perguntas, instruções e fatos. Cada marcador foi respondido com o livro e a storybible (evidência com âncora), e só entrou a correção local; o que depende de gosto ou de canon do autor ficou como **Dúvida**, com o marcador mantido no texto. Âncoras de linha: `Livro 1/capitulo52.md` como estava na `main` em `ede8bd8` (as linhas deslocam depois dos commits abaixo).

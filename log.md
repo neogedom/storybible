@@ -1,5 +1,11 @@
 # Log de Atualizações
 
+## 2026-11-29 (comentários do PR #29 sobre o cap. 52)
+
+- Aplicados no Livro (`2691c9f`, `d67f9aa`, `9def30f`, `cdc6e52`): sugestões do autor no cap. 52, cap. 50 e cap. 54; uma reação nova de Mário à blasfêmia (L55) e à oferta de Nolan depois da morte da aia (L109). Detalhe na decisão da rodada, seção "Atualização (2026-11-29, comentários do PR #29)".
+- Canon: o plano de blasfêmia chega a Mário no cap. 52, pelo diário. "Genocydo" é homônimo do Antigo Rei (Genocydo I); o termo "Primeiro Rei" sai do livro. A Casa do Grifo liderava Gondor, não necessariamente lutava; o antraz atingiu os envolvidos.
+- Abertas: reconhecimento do rapaz na cela; "Soberano e Todo-Poderoso" (antecipa o Garfo); "Mataram-nO" (convenção).
+
 ## 2026-11-29 (fechamento da rodada do cap. 52, `/fechar-rodada 52`)
 
 - Aplicado no Livro em sete commits temáticos (`14086bc` a `e8e9792`): diário e experimento, diálogo com Gunad, estilo, cap. 50 (aparição de Gunad e \"velho de púrpura\"), cap. 54 (a fala do rei sobre o experimento) e as duas sugestões do autor no PR #29. Decisões e dúvidas em `decisoes/2026-11-27-cap52-comentarios-em-lote.md`, seção \"Fechamento\".

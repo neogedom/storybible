@@ -18,7 +18,7 @@ timestamp: 2026-11-29T10:00:00-03:00
 
 ## O que muda no livro (a aplicar na `/fechar-rodada 52`)
 
-- **cap. 52, L51:** "o antraz que dizimara a Casa dos Grifos na guerra passada" passa a "o antraz que dizimara a Casa do Grifo, a regência gondoriana, na guerra passada". Mudança de uma frase, dentro da mesma oração.
+- **cap. 52, L53 (decisão do autor, 2026-11-29, no PR #29):** o antraz atingiu os envolvidos na Guerra do Grifo, tropas gondorianas incluídas; a Casa do Grifo não aparece como vítima, porque liderava Gondor na época, mas não necessariamente lutava. A frase de L53 foi reescrita nesse sentido (commit `2691c9f`).
 - **cap. 58:** nada a mudar agora. As cadeiras com asas de grifo viram espólio e memorial, o que se lê sem texto novo.
 - **cap. 6 e cap. 7:** nada a mudar. "Guerra do Grifo" continua valendo.
 
