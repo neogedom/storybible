@@ -2,7 +2,7 @@
 
 ## 2026-11-29 (comentários do PR #29 sobre o cap. 52)
 
-- Aplicados no Livro (`2691c9f`, `d67f9aa`, `9def30f`, `cdc6e52`): sugestões do autor no cap. 52, cap. 50 e cap. 54; uma reação nova de Mário à blasfêmia (L55) e à oferta de Nolan depois da morte da aia (L109). Detalhe na decisão da rodada, seção "Atualização (2026-11-29, comentários do PR #29)".
+- Aplicados no Livro (`2691c9f`, `d67f9aa`, `9def30f`, `cdc6e52`): sugestões do autor no cap. 52, cap. 50 e cap. 54; uma reação nova de Mário à blasfêmia (L55) e à oferta de Nolan depois da morte da aia (L113). Detalhe na decisão da rodada, seção "Atualização (2026-11-29, comentários do PR #29)".
 - Canon: o plano de blasfêmia chega a Mário no cap. 52, pelo diário. "Genocydo" é homônimo do Antigo Rei (Genocydo I); o termo "Primeiro Rei" sai do livro. A Casa do Grifo liderava Gondor, não necessariamente lutava; o antraz atingiu os envolvidos.
 - Abertas: reconhecimento do rapaz na cela; "Soberano e Todo-Poderoso" (antecipa o Garfo); "Mataram-nO" (convenção).
 - Cap. 50: a aparição de Gunad saiu a pedido do autor (artificial; `a0bd5db` no Livro). Perguntas do autor ainda sem decisão: tirar a revelação da blasfêmia do diário (cap. 52, L53 e L55) e o texto de L113 (Mário e a oferta de Nolan). Detalhe na decisão da rodada, seção "Atualização 2".
