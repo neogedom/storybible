@@ -1,5 +1,10 @@
 # Log de Atualizações
 
+## 2026-11-29 (a Casa do Grifo: regência de Gondor e espólio do Conselho)
+
+- **Decisão do autor (rodada do cap. 52):** a Casa do Grifo é a regência gondoriana da ocupação; o nome da guerra vem do brasão; as 50 cadeiras com asas de grifo (cap. 58) são espólio e memorial do Conselho; a frota da regência saiu dos estaleiros dos Deltëra, que foram tratados como colaboradores. Sobrevivência da casa: decidir depois (gancho L2). Decisão em `decisoes/2026-11-29-casa-do-grifo.md`; canon em `lugares/gondor.md` e `personagens/koda.md`.
+- **A aplicar no Livro (`/fechar-rodada 52`):** cap. 52, L51, "Casa dos Grifos" passa a "Casa do Grifo, a regência gondoriana".
+
 ## 2026-11-29 (o experimento de Vonos no L1: Kraviam só ouviu a palavra)
 
 - **Decisão do autor, no chat, ao fechar a rodada do cap. 52:** o Inquiridor mencionou a Kraviam um "experimento", e Kraviam nunca quis saber o que testava. Mário lê a palavra no diário e fica confuso, pode se perguntar o que o experimento fez dele, e pergunta a Kraviam no cap. 54. Só no L2, com o próprio Vonos, ele sabe os detalhes. Decisão em `decisoes/2026-11-29-experimento-de-vonos-o-que-kraviam-sabe.md`; nota da L56 de `conceitos/vonos.md` atualizada.
