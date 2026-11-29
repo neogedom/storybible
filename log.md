@@ -1,5 +1,12 @@
 # Log de Atualizações
 
+## 2026-11-29 (fechamento da rodada do cap. 52, `/fechar-rodada 52`)
+
+- Aplicado no Livro em sete commits temáticos (`14086bc` a `e8e9792`): diário e experimento, diálogo com Gunad, estilo, cap. 50 (aparição de Gunad e \"velho de púrpura\"), cap. 54 (a fala do rei sobre o experimento) e as duas sugestões do autor no PR #29. Decisões e dúvidas em `decisoes/2026-11-27-cap52-comentarios-em-lote.md`, seção \"Fechamento\".
+- Canon: o experimento é só uma palavra no L1 (decisão de 29/11, `89e811c`); Casa do Grifo (`lugares/gondor.md`, `personagens/koda.md`); Gunad não sabe da traição do pai.
+- Dúvidas abertas para o autor: \"o Cristo\", Pai e Filho, a dívida com Deus e a culpa pelo irmão (manter), Saramant (confirmar), \"fixar Primeiro Rei\", o reconhecimento do rapaz na cela.
+- Ficha de Gunad: o enforcamento da aia é de cap. 53 (ela é encontrada pendurada), não do cap. 49.
+
 ## 2026-11-29 (a Casa do Grifo: regência de Gondor e espólio do Conselho)
 
 - **Decisão do autor (rodada do cap. 52):** a Casa do Grifo é a regência gondoriana da ocupação; o nome da guerra vem do brasão; as 50 cadeiras com asas de grifo (cap. 58) são espólio e memorial do Conselho; a frota da regência saiu dos estaleiros dos Deltëra, que foram tratados como colaboradores. Sobrevivência da casa: decidir depois (gancho L2). Decisão em `decisoes/2026-11-29-casa-do-grifo.md`; canon em `lugares/gondor.md` e `personagens/koda.md`.

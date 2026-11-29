@@ -10,6 +10,62 @@ timestamp: 2026-11-28T18:00:00-03:00
 
 > O autor pediu para tratar o `(* ... )` do cap. 52 antes da revisão detalhada. O capítulo tinha **três** marcadores (o plano do topo e duas perguntas na mesma frase da L13), e os três foram tratados no Livro, em commits separados. Em seguida o autor deu cinco rodadas de lore e direção no chat (diário em inglês e evolução da língua; Bíblia como cartilha de português e sinal de Providência; Inquiridor da cicatriz no diário; correção dos leviantares e o Inquiridor como único vetor; a gradação da Providência e o gatilho do hino), que viraram mais commits no Livro (ver a tabela), inclusive nos caps. 49 e 54, por autorização do autor. Por fim o autor respondeu à lista de pendências (cortes, correções, Vonos e a conta da época). Âncoras de linha: estado atual de `Livro 1/capitulo52.md`.
 
+## Fechamento (2026-11-29, `/fechar-rodada 52`)
+
+Aplicado no Livro em sete commits temáticos: `14086bc` (marcador L79), `b66a648` (diário, experimento, Casa do Grifo), `921c5cd` (diálogo com Gunad), `7c78b34` (estilo), `bd3ca1e` (cap. 50), `28990c7` (cap. 54) e `e8e9792` (duas sugestões do autor no PR #29). Os marcadores L25, L33 e L79 saíram. O cap. 52 não tem mais nenhum `(* ...)`.
+
+| Cartão | Tema | Estado | Commit |
+|---|---|---|---|
+| 01 | glosas do inglês (L27, e depois da citação do L43) | aplicado. A segunda glosa foi para antes da reação de Mário, não depois de L45 (lá diria \"Mais abaixo\" de uma linha que já passou) | `b66a648` |
+| 02 | aparição de Gunad no cap. 50 | aplicado: sem fala e sem nome | `bd3ca1e` |
+| 03 | reação de Mário ao experimento (chat, 29/11) | aplicado: L31 (o Inquiridor diz "experimento"), L35 (sai a tese e a "Auditoria"), L37 (reação à palavra) | `b66a648` |
+| 04 | bloco "Nós pecadores" (chat: opção C, série de \"o quanto\" corrigida) | aplicado: cláusula sobre a Cruz; uma lista só | `921c5cd` |
+| 05 | L143 (chat: confirmado) | aplicado: \"— E depois de enterrado?\" | `921c5cd` |
+| 06 | \"o Cristo\" | **dúvida**, sem alteração | — |
+| 07 | Pai e Filho | **dúvida**, sem alteração | — |
+| 08 | dívida com Deus e culpa pelo irmão | **dúvida**, sem alteração | — |
+| 09 | \"continuava aberta\": porta ou conta | manter | — |
+| 10 | \"Esse ainda vai morrer\" (Revisar) | aplicado, com o parecer do consultor: \"da condenação eterna\" no lugar de \"ficar morto para sempre\", e \"Aquele que fora pregado vivia\" no lugar de \"Ele vivia\" | `921c5cd` |
+| 11 | frase final da fala de Gunad (lição) | aplicado: a fala termina em \"Ninguém nesta corte...\" | `921c5cd` |
+| 12 | frase da corda (L103) | aplicado: cortada | `921c5cd` |
+| 13 | segunda tigela sem antecedente | aplicado | `7c78b34` |
+| 14 | período longo sobre Kraviam | aplicado (quebrado em frases) | `b66a648` |
+| 15 | período do barão | aplicado, com variante: \"ninguém da Mina\" (não \"ele\", que ficaria ambíguo) | `7c78b34` |
+| 16 | falas de Gunad (revisar todas) | aplicado: L99 e L107 mais curtas e de rua | `921c5cd` |
+| 17 a 21 | clichês, filtros, concordância | aplicado | `7c78b34` |
+| 22 | câncer e blasfêmia | aplicado | `b66a648` |
+| 23 | \"chamar a esse Alguém de\" | aplicado | `921c5cd` |
+| 24 | \"Sua morte\", \"Sua cova\" | aplicado (a sugestão do PR, em minúscula, foi superada por esta decisão) | `921c5cd` |
+| 25 | \"o hino pedia\" | aplicado | `921c5cd` |
+| 26 | Gunad: junção das frases | superado pelo 05 | — |
+| 27 | \"tive de\" e \"por anos\" | aplicado | `921c5cd` |
+| 28 | narração entre travessões nas falas (L93, L123) | aplicado | `921c5cd` |
+| 29 | \"a língua dos pais dele\" | aplicado | `b66a648` |
+| 30 | última frase do parágrafo do diário | aplicado | `7c78b34` |
+| 31 a 33 | símile de soco, abstração, anáfora | aplicado | `7c78b34` |
+| 34 | Saramant | **dúvida**. A referência existe (caps. 22, 25, 33, 34 e 35): o texto fica \"como fez com Saramant\" | — |
+| 35 | \"Providência.\" com ponto | aplicado | `7c78b34` |
+| 36 | tags de Mário | aplicado em uma das três | `7c78b34` |
+| 37 | \"dEle\" | manter (convenção do livro) | — |
+| 38 | nota de canon em `vonos.md` | resolvida no canon: `89e811c` (decisão de 29/11) | `89e811c` |
+| 39 | narração que Mário não poderia saber; Casa do Grifo; \"Primeiro Rei\" | aplicado: atribuição ao caderno (L51), \"Casa do Grifo, a regência gondoriana\" (L51, chat: opção a), Segregação \"sancionada\" por Genocydo. **Não aplicado:** \"fixar Primeiro Rei\" (ver dúvidas) | `b66a648`, `28990c7` |
+| 40 | \"Benjamim\" no cap. 50 | aplicado: \"velho de púrpura\" | `bd3ca1e` |
+
+**PR #29.** L117 e L119 aplicados como escritos pelo autor (`e8e9792`). L143: a sugestão (silêncio com dois-pontos) foi superada pela decisão 05, que o autor confirmou no chat. L145: a sugestão foi aplicada com três diferenças, todas pela decisão 10 e pelo parecer do consultor (\"da condenação eterna\", \"Aquele que fora pregado vivia\") e pela decisão 24 (\"Sua morte, Sua cova\").
+
+**Cap. 54, L33.** A fala do rei sai da tese de Vonos e diz o que ele sabe do experimento. A narração \"O rei tentou...\" sai de dentro da fala, como no cap. 52. O termo \"Primeiro Rei\" fica como está (ver dúvidas).
+
+**Dúvidas para o autor (sem alteração no texto):**
+1. **Cartão 06, \"o Cristo\".** Sim, o título exige glosa. Recomendação: reservar o título para o L2 (\"o Ungido\").
+2. **Cartão 07, Pai e Filho.** Consultor: a cláusula \"e Ele se deixou pregar\" resolve o lado do Filho, mas não o do Pai (Jo 10:18: \"esse mandamento recebi de meu Pai\"). Sugestão: \"por ordem e por amor de quem o enviou\". Isso mexe na cláusula que você escolheu (opção C) e no tema Pai e Filho, que o guardião e o consultor deixaram para você. Pai já aparece como vocativo no cap. 63 (L21).
+3. **Cartão 08, dívida com Deus e culpa pelo irmão.** O autor da pergunta chegou à leitura certa (a culpa pelo irmão é a mesma objeção velada ao destino de Deus). Recomendação: manter.
+4. **Cartão 34, Saramant.** A referência existe, então o texto fica como está. Basta confirmar.
+5. **Cartão 39, \"fixar Primeiro Rei\".** O livro usa \"Antigo Rei\" oito vezes e \"Primeiro Rei\" uma (cap. 54). Não mudei nenhum dos dois. Se a intenção era \"Primeiro Rei\", é uma troca em cinco ou seis lugares.
+6. **Reconhecimento do rapaz (cap. 52, L77).** Mário viu Gunad na avenida (cap. 50), mas na cela não o reconhece. O guardião apontou o risco. Uma frase de reconhecimento resolveria; não foi decidida.
+7. **Consultor, fora da página:** \"Pecar é errar\" (L129) e \"escolheu não pecar\" (L127) são simplificações que ele sugere trocar (\"Errar é pouco...\"; \"sem pecado\", Hb 4:15). Não estão na página; ficam para a próxima rodada.
+
+**Pendências adiadas:** nenhuma nova nesta rodada.
+
 ## Segunda rodada (2026-11-28): o autor editou o capítulo na `main` e deixou 22 marcadores
 
 > Os PRs #28 (Livro) e #16 (storybible) foram mesclados em 2026-11-27. Depois disso o autor editou o cap. 52 direto no GitHub (sete commits "Atualizar o capitulo52.md", de 27 e 28/11: `6795318`, `0c6d44e`, `7b1b818`, `6242e11`, `071f794`, `b354ff5` e `ede8bd8`), reescreveu trechos e deixou **22 marcadores** `(* ... )` e pediu `/fechar-rodada 52`. Não houve `/revisar-proposta 52`, então a página de decisões não tem cartões do 52: as decisões vêm dos próprios marcadores, que o autor escreveu como perguntas, instruções e fatos. Cada marcador foi respondido com o livro e a storybible (evidência com âncora), e só entrou a correção local; o que depende de gosto ou de canon do autor ficou como **Dúvida**, com o marcador mantido no texto. Âncoras de linha: `Livro 1/capitulo52.md` como estava na `main` em `ede8bd8` (as linhas deslocam depois dos commits abaixo).
