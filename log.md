@@ -1,5 +1,11 @@
 # Log de Atualizações
 
+## 2026-11-29 (o experimento de Vonos no L1: Kraviam só ouviu a palavra)
+
+- **Decisão do autor, no chat, ao fechar a rodada do cap. 52:** o Inquiridor mencionou a Kraviam um "experimento", e Kraviam nunca quis saber o que testava. Mário lê a palavra no diário e fica confuso, pode se perguntar o que o experimento fez dele, e pergunta a Kraviam no cap. 54. Só no L2, com o próprio Vonos, ele sabe os detalhes. Decisão em `decisoes/2026-11-29-experimento-de-vonos-o-que-kraviam-sabe.md`; nota da L56 de `conceitos/vonos.md` atualizada.
+- **A aplicar no Livro (`/fechar-rodada 52`):** cap. 52 (L31, L35, L37 e L39) e cap. 54 (L33), onde a tese de Vonos ainda é recitada.
+- **Também decidido no chat (rodada do cap. 52):** L143 vira uma pergunta de Gunad ("E depois de enterrado?"); L141 mantém o bloco "Nós pecadores…" com a cláusula do lado de Deus na Cruz e a série de "o quanto" corrigida. Fica registrado na decisão da rodada quando o lote for aplicado.
+
 ## 2026-11-28 (cap. 52: segunda rodada, as notas do autor na `main`)
 
 - Os PRs #28 (Livro) e #16 (storybible) foram mesclados em 2026-11-27. O autor editou o cap. 52 direto na `main` (sete commits "Atualizar o capitulo52.md", de 27 e 28/11), reescreveu trechos e deixou **22 marcadores** `(* ... )`; depois pediu `/fechar-rodada 52`. Não houve `/revisar-proposta 52`, então a página de decisões não tem cartões do 52 e as decisões vêm dos próprios marcadores.
