@@ -4,7 +4,7 @@ title: Layla
 description: Prostituta pessoal do Rei Genocydo, informante de Nolan. Beleza suja em contraste com a frieza da Metrópole.
 tags: [personagem, informante, L1]
 resource: https://github.com/neogedom/storybible/blob/main/personagens/layla.md
-timestamp: 2026-11-20T12:00:00-03:00
+timestamp: 2026-11-29T15:50:00-03:00
 ---
 
 ## Visão Geral
@@ -62,6 +62,15 @@ Ver timeline visual completa em [visuais/layla.md](/visuais/layla.md).
 - **Nolan** diz que não precisa do diário, mas, antes de mandá-la queimá-lo, pensa em usá-lo com Mário ("mostrar a Mário que tipo de Rei sentava no Trono hoje") e o toma das mãos dela. Não lê a língua; supõe que Mário lê, porque diziam que o Estrangeiro falava aquela língua (cap. 19, L45).
 - **Saíram** (versão anterior, minha, aceita no chat e depois cortada pelo autor): a explicação do plano (a troca noturna por um livro de contas de capa igual, o rei que só abre o caderno sozinho e lúcido, a execução na manhã em que soube que Nolan voltara) e a fala "Esta noite eu passo pela biblioteca".
 - **Aplicado (2026-11-20, aceito pelo autor):** cap. 53, L17: "Do caderno ele não perguntou. Enquanto Benjamim não sair do lado dele, ninguém dá falta de nada." Cap. 54, L29: ao ouvir Mário falar do diário, Genocydo olha o espaço vazio ao lado da bacia de prata, estende a mão e a recolhe (Mário não entende o gesto; o leitor sim). "Na capa" virou "na folha de rosto" (54:27), como no cap. 52.
+
+### Capítulo 50 — Portão Leste (decisão do autor, 2026-11-29)
+
+- **Aos pés do estrado na sala de colunas:** Layla é uma das duas mulheres bonitas ao lado do trono quando os Clãs entregam Mário (Dia 107, fim da tarde). Sem ser nomeada no POV de Mário, é identificada pela estatura ("a mais baixa"), pelos olhos cor de âmbar erguidos por um instante e pelo gesto de estender ao rei a taça de vinho fervido com óleo de dormideira (L55 e L69).
+
+### Capítulo 53 (ajustes pré-revisão, 2026-11-29)
+
+- **Ponte com o cap. 50 e trajeto noturno:** confirma a Nolan que serviu a primeira das três taças de vinho com dormideira na sala de colunas e mais duas nos aposentos (L17). Depois que o rei se recolheu, desceu ao burgo baixo (L29) — de onde traz as notícias da ocupação do Gerdialias pelos Clãs e do enforcamento de Juleen e volta ao castelo com capa de lã escura e capuz (L7).
+- **Observação de Mário:** a referência órfã à Torre dos Ventos (resquício do roteiro antigo em que Layla visitava a cela) foi substituída pelo que ela observou de perto aos pés do estrado no cap. 50, enquanto Nolan ficava imóvel (L53): Mário descalço, ferido no pescoço, sem pedir nada ao ouvir o sargento perguntar pelo Poço das Correntes.
 
 ---
 
