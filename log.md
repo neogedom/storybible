@@ -1,9 +1,15 @@
 # Log de Atualizações
 
+## 2026-11-29 (guardião sobre os trechos dos caps. 50 a 56; aplicação dos aprovados)
+
+- Aplicados no Livro (`a468480`, `55c5b0e`, `740cb79`): cap. 50, L29 (dons como quem reparte pão); cap. 52, L75 (Kate na caverna de Saramant e a vista grossa); a blasfêmia sai do diário (cap. 52, L53 e L55) e Mário a ouve na fala do rei (cap. 54, L49 e L51).
+- Guardião (somente leitura): T1, T3, T4 e T5 OK; T2 OK com ressalva (a apoteose fica sem preço até o cap. 54); T7 CONFLITO (cap. 56, L31: "pedir" contradiz o cap. 24); ressalva em cap. 56, L51 ("a aia implorou por um julgamento", sem fonte no texto). Pendentes de decisão do autor: o verbo de T7 (proposta: "mandar que sarasse") e a atribuição de cap. 56, L51.
+- Correções: `conceitos/milagre.md` datava a cura intencional no cap. 25 (é do cap. 24); a citação "agora ou nunca" não existe no livro.
+
 ## 2026-11-29 (comentários do PR #29 sobre o cap. 52)
 
 - Aplicados no Livro (`2691c9f`, `d67f9aa`, `9def30f`, `cdc6e52`): sugestões do autor no cap. 52, cap. 50 e cap. 54; uma reação nova de Mário à blasfêmia (L55) e à oferta de Nolan depois da morte da aia (L113). Detalhe na decisão da rodada, seção "Atualização (2026-11-29, comentários do PR #29)".
-- Canon: o plano de blasfêmia chega a Mário no cap. 52, pelo diário. "Genocydo" é homônimo do Antigo Rei (Genocydo I); o termo "Primeiro Rei" sai do livro. A Casa do Grifo liderava Gondor, não necessariamente lutava; o antraz atingiu os envolvidos.
+- Canon: o plano de blasfêmia chega a Mário no cap. 54, na fala do rei (corrigido em 2026-11-29: antes se dizia cap. 52, pelo diário). "Genocydo" é homônimo do Antigo Rei (Genocydo I); o termo "Primeiro Rei" sai do livro. A Casa do Grifo liderava Gondor, não necessariamente lutava; o antraz atingiu os envolvidos.
 - Abertas: reconhecimento do rapaz na cela; "Soberano e Todo-Poderoso" (antecipa o Garfo); "Mataram-nO" (convenção).
 - Cap. 50: a aparição de Gunad saiu a pedido do autor (artificial; `a0bd5db` no Livro). Pergunta do autor ainda sem decisão: tirar a revelação da blasfêmia do diário (cap. 52, L53 e L55). Detalhe na decisão da rodada, seção "Atualização 2".
 - Cap. 52, L113: o dilema da oferta de Nolan passou a ser a pregação protegida contra a mão de um assassino (decisão do autor, chat de 29/11; `872ea8e` no Livro). Substitui "salvar os feridos" e "proteger Kate". Risco anotado na decisão: o fim do capítulo pode resolver o dilema cedo demais.

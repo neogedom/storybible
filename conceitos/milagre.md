@@ -52,6 +52,8 @@ ressurreição é um **atributo em ato**, não resposta a fórmula.
 
 ## Iniciativa humana vs. milagre (canon 2026-08-22 — tensão resolvida)
 
+> **Superado em parte (2026-11-29):** a primeira cura intencional já é do cap. 24 (ver abaixo), e o cap. 56 usa a iniciativa própria como semente da cura a serviço de Nolan. A regra "NUNCA" abaixo vale para o cap. 23.
+
 - **Mário NUNCA opera o milagre por iniciativa teológica.** No cap. 23, ele
   não decide curar: vê a criança e é **movido** — a compaixão desesperada
   (a imagem do irmão, do rapaz da calçada) o empurra antes de qualquer
@@ -71,12 +73,12 @@ ressurreição é um **atributo em ato**, não resposta a fórmula.
 - O contraste cap. 23 / caps. 25 - 26 é o fio teológico do arco: receber vs.
   produzir, graça vs. esforço, ocasião vs. ausência.
 
-### A cura intencional do cap. 25 (canon 2026-08-28)
+### A cura intencional do cap. 24 (canon 2026-08-28; capítulo corrigido em 2026-11-29)
 
-- **Primeira cura por ato de vontade.** No cap. 25, Mário **decide** curar:
-  vê o homem esfaqueado, Kate o olha ("agora ou nunca"), e ele ajoelha-se e
-  **pede** a cura — não como oração submissa, mas como ato de vontade. A
-  cura acontece. A Voz não diz nada.
+- **Primeira cura por ato de vontade.** No cap. 24 (L31 a L41), Mário **decide** curar:
+  Kate o olha sem dizer nada (L31). Ele se ajoelha, "Ele não orou. Não pediu
+  permissão" (L33), e **manda**: "Seja curado" (L37). A cura acontece. A Voz
+  não diz nada.
 - **O silêncio é lido como validação (ironia).** Mário interpreta o silêncio
   da Voz como confirmação do seu caminho — "a teologia basta, não preciso da
   Voz". O leitor sente o desconforto: a ferramenta certa nas mãos erradas.
@@ -84,12 +86,12 @@ ressurreição é um **atributo em ato**, não resposta a fórmula.
   certo.
 - **Não contradiz o canon do cap. 23.** A distinção não é "compaixão vs.
   vontade" como classes opostas, mas a **motivação**: no cap. 23 ele é movido
-  (não consegue não fazer); no cap. 25 ele age de propósito (para provar uma
+  (não consegue não fazer); no cap. 24 ele age de propósito (para provar uma
   tese). O poder continua não sendo "dele" — mas agora ele o usa como
   ferramenta de autovalidação, o que é o germe do risco estrutural (Mário
   usando o dom para provar que não precisa de Deus).
-- **Custo preservado:** a cura funciona, mas o capítulo fecha com a
-  consciência sussurrando "Você só quer vencer". O milagre não o confirma;
+- **Custo preservado:** a cura funciona, mas a consciência sussurra (cap. 24, L99)
+  "Você só quer vencer". O milagre não o confirma;
   expõe a fissura. (Nota: a percepção de Mário sobre o jeito de Kate medir as pessoas — "como quem mede
   uma ferramenta" — saiu do cap. 25 na revisão de 2026-08-30; não entrou no cap. 27 — beat pendente de realocação no L1, decisão no checkpoint de beat: ver [insight](/insights/kate-mede-ferramenta.md).)
 
@@ -254,6 +256,7 @@ pela jurisdição).
 
 ## Registro de ocorrências: cap. 56 (2026-11-29, decisão do autor)
 
-- **O pedido de Nolan (que Mário cure enquanto prega) "faz sentido" para Mário** (cap. 56, L27 e L31). Paga a semente da cura por iniciativa própria: cap. 24, L31 e L37 ("agir por conta própria"; "Seja curado") e cap. 34, L9 a L15 (ele pede para tocar e cura em série). A tentação é o dom como recurso do Estado (o germe do risco estrutural da "ferramenta de autovalidação", acima). O poder segue não sendo dele: ele pode pedir, não dar (cap. 50, L29).
+- **O pedido de Nolan (que Mário cure enquanto prega) "faz sentido" para Mário** (cap. 56, L27 e L31). Paga a semente da cura por iniciativa própria: cap. 24, L31 e L37 ("agir por conta própria"; "Seja curado") e cap. 34, L9 a L15 (ele pede para tocar e cura em série). A tentação é o dom como recurso do Estado (o germe do risco estrutural da "ferramenta de autovalidação", acima). O poder segue não sendo dele: ele pode pedir, não dar (redação do Claude; o verbo está em aberto, ver "Em aberto") (cap. 50, L29).
 - **Base no cânon:** o Desvanecentismo Concêntrico (os sinais acompanham a Palavra onde ela chega pela primeira vez, mesmo por um portador errado; `decisoes/2026-11-18-l2-milagres-passam-de-mario-a-decian-e-gunad.md`). Fica fora da cabeça de Mário, que era cessacionista (cap. 24, L39), para não entregar a tese do L2. Se Mário aceitasse o pedido, seria o primeiro passo do desvio que, no L2, tira os sinais dele.
-- **Em aberto:** o cap. 50, L29 ("quando e como quisesse") fica em tensão com a semente; ver a decisão da rodada do cap. 52.
+- **Resolvido (2026-11-29, `a468480`):** o cap. 50, L29 passou a "distribuía dons como quem reparte pão".
+- **Em aberto (guardião, 2026-11-29):** o cap. 56, L31 diz "pedir", que conflita com o cap. 24 (L33 "Não pediu permissão", L37 "Seja curado", L39 "dar ordens às coisas"). Proposta: "mandar que sarasse", com "a cura vinha, e ele lia nisso uma prova". A nota "pode pedir, não dar" é redação do Claude, não decisão do autor.

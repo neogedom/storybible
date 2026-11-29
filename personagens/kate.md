@@ -291,3 +291,7 @@ Arte conceitual dark fantasy cinematográfica, estilo pintura a óleo digital co
 
 - **Cap. 37**: Kate ordenou a morte do barão da Mina. Ato não mostrado em cena; revelado ao leitor pelo contexto (ver fichas dos caps. 37 e 38).
 - Investiga a origem das cargas em Gus (cap. 43). Revelação da origem: capítulos finais.
+
+## Registro de ocorrências (2026-11-29, decisão do autor)
+
+- **Cap. 52, L75 (`55c5b0e` no Livro):** Mário lembra Kate na caverna de Saramant (cap. 26, L131 a L149), a acusação da saída da Mina (cap. 39) e a própria vista grossa (cap. 44, L83: ele disse que ela queria uma guerra e subiu à Mina mesmo assim). Não sabe se ela sobreviveu. Sem absolvição de Kate e sem declaração de amor (`insights/kate-prioriza-mario-apos-gus.md`).
