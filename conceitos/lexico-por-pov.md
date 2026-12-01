@@ -50,22 +50,24 @@ Detalhes da voz em [personagens/mario.md](../personagens/mario.md).
 | mureta | bancada (na cela), muro baixo |
 | ferrolho | tranca |
 
-**Em atenção (substituir, salvo se houver gancho):**
+**Trocados em 2026-12-01 (narração de Mário):**
 
-| Evitar | Sugestão | Onde está hoje |
+| Evitar | Usado | Onde |
 | --- | --- | --- |
-| outrora | antes, um dia | cap. 1, L5 |
-| estertor | tosse, respiração de quem se afoga | cap. 54, L81 |
+| outrora | antes | cap. 1, L5 |
+| estertor | último fôlego | cap. 54, L81 |
 | gibão | colete de couro | cap. 37, L53 |
-| virote | flecha da besta | cap. 26, L43 |
+| virote | flecha | cap. 26, L43 |
 | turíbulo | incensário | cap. 50, L63 |
-| elmo | capacete | vários (9 ocorrências) |
+
+**Mantido:** `elmo` (cap. 29). Mário conhece o termo de jogos e filmes, e a
+cena é de guerreiros mortos de elmo com chifres.
 
 **A auditar (palavras que podem ser técnicas demais; checar o contexto):**
 paliçada, aríete, muralha, arreios, cota de malha. Palavra de jogo ou de
 filme que um jovem reconheceria (cota de malha, besta, lança) é aceitável.
 
-**Livres para Mário** (comuns no português brasileiro): taipa, adobe, soleira,
+**Livres para Mário** (comuns no português brasileiro): elmo, taipa, adobe, soleira,
 abóbada, lamparina, tranca, tábua, mormaço, lancinante (dor), misericórdia
 (no sentido moral).
 
