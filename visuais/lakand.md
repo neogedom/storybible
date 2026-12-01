@@ -73,9 +73,9 @@ timestamp: 2026-07-24T12:00:00-03:00
 | ---------- | ---------------------------------------------------------------------- |
 | Forma      | Híbrida de marcha (bípede peludo, garras, orelhas alertas, narinas dilatadas) |
 | Pelagem    | Cinzenta e escura, empoeirada de quartzo da Mina                       |
-| Ação       | Marcha três passos à retaguarda farejando a fumaça; para junto à mureta da oficina em silêncio |
+| Ação       | Marcha três passos à retaguarda farejando a fumaça; para junto ao muro baixo da oficina em silêncio |
 | Expressão  | Reservada, severa, sem intromissão na briga de Mário e Kate            |
-| Fundo      | Ravina norte pedregosa → alpendre e mureta da carpintaria de Gus       |
+| Fundo      | Ravina norte pedregosa → varanda coberta e muro baixo da carpintaria de Gus |
 
 ## Capítulo 26 — O Cerco
 
