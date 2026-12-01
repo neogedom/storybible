@@ -528,8 +528,8 @@
 - **Ideia (uma linha)**: nos burgos de baixo da Metrópole (curtume, salitre, Gerdialias), humanos e leviantares pobres vivem misturados e sem fiscal; Nolan, arquiteto da Segregação, não sabe, porque mandaria expulsar. Gus é a mesma mistura por tese e com dignidade ("versão feia da Cidadela").
 - **Capítulos afetados**: 4, 41 e 49 (aplicados); 53 e 58 (os "moradores humanos" do Gerdialias, a conciliar).
 - **Status**: aceita pelo autor em 2026-11-20 (comparação por Orval e não por Nolan; marido de Juleen humano; "burgos de baixo"; Gerdialias: os humanos ficam e Nolan não precisa saber; Nolan não descobre o marido). Aplicada no livro.
-- **Decidido**: (1) Gerdialias: os humanos vazam pelos muros e Nolan só registra a perda dos pátios; (2) Nolan não descobre o marido humano. **Em aberto**: se o marido humano ganha um beat entre os caps. 53 e 59.
-- **Destino**: fechada, salvo o beat do marido.
+- **Decidido**: (1) Gerdialias: os humanos vazam pelos muros e Nolan só registra a perda dos pátios; (2) Nolan não descobre o marido humano; (3) **2026-12-01 (`c53-59`, rodada 53):** o autor decidiu que o marido humano **não precisa de beat** entre os caps. 53 e 59 (`ideias-rejeitadas/beat-marido-humano-juleen-caps53-59.md`).
+- **Destino**: fechada.
 
 ### 2026-11-20: Payoff opcional, o óleo do Templo unge Mário no cap. 66
 
