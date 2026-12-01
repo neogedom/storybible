@@ -25,6 +25,6 @@ timestamp: 2026-11-14T22:00:00-03:00
 
 ## Conexões
 
-- [Elysia](../personagens/elysia.md): a capitania cujo grão passava por aqui.
+- [Elysia](../personagens/elysia.md): a baronia cujo grão passava por aqui.
 - [Mapa do Reino](mapa-do-reino.md): posição.
 - [Metrópole](metropole.md): o destino do grão, pelo Portão Sul.

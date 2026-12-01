@@ -434,8 +434,8 @@
 - **Data**: 2026-11-21
 - **Ideia (uma linha)**: Nolan prevê que o rei receberá Mário em público, pelo Portão Leste (cap. 48:1 e :89). A recepção acontece em sala fechada, e Nolan só consegue tirar Mário das mãos de Genocydo com um pergaminho (cap. 50).
 - **Capítulos afetados**: 53 (payoff possível do risco 2: Nolan nunca errado).
-- **Status**: capturada (decisão do autor, rodada 50, item 48)
-- **Destino**: cap. 53, na revisão
+- **Status**: **descartada pelo autor em 2026-12-01 (`c53-49`, rodada 53):** forçar erro tático artificial diminui o antagonista; o erro real de Nolan já é de premissa (levar Mário ao Conselho e julgar-se de mãos limpas). Ver `ideias-rejeitadas/erro-previsao-recepcao-cap50-em-cap53.md`.
+- **Destino**: descartada.
 
 ### 2026-11-21: "A Verdade Sustenta o Trono" como eco da tese de Vonos (rodada 50)
 

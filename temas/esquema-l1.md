@@ -78,7 +78,7 @@ timestamp: 2026-09-10T12:00:00-03:00
 | 50       | Tudo Está Perdido (inferido)        | Mário        | —                      | ~92,5%               | 1.458    |
 | 51       | Tudo Está Perdido (inferido)        | a confirmar  | —                      | a recalcular         | 999      |
 | 52       | Noite Escura da Alma (inferido)     | Mário        | —                      | a recalcular         | 1.413    |
-| 53       | Noite Escura da Alma (inferido)     | Nolan        | —                      | a recalcular         | 1.189    |
+| 53       | Noite Escura da Alma (inferido)     | Nolan        | —                      | a recalcular         | 1.173    |
 | 54       | Noite Escura da Alma (inferido)     | a confirmar  | —                      | a recalcular         | 1.408    |
 | 55       | Noite Escura da Alma (inferido)     | a confirmar  | —                      | a recalcular         | 930      |
 | 56       | Noite Escura da Alma (inferido)     | Mário        | —                      | a recalcular         | 1.262    |
