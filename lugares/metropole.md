@@ -52,8 +52,8 @@ O arquivo editável é `mapa-cran-metropole.svg`. O esquema é fora de escala, c
   Liturgia do Entardecer e espaço público principal.
 - **Monólito da Verdade**: Prismas de quartzo que vibram com o sinal de Vonos.
   Quando o sinal falha, o quartzo permanece opaco e frio.
-- **Castelo de Quartzo**: Residência do Rei Genocydo. Fachada de pedra azul que zumbe com o calor e lamenta ao entardecer (seção abaixo).
-- **Guildas e mercado**: Ao redor da praça, sob as arcadas.
+- **Castelo de Quartzo**: Residência do Rei Genocydo e sede do [Conselho do Trono e da Grande Assembleia](../conceitos/grande-assembleia-e-guildas.md). Fachada de pedra azul que zumbe com o calor e lamenta ao entardecer (seção abaixo).
+- **Sete Guildas e mercado**: Ao redor da praça, sob as arcadas (ver [Grande Assembleia e as Sete Guildas](../conceitos/grande-assembleia-e-guildas.md)).
 - **Torre do Cran e vigilância da muralha** (cap. 46): na muralha voltada ao rio, a Torre do Cran abriga duas sentinelas dos Espadas da Lei no parapeito (um maneja balista leve, outro vigia a planície sul). Há quebra de vigilância entre a terceira e a quarta vigília, depois da troca de guarda da muralha oeste (escalas mudadas por Valinor). Essa quebra serve à subida; a entrada vem antes da troca (rodada 51). Os canais de deságue das tinturarias, a sudeste, são vigiados por milicianos leviantares sem a marca da Chama.
 - **Santuário de Vonos** (cap. 49) (aceito pelo autor no chat): capela que o Templo de Rifte mantém na parte alta, representação do enclave (`lugares/rifte.md`). Cúpulas de cantaria branca, prismas de quartzo, altar hexagonal, bacias métricas e fileiras de marcos de pedra onde os fiéis esperam de pé (nada de pia batismal, coro ou bancos). Nuh trabalha ali com um diapasão de renanthao. Não confundir com o Sacrário (Praça Central, Monólito) nem com o santuário poligonado das catacumbas do cap. 4.
 - **Palacete de Nolan** (caps. 4, 10 e 49): no setor oeste; vestíbulo, escada de mármore, quarto do menino e jardim atrás da cerca viva, com um chafariz (cap. 10; seco no 49) onde Nolan e Layla se encontram. Mathias guardava o portal.

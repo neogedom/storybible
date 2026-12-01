@@ -23,7 +23,7 @@ Gus. Lupe'i não abandona a Metrópole: mantém seu posto no Conselho e seu
 vínculo como professor da Academia metropolitana. Faz visitas temporárias à
 Cidadela para demonstrar apoio à nova instituição e retorna à capital.
 
-Fundou a **Cidadela de Gus** (sede da Capitania de Gus) — a única terra
+Fundou a **Cidadela de Gus** (sede da Baronia de Gus) — a única terra
 desenvolvida fora dos muros da Metrópole, onde humanos e leviantares
 convivem como afronta deliberada à Segregação e onde se abrigam os
 **Humanistas** (leviantares anti-Segregação). Último posto civilizado antes

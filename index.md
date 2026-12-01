@@ -118,6 +118,7 @@ Todas as entradas abaixo são documentos OKF com frontmatter YAML.
 - [Renath](conceitos/renath.md) — Elohim patrono de Alavria, servo comissionado de Marduk.
 - [O Sinal de Vonos](conceitos/sinal-de-vonos.md) — O oráculo que auditava a realidade de Ornick.
 - [Segregação](conceitos/segregacao.md) — Política racial de Nolan e Genocydo.
+- [Grande Assembleia e Sete Guildas](conceitos/grande-assembleia-e-guildas.md) — Conselho do Trono (5), plenário das 50 cadeiras e as Sete Guildas de Ofício da Metrópole.
 - [Glossário de Ornick](conceitos/glossario.md) — Termos, nomes e ortografia correta.
 - [Riscos Estruturais](conceitos/riscos-estruturais.md) — Três colisões e cinco riscos sistemáticos.
 - [Dicionário Fonético](conceitos/fonetica.md) — Pronúncia canônica dos nomes de Ornick (regras de acentuação TTS: ver skill de áudio).
