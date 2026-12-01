@@ -119,6 +119,7 @@ Todas as entradas abaixo são documentos OKF com frontmatter YAML.
 - [O Sinal de Vonos](conceitos/sinal-de-vonos.md) — O oráculo que auditava a realidade de Ornick.
 - [Segregação](conceitos/segregacao.md) — Política racial de Nolan e Genocydo.
 - [Glossário de Ornick](conceitos/glossario.md) — Termos, nomes e ortografia correta.
+- [Léxico por POV](conceitos/lexico-por-pov.md) — Palavras que Mário, Kate e Nolan podem usar na narração; termos trocados e equivalentes.
 - [Riscos Estruturais](conceitos/riscos-estruturais.md) — Três colisões e cinco riscos sistemáticos.
 - [Dicionário Fonético](conceitos/fonetica.md) — Pronúncia canônica dos nomes de Ornick (regras de acentuação TTS: ver skill de áudio).
 

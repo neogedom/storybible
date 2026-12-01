@@ -1,0 +1,109 @@
+---
+type: Concept
+title: Léxico por POV
+description: Quais palavras cada dono de POV (Mário, Kate, Nolan) pode usar na narração, com os termos já trocados e os equivalentes adotados.
+tags: [conceito, voz, pov, lexico, revisao]
+resource: https://github.com/neogedom/storybible/blob/main/conceitos/lexico-por-pov.md
+timestamp: 2026-12-01T12:30:00-08:00
+---
+
+# Léxico por POV
+
+A narração é em terceira pessoa próxima. Por isso o vocabulário da narração
+tem de caber na cabeça de quem enxerga a cena. Uma palavra que o dono do POV
+não conheceria denuncia o autor. Esta página é a lista viva dessas palavras.
+Ela nasceu da Rodada 53 (pendência #1, 2026-12-01), quando `ardósia` e
+`cantaria` saíram da narração de Mário.
+
+## Regra
+
+- **Vale só para a narração e para o pensamento.** O diálogo segue a voz de
+  quem fala (`contrafortes` ficou na fala de Orval e Linna, em
+  `Livro 1/capitulo41.md`).
+- **O POV da cena manda**, não o personagem que mais aparece no capítulo. Em
+  capítulo com dois POVs, vale o do trecho.
+- **Teste de três perguntas**, para qualquer palavra rara:
+  1. O dono do POV diria essa palavra em voz alta, ou a reconheceria sem
+     tropeçar?
+  2. Existe uma palavra do dia a dia dele para a mesma coisa?
+  3. Esta palavra revela o autor ou revela o personagem?
+- Se a resposta à 1 for "não" e à 2 for "sim", troca-se. Se a palavra for
+  indispensável, a cena precisa de um gancho: alguém a explica, ou o
+  personagem a ouve e estranha.
+
+## Mário (goiano do século XXI, acadêmico de direito)
+
+Base coloquial moderna. Reconhece termos de jurista e de teologia reformada.
+Vocabulário de pedreiro, arquiteto, cavaleiro ou ferreiro **não** é dele.
+Detalhes da voz em [personagens/mario.md](../personagens/mario.md).
+
+**Já trocados (não voltam):**
+
+| Evitar | Usar |
+| --- | --- |
+| ardósia | pedra escura, lajota cinzenta, quadro de pedra escuro |
+| cantaria | pedra clara |
+| contrafortes | encostas, paredões da montanha, pilares inclinados de pedra |
+| alpendre | varanda coberta |
+| amurada | muro de pedra |
+| ameias | alto do muro |
+| mureta | bancada (na cela), muro baixo |
+| ferrolho | tranca |
+
+**Em atenção (substituir, salvo se houver gancho):**
+
+| Evitar | Sugestão | Onde está hoje |
+| --- | --- | --- |
+| outrora | antes, um dia | cap. 1, L5 |
+| estertor | tosse, respiração de quem se afoga | cap. 54, L81 |
+| gibão | colete de couro | cap. 37, L53 |
+| virote | flecha da besta | cap. 26, L43 |
+| turíbulo | incensário | cap. 50, L63 |
+| elmo | capacete | vários (9 ocorrências) |
+
+**A auditar (palavras que podem ser técnicas demais; checar o contexto):**
+paliçada, aríete, muralha, arreios, cota de malha. Palavra de jogo ou de
+filme que um jovem reconheceria (cota de malha, besta, lança) é aceitável.
+
+**Livres para Mário** (comuns no português brasileiro): taipa, adobe, soleira,
+abóbada, lamparina, tranca, tábua, mormaço, lancinante (dor), misericórdia
+(no sentido moral).
+
+**Regra de POV já registrada:** Mário não conhece o nome "ornickenho" nem o
+termo "dom" para a Voz (ver [personagens/mario.md](../personagens/mario.md)).
+
+## Kate (soldada e artesã, voz concreta)
+
+Conhece ofício, arma, arreio e oficina por uso. Não conhece vocabulário
+erudito de arquitetura, de heráldica ou de leis.
+
+**Já trocados:** `cantaria` (caps. 51, 55, 57 e 60), `gonzos` por "dobradiças
+pesadas" (cap. 57), "braçada" por "puxada" (cap. 60).
+
+**Livres:** guarita, cilha, loro, seleiro, adaga, bainha, soleira, beiral,
+cisterna, alvenaria, abóbada, tintura (de tintureiro).
+
+**Em atenção:** palavras abstratas ou latinas em cena de ação (ex.:
+"dissipou", "perscrutou"). Kate descreve o que vê, ouve, pega e pesa.
+
+## Nolan (formal, erudito, administrativo)
+
+Dono do vocabulário de corte, direito e cartório. Pode usar `cantaria`
+(caps. 42 e 49), escrivão, brasão, usufruto e alcaide. A atenção aqui é
+inversa: Nolan **não** fala como Mário. Nada de gíria nem de humor seco da
+Terra.
+
+## Medidas
+
+Todas as medidas, em qualquer POV, são em metros
+([decisões/2026-11-26-medidas-em-metros.md](../decisoes/2026-11-26-medidas-em-metros.md)).
+`palmo`, `braça`, `côvado` e `légua` saem da narração.
+
+## Como manter
+
+- Ao trocar uma palavra por razão de POV, acrescentar uma linha na tabela do
+  personagem.
+- O `revisor-linguistico` consulta esta página em cada capítulo. O
+  `guardiao-coerencia` confere o POV da cena.
+- Este mapa é de palavras, não de estilo. Estilo e ritmo ficam em
+  [temas/tom-e-voz.md](../temas/tom-e-voz.md).

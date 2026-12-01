@@ -1,5 +1,10 @@
 # Log de Atualizações
 
+## 2026-12-01 (Léxico por POV)
+
+- Nova página [conceitos/lexico-por-pov.md](conceitos/lexico-por-pov.md): regra, teste de três perguntas, termos já trocados (Rodada 53, pendência #1), termos em atenção para Mário (outrora, estertor, gibão, virote, turíbulo, elmo) e termos livres para Kate e Nolan.
+- O `revisor-linguistico` e o `guardiao-coerencia` (repo `Livro`) passam a consultar a página.
+
 ## 2026-11-29 (Layla no cap. 50 e ajustes de coerência no cap. 53)
 
 - Aplicados no Livro (`Livro 1/capitulo50.md` e `Livro 1/capitulo53.md`): Layla identificada sem nome no cap. 50 (L55 e L69) como a mais baixa das duas mulheres aos pés do estrado, de olhos cor de âmbar, que estende a taça ao rei; no cap. 53 (L17, L29 e L53), confirmação de que serviu a primeira das três taças na sala de colunas, descida ao burgo baixo após o rei se recolher (justificando a capa de rua e as notícias de Gerdialias e Juleen) e substituição da menção órfã à Torre dos Ventos pelo que viu de perto aos pés do estrado.
