@@ -1,10 +1,10 @@
 ---
 type: Location
 title: Cidadela de Gus
-description: Sede da Capitania de Gus, fundada pela família Lupe'i — a única terra desenvolvida fora dos muros da Metrópole, onde humanos e leviantares convivem como afronta à Segregação. Refúgio dos hegralianos; último posto civilizado antes das fronteiras do Norte.
-tags: [lugar, L1, L2, gus, hegralianos, segregacao, alavria, lupei]
+description: Sede da Baronia de Gus, fundada pela família Lupe'i — a única terra desenvolvida fora dos muros da Metrópole, onde humanos e leviantares convivem como afronta à Segregação. Refúgio dos hegralianos; último posto civilizado antes das fronteiras do Norte.
+tags: [lugar, L1, L2, gus, baronia, hegralianos, segregacao, alavria, lupei]
 resource: https://github.com/neogedom/storybible/blob/main/lugares/cidadela-de-gus.md
-timestamp: 2026-10-04T08:30:00-03:00
+timestamp: 2026-12-01T14:00:00-03:00
 ---
 
 # Cidadela de Gus
@@ -13,10 +13,10 @@ timestamp: 2026-10-04T08:30:00-03:00
 
 ## O que é
 
-Sede da **Capitania de Gus**, fundada pela família **Lupe'i** (o fundador,
+Sede da **Baronia de Gus**, fundada pela família **Lupe'i** (o fundador,
 [Edgard Lupe'i](/personagens/lupei.md), é conselheiro do Reino, hegraliano e
 estudioso). É a **única terra desenvolvida fora dos muros da Metrópole**: uma
-capitania própria, com governo próprio.
+baronia própria, com governo próprio.
 
 Fica **depois da Mina**, no norte — é o **último posto civilizado antes das
 fronteiras do Norte**. Depois dela, só fronteira.
@@ -56,7 +56,7 @@ naquela rua** (ver `decisoes/jornada-nolan-acre-2026-10-03.md`, §11).
 
 ## Quem manda, e quem se esconde
 
-- **Os Lupe'i** — a capitania. Edgard Lupe'i é a consciência moral não-cristã
+- **Os Lupe'i** — a baronia. Edgard Lupe'i é a consciência moral não-cristã
   do livro: vê o Evangelho autêntico e, no L2, vê o Mário traí-lo.
 - **Os Humanistas / a Academia** — o corpo de professores e estudantes.
 - ⚠️ **Alavria** — mantém um **destacamento oculto** em Gus: infiltrados
@@ -128,7 +128,7 @@ O bloco da Cidadela de Gus fecha o estágio **Vilões se Aproximam (~68% a ~75% 
   por si só. O que funciona ali é **papel dirigido aos mercenários** — não à
   cidade.
 - **Não é refúgio idílico.** Gus é melhor que a Metrópole e continua sendo
-  uma capitania que vive de dívida e de fronteira.
+  uma baronia que vive de dívida e de fronteira.
 - **A "cidadela" é da frente do Norte** — posto avançado, não capital.
 - **Alavria não aparece por nome** no L1 (o leitor vê gente; a ficha cai
   depois).
