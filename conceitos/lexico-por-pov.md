@@ -80,8 +80,10 @@ erudito de arquitetura, de heráldica ou de leis.
 **Já trocados:** `cantaria` (caps. 51, 55, 57 e 60), `gonzos` por "dobradiças
 pesadas" (cap. 57), "braçada" por "puxada" (cap. 60).
 
-**Livres:** guarita, cilha, loro, seleiro, adaga, bainha, soleira, beiral,
-cisterna, alvenaria, abóbada, tintura (de tintureiro).
+**Livres**, porque são coisas que ela usa, vigia ou vê no dia a dia: guarita
+(onde faz guarda), cilha (correia da sela), loro e seleiro (arreios, o ofício
+de Theodore), adaga, bainha, soleira, beiral, cisterna, alvenaria, abóbada e
+tinturaria.
 
 **Em atenção:** palavras abstratas ou latinas em cena de ação (ex.:
 "dissipou", "perscrutou"). Kate descreve o que vê, ouve, pega e pesa.
