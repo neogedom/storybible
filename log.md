@@ -3,6 +3,7 @@
 ## 2026-12-01 (Léxico por POV)
 
 - Nova página [conceitos/lexico-por-pov.md](conceitos/lexico-por-pov.md): regra, teste de três perguntas, termos já trocados (Rodada 53, pendência #1), cinco termos trocados na narração de Mário (outrora, estertor, gibão, virote, turíbulo; elmo mantido) e termos livres para Kate e Nolan.
+- Seção "Marcadores de voz" (2026-12-02): Mário teológico ou da Terra (não jurídico, para não se confundir com Nolan), Kate de ofício e corpo, Nolan contábil. Decisão em [decisoes/2026-12-02-marcadores-de-voz-por-pov.md](decisoes/2026-12-02-marcadores-de-voz-por-pov.md).
 - O `revisor-linguistico` e o `guardiao-coerencia` (repo `Livro`) passam a consultar a página.
 
 ## 2026-11-29 (Layla no cap. 50 e ajustes de coerência no cap. 53)

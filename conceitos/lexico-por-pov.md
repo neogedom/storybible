@@ -4,7 +4,7 @@ title: Léxico por POV
 description: Quais palavras cada dono de POV (Mário, Kate, Nolan) pode usar na narração, com os termos já trocados e os equivalentes adotados.
 tags: [conceito, voz, pov, lexico, revisao]
 resource: https://github.com/neogedom/storybible/blob/main/conceitos/lexico-por-pov.md
-timestamp: 2026-12-01T12:30:00-08:00
+timestamp: 2026-12-02T02:00:00-08:00
 ---
 
 # Léxico por POV
@@ -96,6 +96,63 @@ Dono do vocabulário de corte, direito e cartório. Pode usar `cantaria`
 (caps. 42 e 49), escrivão, brasão, usufruto e alcaide. A atenção aqui é
 inversa: Nolan **não** fala como Mário. Nada de gíria nem de humor seco da
 Terra.
+
+## Marcadores de voz (palavras que o POV deveria usar)
+
+O inverso das listas acima: vocabulário que marca o dono do POV e que a
+narração usa pouco. Medição de 2026-12-02 (narração, sem diálogos, caps. 1 a
+58, por mil palavras). É frequência de palavra, não leitura de cena, então
+serve de pista e não de meta.
+
+### Mário: marcadores teológicos e da Terra (decisão do autor)
+
+O jurídico **não** é marcador de Mário: Nolan é Juiz, e o vocabulário de
+tribunal os deixaria parecidos. Em Mário, termos de direito ficam para a
+fala em que ele argumenta, nunca para a narração.
+
+- **Teológicos (tradição reformada):** Escritura, versículo, graça, pecado,
+  queda, redenção, arrependimento, providência, soberania, intercessão,
+  Salmo, Jó, cruz, culto, catecismo, filho pródigo.
+- **Da Terra:** Goiânia, faculdade, aula, anfiteatro, ônibus, asfalto, celular
+  (sem sinal), planilha, boleto, fila de banco, ar-condicionado, lâmpada
+  fluorescente, saco de cimento, cerrado.
+- **Hoje:** a Terra aparece quase só como `poeira` e `calor`; os termos
+  teológicos se concentram em momentos de crise (caps. 47 e 54). O humor
+  seco da ficha quase não aparece, e `cara` e `tipo` aparecem tanto em Kate
+  quanto nele.
+- **Uso:** comparação curta e pontual, no máximo uma por cena. Nunca em
+  fechamento de argumento (sem aforismo).
+
+### Kate: caçadora e artesã, física
+
+- **Hoje:** `faca`, `ferro` e `cheiro` aparecem também na narração de
+  Mário, então não a distinguem.
+- **Ofício de caça:** tocaia, emboscada, armadilha, isca, laço, nó, tendão,
+  contravento, lado cego, rastro, pegada.
+- **Corpo e peso:** pesar, contar, medir, sentir nos dentes, nos nós dos
+  dedos, na nuca. A contagem seca ("Seis metros. Cinco. Quatro.") é o traço
+  mais forte dela.
+- **Uso:** trocar a comparação genérica ("como uma sombra", "como um
+  trovão") por um detalhe de ofício ou de corpo.
+
+### Nolan: Juiz, burocrata, calculista
+
+- **Hoje:** a burocracia já o marca (`selo`, `registro`, `ofício`,
+  `decreto`: 1,81 por mil, contra cerca de 0,5 nos outros dois). O cálculo
+  é fraco (`margem`, `risco`).
+- **Contábil e processual:** saldo, passivo, ativo, premissa, contingência,
+  precedente, quórum, rubrica, pauta, inventário, lastro, conferir uma
+  coluna, somar.
+- **Uso:** o frio contábil afasta o leitor e responde ao risco de concordar
+  com ele demais.
+
+### Regra de uso
+
+- No máximo **uma ou duas marcas por cena**. Termo demais vira exibição.
+- O `revisor-linguistico` **sugere** uma troca por cena e não impõe. A
+  decisão é do autor, linha a linha.
+- Respeitar os guardrails: sem aforismo no fechamento, sem milagre que
+  resolve, sem Markdown.
 
 ## Medidas
 
