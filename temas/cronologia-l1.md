@@ -171,7 +171,7 @@ Fora do cenário: o primeiro assentamento (cap. 23) não se estica, porque é o 
 
 O autor validou as sugestões da lista de alertas, e elas foram aplicadas ao texto (commit `07a0426` do livro):
 
-- **A4, luas (resolvida em 2026-11-16, commit `7431230`):** as duas luas andam na mesma fase, com mês de 32 dias. Cap. 43, L1: "as luas minguantes" (antes, "a lua crescente de Tristan"); cap. 53, L17: "sob as luas cheias"; cap. 53, L67 e cap. 55, L3: "as luas minguantes" (antes, com o nome de Nevëilla). Ver a decisão 2.
+- **A4, luas (resolvida em 2026-11-16, commit `7431230`):** as duas luas andam na mesma fase, com mês de 32 dias. Cap. 43, L3: "as luas minguantes" (antes, "a lua crescente de Tristan"; passou de L1 para L3 em 2026-12-02, quando as duas primeiras frases do capítulo trocaram de lugar); cap. 53, L17: "sob as luas cheias"; cap. 53, L67 e cap. 55, L3: "as luas minguantes" (antes, com o nome de Nevëilla). Ver a decisão 2.
 - **A9, ultimato (superado pelo merge):** a primeira solução (Estruzzo "adiantou o prazo", cap. 44) não tinha motivo no texto e foi desfeita; a segunda, "antes que a horda chegue ao portão" (commit `7e57326`), conflitou com a da main, que desde 2026-11-13 diz "antes da meia-noite" (cap. 43, L130). Ficou a da main. A fala de Kate no cap. 44 segue como no original.
 - **A10, epílogo:** a cena de Kate abre com "Duas semanas depois, a centenas de quilômetros dali" (L33).
 - **A11, vegetação:** cap. 13, L1: "inferno verde" passa a "inferno úmido", para casar com as árvores despidas do outono do prólogo e do cap. 6.

@@ -1,5 +1,12 @@
 # Log de Atualizações
 
+## 2026-12-02 (passe de aberturas: 21 trocas aplicadas no Livro 1)
+
+- Pedido do autor ("Aplique"): o diagnóstico de `Livro/docs/handoff/passe-aberturas.md` (prólogo, caps. 1 a 66 e epílogo) foi aplicado ao Livro 1 em três commits, por prioridade. **Alta:** caps. 6, 20, 43, 53, 55, 57, 60, 62, 63 e 65. **Média:** caps. 2, 8, 11, 19, 24, 25, 38 e 40. **Baixa:** caps. 34, 41 e 56. Ficaram de fora, por dependerem do autor, o cap. 22 (espelho com o 21) e o cap. 32 (sujeito oculto).
+- **Sem mudança de canon.** Cada abertura sobe ou reordena frase que já estava no capítulo. Nenhum arquivo mudou de tamanho, então as linhas citadas em decisões, fichas e `Livro/docs/revisao/` continuam valendo. Única referência corrigida: `temas/cronologia-l1.md` (A4, luas), em que "as luas minguantes" do cap. 43 passou de L1 para L3.
+- Acréscimos mínimos para não perder canon: cap. 11 ganhou "da torre" (a frase do cenário saiu); cap. 19 ganhou "na beira da estrada" (a frase do acampamento saiu); o cap. 40 manteve "Quase uma hora depois do desabamento" (`capitulos/capitulo-40.md`, `lugares/cidadela-de-gus.md`).
+- Ficha de método e lista de trocas: `Livro/docs/handoff/passe-aberturas.md`; skill `passe-aberturas` em `Livro/.claude/skills/`.
+
 ## 2026-12-01 (zeramento de `docs/handoff/pendencias-adiadas.md`: itens #1, #2, #3, #4, #6, #7 e #8)
 
 - **#1 (léxico por POV):** alinhado o registro moderno de Mário (`Livro 1/capitulo36.md`, `Livro 1/capitulo39.md`, `Livro 1/capitulo41.md`, `Livro 1/capitulo44.md`, `Livro 1/capitulo50.md`, `Livro 1/capitulo52.md` e `Livro 1/capitulo56.md`, unificando "bancada" e "tranca" na cela e preservando "contrafortes" apenas na fala técnica de Orval e Linna no cap. 41) e o registro concreto de Kate (`Livro 1/capitulo51.md`, `Livro 1/capitulo55.md`, `Livro 1/capitulo57.md` e `Livro 1/capitulo60.md`, removendo "cantaria" e "gonzos" e mantendo "cantaria" apenas no registro formal de Nolan nos caps. 42 e 49).
