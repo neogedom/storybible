@@ -4,7 +4,7 @@ title: Mário
 description: Protagonista, Souhma (estrangeiro) trazido à força para Ornick. Estudante e profeta involuntário.
 tags: [protagonista, souhma, humano, L1]
 resource: https://github.com/neogedom/storybible/blob/main/personagens/mario.md
-timestamp: 2026-07-24T12:00:00-03:00
+timestamp: 2026-12-02T02:10:00-08:00
 ---
 
 ## Visão Geral
@@ -230,12 +230,17 @@ o torna inescapável.
   já é fluente) — está no **conteúdo** ("Eu Sou, acima do Limbo") e no efeito
   (o bebê volta). Kate reconhece a voz dele; o que a estranha é o que ele diz.
 
-> **Regra de POV — nome da língua**: Mário, no L1, NÃO conhece o termo
-> "ornickenho". Para ele, a língua é "a língua deles". "Ornickenho/ornickenha"
-> só pode aparecer no POV de personagens nativos (Nolan, Kate, Lakand,
-> Decian...) ou em fala deles. Se Mário um dia usar "ornickenho", precisa ter
-> aprendido o nome antes — senão é vazamento. (Corrigido no cap. 13: "língua
-> ornickenha" → "a língua deles".)
+> **Regra de POV — nome da língua**: até o cap. 13, L45, Mário NÃO conhece o
+> termo "ornickenho". Para ele, a língua é "a língua deles". Antes desse ponto,
+> "ornickenho/ornickenha" só pode aparecer no POV de personagens nativos
+> (Nolan, Kate, Lakand, Decian...) ou em fala deles. (Corrigido no cap. 13:
+> "língua ornickenha" → "a língua deles".)
+>
+> **Aprendeu o nome (2026-12-02):** no cap. 13, L45, Decian diz na frente de
+> Mário "Charles... ele falou ornickenho. Como um nativo." Dali em diante
+> Mário pode usar a palavra na narração (cap. 13 L101, cap. 26 L157, cap. 41
+> L13, cap. 52 L19 e L49). Não é vazamento. Os usos no cap. 41 e no cap. 52
+> foram conferidos e ficam como estão.
 
 - **Cap. 21 (canon 2026-08-16, revisto — identificação irada)**: após a
   ressurreição, Mário IDENTIFICA a Voz como Deus — a lógica o obriga (só

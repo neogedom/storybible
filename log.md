@@ -5,6 +5,7 @@
 - Nova página [conceitos/lexico-por-pov.md](conceitos/lexico-por-pov.md): regra, teste de três perguntas, termos já trocados (Rodada 53, pendência #1), cinco termos trocados na narração de Mário (outrora, estertor, gibão, virote, turíbulo; elmo mantido) e termos livres para Kate e Nolan.
 - Seção "Marcadores de voz" (2026-12-02): Mário teológico ou da Terra (não jurídico, para não se confundir com Nolan), Kate de ofício e corpo, Nolan contábil. Decisão em [decisoes/2026-12-02-marcadores-de-voz-por-pov.md](decisoes/2026-12-02-marcadores-de-voz-por-pov.md).
 - O `revisor-linguistico` e o `guardiao-coerencia` (repo `Livro`) passam a consultar a página.
+- Conferido (2026-12-02): Mário aprende o nome "ornickenho" no cap. 13, L45 (fala de Decian). Os usos nos caps. 26, 41 e 52 não são vazamento; regra ajustada em `personagens/mario.md`.
 
 ## 2026-11-29 (Layla no cap. 50 e ajustes de coerência no cap. 53)
 
