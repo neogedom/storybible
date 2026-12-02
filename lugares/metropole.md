@@ -3,7 +3,7 @@ type: Location
 title: Metrópole
 description: Capital do Reino de Genocydo, sede do Monólito da Verdade e do poder político leviantar.
 tags: [lugar, capital, reino, metropole, castelo-de-quartzo]
-timestamp: 2026-11-20T12:00:00-03:00
+timestamp: 2026-12-01T12:00:00-03:00
 ---
 
 # Metrópole
@@ -52,12 +52,12 @@ O arquivo editável é `mapa-cran-metropole.svg`. O esquema é fora de escala, c
   Liturgia do Entardecer e espaço público principal.
 - **Monólito da Verdade**: Prismas de quartzo que vibram com o sinal de Vonos.
   Quando o sinal falha, o quartzo permanece opaco e frio.
-- **Castelo de Quartzo**: Residência do Rei Genocydo. Fachada de pedra azul que zumbe com o calor e lamenta ao entardecer (seção abaixo).
-- **Guildas e mercado**: Ao redor da praça, sob as arcadas.
+- **Castelo de Quartzo**: Residência do Rei Genocydo e sede do [Conselho do Trono e da Grande Assembleia](../conceitos/grande-assembleia-e-guildas.md); inclui o pátio de mosaicos (onde Karrk é barrado no cap. 50), a sala de colunas com estrado de mármore da recepção (cap. 50), a Grande Câmara do Trono (caps. 58 e 59) e os aposentos privados e quarto de orações do Rei (caps. 53 e 54). Fachada de pedra azul que zumbe com o calor e lamenta ao entardecer (seção abaixo).
+- **Sete Guildas e mercado**: Ao redor da praça, sob as arcadas (ver [Grande Assembleia e as Sete Guildas](../conceitos/grande-assembleia-e-guildas.md)).
 - **Torre do Cran e vigilância da muralha** (cap. 46): na muralha voltada ao rio, a Torre do Cran abriga duas sentinelas dos Espadas da Lei no parapeito (um maneja balista leve, outro vigia a planície sul). Há quebra de vigilância entre a terceira e a quarta vigília, depois da troca de guarda da muralha oeste (escalas mudadas por Valinor). Essa quebra serve à subida; a entrada vem antes da troca (rodada 51). Os canais de deságue das tinturarias, a sudeste, são vigiados por milicianos leviantares sem a marca da Chama.
 - **Santuário de Vonos** (cap. 49) (aceito pelo autor no chat): capela que o Templo de Rifte mantém na parte alta, representação do enclave (`lugares/rifte.md`). Cúpulas de cantaria branca, prismas de quartzo, altar hexagonal, bacias métricas e fileiras de marcos de pedra onde os fiéis esperam de pé (nada de pia batismal, coro ou bancos). Nuh trabalha ali com um diapasão de renanthao. Não confundir com o Sacrário (Praça Central, Monólito) nem com o santuário poligonado das catacumbas do cap. 4.
 - **Palacete de Nolan** (caps. 4, 10 e 49): no setor oeste; vestíbulo, escada de mármore, quarto do menino e jardim atrás da cerca viva, com um chafariz (cap. 10; seco no 49) onde Nolan e Layla se encontram. Mathias guardava o portal.
-- **Poço das Correntes** (cap. 50; no cap. 49, "calabouços inferiores"): calabouço do Rei, em alçapões sob as fundições (a glosa "é lá que o Rei guarda quem não quer ver em processo" saiu do cap. 49 na revisão do PR #20). A cela seca da Torre dos Ventos é a "dos presos nobres" (cap. 49, L97). Administração não dita; não confundir com o poço vertical de Kate (caps. 57 e 60).
+- **Poço das Correntes** (cap. 50; no cap. 49, "calabouços inferiores"): calabouço do Rei, em alçapões sob as fundições (a glosa "é lá que o Rei guarda quem não quer ver em processo" saiu do cap. 49 na revisão do PR #20). A cela seca da Torre dos Ventos é a "dos presos nobres" (cap. 49, L97; com esteira de centeio e bancada de pedra junto à fresta, caps. 50, 52 e 56). Administração não dita; não confundir com o poço vertical de Kate (caps. 57 e 60).
 - **Guarda civil e Espadas da Lei:** a guarda civil é a guarda ordinária da cidade ("guarda civil da cidade", caps. 49, L97, e 60, L43): uma divisão **inferior**, comandada pelo Rei (decisão do autor, 2026-11-20). Os Espadas da Lei são a divisão de **elite**: leviantares da Chama, treinados pela linhagem Addorbek e comandados pelo general Valinor (Mathias é um). "Nem toda a guarda pertence às Espadas da Lei" (cap. 46) e "não eram homens da guarda civil da cidade nem Espadas da Lei da corte" (cap. 60). "De Valinor" saiu dos caps. 49 e 60 por confundir as duas. Os "guardas da chancelaria" são a guarda pessoal de Nolan.
 - **Depósito de salitre e rampa do curtume** (burgo baixo; caps. 49, 53, 59 e epílogo): onde Juleen morava e morreu.
 

@@ -3,7 +3,7 @@ type: VisualState
 title: Layla — Timeline Visual
 character: Layla
 tags: [visual, timeline, layla]
-timestamp: 2026-11-29T15:50:00-03:00
+timestamp: 2026-12-01T12:00:00-03:00
 ---
 
 ## Estado Canônico (Linha de Base)
@@ -37,12 +37,12 @@ timestamp: 2026-11-29T15:50:00-03:00
 - **Postura/Expressão**: mantém o olhar desviado de Mário, erguendo os olhos cor de âmbar por um instante e voltando a baixá-los.
 - **Fundo**: sala de colunas do Castelo de Quartzo, aos pés do estrado de mármore (fim da tarde).
 
-## Capítulo 53 (registro pré-revisão, 2026-11-29)
+## Capítulo 53 (rodada 53, 2026-12-01)
 
-- **Roupas**: capa de lã escura com capuz puxado até as maçãs do rosto (desfaz a laçada ao entrar e joga na poltrona).
-- **Traço/Expressão**: olhos cor de âmbar com ironia afiada → estreitam-se com gravidade súbita → sorriso cínico.
-- **Postura**: apoia as duas mãos na borda da mesa, tamborila os dedos compridos, recua meio passo ao acusar Nolan e sai puxando o capuz pela passagem secreta.
-- **Fundo**: gabinete de Nolan no Castelo de Quartzo (noite).
+- **Roupas**: capa de lã escura com capuz puxado até as maçãs do rosto (desfaz a laçada ao entrar e joga o tecido sobre o braço de uma poltrona); traz cheiro de perfume doce misturado à fumaça fria da rua.
+- **Traço/Expressão**: fixa os olhos cor de âmbar no colarinho impecável de Nolan; sorriso cínico ao inclinar-se sobre a mesa (mantido por rejeição de `c53-51`); suspiro ralo ao recuar.
+- **Postura**: apoia as duas mãos na borda da mesa, aproxima-se mais, tamborila os dedos compridos na madeira polida, inclina a cabeça para o lado, recua meio passo e sai puxando o capuz pela passagem secreta.
+- **Fundo**: gabinete de Nolan no Castelo de Quartzo, ala dos arquivos fiscais (noite).
 
 ## Histórico por Capítulo
 

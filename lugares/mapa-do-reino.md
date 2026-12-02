@@ -43,7 +43,7 @@ Arquivos editáveis: `mapa-do-reino-referencia.svg` (com rótulos) e `mapa-do-re
 | Rifte, enclave do Templo, na garganta do baixo Cran | caps. 10, 28, 33, 40, 57 | decisão do autor (`lugares/rifte.md`) |
 | Duannis, Valoran, Ilton | cap. 17 | posições decididas (`lugares/duannis.md`, `valoran.md`, `ilton.md`) |
 | Porto Sul, estaleiros e floresta de mogno dos Deltëra | caps. 7, 48, 49, 64 | decisão do autor (`lugares/porto-sul.md`) |
-| Capitania de Elysia e a estrada do grão | caps. 48 e 58 | decisão do autor (`personagens/elysia.md`) |
+| Baronia de Elysia e a estrada do grão | caps. 48 e 58 | decisão do autor (`personagens/elysia.md`) |
 | Ulna (ruína), no alto Cran | timeline | decisão do autor |
 
 ## Estradas
@@ -51,7 +51,7 @@ Arquivos editáveis: `mapa-do-reino-referencia.svg` (com rótulos) e `mapa-do-re
 - **Estrada principal:** ponte de pedra, campos, Porto Seco, Vau, assentamento, Tronk, posto de comércio, Subida (a estrada faz a volta larga em torno dos Moribundos), Mina, garganta norte, Gus.
 - **Ramais do Vau (cap. 19):** norte para a Mina; leste para o castelo de Devour; oeste para a região dos lobisomens. A estradinha de Opium (cap. 5) é o ramal oeste: atravessa a mata, passa pelo Vau e vira o ramal leste.
 - **Mina a Gus:** trilha estreita de pedestre pela garganta norte (caps. 38 e 40) e "rota secundária" de carruagem, que contorna os desfiladeiros; arraial de cocheiros fora do fosso seco de Gus (cap. 40).
-- **Estrada do grão** (fora do texto): da Capitania de Elysia, pelo pé da serra e por Valoran, ao Portão Sul.
+- **Estrada do grão** (fora do texto): da Baronia de Elysia, pelo pé da serra e por Valoran, ao Portão Sul.
 - **Não entram:** o carreador e a bacia de pedra ("fora de qualquer mapa", `lugares/subida-da-mina.md`); a trilha do Espinhaço como estrada; rotas de Nolan, dos Clãs e de Kate.
 
 ## Divisas e fronteiras
@@ -117,7 +117,7 @@ Antique engraved fantasy atlas map, aged parchment, brown-black ink linework, fi
 Serifa clássica (Cormorant Garamond, EB Garamond ou IM Fell), caixa-alta espaçada nos grandes e itálico nos pequenos.
 
 - **Grandes:** METRÓPOLE, SARAMANT, MONTANHAS ESQUECIDAS.
-- **Médios:** Rio Cran, Cidadela de Gus, Mina de Quartzo, Rifte, Porto Sul, Planície Sul, Capitania de Elysia, Terras dos Daërunmeges.
+- **Médios:** Rio Cran, Cidadela de Gus, Mina de Quartzo, Rifte, Porto Sul, Planície Sul, Baronia de Elysia, Terras dos Daërunmeges.
 - **Pequenos, em itálico:** Tronk, Campo dos Moribundos, A Subida, Castelo de Devour, Estalagem do Vau, Opium, Ponte de Pedra, Valoran, Duannis, Ilton, Ulna, Floresta dos Deltëras. Só na referência: Taverna do Porto Seco, casa de Uorier, posto de comércio, assentamento dos refugiados.
 - **Divisas, em caixa-alta pequena, ao longo das linhas:** Divisa com Gondor, Divisa com os Clãs, Fronteira aberta do Norte.
 - **Margens:** "Mares de Garyun, ilhas de Vitysh e Landorp, além-mar"; "Estreito Ocidental (Velho Continente além)"; "Mar do Sul (Alavria, a semanas de viagem)".

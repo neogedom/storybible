@@ -211,7 +211,7 @@
 - **Item 5 (devolver a mesa de Orval no cap. 48): aceito.** Mário lembra concretamente a mesa da cátedra oferecida no cap. 41; a recusa do cap. 44 passa a ter peso.
 - **Item 1 (cap. 47, cativeiro): em grande parte já pago pelo cap. 48.** O cap. 48 já mostra o transporte violento (forquilha de freixo, couro cru que corta os pulsos, ombro deslocado, "fardo de carniça" sobre a mula) e o primeiro milagre diante dos Clãs. O cap. 47 é de Nolan, e não precisa de uma cena de cativeiro de Mário. Não há no cap. 48 ameaça explícita de comerem partes de Mário; só a "liturgia de fome" de Karrk. O receio de repetir o cap. 18 tem fundamento menor: o fecho do cap. 48 repete a imagem do fardo ("jogaram-no sobre a mula como um fardo de carniça", como no cap. 18). Se quiser, variar essa frase.
 - **Item 2 (perda entre os caps. 47 e 51): recomendação, sem decisão.** Sem morte de personagem de Gus, porque a morte transfere o custo do sacrifício de Mário para terceiros. O custo deve cair sobre Mário, e a perda pode ser material (oficina, torre-sino, livros). Aguarda confirmação do autor.
-- **Item 6 (Kate): revisado.** Sem a palavra "amor" nos caps. 47 a 51. A sensação nasce do afastamento de Mário, não de uma escolha: é a ausência que ela não pôde evitar, como com Theodore (`personagens/kate.md`, cap. 45). A resposta à acusação de Lakand (cap. 35) aparece na ação, por exemplo Kate voltando atrás contra a vontade de Lakand. O trecho "Amor. Estava pronta..." do cap. 45 fica para condensação na fase 3.
+- **Item 6 (Kate): encerrado em 2026-12-01 (cena adicional na barcaça descartada).** Sem a palavra "amor" nos caps. 47 a 51. A derrota concreta de Kate já ocorreu em Gus (caps. 43–46) e a fissura humana já se abre no cap. 51 (L11, L19) e por inteiro na memória de Theodore até a vala comum no cap. 55 (L7–L33); ver [perda adicional de Kate na barcaça descartada](../ideias-rejeitadas/perda-adicional-kate-barcaca-cap51.md). O trecho "Amor. Estava pronta..." do cap. 45 fica para condensação eventual na fase 3.
 - **Item 8 (curva Kate–Mário): aceito.** Cinco pontos de inserção (cap. 25, cap. 27, abertura e fecho do cap. 36, e um do lado de Mário em 21, 26 ou 34), com destino congelamento-L1. `personagens/kate.md` corrigido. Cap. 45: a tese do sacrifício é condensada na fase 3, e a linha "Amor..." é decidida depois da curva.
 - **Item 7 (sementes): lista aceita em princípio.** Lupe'i já tem pagamento no cap. 46 (confronto); falta consequência nos caps. 47 a 66. A ordem de Nolan sobre o Sinal (cap. 42, censura dos boatos) paga quando o controle falha.
 
@@ -434,8 +434,8 @@
 - **Data**: 2026-11-21
 - **Ideia (uma linha)**: Nolan prevê que o rei receberá Mário em público, pelo Portão Leste (cap. 48:1 e :89). A recepção acontece em sala fechada, e Nolan só consegue tirar Mário das mãos de Genocydo com um pergaminho (cap. 50).
 - **Capítulos afetados**: 53 (payoff possível do risco 2: Nolan nunca errado).
-- **Status**: capturada (decisão do autor, rodada 50, item 48)
-- **Destino**: cap. 53, na revisão
+- **Status**: **descartada pelo autor em 2026-12-01 (`c53-49`, rodada 53):** forçar erro tático artificial diminui o antagonista; o erro real de Nolan já é de premissa (levar Mário ao Conselho e julgar-se de mãos limpas). Ver `ideias-rejeitadas/erro-previsao-recepcao-cap50-em-cap53.md`.
+- **Destino**: descartada.
 
 ### 2026-11-21: "A Verdade Sustenta o Trono" como eco da tese de Vonos (rodada 50)
 
@@ -528,8 +528,8 @@
 - **Ideia (uma linha)**: nos burgos de baixo da Metrópole (curtume, salitre, Gerdialias), humanos e leviantares pobres vivem misturados e sem fiscal; Nolan, arquiteto da Segregação, não sabe, porque mandaria expulsar. Gus é a mesma mistura por tese e com dignidade ("versão feia da Cidadela").
 - **Capítulos afetados**: 4, 41 e 49 (aplicados); 53 e 58 (os "moradores humanos" do Gerdialias, a conciliar).
 - **Status**: aceita pelo autor em 2026-11-20 (comparação por Orval e não por Nolan; marido de Juleen humano; "burgos de baixo"; Gerdialias: os humanos ficam e Nolan não precisa saber; Nolan não descobre o marido). Aplicada no livro.
-- **Decidido**: (1) Gerdialias: os humanos vazam pelos muros e Nolan só registra a perda dos pátios; (2) Nolan não descobre o marido humano. **Em aberto**: se o marido humano ganha um beat entre os caps. 53 e 59.
-- **Destino**: fechada, salvo o beat do marido.
+- **Decidido**: (1) Gerdialias: os humanos vazam pelos muros e Nolan só registra a perda dos pátios; (2) Nolan não descobre o marido humano; (3) **2026-12-01 (`c53-59`, rodada 53):** o autor decidiu que o marido humano **não precisa de beat** entre os caps. 53 e 59 (`ideias-rejeitadas/beat-marido-humano-juleen-caps53-59.md`).
+- **Destino**: fechada.
 
 ### 2026-11-20: Payoff opcional, o óleo do Templo unge Mário no cap. 66
 

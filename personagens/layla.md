@@ -67,10 +67,10 @@ Ver timeline visual completa em [visuais/layla.md](/visuais/layla.md).
 
 - **Aos pés do estrado na sala de colunas:** Layla é uma das duas mulheres bonitas ao lado do trono quando os Clãs entregam Mário (Dia 107, fim da tarde). Sem ser nomeada no POV de Mário, é identificada pela estatura ("a mais baixa"), pelos olhos cor de âmbar erguidos por um instante e pelo gesto de estender ao rei a taça de vinho fervido com óleo de dormideira (L55 e L69).
 
-### Capítulo 53 (ajustes pré-revisão, 2026-11-29)
+### Capítulo 53 (rodada 53, 2026-12-01)
 
-- **Ponte com o cap. 50 e trajeto noturno:** confirma a Nolan que serviu a primeira das três taças de vinho com dormideira na sala de colunas e mais duas nos aposentos (L17). Depois que o rei se recolheu, desceu ao burgo baixo (L29) — de onde traz as notícias da ocupação do Gerdialias pelos Clãs e do enforcamento de Juleen e volta ao castelo com capa de lã escura e capuz (L7).
-- **Observação de Mário:** a referência órfã à Torre dos Ventos (resquício do roteiro antigo em que Layla visitava a cela) foi substituída pelo que ela observou de perto aos pés do estrado no cap. 50, enquanto Nolan ficava imóvel (L53): Mário descalço, ferido no pescoço, sem pedir nada ao ouvir o sargento perguntar pelo Poço das Correntes.
+- **Ponte com o cap. 50 e trajeto noturno:** entra pela porta secreta do gabinete com capa de lã escura e cheiro de perfume doce misturado à fumaça fria da rua (L7 e L19). Confirma a Nolan que serviu uma das três taças de vinho com dormideira na sala de colunas e relata que o rei delira chamando Terbs e gritando sobre o trono eterno diante da praça inteira (L17 e L21), não perguntou pelo caderno enquanto está trancado com Benjamim no quarto de orações (L25 e L29) e não assinou a convocação da assembleia por só ligar para a Festa da Poda (L33). Trata Nolan exclusivamente por "você" (L41, L51, L65). Depois que o rei se recolheu, desceu ao burgo baixo (L41) — de onde traz as notícias da travessia do Portão Sul pelos Clãs por licença real, da ocupação de dois pátios do Gerdialias (L47) e do corpo de Juleen no armazém de salitre (L51).
+- **Observação de Mário:** adverte Nolan pelo que observou de perto aos pés do estrado no cap. 50, enquanto Nolan ficava imóvel (L65): Mário descalço, ferido no pescoço, sem pedir nada ao ouvir o sargento perguntar pelo Poço das Correntes.
 
 ---
 

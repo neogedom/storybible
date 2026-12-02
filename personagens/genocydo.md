@@ -4,7 +4,7 @@ title: Genocydo
 description: Rei de Ornick, humano que finge ser leviantar, antagonista central megalomaníaco.
 tags: [antagonista, rei, humano, L1]
 resource: https://github.com/neogedom/storybible/blob/main/personagens/genocydo.md
-timestamp: 2026-11-28T01:00:00-03:00
+timestamp: 2026-12-01T12:00:00-03:00
 ---
 
 ## Visão Geral
@@ -89,7 +89,7 @@ Ver timeline visual completa em [visuais/genocydo.md](/visuais/genocydo.md).
    e a recusa: não refuta a doutrina, prefere a apoteose.
 4. É assassinado no final do L1 por um infiltrado do destacamento alavriano durante a invasão do portão sul
 
-**Primeiro contato com Mário (Mini-INGEST cap. 50, 2026-11-21):** Mário vê o rei pela primeira vez na sala de recepção do cap. 50, no estrado, sem conversa. A primeira conversa dos dois é no cap. 54, no quarto do rei.
+**Primeiro contato com Mário (Mini-INGEST cap. 50, 2026-11-21; articulado no cap. 54 em 2026-12-01):** Mário vê o rei pela primeira vez na sala de colunas do cap. 50, de longe, sobre o estrado, onde Genocydo pronuncia apenas duas observações breves na língua da corte antes de os homens de Nolan desviarem o prisioneiro do Poço das Correntes. Horas depois, no quarto privado (cap. 54), após Mário ter lido o diário de Mark Kraviam na torre (cap. 52), ocorre a primeira conversa a sós e em português.
 
 ## Relações
 
@@ -110,6 +110,17 @@ Ver timeline visual completa em [visuais/genocydo.md](/visuais/genocydo.md).
 - Ordena a caça ao Souhma com recompensa aumentada (de **resgate/vivo**)
 - Mobiliza os Inquiridores do Sinal
 - Benjamin alimenta sua paranoia com a profecia do Llyfr
+
+### Capítulo 50 — Portão Leste
+
+- Recebe a escolta que traz Mário na sala de colunas do Castelo de Quartzo, sentado num trono grande demais para seu corpo consumido pela doença (vestes brancas e douradas frouxas, pele cinzenta, crosta escura no lábio inferior, anéis de safira chocalhando)
+- Confirma com [Benjamim](/personagens/benjamim.md) que os Clãs cumpriram sua parte do acordo, bebe da primeira taça de vinho com dormideira estendida por [Layla](/personagens/layla.md) e autoriza por gesto que levem Mário ao Poço das Correntes — ordem interceptada pelos homens da magistratura de [Nolan](/personagens/nolan.md)
+
+### Capítulo 54 — O Quarto do Rei
+
+- Após a unção privada com Benjamim (`cap. 53`), manda buscar Mário na torre e dispensa os guardas; sem a distância cerimonial da tarde, fala com Mário em português limpo pela primeira vez ("Então Vonos finalmente enviou o substituto")
+- Admite sua origem como Mark Kraviam, sua revolta contra Deus pelo laboratório perdido na Terra e a farsa de se passar pela reencarnação do Antigo Rei
+- Revela a Mário que o contrato com [Terbs](/conceitos/terbs.md) exige arrancar-lhe a blasfêmia pública no Garfo do Herege em Gerikhad em troca da apoteose; ouve, compreende e rejeita com escárnio a oferta de arrependimento e graça em Cristo
 
 _Atualizado a cada INGEST de capítulo._
 
