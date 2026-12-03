@@ -209,3 +209,9 @@ timestamp: 2026-07-24T12:00:00-03:00
 - Cap. 35: orelhas curtas voltadas para o abrigo; caninos à mostra na irritação; silêncio ao fim.
 - Cap. 36: a menina toca o antebraço cabeludo; orelhas curtas; olhos amarelos; cicatrizes na testa.
 - Cap. 38: chega pelo norte, abre caminho a unhadas e empurrões.
+
+## Capítulos 51 a 53 (Mini-INGEST, 2026-12-03)
+
+- **Capítulo 51 — O Rio Cran:** forma híbrida na popa do batelão, orelhas baixas, ventas dilatadas farejando o ar; sob a arcada dos canais, arreganha os dentes com olhos amarelos brilhando na penumbra.
+- **Capítulo 52 — O Diário e a Cela:** _não aparece._
+- **Capítulo 53 — A Véspera do Julgamento:** _não aparece._
