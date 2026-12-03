@@ -1,5 +1,17 @@
 # Log de Atualizações
 
+## 2026-12-03 (rodada 54, `/fechar-rodada 54` — fechamento parcial com 4 dúvidas abertas)
+
+- **Escopo**: fechamento da rodada 54 sobre `Livro/Livro 1/capitulo54.md` (45 decisões `aplicar`, 0 `rejeitar`, 2 `adiar`, 4 `duvida`; branch `ccr-ag-rodada54`).
+- **Personagens e esquema**:
+  - `personagens/genocydo.md`: registro do primeiro diálogo em inglês com Mário, ausência de citação a Nolan/Toth no cap. 54, ajuste de cenário (mesa vazia), pressão lógica na disputa teológica e pendências abertas `c54-34` (alcance do que Kraviam sabia sobre os Inquiridores) e `c54-39` (formulação da promessa de Terbs).
+  - `personagens/mario.md`: atualização da linha do cap. 54 conforme o novo estado da cena.
+  - `temas/esquema-l1.md`: atualização do bloco do cap. 54 com a cena reescrita.
+- **Inbox (`insights/_inbox.md`)**:
+  - Item `54` de `Verdes do castelo` (2026-11-18) marcado como aplicado (`c54-49`).
+  - Entrada `natureza dos deuses` (2026-11-21) marcada como adiada (`c54-48` → `Livro/docs/handoff/pendencias-adiadas.md` #9).
+  - Nova entrada registrada para o passe anti-slop em lote do molde `, [SN] + [gerúndio]` no congelamento do L1 (`c54-26` / `c54-50` → `pendencias-adiadas.md` #10).
+
 ## 2026-12-03 (Mini-INGEST dos caps. 51, 52 e 53)
 
 - Criados [capitulos/capitulo-51.md](capitulos/capitulo-51.md) (Kate, 1.144 palavras, ~93,6%, corte A), [capitulos/capitulo-52.md](capitulos/capitulo-52.md) (Mário, 3.148 palavras, ~95,9%, corte B) e [capitulos/capitulo-53.md](capitulos/capitulo-53.md) (Nolan, 1.174 palavras, ~96,7%, corte C).
