@@ -100,3 +100,9 @@ silêncio, por desespero. O nome dele nunca é dito no capítulo (POV de Kate:
 - **Postura**: recebe as ordens de Nolan (patrulhas ao portão leste; cela da torre), repassa-as a um soldado do portal, entrega-lhe os dois livros e sai calado; espreme a memória ao dar o endereço; no armazém, fica junto à porta e atinge o marido de Juleen com o cabo da espada.
 - **Observação**: o texto não descreve a roupa dele neste capítulo.
 - **Fundo**: vestíbulo do palacete, rampa do curtume e armazém de salitre.
+
+## Capítulos 51 a 53 (Mini-INGEST, 2026-12-03)
+
+- **Capítulo 51 — O Rio Cran:** _não aparece._ Citado por Kate (não mentiu sobre as sentinelas de fogo).
+- **Capítulo 52 — O Diário e a Cela:** _não aparece._
+- **Capítulo 53 — A Véspera do Julgamento:** no gabinete de Nolan, correndo a pedra de afiar na lâmina da adaga desembainhada sobre a mesa; detém a pedra quando Layla cita Juleen; embainha a adaga e bate o punho no peito ao receber a ordem de reforçar a antecâmara.

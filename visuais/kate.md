@@ -271,3 +271,9 @@ timestamp: 2026-07-24T12:00:00-03:00
 - Cap. 35: lâmina pesada de Saramant guardada na bota; luta com faca de caça na mão.
 - Cap. 37: capuz de estopa sobre o rosto, com fuligem.
 - Cap. 38: manga de couro; faca de caça na cintura, sem sacar.
+
+## Capítulos 51 a 53 (Mini-INGEST, 2026-12-03)
+
+- **Capítulo 51 — O Rio Cran:** botas de caça, capuz de estopa puxado até as sobrancelhas, casaco; adaga na mão; agachada na proa do batelão sob neblina fechada, depois limpa o suor da testa com a manga do casaco sob a arcada dos canais.
+- **Capítulo 52 — O Diário e a Cela:** _não aparece._ Mário a recorda na cela e não sabe se ainda vive.
+- **Capítulo 53 — A Véspera do Julgamento:** _não aparece._

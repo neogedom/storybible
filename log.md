@@ -1,5 +1,11 @@
 # Log de Atualizações
 
+## 2026-12-03 (Mini-INGEST dos caps. 51, 52 e 53)
+
+- Criados [capitulos/capitulo-51.md](capitulos/capitulo-51.md) (Kate, 1.144 palavras, ~93,6%, corte A), [capitulos/capitulo-52.md](capitulos/capitulo-52.md) (Mário, 3.148 palavras, ~95,9%, corte B) e [capitulos/capitulo-53.md](capitulos/capitulo-53.md) (Nolan, 1.174 palavras, ~96,7%, corte C).
+- Atualizados `visuais/kate.md`, `visuais/lakand.md`, `visuais/mario.md`, `visuais/nolan.md`, `visuais/mathias.md` e a tabela de progresso de [temas/esquema-l1.md](temas/esquema-l1.md).
+- Fronteira de beat fechada no cap. 51 (**Tudo Está Perdido**); pendente oferecer o checkpoint de bloco ao autor.
+
 ## 2026-12-02 (passe de aberturas: 21 trocas aplicadas no Livro 1)
 
 - Pedido do autor ("Aplique"): o diagnóstico de `Livro/docs/handoff/passe-aberturas.md` (prólogo, caps. 1 a 66 e epílogo) foi aplicado ao Livro 1 em três commits, por prioridade. **Alta:** caps. 6, 20, 43, 53, 55, 57, 60, 62, 63 e 65. **Média:** caps. 2, 8, 11, 19, 24, 25, 38 e 40. **Baixa:** caps. 34, 41 e 56. Ficaram de fora, por dependerem do autor, o cap. 22 (espelho com o 21) e o cap. 32 (sujeito oculto).

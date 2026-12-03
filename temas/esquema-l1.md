@@ -76,9 +76,9 @@ timestamp: 2026-09-10T12:00:00-03:00
 | 48       | Tudo Está Perdido (inferido)        | Nolan        | —                      | ~88,8%               | 3.196    |
 | 49       | Tudo Está Perdido (inferido)        | Nolan        | —                      | ~91,4%               | 3.564    |
 | 50       | Tudo Está Perdido (inferido)        | Mário        | —                      | ~92,5%               | 1.458    |
-| 51       | Tudo Está Perdido (inferido)        | a confirmar  | —                      | a recalcular         | 999      |
-| 52       | Noite Escura da Alma (inferido)     | Mário        | —                      | a recalcular         | 1.413    |
-| 53       | Noite Escura da Alma (inferido)     | Nolan        | —                      | a recalcular         | 1.173    |
+| 51       | Tudo Está Perdido (inferido)        | Kate         | —                      | ~93,6%               | 1.144    |
+| 52       | Noite Escura da Alma (inferido)     | Mário        | —                      | ~95,9%               | 3.148    |
+| 53       | Noite Escura da Alma (inferido)     | Nolan        | —                      | ~96,7%               | 1.174    |
 | 54       | Noite Escura da Alma (inferido)     | a confirmar  | —                      | a recalcular         | 1.408    |
 | 55       | Noite Escura da Alma (inferido)     | a confirmar  | —                      | a recalcular         | 930      |
 | 56       | Noite Escura da Alma (inferido)     | Mário        | —                      | a recalcular         | 1.262    |
@@ -93,6 +93,13 @@ timestamp: 2026-09-10T12:00:00-03:00
 | 65       | Final (inferido)                    | Nolan        | —                      | a recalcular         | 1.098    |
 | 66       | Final (inferido)                    | Mário        | —                      | a recalcular         | 1.281    |
 | epílogo  | Imagem Final (inferido)             | a confirmar  | —                      | a recalcular         | 883      |
+
+> **Atualização 2026-12-03 — Mini-INGESTs dos caps. 51, 52 e 53.** Contagens
+> por tokens separados por espaço: cap. 51 (Kate), **1.144 palavras**, acumulado
+> **128.700 (~93,6%)**, fecha em decisão/corte A e encerra o bloco "Tudo Está
+> Perdido"; cap. 52 (Mário), **3.148 palavras**, acumulado **131.848 (~95,9%)**,
+> fecha em reflexão/corte B; cap. 53 (Nolan), **1.174 palavras**, acumulado
+> **133.022 (~96,7%)**, fecha em decisão/corte C.
 
 > **Atualização 2026-11-06 — Mini-INGEST do cap. 43.** O manuscrito atual tem
 > **2.346 palavras**; o acumulado dos caps. 0–43 é **110.672 palavras (80,5%)**
