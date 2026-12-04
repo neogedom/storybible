@@ -89,7 +89,7 @@ Ver timeline visual completa em [visuais/genocydo.md](/visuais/genocydo.md).
    e a recusa: não refuta a doutrina, prefere a apoteose.
 4. É assassinado no final do L1 por um infiltrado do destacamento alavriano durante a invasão do portão sul
 
-**Primeiro contato com Mário (Mini-INGEST cap. 50, 2026-11-21; articulado e revisto na rodada 54 em 2026-12-03):** Mário vê o rei pela primeira vez na sala de colunas do cap. 50, de longe, sobre o estrado, onde Genocydo pronuncia apenas duas observações breves na língua da corte antes de os homens de Nolan desviarem o prisioneiro do Poço das Correntes. Horas depois, no quarto privado (cap. 54), após Mário ter lido o diário de Mark Kraviam na torre (cap. 52), ocorre a primeira conversa a sós: Genocydo inicia na língua da corte, e Mário o confronta em **inglês** (já que Kraviam não saberia que Mário é brasileiro), sem revelar o nome de Nolan.
+**Primeiro contato com Mário (Mini-INGEST cap. 50, 2026-11-21; articulado e revisto na rodada 54 em 2026-12-03):** Mário vê o rei pela primeira vez na sala de colunas do cap. 50, de longe, sobre o estrado, onde Genocydo pronuncia apenas duas observações breves em ornickenho antes de os homens de Nolan desviarem o prisioneiro do Poço das Correntes. Horas depois, no quarto privado (cap. 54), após Mário ter lido o diário de Mark Kraviam na torre (cap. 52), ocorre a primeira conversa a sós: Genocydo inicia em ornickenho, e Mário o confronta em **inglês** (já que Kraviam não saberia que Mário é brasileiro), sem revelar o nome de Nolan.
 
 ## Relações
 
@@ -118,7 +118,7 @@ Ver timeline visual completa em [visuais/genocydo.md](/visuais/genocydo.md).
 
 ### Capítulo 54 — O Quarto do Rei (Rodada 54, em fechamento; dúvidas c54-25, c54-34 e c54-39 abertas)
 
-- Após a unção privada com Benjamim (`cap. 53`), manda buscar Mário na torre com o sinete real e dispensa os guardas; sem a distância cerimonial da tarde, começa falando na língua da corte, mas passa para o **inglês** áspero e desacostumado quando Mário revela ter lido o diário de Mark Kraviam (sem citar Nolan; o rei olha o tampo vazio ao lado da bacia de prata, sem descobrir quem roubou o caderno)
+- Após a unção privada com Benjamim (`cap. 53`), manda buscar Mário na torre com o sinete real e dispensa os guardas; sem a distância cerimonial da tarde, começa falando em ornickenho, mas passa para o **inglês** áspero e com tropeços quando Mário revela ter lido o diário de Mark Kraviam (sem citar Nolan; o rei olha o tampo vazio ao lado da bacia de prata, sem descobrir quem roubou o caderno)
 - Questionado sobre o "experimento", admite a origem como Mark Kraviam, diz que nunca se importou em saber o que o enviado de Vonos testava e que aceitou o trono e a farsa do Antigo Rei (`c54-34`: em aberto se já suspeitava de Mário vindo da Terra por financiar os Inquiridores)
 - Pressionado primeiro pela lógica de Mário sobre a falta de garantias de [Terbs](/conceitos/terbs.md) e a entrada dos Clãs de Hícse, revela a mágoa do laboratório falido na Terra e que o pacto exige a blasfêmia pública de Mário no Garfo do Herege em Gerikhad (`c54-39`: formulação da promessa em aberto); ouve e recusa com escárnio arrogante a oferta de arrependimento e graça em Cristo
 

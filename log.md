@@ -1,5 +1,11 @@
 # Log de Atualizações
 
+## 2026-12-04 (rodada 54 — revisão do PR #38 e regra de `ornickenho` no POV de Mário)
+
+- **Escopo:** lote de revisão do autor (`neogedom`) sobre `Livro/Livro 1/capitulo54.md` no `PR #38` (14 threads aplicadas/confirmadas e resolvidas; 5 threads mantidas abertas por dependerem de decisão do autor).
+- **`personagens/mario.md`:** atualizada a nota de regra de POV (L233) sobre o termo `ornickenho`, que estava defasada em relação ao `cap. 13:45` e ao uso em `caps. 26, 41, 50, 52, 54 e 63`; alinhado o resumo do cap. 54 (L312) ao convencimento pelo Espírito Santo.
+- **`personagens/genocydo.md`:** trocado o termo inventado `"língua da corte"` por `ornickenho` (L92 e L121) e atualizada a nota sobre os tropeços de Kraviam em inglês.
+
 ## 2026-12-03 (rodada 54, `/fechar-rodada 54` — fechamento parcial com 4 dúvidas abertas)
 
 - **Escopo**: fechamento da rodada 54 sobre `Livro/Livro 1/capitulo54.md` (45 decisões `aplicar`, 0 `rejeitar`, 2 `adiar`, 4 `duvida`; branch `ccr-ag-rodada54`).
