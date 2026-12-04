@@ -1,10 +1,11 @@
 # Log de Atualizações
 
-## 2026-12-04 (rodada 54 — revisão do PR #38, regra de `ornickenho` e fechamento de `c54-34`)
+## 2026-12-04 (rodada 54 — revisão do PR #38, regra de `ornickenho`, `c54-34`, `c54-25` e `c54-51`)
 
-- **Escopo:** revisão completa do autor (`neogedom`) no `PR #38` sobre `Livro/Livro 1/capitulo54.md` (todas as 19 threads do PR tratadas e resolvidas, incluindo `#2` tempo da cena, `#6` busca do Souhma, `#8`/`c54-34` desconfiança de Kraviam sobre os Inquiridores, `#12` `"aquele Deus que nunca responde"` e `#13` por que Kraviam não voltou à Terra).
+- **Escopo:** revisão completa do autor (`neogedom`) no `PR #38` sobre `Livro/Livro 1/capitulo54.md` (19/19 threads resolvidas + fechamento de `c54-34`, `c54-25` e `c54-51`, restando apenas `c54-39`).
 - **`personagens/mario.md`:** atualizada a nota de regra de POV (L233) sobre o termo `ornickenho`, que estava defasada em relação ao `cap. 13:45` e ao uso em `caps. 26, 41, 50, 52, 54 e 63`; alinhado o resumo do cap. 54 (L312) ao fim da noite, reação a "substituto", citação prévia à Bíblia dos pais e convencimento pelo Espírito Santo.
-- **`personagens/genocydo.md`:** trocado `"língua da corte"` por `ornickenho` (L92 e L121), atualizadas as referências para `L29`/`L43`, registrado o fechamento de `c54-34`, da recusa orgulhosa de tentar voltar à Terra (Inquiridores não obedecem ao Trono) e da fala `"aquele Deus que nunca responde"`, mantendo em aberto `c54-25` e `c54-39`.
+- **`personagens/genocydo.md`:** trocado `"língua da corte"` por `ornickenho` (L92 e L121), atualizadas as referências para `L29`/`L43`, registrado o fechamento de `c54-25` (óleo escuro da unção e peso da dormideira), `c54-34`, recusa orgulhosa de tentar voltar à Terra e fala `"aquele Deus que nunca responde"`, mantendo em aberto apenas `c54-39`.
+- **`conceitos/terbs.md` (`c54-51`):** registrada a distinção canônica entre a apoteose prometida por Terbs e a glorificação bíblica (1Co 15; Sl 82; 1Co 6:3); Casa do Grifo mantida em aberto em `lugares/gondor.md:80` para o L2.
 - **`temas/esquema-l1.md` e `decisoes/2026-11-29-experimento-de-vonos-o-que-kraviam-sabe.md`:** alinhados à suspeita tardia de `"substituto"` (`c54-34`) e à menção prévia de Mário à Bíblia dos pais antes da fala de Kraviam em `L55`.
 
 ## 2026-12-03 (rodada 54, `/fechar-rodada 54` — fechamento parcial com 4 dúvidas abertas)
