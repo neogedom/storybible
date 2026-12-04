@@ -1,10 +1,11 @@
 # Log de Atualizações
 
-## 2026-12-04 (rodada 54 — revisão do PR #38 e regra de `ornickenho` no POV de Mário)
+## 2026-12-04 (rodada 54 — revisão do PR #38, regra de `ornickenho` e fechamento de `c54-34`)
 
-- **Escopo:** lote de revisão do autor (`neogedom`) sobre `Livro/Livro 1/capitulo54.md` no `PR #38` (14 threads aplicadas/confirmadas e resolvidas; 5 threads mantidas abertas por dependerem de decisão do autor).
-- **`personagens/mario.md`:** atualizada a nota de regra de POV (L233) sobre o termo `ornickenho`, que estava defasada em relação ao `cap. 13:45` e ao uso em `caps. 26, 41, 50, 52, 54 e 63`; alinhado o resumo do cap. 54 (L312) ao convencimento pelo Espírito Santo.
-- **`personagens/genocydo.md`:** trocado o termo inventado `"língua da corte"` por `ornickenho` (L92 e L121) e atualizada a nota sobre os tropeços de Kraviam em inglês.
+- **Escopo:** dois lotes de revisão do autor (`neogedom`) sobre `Livro/Livro 1/capitulo54.md` no `PR #38` (14 threads iniciais + 3 threads resolvidas após decisões no chat: `#2` tempo da cena, `#6` busca do Souhma, `#8`/`c54-34` desconfiança de Kraviam sobre os Inquiridores + aplicação de `#12` Opção A e qualificador `distante`).
+- **`personagens/mario.md`:** atualizada a nota de regra de POV (L233) sobre o termo `ornickenho`, que estava defasada em relação ao `cap. 13:45` e ao uso em `caps. 26, 41, 50, 52, 54 e 63`; alinhado o resumo do cap. 54 (L312) ao fim da noite, reação a "substituto", citação prévia à Bíblia dos pais e convencimento pelo Espírito Santo.
+- **`personagens/genocydo.md`:** trocado `"língua da corte"` por `ornickenho` (L92 e L121), atualizada a referência de L12 para L43 (`c54-38`), registrado o fechamento de `c54-34` (já desconfiava da origem terrestre pelos ritos dos Inquiridores, sem certeza até ouvir Mário falar inglês) e mantidas em aberto `c54-25` e `c54-39`.
+- **`temas/esquema-l1.md` e `decisoes/2026-11-29-experimento-de-vonos-o-que-kraviam-sabe.md`:** alinhados à suspeita tardia de `"substituto"` (`c54-34`) e à menção prévia de Mário à Bíblia dos pais antes da fala de Kraviam em `L55`.
 
 ## 2026-12-03 (rodada 54, `/fechar-rodada 54` — fechamento parcial com 4 dúvidas abertas)
 
