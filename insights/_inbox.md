@@ -611,10 +611,10 @@
 
 - **Data**: 2026-12-04
 - **Ideia (uma linha)**: após revelar em `cap. 55:7` que os pais a venderam a Benjamim Cressadar em Saramant, avaliar se vale um encontro/pagamento com Benjamim ainda no Livro 1 ou guardar o confronto para o Livro 2.
-- **Capítulos afetados**: L1 (clímax, caps. 62 ou 64) ou L2.
-- **Status**: em desenvolvimento (em 2026-12-05 o autor pediu para testar cruzamento sem duelo no L1).
-- **Destino**: caps. 62 ou 64 (revisão futura) / L2.
-- **Avaliação**: no clímax atual (`caps. 64–66`), Kate fica ferida no cadafalso (`clavícula estalada`) diante de Varek, enquanto Benjamim foge pelas passagens secretas (`cap. 65:15`) para pactuar com Nolan no epílogo (`epilogo:11-31`). Opção de cruzamento sem duelo testada: em `cap. 62:33`, Kate já tem linha de visão da grelha sob o cadafalso para a tribuna real onde Benjamim está ao lado de Genocydo (`cap. 61:13`), reconhecendo-o e escolhendo ficar embaixo por Mário; em `cap. 64`, pode haver breve troca de olhares no caos antes do Portão Sul cair e Benjamim escorregar para as passagens. O acerto de contas físico segue guardado para o L2 (`personagens/benjamim.md:68`).
+- **Capítulos afetados**: L1 (clímax, caps. 62 e 64) e L2.
+- **Status**: aceito `A + B` no L1 em 2026-12-05 (aplicado em `capitulo62.md:33` e `capitulo64.md:41`); semente extra para o L2 (memória/amargor específico da venda pela mãe a Cressadar) aguardando definição do autor.
+- **Destino**: caps. 62 e 64 (aplicado) / L2.
+- **Avaliação**: no `cap. 62:33`, Kate vê Benjamim Cressadar na tribuna real atrás de Genocydo e contém o tique do pulso para focar em Mário; no `cap. 64:41`, Benjamim a encara do parapeito antes de recuar para a cortina carmesim na hora do rompimento do Portão Sul (`cap. 65:15`). O acerto de contas físico segue guardado para o L2 (`personagens/benjamim.md:68`), podendo receber uma semente específica da venda nessa troca.
 
 ### 2026-12-04: Quando Kate descobre que Mário não é de Ornick (c55-11)
 

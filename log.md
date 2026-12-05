@@ -1,9 +1,10 @@
 # Log de Atualizações
 
-## 2026-12-05 (rodada 55 — fechamento parcial de c55-15 e c55-17 + toques sutis c55-22)
+## 2026-12-05 (rodada 55 fechada — 42/42 itens aplicados + toques c55-22, cap. 6:105 e cruzamento A+B)
 
-- **Aplicação adicional (`ccr-ag-rodada55` / `PR #39`):** aplicadas em `Livro/Livro 1/capitulo55.md` a decisão `c55-15` (Lakand conta quatro badaladas na quarta vigília, sem citar `"do palácio"`) e a cena curta `c55-17` na cisterna (Orval + artífice mais velho de avental chamuscado + Kate; temor de depender de Nolan vocalizado pelo artífice, não por Decian). Aplicados os toques sutis de `c55-22` (culpa engolida pela guerra prometida) nos capítulos fechados `12:175`, `25:257`, `32:17` e `45:13`.
-- **`insights/_inbox.md`:** `c55-22` marcada como aceita e aplicada; `c55-32` atualizada em desenvolvimento com proposta testada de cruzamento sem duelo em `cap. 62:33` / `cap. 64`. Seguem em aberto `c55-08`, `c55-19`, `c55-21` e `c55-33`.
+- **Fechamento integral da rodada 55 (`ccr-ag-rodada55` / `PR #39`):** fechadas também as últimas dúvidas (`c55-08`, `c55-15`, `c55-17`, `c55-19`, `c55-21`, `c55-33`), zerando os `(* ...)` em `Livro/Livro 1/capitulo55.md` (**42/42** em `applied`). Ajustado o `cap. 55:43` (`"Os dois aprendizes e um marceneiro mais novo"`) para respeitar os 2 aprendizes e maioria de artífices adultos do `cap. 51:5-7`.
+- **Toques sutis `c55-22`, `cap. 6:105` e `A + B` (`caps. 62 e 64`):** aplicados toques da culpa engolida pela guerra prometida em `caps. 12:175, 25:257, 32:17, 45:13`; suavizado `cap. 6:105` (`"antigo cemitério da aldeia arruinada"`); aplicado o cruzamento sem duelo Kate × Benjamim em `cap. 62:33` e `cap. 64:41`.
+- **Story Bible (`ccr-ag-rodada55` / `PR #24`):** atualizados [personagens/kate.md](personagens/kate.md), [lugares/saramant.md](lugares/saramant.md), [lugares/mapa-do-reino.md](lugares/mapa-do-reino.md) (sem alterar mapa ilustrado) e [insights/_inbox.md](insights/_inbox.md) (`c55-22` aplicada; `c55-32` aguarda definição da semente L2 da venda).
 
 ## 2026-12-04 (rodada 55 parcial, `/fechar-rodada 55` — Mini-INGEST cap. 54 + 36 itens aplicados, 6 dúvidas)
 

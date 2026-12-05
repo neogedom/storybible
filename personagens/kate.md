@@ -160,7 +160,7 @@ mas também não consegue explicar.
 
 - [Mário](/personagens/mario.md) — protegido. Kate escolhe Mário contra o
   próprio interesse. Relação ambígua.
-- Theodore — antigo amor humano, frágil e morto. Seleiro que vivia no povoado perto do antigo cemitério de Saramant (`cap. 29:77`, `cap. 55`; ajustado em `cap. 45:13` de "burgo baixo" para "povoado", decisão `c55-20`/`c55-41` em 2026-12-04). Chamou por Kate durante o ataque do bando de Estruzzo enquanto ela mantinha a guarda por ordem de Gaviorn'l, e terminou na vala comum com a garganta aberta por um ferro de ceifar capim (`cap. 55:21`); a lore detalhada do ataque segue em definição (`c55-08`, `c55-19`, `c55-21`).
+- Theodore — antigo amor humano, frágil e morto. Seleiro que vivia no povoado colado ao antigo cemitério de Saramant junto à cabana de Kate (`cap. 6:97, 105-111`, `cap. 29:77`, `cap. 55`; ajustado em `cap. 45:13` para "povoado", decisões `c55-20`/`c55-41`). Fazia selas e arreios inclusive para o posto abandonado na borda da aldeia ocupado pelos gornads do Rohdis (`c55-08`, `c55-19`). Há seis invernos, o bando de Estruzzo destruiu a aldeia numa ação chamada de "disciplina" (apagar testemunhas humanas e testar a frieza dos recrutas, `c55-21`), deixando os mocambos queimados de `cap. 6:109`; Theodore gritou por Kate na cancela enquanto ela guardava a casa de armas por ordem de Gaviorn'l, e terminou na vala comum com a garganta aberta por um ferro de ceifar capim (`cap. 55:21`).
 - [Nolan](/personagens/nolan.md) — estranho/independente. Kate não serve a
   Nolan; ela foi treinada pela facção de Terbs (Gaviorn'l/Cressadar) para
   atacar a Metrópole. Nolan a vê como "a caçadora sem lealdade" (cap. 19).
