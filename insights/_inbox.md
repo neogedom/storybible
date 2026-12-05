@@ -612,9 +612,9 @@
 - **Data**: 2026-12-04
 - **Ideia (uma linha)**: após revelar em `cap. 55:7` que os pais a venderam a Benjamim Cressadar em Saramant, avaliar se vale um encontro/pagamento com Benjamim ainda no Livro 1 ou guardar o confronto para o Livro 2.
 - **Capítulos afetados**: L1 (clímax, caps. 62 e 64) e L2.
-- **Status**: aceito `A + B` no L1 em 2026-12-05 (aplicado em `capitulo62.md:33` e `capitulo64.md:41`); semente extra para o L2 (memória/amargor específico da venda pela mãe a Cressadar) aguardando definição do autor.
+- **Status**: aceito `A + B` com **Opção 1** (memória da venda) em 2026-12-05 (aplicado em `capitulo62.md:33` e `capitulo64.md:41`).
 - **Destino**: caps. 62 e 64 (aplicado) / L2.
-- **Avaliação**: no `cap. 62:33`, Kate vê Benjamim Cressadar na tribuna real atrás de Genocydo e contém o tique do pulso para focar em Mário; no `cap. 64:41`, Benjamim a encara do parapeito antes de recuar para a cortina carmesim na hora do rompimento do Portão Sul (`cap. 65:15`). O acerto de contas físico segue guardado para o L2 (`personagens/benjamim.md:68`), podendo receber uma semente específica da venda nessa troca.
+- **Avaliação**: no `cap. 62:33`, ao ver as mangas púrpuras de Benjamim na tribuna, Kate lembra o quintal da mãe em Saramant (troca educada, a mãe segurando seu pulso esquerdo enquanto contava as moedas na outra mão e a voz áspera de Cressadar prometendo que não passaria frio), contendo o gesto do pulso para focar em Mário; no `cap. 64:41`, Benjamim a encara do parapeito antes de recuar na hora do Portão Sul (`cap. 65:15`). Pagamento no L2 (`personagens/benjamim.md:67-68`): quando Benjamim tentar negociar de novo aliado a Hícse/Lakand, Kate reconhece a mesma voz mansa comprando vidas com promessa vazia.
 
 ### 2026-12-04: Quando Kate descobre que Mário não é de Ornick (c55-11)
 

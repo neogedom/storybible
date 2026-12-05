@@ -108,7 +108,7 @@ ferida: "vão me comprar de novo."
 ### Regra de Escrita
 
 NUNCA nomear a venda na prosa antes da hora da revelação (caps. 0–54) — o tique (o pulso)
-deve ser sentido antes de entendido; a revelação explícita das moedas aceitas pelos pais de Benjamim Cressadar em Saramant entra no `cap. 55:7` (`c55-32`, 2026-12-04). A lição ("violência não salva") não pode
+deve ser sentido antes de entendido; a revelação explícita das moedas aceitas pelos pais de Benjamim Cressadar em Saramant entra no `cap. 55:7` (`c55-32`, 2026-12-04), e a memória sensorial da entrega no quintal (mãe prendendo-lhe o pulso enquanto contava as moedas) é plantada no `cap. 62:33` para o L2. A lição ("violência não salva") não pode
 ser enunciada pela Kate nem pelo narrador cedo; deve emergir da estrutura.
 Guardrail: Kate não pode virar abstração — a fissura é o pulso + a memória da
 venda. Antes de Mário, Kate engoliu a culpa por Theodore movida pelo desejo de salvação pela glória em combate (`c55-22`, 2026-12-04).
