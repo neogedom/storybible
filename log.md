@@ -1,5 +1,31 @@
 # Log de Atualizações
 
+## 2026-12-04 (rodada 54 fechada — revisão do PR #38, regra de `ornickenho`, `c54-34`, `c54-25`, `c54-51` e `c54-39`)
+
+- **Escopo:** fechamento completo da rodada 54 em `Livro/Livro 1/capitulo54.md` (**51/51 cartões** em `rodada-54-decisoes.json` e **19/19 threads** do `PR #38` resolvidas; pendências adiadas #9 `c54-48` e #10 `c54-50` registradas).
+- **`personagens/mario.md`:** atualizada a nota de regra de POV (L233) sobre o termo `ornickenho`, que estava defasada em relação ao `cap. 13:45` e ao uso em `caps. 26, 41, 50, 52, 54 e 63`; alinhado o resumo do cap. 54 (L312) ao fim da noite, reação a "substituto", citação prévia à Bíblia dos pais e convencimento pelo Espírito Santo.
+- **`personagens/genocydo.md`:** trocado `"língua da corte"` por `ornickenho` (L92 e L121), atualizadas as referências para `L29`/`L43`, registrado o fechamento de `c54-25` (óleo escuro da unção e peso da dormideira), `c54-34`, recusa orgulhosa de tentar voltar à Terra, `"aquele Deus que nunca responde"` e `c54-39` (mantida só a referência à **apoteose**).
+- **`conceitos/terbs.md` (`c54-51`):** registrada a distinção canônica entre a apoteose prometida por Terbs e a glorificação bíblica (1Co 15; Sl 82; 1Co 6:3); Casa do Grifo mantida em aberto em `lugares/gondor.md:80` para o L2.
+- **`temas/esquema-l1.md` e `decisoes/2026-11-29-experimento-de-vonos-o-que-kraviam-sabe.md`:** alinhados à suspeita tardia de `"substituto"` (`c54-34`) e à menção prévia de Mário à Bíblia dos pais antes da fala de Kraviam em `L55`.
+
+## 2026-12-03 (rodada 54, `/fechar-rodada 54` — fechamento parcial com 4 dúvidas abertas)
+
+- **Escopo**: fechamento da rodada 54 sobre `Livro/Livro 1/capitulo54.md` (45 decisões `aplicar`, 0 `rejeitar`, 2 `adiar`, 4 `duvida`; branch `ccr-ag-rodada54`).
+- **Personagens e esquema**:
+  - `personagens/genocydo.md`: registro do primeiro diálogo em inglês com Mário, ausência de citação a Nolan/Toth no cap. 54, ajuste de cenário (mesa vazia), pressão lógica na disputa teológica e pendências abertas `c54-34` (alcance do que Kraviam sabia sobre os Inquiridores) e `c54-39` (formulação da promessa de Terbs).
+  - `personagens/mario.md`: atualização da linha do cap. 54 conforme o novo estado da cena.
+  - `temas/esquema-l1.md`: atualização do bloco do cap. 54 com a cena reescrita.
+- **Inbox (`insights/_inbox.md`)**:
+  - Item `54` de `Verdes do castelo` (2026-11-18) marcado como aplicado (`c54-49`).
+  - Entrada `natureza dos deuses` (2026-11-21) marcada como adiada (`c54-48` → `Livro/docs/handoff/pendencias-adiadas.md` #9).
+  - Nova entrada registrada para o passe anti-slop em lote do molde `, [SN] + [gerúndio]` no congelamento do L1 (`c54-26` / `c54-50` → `pendencias-adiadas.md` #10).
+
+## 2026-12-03 (Mini-INGEST dos caps. 51, 52 e 53)
+
+- Criados [capitulos/capitulo-51.md](capitulos/capitulo-51.md) (Kate, 1.144 palavras, ~93,6%, corte A), [capitulos/capitulo-52.md](capitulos/capitulo-52.md) (Mário, 3.148 palavras, ~95,9%, corte B) e [capitulos/capitulo-53.md](capitulos/capitulo-53.md) (Nolan, 1.174 palavras, ~96,7%, corte C).
+- Atualizados `visuais/kate.md`, `visuais/lakand.md`, `visuais/mario.md`, `visuais/nolan.md`, `visuais/mathias.md` e a tabela de progresso de [temas/esquema-l1.md](temas/esquema-l1.md).
+- Fronteira de beat fechada no cap. 51 (**Tudo Está Perdido**); pendente oferecer o checkpoint de bloco ao autor.
+
 ## 2026-12-02 (Léxico por POV)
 
 - Nova página [conceitos/lexico-por-pov.md](conceitos/lexico-por-pov.md): regra, teste de três perguntas, termos já trocados (Rodada 53, pendência #1), cinco termos trocados na narração de Mário (outrora, estertor, gibão, virote, turíbulo; elmo mantido) e termos livres para Kate e Nolan.

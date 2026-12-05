@@ -76,9 +76,9 @@ timestamp: 2026-09-10T12:00:00-03:00
 | 48       | Tudo Está Perdido (inferido)        | Nolan        | —                      | ~88,8%               | 3.196    |
 | 49       | Tudo Está Perdido (inferido)        | Nolan        | —                      | ~91,4%               | 3.564    |
 | 50       | Tudo Está Perdido (inferido)        | Mário        | —                      | ~92,5%               | 1.458    |
-| 51       | Tudo Está Perdido (inferido)        | a confirmar  | —                      | a recalcular         | 999      |
-| 52       | Noite Escura da Alma (inferido)     | Mário        | —                      | a recalcular         | 1.413    |
-| 53       | Noite Escura da Alma (inferido)     | Nolan        | —                      | a recalcular         | 1.173    |
+| 51       | Tudo Está Perdido (inferido)        | Kate         | —                      | ~93,6%               | 1.144    |
+| 52       | Noite Escura da Alma (inferido)     | Mário        | —                      | ~95,9%               | 3.148    |
+| 53       | Noite Escura da Alma (inferido)     | Nolan        | —                      | ~96,7%               | 1.174    |
 | 54       | Noite Escura da Alma (inferido)     | a confirmar  | —                      | a recalcular         | 1.408    |
 | 55       | Noite Escura da Alma (inferido)     | a confirmar  | —                      | a recalcular         | 930      |
 | 56       | Noite Escura da Alma (inferido)     | Mário        | —                      | a recalcular         | 1.262    |
@@ -93,6 +93,13 @@ timestamp: 2026-09-10T12:00:00-03:00
 | 65       | Final (inferido)                    | Nolan        | —                      | a recalcular         | 1.098    |
 | 66       | Final (inferido)                    | Mário        | —                      | a recalcular         | 1.281    |
 | epílogo  | Imagem Final (inferido)             | a confirmar  | —                      | a recalcular         | 883      |
+
+> **Atualização 2026-12-03 — Mini-INGESTs dos caps. 51, 52 e 53.** Contagens
+> por tokens separados por espaço: cap. 51 (Kate), **1.144 palavras**, acumulado
+> **128.700 (~93,6%)**, fecha em decisão/corte A e encerra o bloco "Tudo Está
+> Perdido"; cap. 52 (Mário), **3.148 palavras**, acumulado **131.848 (~95,9%)**,
+> fecha em reflexão/corte B; cap. 53 (Nolan), **1.174 palavras**, acumulado
+> **133.022 (~96,7%)**, fecha em decisão/corte C.
 
 > **Atualização 2026-11-06 — Mini-INGEST do cap. 43.** O manuscrito atual tem
 > **2.346 palavras**; o acumulado dos caps. 0–43 é **110.672 palavras (80,5%)**
@@ -1181,7 +1188,7 @@ Mário é levado para a Metrópole pelos Clãs de Sangue e entregue a Genocydo.
 
 **A tentação da via estatal (Ato 2b):** Na cela, Mário lê a Bíblia e recebe visitas regulares de Nolan.
 - **A culpa sem fórmula (cap. 52):** Ao ler o diário de Genocydo, Mário reconhece que também está entre os culpados. O reconhecimento não lhe dá um método nem fecha a questão; a Voz não entrega uma conclusão pronta.
-- **A oferta de graça a Kraviam (cap. 54):** Tendo visto apenas a figura distante do rei na sala de colunas (cap. 50) e lido sua verdadeira identidade na torre (cap. 52), Mário encara de perto, no quarto privado, o que resta de Mark Kraviam e ouve-o falar em português pela primeira vez. Mário apela ao pecado, à redenção e à graça em Cristo, reconhecendo que também precisa dela. Kraviam entende e recusa, sem refutar a doutrina. Mário procura outro argumento, percebe que não pode produzir o arrependimento do rei e termina com uma fala pessoal. Não transformar a cena em prova de que teologia é inútil nem exigir silêncio absoluto de Mário.
+- **A oferta de graça a Kraviam (cap. 54):** Tendo visto apenas a figura distante do rei no fim da tarde na sala de colunas (cap. 50) e lido sua verdadeira identidade na torre (cap. 52), Mário encara de perto, no quarto privado, o que resta de Mark Kraviam e o confronta em **inglês** (sem revelar Nolan). Ouvindo inglês, Kraviam confirma a suspeita que já alimentava pelos Inquiridores e acusa Vonos de mandar um "substituto". Mário testa primeiro a lógica do acordo com Terbs e os Clãs — citando a Bíblia dos pais antes de expor qualquer fé própria — para depois apelar ao pecado, à redenção e à graça em Cristo, reconhecendo que também precisa dela. Kraviam entende e recusa com arrogância, sem refutar a doutrina. Mário lembra que o convencimento é obra do Espírito Santo e termina com uma fala pessoal. Não transformar a cena em prova de que teologia é inútil nem exigir silêncio absoluto de Mário.
 - Nolan oferece a Mário a salvação via Estado: se Mário concordar em se apresentar ao Conselho da Metrópole ao lado de Nolan, o prestígio do Souhma vivo permitirá a Nolan derrubar Genocydo e assumir o trono. Em troca, Nolan promete proteção legal, liberdade de culto e o apoio do Estado para o evangelho (um paralelo com o apoio principesco à Reforma). Mário, exausto e temendo a tortura iminente, é profundamente tentado pelas vantagens pragmáticas da proposta. **Decisão do autor (2026-11-29):** o dilema central é aceitar a ajuda de um assassino em troca de proteção para pregar e abrir caminho para que o Reino conheça a Deus, mais do que o medo da tortura (cap. 52, L113). O dilema é aceitar a oferta de um assassino, não a proteção política em si. A oferta, dita verbalmente por Nolan, inclui revogar o edital de Segregação e anistiar devedores (cap. 56, L27), o maior bem prático que a recusa custa a Mário. O pedido de Nolan é que Mário cure enquanto prega e que os doentes dos burgos sejam levados a ele; a Segregação cai porque nasceu do medo da doença (cap. 22, L95). Mário o considera sensato porque descobriu que cura por iniciativa própria (cap. 24, L31; cap. 34, L9 a L15).
 - **A fissura de Juleen:** Layla visita Mário na cela e revela que Nolan mandou executar Juleen sem processo ou direito de defesa. Mário confronta Nolan: percebe que a prometida "reconciliação" de Nolan é uma farsa e que o Estado que ele propõe continuará esmagando os fracos para preservar a ordem. **(Superado em 2026-11-29: Gunad leva a notícia dos becos sobre Juleen à cela no cap. 52, L109; Layla não visita a Torre dos Ventos — vê Mário aos pés do estrado na sala de colunas no cap. 50, L55 e L69, e alerta Nolan sobre a postura dele no cap. 53, L65.)**
 - **O embate diante do Conselho:** Nolan leva Mário perante o Conselho do Trono, seguro da validação de seu golpe de Estado. Mas, diante dos conselheiros, Mário recusa endossar Nolan. Mário denuncia a hipocrisia da ordem estatal e rejeita ser o trunfo político de um novo tirano. O golpe de Nolan desaba publicamente.

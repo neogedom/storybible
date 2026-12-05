@@ -52,6 +52,14 @@ instrumento; o pagamento nunca será entregue. Terbs opera via **Benjamim**
 (clérigo infiltrado) — que intermedeia o contrato e alimenta a paranoia de
 Genocydo com a promessa.
 
+**Apoteose vs. glorificação cristã (`c54-51`, registrado em 2026-12-04):**
+a apoteose vendida por Terbs é autoexaltação imediata e fuga do juízo comprada
+pela blasfêmia de outro homem (eco de Gn 3:5), enquanto o corpo do rei segue
+apodrecendo. Na teologia bíblica que sustenta a ironia de `cap. 54:55` (e
+orienta o L2 sem virar pregação em cena), a **glorificação** (1Co 15; Sl 82;
+1Co 6:3) vem pela graça de Deus após a morte e a ressurreição em Cristo — nunca
+por pacto de poder nem negação da cruz.
+
 **Quem assinou (canon 2026-11-13):** Genocydo assinou a entrega das terras
 aos Clãs de Sangue (cap. 43). Estruzzo o chama de "Rei fantoche" porque
 Terbs o move por meio de Benjamim Cressadar. Nolan não é signatário desse

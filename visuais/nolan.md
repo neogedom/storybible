@@ -206,6 +206,21 @@ timestamp: 2026-11-25T13:34:00-03:00
 - Postura: junto ao estrado, sem olhar para o rei. O pergaminho com o seu nome chega por dois homens (L75).
 - Expressão: imóvel.
 
+## Capítulo 51 — O Rio Cran (Mini-INGEST, 2026-12-03)
+
+- _Não aparece._ Kate usa o plano de rotação das sentinelas passado por ele na sala de traçagem.
+
+## Capítulo 52 — O Diário e a Cela (Mini-INGEST, 2026-12-03)
+
+- _Não aparece._ Guarda entrega lamparina e manta em seu nome; Gunad relata a Mário o enforcamento de Juleen sem tribunal.
+
+## Capítulo 53 — A Véspera do Julgamento (Mini-INGEST, 2026-12-03)
+
+- Roupas: colarinho impecável.
+- Acessórios: pena de ganso, tinteiro de bronze, pasta de autos, registro de despesa da guarnição e mapas das baronias sobre a mesa de carvalho escuro.
+- Postura: sentado ou à mesa durante o relato de Layla; levanta-se e fecha a pasta de autos com um estalo seco; caminha até a janela alta olhando o Monólito escuro e os archotes do cadafalso.
+- Fundo: gabinete no Castelo de Quartzo iluminado por três velas de sebo (noite).
+
 ## Histórico por Capítulo
 
 <!-- Atualizado a cada INGEST de capítulo -->

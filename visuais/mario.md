@@ -287,3 +287,9 @@ timestamp: 2026-07-24T12:00:00-03:00
 - Cap. 34: camisa limpa de estopa crua e botas de couro duro, dadas pelos convertidos; crosta de poeira lavada.
 - Caps. 36 e 37: suor e fuligem no rosto, para disfarçar a pele limpa; corda e placa de chumbo no pescoço.
 - Cap. 38: vomita bile e poeira; olhos dilatados de pó.
+
+## Capítulos 51 a 53 (Mini-INGEST, 2026-12-03)
+
+- **Capítulo 51 — O Rio Cran:** _não aparece._ Lakand sente seu cheiro acima, no Castelo de Quartzo.
+- **Capítulo 52 — O Diário e a Cela:** na cela da torre à luz de lamparina; pulsos amarrados à frente com corda; marcas arroxeadas da forquilha no pescoço; puxa a manta para os ombros; olhos vermelhos depois de chorar sobre a esteira.
+- **Capítulo 53 — A Véspera do Julgamento:** _não aparece._ Citado por Layla (descalço e com o pescoço ferido na sala de colunas) e por Nolan.

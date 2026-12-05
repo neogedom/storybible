@@ -30,6 +30,8 @@ timestamp: 2026-11-29T10:00:00-03:00
 
 Não muda: o cap. 54, L23 ("Então Vonos finalmente enviou o substituto"), que é a crença do rei sobre o Souhma, não o conhecimento do experimento.
 
+> **Atualização (rodada 54, 2026-12-04 — `c54-34`):** após a reestruturação da cena, "substituto" deixa a abertura e entra em `cap. 54:35` como suspeita amarga só depois que Mário fala inglês; o autor confirmou que Kraviam já desconfiava da origem terrestre pelos ritos dos Inquiridores, sem ter certeza até ouvir Mário.
+
 ## Canon que fica
 
 - **No L1, o "experimento" é só uma palavra**, dita pelo Inquiridor a Kraviam e lida por Mário no diário.
