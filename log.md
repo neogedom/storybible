@@ -1,5 +1,9 @@
 # Log de Atualizações
 
+## 2026-12-05 (rodada 55 — tratamento de revisão do PR #39: 13 threads resolvidas, 5 abertas)
+
+- **PR #39 (`neogedom/Livro`):** tratadas e resolvidas **13/18 threads** de revisão de `neogedom`: removidos decalques em `Livro/Livro 1/capitulo12.md:175` e `Livro/Livro 1/capitulo25.md:257`; aplicadas as sugestões em `cap. 55` (`L29, L33, L41, L43 [com correção "se araque" → "de araque"], L47, L51`), ajustada `L21` (sem o juramento), adicionadas badaladas audíveis em `L55-L57`, e trocado `turíbulo` por `braseiro` em `cap. 62:33` e `cap. 64:41`. Seguem **5 threads abertas** aguardando decisão do autor (`;`, `ferro`, `machado`, `"como quem"`, menção à maré).
+
 ## 2026-12-05 (rodada 55 fechada — 42/42 itens aplicados + toques c55-22, cap. 6:105 e cruzamento A+B)
 
 - **Fechamento integral da rodada 55 (`ccr-ag-rodada55` / `PR #39`):** fechadas também as últimas dúvidas (`c55-08`, `c55-15`, `c55-17`, `c55-19`, `c55-21`, `c55-33`), zerando os `(* ...)` em `Livro/Livro 1/capitulo55.md` (**42/42** em `applied`). Ajustado o `cap. 55:43` (`"Os dois aprendizes e um marceneiro mais novo"`) para respeitar os 2 aprendizes e maioria de artífices adultos do `cap. 51:5-7`.
