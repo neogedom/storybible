@@ -1,5 +1,13 @@
 # Log de Atualizações
 
+## 2026-12-04 (rodada 55 parcial, `/fechar-rodada 55` — Mini-INGEST cap. 54 + 36 itens aplicados, 6 dúvidas)
+
+- **Escopo (branch `ccr-ag-rodada55`):** aplicação parcial da rodada 55 em `Livro/Livro 1/capitulo55.md`, `Livro/Livro 1/capitulo18.md:145` (`c55-03`) e `Livro/Livro 1/capitulo45.md:13` (`c55-41`): **36 itens `aplicar`**, **0 `rejeitar`**, **0 `adiar`**, **6 `duvida`** (`c55-08`, `c55-15`, `c55-17`, `c55-19`, `c55-21`, `c55-33`, cujos `(* ...)` permanecem no cap. 55 e fora de `"applied"`).
+- **Mini-INGEST do cap. 54 (`c55-42`):** criada [capitulos/capitulo-54.md](capitulos/capitulo-54.md) (Mário, **1.404 palavras**, ~97,8%, corte C); atualizados `visuais/mario.md`, `visuais/genocydo.md`, `visuais/kate.md`, `visuais/nolan.md`, `visuais/lakand.md`, `visuais/benjamim.md` e a tabela de progresso de [temas/esquema-l1.md](temas/esquema-l1.md) (acumulado **134.426**).
+- **`personagens/kate.md` e `capitulos/capitulo-45.md` (`c55-32`, `c55-20`, `c55-22`, `c55-41`):** registrada a revelação explícita da venda pelos pais a Benjamim Cressadar em `cap. 55:7`; atualizado o vínculo com Theodore do antigo `burgo baixo` para o povoado perto do antigo cemitério de Saramant (com morte descrita em `cap. 55:21` e ajuste do `cap. 45:13` para `cancela do povoado`), e registrada a direção `b` (Kate engoliu a culpa por Theodore pelo desejo de glória antes de Mário).
+- **`insights/_inbox.md`:** capturadas três questões abertas do autor (`c55-32` encontro Kate–Benjamim no L1 vs. L2; `c55-11` quando Kate descobre a origem de Mário; `c55-22` pistas sutis no congelamento-L1).
+- **Nota pendente para PR #21 (`conceitos/lexico-por-pov.md:86`):** remover `loro` da lista livre de Kate conforme decisão `c55-07` quando o PR #21 for atualizado/mesclado.
+
 ## 2026-12-04 (rodada 54 fechada — revisão do PR #38, regra de `ornickenho`, `c54-34`, `c54-25`, `c54-51` e `c54-39`)
 
 - **Escopo:** fechamento completo da rodada 54 em `Livro/Livro 1/capitulo54.md` (**51/51 cartões** em `rodada-54-decisoes.json` e **19/19 threads** do `PR #38` resolvidas; pendências adiadas #9 `c54-48` e #10 `c54-50` registradas).
