@@ -424,7 +424,7 @@
 - **Itens**:
   - ~~**63 e 66** (céu do meio-dia): "céu cinzento" passa a "céu pálido" (63, linha 29; 66, linha 19).~~ Aplicado no livro em 2026-11-19.
   - **52** (Mário na cela, noite): o Lamento no início da cena, como o único som da cela enquanto a Voz não responde ("Esperou que a Voz lhe desse uma resposta. Ela não veio.", linha 31). Escolher entre o 52 e o 61 como a vez em que Mário ouve o Lamento; na outra, só uma referência. Mário não o toma por resposta. A Torre dos Ventos conta como casca (decidido em 2026-11-19), então o Lamento chega à cela. O cap. 52 será mexido pela entrada de 2026-11-17 (Gunad procura Mário e ouve o evangelho completo); conferir a linha antes de aplicar. Nessa entrada Gunad ouve Mário cantar pela porta: o silêncio da noite no castelo (regra de horário) ajuda a tornar isso plausível.
-  - **54** (quarto do rei, noite): as colunas de quartzo da cama (linha 3) e o estalo das placas esfriando junto das brasas, "o único som no quarto" (linha 17); o rei, de "sentidos ruins", reage ao estalo. O estalo das placas exige que o quarto seja colado à casca; se for de núcleo, só as colunas reagem à agitação do rei. Cuidado: o estalo não pode coincidir com a oferta de graça de Mário (linhas 49 a 59), ou a pedra "responde" a ele.
+  - ~~**54** (quarto do rei, noite): as colunas de quartzo da cama (linha 3) e o estalo das placas esfriando junto das brasas, "o único som no quarto" (linha 17); o rei, de "sentidos ruins", reage ao estalo. O estalo das placas exige que o quarto seja colado à casca; se for de núcleo, só as colunas reagem à agitação do rei. Cuidado: o estalo não pode coincidir com a oferta de graça de Mário (linhas 49 a 59), ou a pedra "responde" a ele.~~ Aplicado na reescrita da rodada 54 (`Livro/Livro 1/capitulo54.md`, L5 e L21, mantendo o estalo separado da oferta de graça em L53–L59; `c54-49`).
   - **58** (Grande Câmara, manhã fria): o braço de quartzo do trono zumbe sob a mão do rei (linha 49), a dissonância do cap. 7 mostrada em vez de contada. A Grande Câmara é núcleo e fica calada no frio da manhã; a peça de quartzo reage à agitação do rei, fora do ciclo térmico.
   - **63** (tribuna, pico do sol): o rei tomado pelas "ressonâncias" enquanto grita "Fale!" (linhas 11 a 13). A tribuna é casca (decidido em 2026-11-19), então o zumbido chega inteiro.
   - **48** (aurora; opcional): castelo calado no frio, no máximo uma frase (o silêncio entre Nolan e Valinor, linha 49). O cap. 53 já ancora o silêncio da noite (linha 3). Serve de contraste para os caps. 60 a 66.
@@ -450,8 +450,8 @@
 - **Data**: 2026-11-21
 - **Ideia (uma linha)**: no cap. 54, Mário defende que só há um Deus. Kraviam responde com os deuses de Ornick ("O que dizer dos deuses daqui?"). Mário replica que deve haver outra explicação para eles, que não a de deuses. Kraviam não conhece a natureza exata dos elohins.
 - **Capítulos afetados**: 54 (conversa já existente, sobre pecado original e graça; entra na reescrita pendente do início do cap. 54, item 4 de `docs/handoff/pendencias-adiadas.md`).
-- **Status**: capturada (ideia do autor, 2026-11-21)
-- **Destino**: cap. 54, na reescrita pendente.
+- **Status**: adiada (`c54-48`, rodada 54, em 2026-12-03 — pendente em `Livro/docs/handoff/pendencias-adiadas.md` #9)
+- **Destino**: revisão posterior / congelamento de arco (cap. 54 fechado sem este diálogo; ver `c54-48`).
 - **Relação com o cânone**: `personagens/genocydo.md` (Mark Kraviam é o rei, linha 12; formação em química e bancos reformados, linha 30); `conceitos/milagre.md`, linhas 34-40 (poder dos elohim é delegado e criatural) e 101-108 (b'nei elohim: os filhos de Deus que receberam nações); `capitulos/capitulo-54` (conversa atual).
 - **Guardrails**: Mário não nega que os deuses existam, só que sejam deuses. Não pode virar argumento vencedor, e a conversa não confirma plano nenhum. Risco 4: o núcleo temático está na Noite Escura (caps. 52 a 58), e a tese não pode ficar clara cedo.
 - **Dúvidas para o autor**:
@@ -597,3 +597,12 @@
 3. Qual o custo? 2 a 4 linhas no cap. 50 (capítulo fechado: mudança pequena, a regra de 2026-11-21 deixa aplicar com decisão do autor). Nenhuma mudança de arco.
 4. O que paga? O cap. 7 (a menção), o 52 (a visita e a origem do boato que Gunad repete) e o 63 (o hino na fonte seca).
 5. Cena exemplo, depois de "Outros só pediam que resolvesse a fome." no cap. 50: "Junto ao beiral de uma fonte seca, um rapaz de capa curta, com um instrumento de cordas às costas, era o único que não gritava. Olhava. A mula passou, e ele seguiu com os olhos o homem sem botas, sem rir e sem pedir nada."
+
+### 2026-12-03: Passe anti-slop em lote do molde `, [SN] + [gerúndio]` (c54-26 / c54-50)
+
+- **Data**: 2026-12-03
+- **Ideia (uma linha)**: varredura em lote por todo o Livro 1 para limpar a muleta sintática `, [sintagma nominal] + [gerúndio]` no congelamento, sem mexer capítulo a capítulo fora de escala.
+- **Capítulos afetados**: Livro 1 inteiro (varredura em lote; origem na rodada 54, `c54-26` nota B e `c54-50`).
+- **Status**: adiada (`c54-50`, rodada 54, em 2026-12-03 — pendente em `Livro/docs/handoff/pendencias-adiadas.md` #10)
+- **Destino**: congelamento-L1 (passe anti-slop em lote no congelamento do Livro 1).
+- **Observação do autor**: em `c54-26` (cap. 54, nota B), o autor pediu para anotar o padrão para o congelamento; em `c54-50`, marcou a varredura geral como `adiar`.
