@@ -277,3 +277,4 @@ timestamp: 2026-07-24T12:00:00-03:00
 - **Capítulo 51 — O Rio Cran:** botas de caça, capuz de estopa puxado até as sobrancelhas, casaco; adaga na mão; agachada na proa do batelão sob neblina fechada, depois limpa o suor da testa com a manga do casaco sob a arcada dos canais.
 - **Capítulo 52 — O Diário e a Cela:** _não aparece._ Mário a recorda na cela e não sabe se ainda vive.
 - **Capítulo 53 — A Véspera do Julgamento:** _não aparece._
+- **Capítulo 54 — O Quarto do Rei (Mini-INGEST, 2026-12-04):** _não aparece._ (Aguardando na cisterna durante a madrugada.)
