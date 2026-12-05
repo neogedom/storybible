@@ -631,3 +631,19 @@
 - **Capítulos afetados**: caps. 12 (`L175`), 25 (`L257`), 32 (`L17`) e 45 (`L13`).
 - **Status**: aceita e aplicada em 2026-12-05 (a pedido do autor, na branch `ccr-ag-rodada55` / PR #39).
 - **Destino**: aplicado em `Livro/Livro 1/capitulo{12,25,32,45}.md`.
+
+### 2026-12-05: Passe anti-slop em lote de `"ferro"` metonímico no L1 (PR #39)
+
+- **Data**: 2026-12-05
+- **Ideia (uma linha)**: varredura em todo o Livro 1 no congelamento para trocar usos metonímicos repetidos de `"ferro"` / `"ferros"` (por lâmina, arma ou corrente), preservando usos materiais literais.
+- **Capítulos afetados**: Livro 1 em lote (no `cap. 55`, já resolvido em `L13` e `L33`).
+- **Status**: adiada para o congelamento (`Livro/docs/handoff/pendencias-adiadas.md` #11).
+- **Destino**: congelamento-L1.
+
+### 2026-12-05: Passe anti-slop em lote de `"como quem"` no L1 (PR #39)
+
+- **Data**: 2026-12-05
+- **Ideia (uma linha)**: varredura em todo o Livro 1 (24 arquivos com ocorrências) no congelamento para cortar cacoetes de símile explicativo/abstrato com `"como quem"`, preservando eventuais comparações físicas concretas de voz.
+- **Capítulos afetados**: Livro 1 em lote (no `cap. 55`, já cortado em `L19`).
+- **Status**: adiada para o congelamento (`Livro/docs/handoff/pendencias-adiadas.md` #12).
+- **Destino**: congelamento-L1.

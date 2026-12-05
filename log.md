@@ -1,5 +1,10 @@
 # Log de Atualizações
 
+## 2026-12-05 (rodada 55 fechada — 18/18 threads do PR #39 tratadas e resolvidas)
+
+- **PR #39 (`neogedom/Livro`):** fechadas as últimas **5 threads** após resposta do autor (**18/18 resolvidas**, **0 abertas**): ajustes finais em `cap. 55` (cortados `;` repetidos em `L1, L3, L13, L23, L63, L67`, `ferro` metonímico em `L13` e `L33`, `"como quem"` em `L19`, `"claramente"` em `L45`, `"os quais"` em `L29`, `"ateassem fogo"` em `L33`) e troca de `"três machados"` por `"três gornads"` em `cap. 45:13` e `cap. 55:17`; maré em `cap. 55:69` mantida.
+- **Pendências de congelamento (`Livro/docs/handoff/pendencias-adiadas.md` e `insights/_inbox.md`):** registradas `#11` (varredura de `"ferro"` metonímico no L1) e `#12` (varredura de `"como quem"` no L1).
+
 ## 2026-12-05 (rodada 55 — tratamento de revisão do PR #39: 13 threads resolvidas, 5 abertas)
 
 - **PR #39 (`neogedom/Livro`):** tratadas e resolvidas **13/18 threads** de revisão de `neogedom`: removidos decalques em `Livro/Livro 1/capitulo12.md:175` e `Livro/Livro 1/capitulo25.md:257`; aplicadas as sugestões em `cap. 55` (`L29, L33, L41, L43 [com correção "se araque" → "de araque"], L47, L51`), ajustada `L21` (sem o juramento), adicionadas badaladas audíveis em `L55-L57`, e trocado `turíbulo` por `braseiro` em `cap. 62:33` e `cap. 64:41`. Seguem **5 threads abertas** aguardando decisão do autor (`;`, `ferro`, `machado`, `"como quem"`, menção à maré).
