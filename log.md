@@ -1,5 +1,10 @@
 # Log de Atualizações
 
+## 2026-12-05 (rodada 55 — fechamento parcial de c55-15 e c55-17 + toques sutis c55-22)
+
+- **Aplicação adicional (`ccr-ag-rodada55` / `PR #39`):** aplicadas em `Livro/Livro 1/capitulo55.md` a decisão `c55-15` (Lakand conta quatro badaladas na quarta vigília, sem citar `"do palácio"`) e a cena curta `c55-17` na cisterna (Orval + artífice mais velho de avental chamuscado + Kate; temor de depender de Nolan vocalizado pelo artífice, não por Decian). Aplicados os toques sutis de `c55-22` (culpa engolida pela guerra prometida) nos capítulos fechados `12:175`, `25:257`, `32:17` e `45:13`.
+- **`insights/_inbox.md`:** `c55-22` marcada como aceita e aplicada; `c55-32` atualizada em desenvolvimento com proposta testada de cruzamento sem duelo em `cap. 62:33` / `cap. 64`. Seguem em aberto `c55-08`, `c55-19`, `c55-21` e `c55-33`.
+
 ## 2026-12-04 (rodada 55 parcial, `/fechar-rodada 55` — Mini-INGEST cap. 54 + 36 itens aplicados, 6 dúvidas)
 
 - **Escopo (branch `ccr-ag-rodada55`):** aplicação parcial da rodada 55 em `Livro/Livro 1/capitulo55.md`, `Livro/Livro 1/capitulo18.md:145` (`c55-03`) e `Livro/Livro 1/capitulo45.md:13` (`c55-41`): **36 itens `aplicar`**, **0 `rejeitar`**, **0 `adiar`**, **6 `duvida`** (`c55-08`, `c55-15`, `c55-17`, `c55-19`, `c55-21`, `c55-33`, cujos `(* ...)` permanecem no cap. 55 e fora de `"applied"`).

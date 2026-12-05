@@ -611,10 +611,10 @@
 
 - **Data**: 2026-12-04
 - **Ideia (uma linha)**: após revelar em `cap. 55:7` que os pais a venderam a Benjamim Cressadar em Saramant, avaliar se vale um encontro/pagamento com Benjamim ainda no Livro 1 ou guardar o confronto para o Livro 2.
-- **Capítulos afetados**: L1 (clímax, caps. 60–65) ou L2.
-- **Status**: capturada (pergunta do autor em `c55-32`, Rodada 55)
-- **Destino**: decisão do autor antes dos caps. 60–65 (ou L2).
-- **Avaliação**: no clímax atual (`caps. 64–66`), Kate fica ferida no cadafalso (`clavícula estalada`) diante de Varek, enquanto Benjamim foge pelas passagens secretas (`cap. 65:15`) para pactuar com Nolan no epílogo (`epilogo:11-31`). Como Benjamim precisa sobreviver ao L1 para o epílogo e o L2, um confronto físico com Kate no L1 exigiria cena nova entre 57 e 65 ou fuga forçada dele; no L2 (`personagens/benjamim.md:68`), Benjamim se alia a Lakand e Hícse contra o reino de Mário e o reencontro paga a dívida com peso pleno.
+- **Capítulos afetados**: L1 (clímax, caps. 62 ou 64) ou L2.
+- **Status**: em desenvolvimento (em 2026-12-05 o autor pediu para testar cruzamento sem duelo no L1).
+- **Destino**: caps. 62 ou 64 (revisão futura) / L2.
+- **Avaliação**: no clímax atual (`caps. 64–66`), Kate fica ferida no cadafalso (`clavícula estalada`) diante de Varek, enquanto Benjamim foge pelas passagens secretas (`cap. 65:15`) para pactuar com Nolan no epílogo (`epilogo:11-31`). Opção de cruzamento sem duelo testada: em `cap. 62:33`, Kate já tem linha de visão da grelha sob o cadafalso para a tribuna real onde Benjamim está ao lado de Genocydo (`cap. 61:13`), reconhecendo-o e escolhendo ficar embaixo por Mário; em `cap. 64`, pode haver breve troca de olhares no caos antes do Portão Sul cair e Benjamim escorregar para as passagens. O acerto de contas físico segue guardado para o L2 (`personagens/benjamim.md:68`).
 
 ### 2026-12-04: Quando Kate descobre que Mário não é de Ornick (c55-11)
 
@@ -627,7 +627,7 @@
 ### 2026-12-04: Pistas sutis de que Kate engoliu a culpa por Theodore pela glória em combate (c55-22)
 
 - **Data**: 2026-12-04
-- **Ideia (uma linha)**: conforme `c55-22` (opção b), Kate suportou a morte de Theodore movida pelo desejo de salvação pela glória em combate; plantar ou conferir toques sutis nos capítulos anteriores (ex.: `caps. 6, 12, 25, 32, 45`) mostrando esse autoengano endurecido antes de Mário.
-- **Capítulos afetados**: caps. 6, 12, 25, 32 e 45 (capítulos fechados).
-- **Status**: capturada (`c55-22`, Rodada 55)
-- **Destino**: congelamento-L1.
+- **Ideia (uma linha)**: conforme `c55-22` (opção b), Kate suportou a morte de Theodore movida pelo desejo de salvação pela glória em combate; plantar ou conferir toques sutis nos capítulos anteriores mostrando esse autoengano endurecido antes de Mário.
+- **Capítulos afetados**: caps. 12 (`L175`), 25 (`L257`), 32 (`L17`) e 45 (`L13`).
+- **Status**: aceita e aplicada em 2026-12-05 (a pedido do autor, na branch `ccr-ag-rodada55` / PR #39).
+- **Destino**: aplicado em `Livro/Livro 1/capitulo{12,25,32,45}.md`.
