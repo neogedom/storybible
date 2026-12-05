@@ -40,7 +40,7 @@ Ossan e a escolta aguardam no celeiro sul. Nolan fica em Gus para reunir o grupo
 ## Sementes e Conexões
 
 - **Coalizão heterogênea:** Nolan planeja agir por dentro da Metrópole; Kate, Lakand e os artífices organizam o resgate pelo Cran.
-- **Canon de personagem:** Kate recorda que Theodore a chamou durante um ataque ao burgo baixo e que ela permaneceu na guarda por ordem de Gaviorn'l. A forma exata da morte não é descrita.
+- **Canon de personagem:** Kate recorda que Theodore a chamou durante um ataque ao povoado (originalmente escrito como "burgo baixo"; ajustado para "povoado" no cap. 45:13 em 2026-12-04 pela decisão `c55-41`) e que ela permaneceu na guarda por ordem de Gaviorn'l. No cap. 55:21, a morte é descrita (garganta aberta na vala comum).
 - **A Brasa de Hícse:** Estruzzo nomeia Hícse no cap. 43, mas Kate rejeita sua fala; a confirmação pelos Clãs ocorre neste capítulo e continua sendo uma leitura somática de Kate, sem voz ou posse.
 - **Sementes:** Nenhuma semente cross-livro nova; sem regra de mundo ou milagre novo.
 - **Fronteira:** O cap. 44 fecha com a entrega de Mário; o 45 mostra a captura. Kate decide resgatá-lo. O rascunho do cap. 46 abre com o grupo reunido em Gus para planejar a travessia antes da partida.

@@ -1,5 +1,28 @@
 # Log de Atualizações
 
+## 2026-12-05 (rodada 55 fechada — 18/18 threads do PR #39 tratadas e resolvidas)
+
+- **PR #39 (`neogedom/Livro`):** fechadas as últimas **5 threads** após resposta do autor (**18/18 resolvidas**, **0 abertas**): ajustes finais em `cap. 55` (cortados `;` repetidos em `L1, L3, L13, L23, L63, L67`, `ferro` metonímico em `L13` e `L33`, `"como quem"` em `L19`, `"claramente"` em `L45`, `"os quais"` em `L29`, `"ateassem fogo"` em `L33`) e troca de `"três machados"` por `"três gornads"` em `cap. 45:13` e `cap. 55:17`; maré em `cap. 55:69` mantida.
+- **Pendências de congelamento (`Livro/docs/handoff/pendencias-adiadas.md` e `insights/_inbox.md`):** registradas `#11` (varredura de `"ferro"` metonímico no L1) e `#12` (varredura de `"como quem"` no L1).
+
+## 2026-12-05 (rodada 55 — tratamento de revisão do PR #39: 13 threads resolvidas, 5 abertas)
+
+- **PR #39 (`neogedom/Livro`):** tratadas e resolvidas **13/18 threads** de revisão de `neogedom`: removidos decalques em `Livro/Livro 1/capitulo12.md:175` e `Livro/Livro 1/capitulo25.md:257`; aplicadas as sugestões em `cap. 55` (`L29, L33, L41, L43 [com correção "se araque" → "de araque"], L47, L51`), ajustada `L21` (sem o juramento), adicionadas badaladas audíveis em `L55-L57`, e trocado `turíbulo` por `braseiro` em `cap. 62:33` e `cap. 64:41`. Seguem **5 threads abertas** aguardando decisão do autor (`;`, `ferro`, `machado`, `"como quem"`, menção à maré).
+
+## 2026-12-05 (rodada 55 fechada — 42/42 itens aplicados + toques c55-22, cap. 6:105 e cruzamento A+B)
+
+- **Fechamento integral da rodada 55 (`ccr-ag-rodada55` / `PR #39`):** fechadas também as últimas dúvidas (`c55-08`, `c55-15`, `c55-17`, `c55-19`, `c55-21`, `c55-33`), zerando os `(* ...)` em `Livro/Livro 1/capitulo55.md` (**42/42** em `applied`). Ajustado o `cap. 55:43` (`"Os dois aprendizes e um marceneiro mais novo"`) para respeitar os 2 aprendizes e maioria de artífices adultos do `cap. 51:5-7`.
+- **Toques sutis `c55-22`, `cap. 6:105` e `A + B` (`caps. 62 e 64`):** aplicados toques da culpa engolida pela guerra prometida em `caps. 12:175, 25:257, 32:17, 45:13`; suavizado `cap. 6:105` (`"antigo cemitério da aldeia arruinada"`); aplicado o cruzamento sem duelo Kate × Benjamim em `cap. 62:33` (com a Opção 1 — lembrança sensorial da entrega no quintal em Saramant) e `cap. 64:41`.
+- **Story Bible (`ccr-ag-rodada55` / `PR #24`):** atualizados [personagens/kate.md](personagens/kate.md), [lugares/saramant.md](lugares/saramant.md), [lugares/mapa-do-reino.md](lugares/mapa-do-reino.md) (sem alterar mapa ilustrado) e [insights/_inbox.md](insights/_inbox.md) (`c55-22` e `c55-32` Opção 1 aplicadas).
+
+## 2026-12-04 (rodada 55 parcial, `/fechar-rodada 55` — Mini-INGEST cap. 54 + 36 itens aplicados, 6 dúvidas)
+
+- **Escopo (branch `ccr-ag-rodada55`):** aplicação parcial da rodada 55 em `Livro/Livro 1/capitulo55.md`, `Livro/Livro 1/capitulo18.md:145` (`c55-03`) e `Livro/Livro 1/capitulo45.md:13` (`c55-41`): **36 itens `aplicar`**, **0 `rejeitar`**, **0 `adiar`**, **6 `duvida`** (`c55-08`, `c55-15`, `c55-17`, `c55-19`, `c55-21`, `c55-33`, cujos `(* ...)` permanecem no cap. 55 e fora de `"applied"`).
+- **Mini-INGEST do cap. 54 (`c55-42`):** criada [capitulos/capitulo-54.md](capitulos/capitulo-54.md) (Mário, **1.404 palavras**, ~97,8%, corte C); atualizados `visuais/mario.md`, `visuais/genocydo.md`, `visuais/kate.md`, `visuais/nolan.md`, `visuais/lakand.md`, `visuais/benjamim.md` e a tabela de progresso de [temas/esquema-l1.md](temas/esquema-l1.md) (acumulado **134.426**).
+- **`personagens/kate.md` e `capitulos/capitulo-45.md` (`c55-32`, `c55-20`, `c55-22`, `c55-41`):** registrada a revelação explícita da venda pelos pais a Benjamim Cressadar em `cap. 55:7`; atualizado o vínculo com Theodore do antigo `burgo baixo` para o povoado perto do antigo cemitério de Saramant (com morte descrita em `cap. 55:21` e ajuste do `cap. 45:13` para `cancela do povoado`), e registrada a direção `b` (Kate engoliu a culpa por Theodore pelo desejo de glória antes de Mário).
+- **`insights/_inbox.md`:** capturadas três questões abertas do autor (`c55-32` encontro Kate–Benjamim no L1 vs. L2; `c55-11` quando Kate descobre a origem de Mário; `c55-22` pistas sutis no congelamento-L1).
+- **Nota pendente para PR #21 (`conceitos/lexico-por-pov.md:86`):** remover `loro` da lista livre de Kate conforme decisão `c55-07` quando o PR #21 for atualizado/mesclado.
+
 ## 2026-12-04 (rodada 54 fechada — revisão do PR #38, regra de `ornickenho`, `c54-34`, `c54-25`, `c54-51` e `c54-39`)
 
 - **Escopo:** fechamento completo da rodada 54 em `Livro/Livro 1/capitulo54.md` (**51/51 cartões** em `rodada-54-decisoes.json` e **19/19 threads** do `PR #38` resolvidas; pendências adiadas #9 `c54-48` e #10 `c54-50` registradas).

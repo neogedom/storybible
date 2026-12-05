@@ -293,3 +293,4 @@ timestamp: 2026-07-24T12:00:00-03:00
 - **Capítulo 51 — O Rio Cran:** _não aparece._ Lakand sente seu cheiro acima, no Castelo de Quartzo.
 - **Capítulo 52 — O Diário e a Cela:** na cela da torre à luz de lamparina; pulsos amarrados à frente com corda; marcas arroxeadas da forquilha no pescoço; puxa a manta para os ombros; olhos vermelhos depois de chorar sobre a esteira.
 - **Capítulo 53 — A Véspera do Julgamento:** _não aparece._ Citado por Layla (descalço e com o pescoço ferido na sala de colunas) e por Nolan.
+- **Capítulo 54 — O Quarto do Rei (Mini-INGEST, 2026-12-04):** descalço sobre a pedra fria, camisa de estopa suja, pulsos atados à frente pela corda da chancelaria, duas feridas arroxeadas sob o maxilar; de pé a quatro passos da cama (depois a dois passos do estrado), firme na fala em inglês, sem resistir quando os guardas o reconduzem.

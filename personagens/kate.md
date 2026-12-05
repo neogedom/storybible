@@ -107,11 +107,11 @@ ferida: "vão me comprar de novo."
 
 ### Regra de Escrita
 
-NUNCA nomear a venda na prosa antes da hora da revelação — o tique (o pulso)
-deve ser sentido antes de entendido. A lição ("violência não salva") não pode
+NUNCA nomear a venda na prosa antes da hora da revelação (caps. 0–54) — o tique (o pulso)
+deve ser sentido antes de entendido; a revelação explícita das moedas aceitas pelos pais de Benjamim Cressadar em Saramant entra no `cap. 55:7` (`c55-32`, 2026-12-04), e a memória sensorial da entrega no quintal (mãe prendendo-lhe o pulso enquanto contava as moedas) é plantada no `cap. 62:33` para o L2. A lição ("violência não salva") não pode
 ser enunciada pela Kate nem pelo narrador cedo; deve emergir da estrutura.
 Guardrail: Kate não pode virar abstração — a fissura é o pulso + a memória da
-venda.
+venda. Antes de Mário, Kate engoliu a culpa por Theodore movida pelo desejo de salvação pela glória em combate (`c55-22`, 2026-12-04).
 
 ## Alfabetização e conhecimento (canon 2026-08-10)
 
@@ -160,9 +160,7 @@ mas também não consegue explicar.
 
 - [Mário](/personagens/mario.md) — protegido. Kate escolhe Mário contra o
   próprio interesse. Relação ambígua.
-- Theodore — antigo amor humano, frágil e morto. No cap. 45, Kate recorda que
-  ele a chamou durante um ataque ao burgo baixo enquanto ela permanecia de
-  guarda por ordem de Gaviorn'l; a forma exata da morte não é descrita.
+- Theodore — antigo amor humano, frágil e morto. Seleiro que vivia no povoado colado ao antigo cemitério de Saramant junto à cabana de Kate (`cap. 6:97, 105-111`, `cap. 29:77`, `cap. 55`; ajustado em `cap. 45:13` para "povoado", decisões `c55-20`/`c55-41`). Fazia selas e arreios inclusive para o posto abandonado na borda da aldeia ocupado pelos gornads do Rohdis (`c55-08`, `c55-19`). Há seis invernos, o bando de Estruzzo destruiu a aldeia numa ação chamada de "disciplina" (apagar testemunhas humanas e testar a frieza dos recrutas, `c55-21`), deixando os mocambos queimados de `cap. 6:109`; Theodore gritou por Kate na cancela enquanto ela guardava a casa de armas por ordem de Gaviorn'l, e terminou na vala comum com a garganta aberta por um ferro de ceifar capim (`cap. 55:21`).
 - [Nolan](/personagens/nolan.md) — estranho/independente. Kate não serve a
   Nolan; ela foi treinada pela facção de Terbs (Gaviorn'l/Cressadar) para
   atacar a Metrópole. Nolan a vê como "a caçadora sem lealdade" (cap. 19).

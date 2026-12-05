@@ -221,6 +221,10 @@ timestamp: 2026-11-25T13:34:00-03:00
 - Postura: sentado ou à mesa durante o relato de Layla; levanta-se e fecha a pasta de autos com um estalo seco; caminha até a janela alta olhando o Monólito escuro e os archotes do cadafalso.
 - Fundo: gabinete no Castelo de Quartzo iluminado por três velas de sebo (noite).
 
+## Capítulo 54 — O Quarto do Rei (Mini-INGEST, 2026-12-04)
+
+- _Não aparece._ Citado por Genocydo ("Nem o Juiz", "Foi o Juiz quem tirou você da minha escolta"); Mário evita nomeá-lo ao falar do diário.
+
 ## Histórico por Capítulo
 
 <!-- Atualizado a cada INGEST de capítulo -->

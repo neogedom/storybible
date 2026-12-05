@@ -24,6 +24,7 @@ Floresta densa que cerca a fortaleza de **Devour** (lorde rampilla) e cobre toda
 - A estrada principal sai da ponte de pedra, atravessa campos e entra na mata ao fim do primeiro dia (cap. 17).
 - **Estalagem do Vau:** bifurcação em três ramais (norte para a Mina, oeste para os daërunmeges, leste para o castelo). **Opium** fica na ponta oeste do ramal oeste.
 - A mata fica ao norte da ponte, na margem do Cran por onde passa a estrada real; Tronk e a Subida ficam ao norte dela.
+- **Cabana de Kate, povoado de Theodore e posto dos gornads (fora do mapa ilustrado, decisão 2026-12-05 — `c55-08`/`c55-19`/`c55-21`):** próximo à borda leste de Saramant (a curta distância das terras de Devour, `cap. 6:161`, `cap. 21:69`), a cabana de Kate ficava na orla de um antigo cemitério de aldeia (`cap. 6:97, 105`), contíguo ao povoado de Theodore e a um antigo posto abandonado na borda da aldeia ocupado pelos instrutores gornads do Rohdis (casa de armas, pátio de pedra e estrebaria). Há seis invernos, o bando de Estruzzo destruiu o povoado ("disciplina" para apagar testemunhas humanas e testar recrutas), deixando os mocambos queimados onde Kate depois enterrava os gornads que matava.
 
 ## História
 

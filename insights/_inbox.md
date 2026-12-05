@@ -606,3 +606,44 @@
 - **Status**: adiada (`c54-50`, rodada 54, em 2026-12-03 — pendente em `Livro/docs/handoff/pendencias-adiadas.md` #10)
 - **Destino**: congelamento-L1 (passe anti-slop em lote no congelamento do Livro 1).
 - **Observação do autor**: em `c54-26` (cap. 54, nota B), o autor pediu para anotar o padrão para o congelamento; em `c54-50`, marcou a varredura geral como `adiar`.
+
+### 2026-12-04: Kate e Benjamim — confronto no L1 ou no L2? (c55-32)
+
+- **Data**: 2026-12-04
+- **Ideia (uma linha)**: após revelar em `cap. 55:7` que os pais a venderam a Benjamim Cressadar em Saramant, avaliar se vale um encontro/pagamento com Benjamim ainda no Livro 1 ou guardar o confronto para o Livro 2.
+- **Capítulos afetados**: L1 (clímax, caps. 62 e 64) e L2.
+- **Status**: aceito `A + B` com **Opção 1** (memória da venda) em 2026-12-05 (aplicado em `capitulo62.md:33` e `capitulo64.md:41`).
+- **Destino**: caps. 62 e 64 (aplicado) / L2.
+- **Avaliação**: no `cap. 62:33`, ao ver as mangas púrpuras de Benjamim na tribuna, Kate lembra o quintal da mãe em Saramant (troca educada, a mãe segurando seu pulso esquerdo enquanto contava as moedas na outra mão e a voz áspera de Cressadar prometendo que não passaria frio), contendo o gesto do pulso para focar em Mário; no `cap. 64:41`, Benjamim a encara do parapeito antes de recuar na hora do Portão Sul (`cap. 65:15`). Pagamento no L2 (`personagens/benjamim.md:67-68`): quando Benjamim tentar negociar de novo aliado a Hícse/Lakand, Kate reconhece a mesma voz mansa comprando vidas com promessa vazia.
+
+### 2026-12-04: Quando Kate descobre que Mário não é de Ornick (c55-11)
+
+- **Data**: 2026-12-04
+- **Ideia (uma linha)**: no L1 Kate conhece Mário apenas como "forasteiro" (`cap. 55:23` removeu "de Goiânia"); definir quando ela descobre que ele veio de outro planeta/Terra.
+- **Capítulos afetados**: fim do L1 (pós-coroação / ponte para o L2) ou abertura do L2.
+- **Status**: capturada (pergunta do autor em `c55-11`, Rodada 55)
+- **Destino**: epílogo/L2 (ver `temas/esquema-l2.md:78`: Mário ensina letras a Kate no L2).
+
+### 2026-12-04: Pistas sutis de que Kate engoliu a culpa por Theodore pela glória em combate (c55-22)
+
+- **Data**: 2026-12-04
+- **Ideia (uma linha)**: conforme `c55-22` (opção b), Kate suportou a morte de Theodore movida pelo desejo de salvação pela glória em combate; plantar ou conferir toques sutis nos capítulos anteriores mostrando esse autoengano endurecido antes de Mário.
+- **Capítulos afetados**: caps. 12 (`L175`), 25 (`L257`), 32 (`L17`) e 45 (`L13`).
+- **Status**: aceita e aplicada em 2026-12-05 (a pedido do autor, na branch `ccr-ag-rodada55` / PR #39).
+- **Destino**: aplicado em `Livro/Livro 1/capitulo{12,25,32,45}.md`.
+
+### 2026-12-05: Passe anti-slop em lote de `"ferro"` metonímico no L1 (PR #39)
+
+- **Data**: 2026-12-05
+- **Ideia (uma linha)**: varredura em todo o Livro 1 no congelamento para trocar usos metonímicos repetidos de `"ferro"` / `"ferros"` (por lâmina, arma ou corrente), preservando usos materiais literais.
+- **Capítulos afetados**: Livro 1 em lote (no `cap. 55`, já resolvido em `L13` e `L33`).
+- **Status**: adiada para o congelamento (`Livro/docs/handoff/pendencias-adiadas.md` #11).
+- **Destino**: congelamento-L1.
+
+### 2026-12-05: Passe anti-slop em lote de `"como quem"` no L1 (PR #39)
+
+- **Data**: 2026-12-05
+- **Ideia (uma linha)**: varredura em todo o Livro 1 (24 arquivos com ocorrências) no congelamento para cortar cacoetes de símile explicativo/abstrato com `"como quem"`, preservando eventuais comparações físicas concretas de voz.
+- **Capítulos afetados**: Livro 1 em lote (no `cap. 55`, já cortado em `L19`).
+- **Status**: adiada para o congelamento (`Livro/docs/handoff/pendencias-adiadas.md` #12).
+- **Destino**: congelamento-L1.

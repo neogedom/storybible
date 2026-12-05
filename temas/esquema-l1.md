@@ -79,7 +79,7 @@ timestamp: 2026-09-10T12:00:00-03:00
 | 51       | Tudo Está Perdido (inferido)        | Kate         | —                      | ~93,6%               | 1.144    |
 | 52       | Noite Escura da Alma (inferido)     | Mário        | —                      | ~95,9%               | 3.148    |
 | 53       | Noite Escura da Alma (inferido)     | Nolan        | —                      | ~96,7%               | 1.174    |
-| 54       | Noite Escura da Alma (inferido)     | a confirmar  | —                      | a recalcular         | 1.408    |
+| 54       | Noite Escura da Alma (inferido)     | Mário        | —                      | ~97,8%               | 1.404    |
 | 55       | Noite Escura da Alma (inferido)     | a confirmar  | —                      | a recalcular         | 930      |
 | 56       | Noite Escura da Alma (inferido)     | Mário        | —                      | a recalcular         | 1.262    |
 | 57       | Noite Escura da Alma (inferido)     | Kate         | —                      | a recalcular         | 1.025    |
@@ -93,6 +93,8 @@ timestamp: 2026-09-10T12:00:00-03:00
 | 65       | Final (inferido)                    | Nolan        | —                      | a recalcular         | 1.098    |
 | 66       | Final (inferido)                    | Mário        | —                      | a recalcular         | 1.281    |
 | epílogo  | Imagem Final (inferido)             | a confirmar  | —                      | a recalcular         | 883      |
+
+> **Atualização 2026-12-04 — Mini-INGEST do cap. 54.** Contagem por tokens separados por espaço: cap. 54 (Mário), **1.404 palavras**, acumulado **134.426 (~97,8%)**, fecha em desastre/decisão recusada e corte **C** (Kraviam expulsa Mário de volta à custódia até a Festa da Poda).
 
 > **Atualização 2026-12-03 — Mini-INGESTs dos caps. 51, 52 e 53.** Contagens
 > por tokens separados por espaço: cap. 51 (Kate), **1.144 palavras**, acumulado

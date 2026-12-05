@@ -52,7 +52,7 @@ Arquivos editáveis: `mapa-do-reino-referencia.svg` (com rótulos) e `mapa-do-re
 - **Ramais do Vau (cap. 19):** norte para a Mina; leste para o castelo de Devour; oeste para a região dos lobisomens. A estradinha de Opium (cap. 5) é o ramal oeste: atravessa a mata, passa pelo Vau e vira o ramal leste.
 - **Mina a Gus:** trilha estreita de pedestre pela garganta norte (caps. 38 e 40) e "rota secundária" de carruagem, que contorna os desfiladeiros; arraial de cocheiros fora do fosso seco de Gus (cap. 40).
 - **Estrada do grão** (fora do texto): da Baronia de Elysia, pelo pé da serra e por Valoran, ao Portão Sul.
-- **Não entram:** o carreador e a bacia de pedra ("fora de qualquer mapa", `lugares/subida-da-mina.md`); a trilha do Espinhaço como estrada; rotas de Nolan, dos Clãs e de Kate.
+- **Não entram:** o carreador e a bacia de pedra ("fora de qualquer mapa", `lugares/subida-da-mina.md`); a trilha do Espinhaço como estrada; a cabana de Kate, o antigo cemitério, as ruínas do povoado de Theodore e o posto ocupado pelos gornads perto de Devour (`lugares/saramant.md`); rotas de Nolan, dos Clãs e de Kate.
 
 ## Divisas e fronteiras
 

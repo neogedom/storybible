@@ -44,6 +44,10 @@ timestamp: 2026-07-24T12:00:00-03:00
 
 - **Não aparece** (só citado: Nolan o acusa diante de Nuh e o inclui entre os suspeitos).
 
+## Capítulo 54 — O Quarto do Rei (Mini-INGEST, 2026-12-04)
+
+- _Não aparece._ Citado por Genocydo (barrado da antecâmara) e por Mário (sobre as promessas de Terbs); a unção prévia do cap. 53 aparece como óleo escuro no peito do rei.
+
 ## Histórico por Capítulo
 
 <!-- Atualizado a cada INGEST de capítulo -->
