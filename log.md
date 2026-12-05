@@ -26,6 +26,13 @@
 - Atualizados `visuais/kate.md`, `visuais/lakand.md`, `visuais/mario.md`, `visuais/nolan.md`, `visuais/mathias.md` e a tabela de progresso de [temas/esquema-l1.md](temas/esquema-l1.md).
 - Fronteira de beat fechada no cap. 51 (**Tudo Está Perdido**); pendente oferecer o checkpoint de bloco ao autor.
 
+## 2026-12-02 (Léxico por POV)
+
+- Nova página [conceitos/lexico-por-pov.md](conceitos/lexico-por-pov.md): regra, teste de três perguntas, termos já trocados (Rodada 53, pendência #1), cinco termos trocados na narração de Mário (outrora, estertor, gibão, virote, turíbulo; elmo mantido) e termos livres para Kate e Nolan.
+- Seção "Marcadores de voz" (2026-12-02): Mário teológico ou da Terra (não jurídico, para não se confundir com Nolan), Kate de ofício e corpo, Nolan contábil. Decisão em [decisoes/2026-12-02-marcadores-de-voz-por-pov.md](decisoes/2026-12-02-marcadores-de-voz-por-pov.md).
+- O `revisor-linguistico` e o `guardiao-coerencia` (repo `Livro`) passam a consultar a página.
+- Conferido (2026-12-02): Mário aprende o nome "ornickenho" no cap. 13, L45 (fala de Decian). Os usos nos caps. 26, 41 e 52 não são vazamento; regra ajustada em `personagens/mario.md`.
+
 ## 2026-12-02 (passe de aberturas: 21 trocas aplicadas no Livro 1)
 
 - Pedido do autor ("Aplique"): o diagnóstico de `Livro/docs/handoff/passe-aberturas.md` (prólogo, caps. 1 a 66 e epílogo) foi aplicado ao Livro 1 em três commits, por prioridade. **Alta:** caps. 6, 20, 43, 53, 55, 57, 60, 62, 63 e 65. **Média:** caps. 2, 8, 11, 19, 24, 25, 38 e 40. **Baixa:** caps. 34, 41 e 56. Ficaram de fora, por dependerem do autor, o cap. 22 (espelho com o 21) e o cap. 32 (sujeito oculto).
