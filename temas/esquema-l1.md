@@ -80,7 +80,7 @@ timestamp: 2026-09-10T12:00:00-03:00
 | 52       | Noite Escura da Alma (inferido)     | Mário        | —                      | ~95,9%               | 3.148    |
 | 53       | Noite Escura da Alma (inferido)     | Nolan        | —                      | ~96,7%               | 1.174    |
 | 54       | Noite Escura da Alma (inferido)     | Mário        | —                      | ~97,8%               | 1.404    |
-| 55       | Noite Escura da Alma (inferido)     | a confirmar  | —                      | a recalcular         | 930      |
+| 55       | Noite Escura da Alma (inferido)     | Kate         | —                      | ~98,7%               | 1.276    |
 | 56       | Noite Escura da Alma (inferido)     | Mário        | —                      | a recalcular         | 1.262    |
 | 57       | Noite Escura da Alma (inferido)     | Kate         | —                      | a recalcular         | 1.025    |
 | 58       | Noite Escura da Alma (inferido)     | a confirmar  | —                      | a recalcular         | 1.127    |
@@ -93,6 +93,8 @@ timestamp: 2026-09-10T12:00:00-03:00
 | 65       | Final (inferido)                    | Nolan        | —                      | a recalcular         | 1.098    |
 | 66       | Final (inferido)                    | Mário        | —                      | a recalcular         | 1.281    |
 | epílogo  | Imagem Final (inferido)             | a confirmar  | —                      | a recalcular         | 883      |
+
+> **Atualização 2026-12-05 — Mini-INGEST do cap. 55.** Contagem por tokens separados por espaço: cap. 55 (Kate), **1.276 palavras**, acumulado **135.702 (~98,7%)**, fecha em decisão/movimento e corte **A** (Kate ordena acordar os homens e iniciar a subida na quarta vigília).
 
 > **Atualização 2026-12-04 — Mini-INGEST do cap. 54.** Contagem por tokens separados por espaço: cap. 54 (Mário), **1.404 palavras**, acumulado **134.426 (~97,8%)**, fecha em desastre/decisão recusada e corte **C** (Kraviam expulsa Mário de volta à custódia até a Festa da Poda).
 

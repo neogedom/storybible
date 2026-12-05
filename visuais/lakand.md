@@ -216,3 +216,4 @@ timestamp: 2026-07-24T12:00:00-03:00
 - **Capítulo 52 — O Diário e a Cela:** _não aparece._
 - **Capítulo 53 — A Véspera do Julgamento:** _não aparece._
 - **Capítulo 54 — O Quarto do Rei (Mini-INGEST, 2026-12-04):** _não aparece._ (Aguardando com Kate na cisterna.)
+- **Capítulo 55 — A Cisterna (Mini-INGEST, 2026-12-05):** em forma híbrida na penumbra da cisterna; deitado/agachado sem se levantar; abre os olhos amarelos quietos ao som das quatro badaladas do sino.

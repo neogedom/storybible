@@ -1,5 +1,10 @@
 # Log de Atualizações
 
+## 2026-12-05 (Mini-INGEST do cap. 55 + limpeza de `loro` em `lexico-por-pov.md`)
+
+- **Mini-INGEST do cap. 55 (branch `ccr-ag-ingest55`):** criada [capitulos/capitulo-55.md](capitulos/capitulo-55.md) (Kate, **1.276 palavras**, ~98,7%, corte A); atualizados `visuais/kate.md`, `visuais/lakand.md`, `visuais/mario.md`, `visuais/nolan.md`, `visuais/genocydo.md`, `visuais/benjamim.md` e a tabela de progresso de [temas/esquema-l1.md](temas/esquema-l1.md) (acumulado **135.702**).
+- **`conceitos/lexico-por-pov.md:86` (`c55-07`):** removido `loro` da lista livre de Kate após o merge do PR #21.
+
 ## 2026-12-05 (rodada 55 fechada — 18/18 threads do PR #39 tratadas e resolvidas)
 
 - **PR #39 (`neogedom/Livro`):** fechadas as últimas **5 threads** após resposta do autor (**18/18 resolvidas**, **0 abertas**): ajustes finais em `cap. 55` (cortados `;` repetidos em `L1, L3, L13, L23, L63, L67`, `ferro` metonímico em `L13` e `L33`, `"como quem"` em `L19`, `"claramente"` em `L45`, `"os quais"` em `L29`, `"ateassem fogo"` em `L33`) e troca de `"três machados"` por `"três gornads"` em `cap. 45:13` e `cap. 55:17`; maré em `cap. 55:69` mantida.

@@ -225,6 +225,10 @@ timestamp: 2026-11-25T13:34:00-03:00
 
 - _Não aparece._ Citado por Genocydo ("Nem o Juiz", "Foi o Juiz quem tirou você da minha escolta"); Mário evita nomeá-lo ao falar do diário.
 
+## Capítulo 55 — A Cisterna (Mini-INGEST, 2026-12-05)
+
+- _Não aparece._ Citado na cisterna por Kate e pelo artífice de avental chamuscado (temor de terem sido traídos pelo Juiz).
+
 ## Histórico por Capítulo
 
 <!-- Atualizado a cada INGEST de capítulo -->

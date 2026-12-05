@@ -278,3 +278,4 @@ timestamp: 2026-07-24T12:00:00-03:00
 - **Capítulo 52 — O Diário e a Cela:** _não aparece._ Mário a recorda na cela e não sabe se ainda vive.
 - **Capítulo 53 — A Véspera do Julgamento:** _não aparece._
 - **Capítulo 54 — O Quarto do Rei (Mini-INGEST, 2026-12-04):** _não aparece._ (Aguardando na cisterna durante a madrugada.)
+- **Capítulo 55 — A Cisterna (Mini-INGEST, 2026-12-05):** sentada sobre uma viga podre na cisterna escura e fria sob os curtumes; aperta o pulso esquerdo com o polegar até marcar uma meia-lua arroxeada na pele; tira a pedra de afiar do bolso do casaco, passa três vezes na lâmina da adaga e guarda a pedra no bolso; botas molhadas pela água escura das poças subindo na madeira; levanta-se de uma vez sem apoiar as mãos.
