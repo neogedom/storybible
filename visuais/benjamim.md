@@ -48,6 +48,10 @@ timestamp: 2026-07-24T12:00:00-03:00
 
 - _Não aparece._ Citado por Genocydo (barrado da antecâmara) e por Mário (sobre as promessas de Terbs); a unção prévia do cap. 53 aparece como óleo escuro no peito do rei.
 
+## Capítulo 55 — A Cisterna (Mini-INGEST, 2026-12-05)
+
+- _Não aparece._ Citado por Kate na cisterna (memória das moedas que seus pais aceitaram de Benjamim Cressadar em Saramant).
+
 ## Histórico por Capítulo
 
 <!-- Atualizado a cada INGEST de capítulo -->

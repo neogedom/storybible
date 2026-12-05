@@ -53,6 +53,10 @@ timestamp: 2026-07-24T12:00:00-03:00
 - Acessórios e cenário: anéis de safira nos dedos magros; apoiado contra quatro almofadões de seda dourada (coroa de doze pontas sobre sol nascente) na cama de colunas de quartzo leitoso e cortinados vermelho-escuros, sobre estrado de pedra; três braseiros de cobre e mesa de cabeceira vazia ao lado da bacia de prata.
 - Expressão: desconfiança furiosa → vaidade irritada → riso histérico e escárnio; voz rouca e pesada pela dormideira.
 
+## Capítulo 55 — A Cisterna (Mini-INGEST, 2026-12-05)
+
+- _Não aparece._ Citado pelo artífice na cisterna (suspeita de acordo entre Nolan e o rei).
+
 ## Histórico por Capítulo
 
 <!-- Atualizado a cada INGEST de capítulo -->

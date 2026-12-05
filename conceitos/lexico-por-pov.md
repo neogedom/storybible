@@ -83,7 +83,7 @@ erudito de arquitetura, de heráldica ou de leis.
 pesadas" (cap. 57), "braçada" por "puxada" (cap. 60).
 
 **Livres**, porque são coisas que ela usa, vigia ou vê no dia a dia: guarita
-(onde faz guarda), cilha (correia da sela), loro e seleiro (arreios, o ofício
+(onde faz guarda), cilha (correia da sela), seleiro (arreios, o ofício
 de Theodore), adaga, bainha, soleira, beiral, cisterna, alvenaria, abóbada e
 tinturaria.
 
