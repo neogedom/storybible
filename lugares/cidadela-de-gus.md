@@ -16,7 +16,11 @@ timestamp: 2026-12-01T14:00:00-03:00
 Sede da **Baronia de Gus**, fundada pela família **Lupe'i** (o fundador,
 [Edgard Lupe'i](/personagens/lupei.md), é conselheiro do Reino, hegraliano e
 estudioso). É a **única terra desenvolvida fora dos muros da Metrópole**: uma
-baronia própria, com governo próprio.
+baronia própria, com governo próprio — embora tenha perdido sua cadeira
+territorial na [Grande Assembleia](/conceitos/grande-assembleia-e-guildas.md)
+por punição (abrigar fugitivos de Gerikhad e erguer uma "Metrópole paralela"),
+articulada por Nolan quando Genocydo manteve Lupe'i no Conselho do Trono como
+representante do Saber.
 
 Fica **depois da Mina**, no norte — é o **último posto civilizado antes das
 fronteiras do Norte**. Depois dela, só fronteira.

@@ -20,8 +20,13 @@ A Academia da Metrópole continua funcionando. Sob a pressão política e a
 perseguição aos hegralianos, parte dos professores deixa a capital
 gradualmente para participar do projeto de uma nova Academia na Cidadela de
 Gus. Lupe'i não abandona a Metrópole: mantém seu posto no Conselho e seu
-vínculo como professor da Academia metropolitana. Faz visitas temporárias à
-Cidadela para demonstrar apoio à nova instituição e retorna à capital.
+vínculo como professor da Academia metropolitana. Embora Nolan tenha tentado
+removê-lo, **Genocydo — ex-químico e acadêmico — recusou-se a tirar do Conselho
+um representante ligado ao saber e à tecnologia do Reino**, deixando como
+"prêmio de consolação" a cassação do assento territorial de Gus na Grande
+Assembleia ([Grande Assembleia](/conceitos/grande-assembleia-e-guildas.md)).
+Lupe'i faz visitas temporárias à Cidadela para demonstrar apoio à nova
+instituição e retorna à capital.
 
 Fundou a **Cidadela de Gus** (sede da Baronia de Gus) — a única terra
 desenvolvida fora dos muros da Metrópole, onde humanos e leviantares
@@ -36,8 +41,9 @@ Evangelho autêntico — e vê Mário traí-lo.
 
 ## Arco
 
-- **L1**: Cap. 14: participa do Conselho secreto. Traz a informação do
-  Souhma real entre os daërunmeges.
+- **L1**:
+  - Cap. 14: participa do Conselho secreto. Traz a informação do Souhma real entre os daërunmeges.
+  - Cap. 41 e 46: em Gus; confronta Nolan na sala de traçagem e precisa retornar à capital para a Grande Assembleia (`cap. 58`).
 - **L2**: Percebe a contradição de Mário → funda o Remanescente
 - **Conflito com Piet**: Piet quer convencer; Lupe'i sabe que é inútil.
 

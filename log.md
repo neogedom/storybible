@@ -1,5 +1,10 @@
 # Log de Atualizações
 
+## 2026-12-06 (Jogo duplo gradual de Nolan + retorno de Lupe'i + assento de Gus + galerias)
+
+- **Decisão formal ([decisoes/2026-12-06-jogo-duplo-nolan-e-retorno-lupei.md](decisoes/2026-12-06-jogo-duplo-nolan-e-retorno-lupei.md)):** consolidado e **aplicado no PR #40 (`neogedom/Livro`)** o arco de revelação gradual do jogo duplo de Nolan (`caps. 45–59`), a transferência negociada de Mário para a Torre dos Ventos (`caps. 49:97-107`, `50:71-75`, `54:25`), o retorno obrigatório de [Edgard Lupe'i](personagens/lupei.md) à Grande Assembleia (`cap. 58:5-19`), a **cassação do assento territorial de Gus** na Grande Assembleia com sementes em `caps. 14:35`, `41:47`, `46:27` e `53:37` (atualizados `conceitos/grande-assembleia-e-guildas.md`, `lugares/cidadela-de-gus.md` e `personagens/lupei.md`), e a **rede de galerias sob vários pontos-chave da Metrópole** (`caps. 46:69`, `57:63`, `60:9-31`), com `#15` e `#16` movidas para Resolvidas em `Livro/docs/handoff/pendencias-adiadas.md`.
+- **Ordenanças, Liturgia do Entardecer e resina aromática (PR #40 + PR #26):** criado [conceitos/ordenancas-da-fundacao.md](conceitos/ordenancas-da-fundacao.md) com plantio em `caps. 4:7` e `14:69` e remoção de usos ambíguos (`espada de ordenança` / `tábuas de ordenanças` em `caps. 48:45` e `65:3-7`); plantada a **Liturgia do Entardecer** em `caps. 4:21`, `48:37` e `50:47`; substituída `mirra` por `resina aromática` em `prologo.md:5` e `cap. 60:9`.
+
 ## 2026-12-05 (Mini-INGEST do cap. 55 + limpeza de `loro` em `lexico-por-pov.md`)
 
 - **Mini-INGEST do cap. 55 (branch `ccr-ag-ingest55`):** criada [capitulos/capitulo-55.md](capitulos/capitulo-55.md) (Kate, **1.276 palavras**, ~98,7%, corte A); atualizados `visuais/kate.md`, `visuais/lakand.md`, `visuais/mario.md`, `visuais/nolan.md`, `visuais/genocydo.md`, `visuais/benjamim.md` e a tabela de progresso de [temas/esquema-l1.md](temas/esquema-l1.md) (acumulado **135.702**).

@@ -119,6 +119,7 @@ Todas as entradas abaixo são documentos OKF com frontmatter YAML.
 - [O Sinal de Vonos](conceitos/sinal-de-vonos.md) — O oráculo que auditava a realidade de Ornick.
 - [Segregação](conceitos/segregacao.md) — Política racial de Nolan e Genocydo.
 - [Grande Assembleia e Sete Guildas](conceitos/grande-assembleia-e-guildas.md) — Conselho do Trono (5), plenário das 50 cadeiras e as Sete Guildas de Ofício da Metrópole.
+- [Ordenanças da Fundação e Civis](conceitos/ordenancas-da-fundacao.md) — Carta constitucional do Reino (artigo quarto) e código processual da corte; regra de vocabulário contra usos ambíguos.
 - [Glossário de Ornick](conceitos/glossario.md) — Termos, nomes e ortografia correta.
 - [Léxico por POV](conceitos/lexico-por-pov.md) — Palavras que Mário, Kate e Nolan podem usar na narração; termos trocados e equivalentes.
 - [Riscos Estruturais](conceitos/riscos-estruturais.md) — Três colisões e cinco riscos sistemáticos.
@@ -153,6 +154,7 @@ Todas as entradas abaixo são documentos OKF com frontmatter YAML.
 
 - [Insights](insights/) — Ideias de brainstorming registradas automaticamente.
 - [Decisões](decisoes/) — Decisões formais tomadas ao longo do desenvolvimento.
+- [Jogo duplo gradual de Nolan, retorno de Lupe'i, assento de Gus e galerias (2026-12-06)](decisoes/2026-12-06-jogo-duplo-nolan-e-retorno-lupei.md) — Acordo em Gus como saída de sobrevivência vs. regência como objetivo real (caps. 48:3, 49:97, 50:71, 53:79, 54:25), retorno de Lupe'i (protegido por Genocydo no Conselho), cassação da cadeira territorial de Gus e rede de galerias sob a Metrópole (caps. 46, 57, 60).
 - [Rodada 50, cap. 50 (2026-11-25)](decisoes/2026-11-25-rodada-50-cap50.md) — Decisões do autor aplicadas nos caps. 1, 50 e 52; braças mantidas por POV (Kate e Nolan), inclusive cap. 27; reamarração dos pulsos aplicada; reação dos Clãs resolvida; trovão mantido.
 - [Medidas em metros para Kate e Nolan (2026-11-26)](decisoes/2026-11-26-medidas-em-metros.md) — O autor volta atrás das braças: todas as medidas do livro em metros, inclusive nos POVs de Kate e Nolan; supera a decisão de 25/11.
 - [Marcadores de voz por POV (2026-12-02)](decisoes/2026-12-02-marcadores-de-voz-por-pov.md) — Mário usa marcadores teológicos ou da Terra (não jurídicos, que são de Nolan); Kate de ofício e corpo; Nolan contábil.
