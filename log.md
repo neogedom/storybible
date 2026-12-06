@@ -1,5 +1,9 @@
 # Log de Atualizações
 
+## 2026-12-06 (Jogo duplo gradual de Nolan + retorno de Lupe'i)
+
+- **Decisão formal ([decisoes/2026-12-06-jogo-duplo-nolan-e-retorno-lupei.md](decisoes/2026-12-06-jogo-duplo-nolan-e-retorno-lupei.md)):** consolidado o arco de revelação gradual do jogo duplo de Nolan (`caps. 45–59`) — o acordo em Gus foi moeda para sair vivo da Cidadela enquanto a intenção real na capital sempre foi usar Mário para tomar a regência — e o retorno obrigatório de [Edgard Lupe'i](personagens/lupei.md) à Grande Assembleia (`cap. 58`), com ajustes aplicados em `Livro/Livro 1/capitulo48.md:3` e `capitulo53.md:79` e pendência `#15` registrada para o `cap. 58`.
+
 ## 2026-12-05 (Mini-INGEST do cap. 55 + limpeza de `loro` em `lexico-por-pov.md`)
 
 - **Mini-INGEST do cap. 55 (branch `ccr-ag-ingest55`):** criada [capitulos/capitulo-55.md](capitulos/capitulo-55.md) (Kate, **1.276 palavras**, ~98,7%, corte A); atualizados `visuais/kate.md`, `visuais/lakand.md`, `visuais/mario.md`, `visuais/nolan.md`, `visuais/genocydo.md`, `visuais/benjamim.md` e a tabela de progresso de [temas/esquema-l1.md](temas/esquema-l1.md) (acumulado **135.702**).

@@ -153,6 +153,7 @@ Todas as entradas abaixo são documentos OKF com frontmatter YAML.
 
 - [Insights](insights/) — Ideias de brainstorming registradas automaticamente.
 - [Decisões](decisoes/) — Decisões formais tomadas ao longo do desenvolvimento.
+- [Jogo duplo gradual de Nolan e retorno de Lupe'i (2026-12-06)](decisoes/2026-12-06-jogo-duplo-nolan-e-retorno-lupei.md) — Acordo em Gus como saída de sobrevivência vs. regência como objetivo real (revelação gradual até o cap. 59; ajustes nos caps. 48:3 e 53:79) e retorno de Lupe'i à Grande Assembleia (cap. 58).
 - [Rodada 50, cap. 50 (2026-11-25)](decisoes/2026-11-25-rodada-50-cap50.md) — Decisões do autor aplicadas nos caps. 1, 50 e 52; braças mantidas por POV (Kate e Nolan), inclusive cap. 27; reamarração dos pulsos aplicada; reação dos Clãs resolvida; trovão mantido.
 - [Medidas em metros para Kate e Nolan (2026-11-26)](decisoes/2026-11-26-medidas-em-metros.md) — O autor volta atrás das braças: todas as medidas do livro em metros, inclusive nos POVs de Kate e Nolan; supera a decisão de 25/11.
 - [Marcadores de voz por POV (2026-12-02)](decisoes/2026-12-02-marcadores-de-voz-por-pov.md) — Mário usa marcadores teológicos ou da Terra (não jurídicos, que são de Nolan); Kate de ofício e corpo; Nolan contábil.
