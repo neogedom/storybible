@@ -119,6 +119,7 @@ Todas as entradas abaixo são documentos OKF com frontmatter YAML.
 - [O Sinal de Vonos](conceitos/sinal-de-vonos.md) — O oráculo que auditava a realidade de Ornick.
 - [Segregação](conceitos/segregacao.md) — Política racial de Nolan e Genocydo.
 - [Grande Assembleia e Sete Guildas](conceitos/grande-assembleia-e-guildas.md) — Conselho do Trono (5), plenário das 50 cadeiras e as Sete Guildas de Ofício da Metrópole.
+- [Ordenanças da Fundação e Civis](conceitos/ordenancas-da-fundacao.md) — Carta constitucional do Reino (artigo quarto) e código processual da corte; regra de vocabulário contra usos ambíguos.
 - [Glossário de Ornick](conceitos/glossario.md) — Termos, nomes e ortografia correta.
 - [Léxico por POV](conceitos/lexico-por-pov.md) — Palavras que Mário, Kate e Nolan podem usar na narração; termos trocados e equivalentes.
 - [Riscos Estruturais](conceitos/riscos-estruturais.md) — Três colisões e cinco riscos sistemáticos.
