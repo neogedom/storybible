@@ -22,7 +22,13 @@ timestamp: 2026-12-06T04:05:00-08:00
   6. `cap. 56`: tenta comprar Mário na cela sem mencionar Kate.
   7. `cap. 59:61`: quando o golpe desaba, abandona Mário ao Garfo (*"Boa sorte com a tortura."*).
 
-## 2. Retorno de Edgard Lupe'i à Grande Assembleia (`cap. 58`)
+## 2. Retorno de Edgard Lupe'i e estatuto da Baronia de Gus (`cap. 58`)
 
 - Edgard Lupe'i (membro do Conselho dos 5, presente em `cap. 46` na sala de traçagem de Gus) **precisa voltar à Metrópole para a Grande Assembleia** (`cap. 58`), onde seu assento consta no quórum do Conselho.
-- **Execução pendente (rodada do `cap. 58`):** registrar a presença de Lupe'i na câmara (`cap. 58`, preparando sua testemunha para o Livro 2) e avaliar uma cena curta de Lupe'i cobrando Nolan antes da sessão sobre o acordo firmado em Gus (rastreado como pendência `#15` em `Livro/docs/handoff/pendencias-adiadas.md`).
+- **Solução para a cadeira territorial de Gus:** a Cidadela de Gus **não tem representante** na bancada das baronias da Grande Assembleia — teve sua cadeira suprimida como punição por abrigar fugitivos de Gerikhad e construir uma "Metrópole paralela". Nolan articulou a perda dessa cadeira como "prêmio de consolação" depois que **Genocydo** (antigo acadêmico/químico que não quis abrir mão do centro de conhecimento e tecnologia do Reino) **recusou tirar Lupe'i do Conselho do Trono** como representante do Saber. Assim preserva-se Orval integralmente na expedição de Kate (`caps. 46–64`) e o quórum das 50 cadeiras sem duplicar Lupe'i.
+- **Execução pendente:** plantar sementes dessa punição e do estatuto de Lupe'i em capítulos anteriores (`caps. 14, 41, 46, 53`) e na sessão do `cap. 58` (além de avaliar cena curta de Lupe'i cobrando Nolan antes da assembleia), rastreadas como pendência `#15` em `Livro/docs/handoff/pendencias-adiadas.md`.
+
+## 3. Rede de galerias sob vários pontos da Metrópole (`caps. 46, 57 e 60`)
+
+- Para eliminar o efeito de coincidência em `cap. 60:29` (onde Kate parece sair por um único poço bem debaixo do cadafalso), o plano nos canais (`cap. 46`, discussão estratégica) passa a plantar que a **rede de galerias e respiradouros subterrâneos cruza vários pontos-chave da Metrópole** (inclusive sob o castelo e sob a Praça de Gerikhad).
+- Em `caps. 57 e 60`, o grupo de Kate e Orval sobe à rede abobadada e se desloca até localizar o respiradouro sob a laje de escoamento onde o cadafalso da Festa da Poda foi montado (execução registrada como pendência `#16` em `Livro/docs/handoff/pendencias-adiadas.md`).

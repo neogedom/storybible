@@ -45,14 +45,14 @@ Plenário solene e extraordinário do Reino, reunido na **Grande Câmara do Tron
 | **Comando Militar** | **6** | Seis comandantes de brigada no flanco direito, ao lado de Valinor (`cap. 58, L5`) |
 | **Guildas da Metrópole** | **7** | Os mestres das Sete Guildas de Ofício (`prólogo, L3`; `cap. 14, L49`; `cap. 53, L37`; `cap. 58, L5`) |
 | **Cortes Civis** | **12** | Os juízes presidentes das cortes civis do Reino (`cap. 58, L5`; `cap. 59, L39`) |
-| **Baronias e Cidades** | **20** | Os senhores das baronias e cidades históricas do Reino (`cap. 58, L3 e L7`: Saramant, Mina de Quartzo, Baronia de Elysia, Baronia de Gus, Duannis, Valoran, Ilton, Porto Sul e demais domínios) |
+| **Baronias e Cidades** | **20** | Os senhores das demais baronias e cidades históricas do Reino (`cap. 58, L3 e L7`: Saramant, Mina de Quartzo, Baronia de Elysia, Duannis, Valoran, Ilton, Porto Sul e demais domínios; a Baronia de Gus teve seu assento territorial cassado — ver abaixo) |
 | **Total** | **50** | Semicírculo completo da Grande Câmara do Trono |
 
-#### Assentos vagos na sessão do cap. 58
+#### Assentos vagos e assento cassado na sessão do cap. 58
 
 - **Saramant ([Devour d'Tirath](/personagens/devour.md)) e Mina de Quartzo ([Gwill Uorier](/personagens/uorier.md)):** as duas cadeiras permanecem vazias lado a lado na ala dos senhores de terras (`cap. 58, L7`), materializando na câmara o incêndio de Saramant e o soterramento da Mina.
 - **Por que [Ossan d'Tirath](/personagens/ossan.md) não ocupa a cadeira do pai:** embora esteja no Castelo de Quartzo, Ossan é mantido clandestino por Nolan no patamar inferior da escadaria, fora da vista da nobreza, operando os quatro rampillas ilegais prontos para intervir ao sinal do sinete (`cap. 58, L11`). Reivindicar o assento exigiria homologação da Coroa (que ainda nem confirmou oficialmente a morte de Devour, `cap. 48, L95`), exporia que Nolan trouxe um xamã e criaturas de Devour ao palácio (exatamente a denúncia que o derruba em `cap. 59, L33`) e daria imunidade política ao refém de quem Nolan depende para controlar a raiz-mestra.
-- **Ausência de Edgard Lupe'i:** encontra-se na [Cidadela de Gus](/lugares/cidadela-de-gus.md) desde o cerco dos Clãs dois dias antes (`cap. 46`).
+- **Baronia de Gus sem representante na Grande Assembleia (decisão do autor, 2026-12-06):** a Cidadela de Gus teve sua cadeira territorial suprimida por punição formal (por abrigar fugitivos dos julgamentos da Metrópole e erguer uma "Metrópole paralela"). Nolan articulou a cassação do assento de Gus como "prêmio de consolação" depois que Genocydo — ex-químico e ainda protetor do Saber útil ao Reino — recusou retirar [Edgard Lupe'i](/personagens/lupei.md) do **Conselho do Trono** dos 5. Assim, Gus não tem representante territorial na bancada das baronias (e Orval permanece na expedição de Kate sem vínculo de cadeira); apenas Lupe'i retém assento no Conselho do Trono, devendo retornar à capital para a sessão do `cap. 58`. *(Sementes pendentes de plantio em caps. anteriores e nos caps. da assembleia — pendência `#15`.)*
 
 ---
 

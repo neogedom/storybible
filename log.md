@@ -1,8 +1,8 @@
 # Log de Atualizações
 
-## 2026-12-06 (Jogo duplo gradual de Nolan + retorno de Lupe'i)
+## 2026-12-06 (Jogo duplo gradual de Nolan + retorno de Lupe'i + assento de Gus + galerias)
 
-- **Decisão formal ([decisoes/2026-12-06-jogo-duplo-nolan-e-retorno-lupei.md](decisoes/2026-12-06-jogo-duplo-nolan-e-retorno-lupei.md)):** consolidado o arco de revelação gradual do jogo duplo de Nolan (`caps. 45–59`) — o acordo em Gus foi moeda para sair vivo da Cidadela enquanto a intenção real na capital sempre foi usar Mário para tomar a regência —, a transferência negociada de Mário para a Torre dos Ventos na sala de colunas (`caps. 49:97-107`, `50:71-75`, `54:25`) e o retorno obrigatório de [Edgard Lupe'i](personagens/lupei.md) à Grande Assembleia (`cap. 58`), com ajustes aplicados em `Livro/Livro 1/capitulo48.md:3` e `capitulo53.md:79` e pendência `#15` registrada para o `cap. 58`.
+- **Decisão formal ([decisoes/2026-12-06-jogo-duplo-nolan-e-retorno-lupei.md](decisoes/2026-12-06-jogo-duplo-nolan-e-retorno-lupei.md)):** consolidado o arco de revelação gradual do jogo duplo de Nolan (`caps. 45–59`), a transferência negociada de Mário para a Torre dos Ventos (`caps. 49:97-107`, `50:71-75`, `54:25`), o retorno obrigatório de [Edgard Lupe'i](personagens/lupei.md) à Grande Assembleia (`cap. 58`), a **cassação do assento territorial de Gus** na Grande Assembleia (prêmio de consolação de Nolan quando Genocydo recusou tirar Lupe'i, representante do Saber, do Conselho dos 5 — atualizados `conceitos/grande-assembleia-e-guildas.md`, `lugares/cidadela-de-gus.md` e `personagens/lupei.md`), e o plantio futuro da **rede de galerias sob vários pontos-chave da Metrópole** (`caps. 46, 57, 60`), com pendências `#15` e `#16` em `Livro/docs/handoff/pendencias-adiadas.md`.
 
 ## 2026-12-05 (Mini-INGEST do cap. 55 + limpeza de `loro` em `lexico-por-pov.md`)
 
