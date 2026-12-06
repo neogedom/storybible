@@ -17,7 +17,7 @@ timestamp: 2026-12-06T04:05:00-08:00
   1. `cap. 45–46`: parece uma aliança forçada para manter Mário vivo.
   2. `cap. 48:3` *(ajustado em 2026-12-06)*: explicita que o acordo comprou sua saída de Gus e que os rebeldes nos canais são, no máximo, distração útil ou risco secundário.
   3. `cap. 48:89`: manda Valinor deixar a guarda do rio como está (não desvia as Espadas da Lei do palácio/sul).
-  4. `cap. 49–50`: isola Mário na Torre dos Ventos com água, comida e os dois livros.
+  4. `cap. 49–50` *(ajustado em 2026-12-06: `49:97-107`, `50:71-75`, `54:25`)*: em vez de tomar o prisioneiro à força, Nolan convence Genocydo (turvo pela dormideira) na sala de colunas a mandar Mário para a **Torre dos Ventos** em lugar do Poço das Correntes, usando o argumento de preservá-lo inteiro para o cadafalso da Festa da Poda; assim isola Mário sob guarda da chancelaria com água, comida e os dois livros sem romper publicamente com o trono antes da hora.
   5. `cap. 53:67, 79` *(ajustado em 2026-12-06)*: revela a Layla a coerção pelo Garfo do Herege e, sozinho na janela, descarta o resgate — depois de assinada a regência, terá tropas para recolher quem sobrar nos esgotos.
   6. `cap. 56`: tenta comprar Mário na cela sem mencionar Kate.
   7. `cap. 59:61`: quando o golpe desaba, abandona Mário ao Garfo (*"Boa sorte com a tortura."*).

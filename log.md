@@ -2,7 +2,7 @@
 
 ## 2026-12-06 (Jogo duplo gradual de Nolan + retorno de Lupe'i)
 
-- **Decisão formal ([decisoes/2026-12-06-jogo-duplo-nolan-e-retorno-lupei.md](decisoes/2026-12-06-jogo-duplo-nolan-e-retorno-lupei.md)):** consolidado o arco de revelação gradual do jogo duplo de Nolan (`caps. 45–59`) — o acordo em Gus foi moeda para sair vivo da Cidadela enquanto a intenção real na capital sempre foi usar Mário para tomar a regência — e o retorno obrigatório de [Edgard Lupe'i](personagens/lupei.md) à Grande Assembleia (`cap. 58`), com ajustes aplicados em `Livro/Livro 1/capitulo48.md:3` e `capitulo53.md:79` e pendência `#15` registrada para o `cap. 58`.
+- **Decisão formal ([decisoes/2026-12-06-jogo-duplo-nolan-e-retorno-lupei.md](decisoes/2026-12-06-jogo-duplo-nolan-e-retorno-lupei.md)):** consolidado o arco de revelação gradual do jogo duplo de Nolan (`caps. 45–59`) — o acordo em Gus foi moeda para sair vivo da Cidadela enquanto a intenção real na capital sempre foi usar Mário para tomar a regência —, a transferência negociada de Mário para a Torre dos Ventos na sala de colunas (`caps. 49:97-107`, `50:71-75`, `54:25`) e o retorno obrigatório de [Edgard Lupe'i](personagens/lupei.md) à Grande Assembleia (`cap. 58`), com ajustes aplicados em `Livro/Livro 1/capitulo48.md:3` e `capitulo53.md:79` e pendência `#15` registrada para o `cap. 58`.
 
 ## 2026-12-05 (Mini-INGEST do cap. 55 + limpeza de `loro` em `lexico-por-pov.md`)
 
