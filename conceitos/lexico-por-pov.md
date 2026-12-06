@@ -108,7 +108,7 @@ serve de pista e não de meta.
 
 O jurídico **não** é marcador de Mário: Nolan é Juiz, e o vocabulário de
 tribunal os deixaria parecidos. Em Mário, termos de direito ficam para a
-fala em que ele argumenta, nunca para a narração.
+fala em que ele argumenta, nunca para a narração. *(Rodada 56: vetados em Mário `expediente`, `castão`, `coronha` [arma de fogo], e `aia` [substituído por `"a mulher que servia na casa dele"`].)*
 
 - **Teológicos (tradição reformada):** Escritura, versículo, graça, pecado,
   queda, redenção, arrependimento, providência, soberania, intercessão,

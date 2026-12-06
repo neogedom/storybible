@@ -81,7 +81,7 @@ timestamp: 2026-09-10T12:00:00-03:00
 | 53       | Noite Escura da Alma (inferido)     | Nolan        | —                      | ~96,7%               | 1.174    |
 | 54       | Noite Escura da Alma (inferido)     | Mário        | —                      | ~97,8%               | 1.404    |
 | 55       | Noite Escura da Alma (inferido)     | Kate         | —                      | ~98,7%               | 1.276    |
-| 56       | Noite Escura da Alma (inferido)     | Mário        | —                      | a recalcular         | 1.262    |
+| 56       | Noite Escura da Alma (inferido)     | Mário        | —                      | ~99,8%               | 1.589    |
 | 57       | Noite Escura da Alma (inferido)     | Kate         | —                      | a recalcular         | 1.025    |
 | 58       | Noite Escura da Alma (inferido)     | a confirmar  | —                      | a recalcular         | 1.127    |
 | 59       | Break Into 3 (inferido)             | Nolan        | —                      | a recalcular         | 949      |
@@ -93,6 +93,8 @@ timestamp: 2026-09-10T12:00:00-03:00
 | 65       | Final (inferido)                    | Nolan        | —                      | a recalcular         | 1.098    |
 | 66       | Final (inferido)                    | Mário        | —                      | a recalcular         | 1.281    |
 | epílogo  | Imagem Final (inferido)             | a confirmar  | —                      | a recalcular         | 883      |
+
+> **Atualização 2026-12-06 — Mini-INGEST do cap. 56.** Contagem por tokens separados por espaço: cap. 56 (Mário), **1.589 palavras**, acumulado **137.291 (~99,8%)**, fecha em decisão retida / suspense e corte **B** (Mário recusa a túnica e exige descer aos cinquenta conselheiros com a mesma estopa).
 
 > **Atualização 2026-12-05 — Mini-INGEST do cap. 55.** Contagem por tokens separados por espaço: cap. 55 (Kate), **1.276 palavras**, acumulado **135.702 (~98,7%)**, fecha em decisão/movimento e corte **A** (Kate ordena acordar os homens e iniciar a subida na quarta vigília).
 

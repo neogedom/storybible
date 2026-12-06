@@ -106,7 +106,7 @@
 - **Status:** capturada. **Destino:** L2.
 
 **"Cessou" ou "vacilou" como alavanca política (caps. 49, 56 e 58)**
-- Em esclarecimento com o autor; sem decisão.
+- **Resolvido (Rodada 56, `c56-31`, 2026-12-06):** Nolan já sabe que o Sinal calou (`caps. 48:35, 49:57, 53:79`), logo o `cap. 56:17` adota *"o silêncio do Sinal de Vonos"* e o `cap. 58:33` corta a alegação de que Mário *"fez cessar"* o Monólito.
 
 ### 2026-11-13: Ajustes estruturais do checkpoint dos caps. 37 a 46
 
@@ -238,7 +238,7 @@
 - **Ideia (uma linha)**: Nolan diz a Valinor que o bebê "não sobreviveu à fumaça". Motivo possível: esconder o herdeiro Guenayer-Addorbek, alvo da encomenda a Juleen (`decisoes/mandante-juleen-alvo-linhagem.md`), e não expor o milagre.
 - **Capítulos afetados**: 47 (fala), 49 e 56 (56 repete "matou Dagmar e o meu filho" em público), 65 ("cuide do menino"), epílogo ("bebê deixado num celeiro de palha").
 - **Status**: aceita e aplicada no cap. 47 em 2026-11-14. O autor decidiu que **não há mentira**: Mira e Saboc entram na Metrópole e, para todos os efeitos, Saboc sobreviveu naturalmente ao parto. Só Nuh sabe da ressurreição (o escriba lhe contou).
-- **Destino**: fechado. ⚠️ Pendente no texto: cap. 56, linha 55, Nolan diz em público "Matou Dagmar e o meu filho", o que agora contradiz Saboc vivo.
+- **Destino**: fechado. **Resolvido (Rodada 56, `c56-21` Opção A + `c56-44`, 2026-12-06):** a confrontação sobre Juleen/Saboc foi removida do `cap. 56` (a denúncia da criada passa ao Conselho no `cap. 59`, sem menção falsa à morte do filho).
 - **Obs.**: "fumaça" remete ao incêndio de Devour, que no cap. 47 só aparece como rumor de Koda.
 
 ### 2026-11-14: Cap. 47, precedente de Alavria (aceito e aplicado)

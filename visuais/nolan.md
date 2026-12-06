@@ -229,6 +229,12 @@ timestamp: 2026-11-25T13:34:00-03:00
 
 - _Não aparece._ Citado na cisterna por Kate e pelo artífice de avental chamuscado (temor de terem sido traídos pelo Juiz).
 
+## Capítulo 56 — A Oferta na Cela (Mini-INGEST, 2026-12-06)
+
+- Roupas: casaco preto abotoado até o colarinho, óculos limpos (sem bengala).
+- Expressão e postura: boca fechada numa linha reta; apoia os dedos na borda da bancada de pedra; junta as mãos à frente do casaco; franze a testa por trás dos óculos diante da recusa da túnica; bate duas vezes na porta de carvalho com os nós dos dedos ao sair.
+- Fundo: cela seca da Torre dos Ventos na alvorada.
+
 ## Histórico por Capítulo
 
 <!-- Atualizado a cada INGEST de capítulo -->
