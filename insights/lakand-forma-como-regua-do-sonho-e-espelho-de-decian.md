@@ -4,7 +4,7 @@ title: Lakand, a forma como régua do sonho de ser gente, e o espelho de Decian
 description: O autor (2026-12-07) nota que Lakand quer ser gente no cap. 13 e, do meio do livro em diante, aparece quase sempre em forma híbrida ou de lobo, sem marca clara, e que Decian acaba sendo quem se assume como gente em Gus. Decidido pelo autor no mesmo dia (a forma é a régua do abandono do sonho, por erosão e não por renúncia; o espelho de Decian é intencional; a forma plena não fala; os marcadores por canal entram pelo POV). Mapa do que a página já faz, régua, cenas-exemplo e pendências de cânone.
 tags: [insight, L1, lakand, decian, forma, daerunmege, arco, espelho, ser-gente, marcadores, hibrido, lobo, caps-13-66]
 destino: caps. 47 a 66 e epílogo (ainda não revisados); toques retroativos opcionais nos caps. 39 e 43 (já revisados); L2 (a Hoste devolve a memória do cap. 29; o racha de Lakand e Decian)
-status: aceita pelo autor em 2026-12-07 (as seis decisões, a regra da forma plena e os marcadores por canal); a régua e as cenas entram na revisão dos caps. 47 a 66 e epílogo; decisão formal em decisoes/2026-12-07-lakand-a-forma-como-regua-do-sonho.md
+status: aceita pelo autor em 2026-12-07 (as seis decisões, a regra da forma plena, os marcadores por canal, os olhos amarelos também na forma plena e o olfato aguçado só nas formas híbrida e plena); cenas A, B e C e os toques de olhos, de focinho e de forma aplicados no texto em PR para revisão do autor; a régua segue para a revisão dos caps. 47 a 66 e epílogo; decisão formal em decisoes/2026-12-07-lakand-a-forma-como-regua-do-sonho.md
 timestamp: 2026-12-07T12:00:00-03:00
 ---
 
@@ -21,6 +21,9 @@ O autor ditou o nome como "Ant"; lido como Lakand.
 - Regra confirmada (mesmo dia): na forma plena ele realmente não fala; a forma plena é totalmente de lobo, então ele não pode falar.
 - Acréscimo (mesmo dia): olhos amarelos podem marcar a forma híbrida, e os olhos na forma humana podem ser castanhos. Outros marcadores além de garras e unhas (mais pelos, outro formato de nariz) entram pelos POVs que interagem com a forma, para que esses POVs mostrem que ele está em determinada forma.
 - Decisões: o autor marcou "sim" em todas as decisões propostas (o item 4 como apresentado: só o toque do 43 L25) e pediu o ajuste das pendências de cânone.
+- Respostas da 2ª rodada (mesmo dia): sim a aplicar as cenas A, B e C no texto, em PR para revisão linha a linha; sim a abrir os PRs; sim aos olhos amarelos também na forma plena; sim aos toques de olhos E e F; sim à troca do 46 L39; sim ao focinho do 44 L13. Sobre as orelhas de Decian (pendência 6), "não entendi": a explicação foi refeita lá.
+- Pergunta (mesmo dia): "E quanto a Decian? Ele não muda de forma?" Resposta na seção "Decian muda de forma?".
+- Distinção nova (mesmo dia): olfato aguçado só nas formas híbrida e plena. Ver o canal "Olfato" e a pendência 11.
 
 ## Leitura proposta
 
@@ -40,14 +43,14 @@ O autor ditou o nome como "Ant"; lido como Lakand.
 | --- | --- | --- | --- |
 | 9 L105 a L107 | Kate: "Daërunmeges são estéreis"; Mesmia não os deixa reproduzir ("amarras sentimentais atrapalham o abate") | humana | premissa do sonho |
 | 13 L197 a L213 | "É verdade que um homem pode viver sem sujar as mãos de sangue?"; Mário responde "plantando, ensinando, cuidando dos seus"; Lakand olha as "mãos calejadas": "Eu quero ser gente. Gente de verdade. Com capacidade de ter filhos. Não uma arma que uiva." | humana (voz "quase humana") | mãos |
-| 20 L155 a L163 | chega híbrido; "— Kate." devolve o homem (L159: "começou como um rosnado e terminou como um nome"; L163: "os olhos escuros voltaram a ser os olhos de quem a esperava") | híbrida, depois humana | corpo mais largo, pelagem; ombros, voz, olhos escuros |
+| 20 L155 a L163 | chega híbrido; "— Kate." devolve o homem (L159: "começou como um rosnado e terminou como um nome"; L163: "os olhos voltaram a ser castanhos, os olhos de quem a esperava", ajustado em 2026-12-07) | híbrida, depois humana | corpo mais largo, pelagem; ombros, voz, olhos (amarelos, depois castanhos) |
 | 25 L115 a L121, L189 | **única transformação homem para fera em cena**: a acusação de "queimadores de florestas", "o corpo dele mudou", pelagem dos braços, ombros, garras; Kate diz "Não" e "Ele não ouviu"; a multidão grita "Lobisomem!"; depois "Ganha respeito" | humana, depois híbrida | rosnado, pelagem, garras |
 | 29 L191 a L213 | as unhas viram garras; "Fecha as garras. Não reaja."; "bicho ou homem"; "as garras recolheram devagar, como se cada dedo fosse uma decisão"; paga com o corte | híbrida, depois mãos abertas | garras e mãos |
 | 31 L121, L125 a L137, L179 a L189, L205 a L207, L225 | a regra do texto: "o corpo ficava com quem a voz mandasse"; Mário mantém Lakand falando (pergunta pelo Decian, e Lakand: "Ele sabia de tudo... A vida inteira dele"); a mão que prende o pulso de Mário abre "dedo por dedo", e "não foi a dor que abriu. Foi a voz"; Lakand repete "Eu empurrei" "do jeito de quem repete uma coisa que ouviu contar" (a travessia já foi apagada); Mário ora "pelo homem, para que o homem ficasse" | híbrida atenuada, falando | mão e voz |
 | 35 L25 a L39; 36 L27 a L35 | orelhas curtas, focinho, caninos; a menina toca o antebraço cabeludo, as garras se retraem sozinhas, ele olha o braço "como se aquela pele nunca tivesse pertencido a ele" | híbrida | traços físicos |
-| 43 L5, L19, L25, L52, L62 | deitado na estopa; recusa a cama ("Eu não vim até aqui pra virar alvo de olhos assustados"); sobre Decian: "Tá se passando por gente, mas não é gente de verdade"; Kate "não queria filhos nem ficar comigo"; "Não tem caverna nenhuma pra onde voltar" | híbrida | pelo, orelhas, garras que não ferem (L42) |
+| 43 L5, L19, L25, L52, L62 | deitado na estopa; recusa a cama ("Eu não vim até aqui pra virar alvo de olhos assustados"); sobre Decian: "Tá se passando por gente, mas não é gente de verdade"; Kate "não queria filhos nem ficar comigo"; "Não tem caverna nenhuma pra onde voltar" | híbrida | pelo, orelhas, garras que não ferem (L42); no L25, a mão aberta sobre a estopa com as garras à mostra (toque C, 2026-12-07) |
 | 44 L113; 45 L25 | o último chamado é um olhar de Mário (L113); "mais lobo que homem... com as quatro patas" | híbrida, lobo de relance | patas |
-| 46 L39; 51 L31 | "em forma híbrida desde o ataque dos Clãs", com desconforto "entre os mais limpinhos da Cidadela"; "em forma híbrida" na popa. **As únicas duas vezes em que o livro escreve "híbrida".** | híbrida | rótulo explícito |
+| 46 L39; 51 L31 | "Voltara à forma híbrida depois do ataque dos Clãs" (ajustado em 2026-12-07; antes "Estava em forma híbrida desde o ataque"), com desconforto "entre os mais limpinhos da Cidadela"; "em forma híbrida" na popa. **As únicas duas vezes em que o livro escreve "híbrida".** | híbrida | rótulo explícito |
 | 57 L11 a L57; 60 L7 a L37; 62 L15; 64 L15 a L39 | fala em forma de híbrido (57 L11 a L13, 60 L37, 62 L15) e aparece como "lobo" de oitenta quilos (57 L51 a L57, 60 L7, 64 L15); no 64 L37 e L39 o grito saía de Lakand em forma de lobo (ajustado em 2026-12-07, ver Pendências, item 2); nenhuma transição em cena entre os dois | híbrida e lobo, sem marca | oscila |
 | 64 L15 a L63; 66 L7 a L45; epílogo L35 | lobo ("patas"), paralisado por Varek; "presas tremendo" diante dos cadáveres intocados; no epílogo, "focinho erguido" | lobo | patas, presas |
 
@@ -81,9 +84,10 @@ O que a tabela mostra:
 
 | Canal | Humana | Híbrida | Lobo (plena) | O que o texto já tem |
 | --- | --- | --- | --- | --- |
-| Olhos | castanhos (a plantar) | amarelos | amarelos (proposta, a confirmar) | amarelos em 35 L113, 36 L27, 43 L44, 51 L55, 55 L59 e epílogo L35; exceções: "pupilas amareladas" em forma humana (13 L203) e "olhos escuros" em forma híbrida (20 L155) |
+| Olhos | castanhos (plantados em 13 L189 e 20 L163) | amarelos (20 L155) | amarelos (confirmado pelo autor em 2026-12-07) | amarelos em 35 L113, 36 L27, 43 L44, 51 L55, 55 L59, 66 L45 e epílogo L35; resta o "brilho nas pupilas amareladas" em forma humana (13 L203), que passa a ser a fera aparecendo em olho de homem |
 | Pelos | sem pelagem; cabelo (31 L39) | pelagem cinzenta nos braços, no peito e nas bochechas | pelagem em todo o corpo (proposta) | 25 L115 ("pelagem dos braços"), 36 L27 a L35 ("antebraço cabeludo"), 43 L5 ("braços peludos", "pelo cinzento do peito"), 46 L39 ("pelo cinzento da bochecha"), 62 L15 |
-| Nariz | "nariz", "narinas" | "focinho", "ventas" | focinho | nariz e narinas em 13 L229, 26 L187, 29 L151 e L185; focinho e ventas em 35 L39, 39 L61, 51 L31, 57 L7 e epílogo L35; lapso em 44 L13 ("nariz apontado" em cena híbrida) |
+| Nariz | "nariz", "narinas" | "focinho", "ventas" | focinho | nariz e narinas em 13 L229, 26 L187, 29 L151 e L185; focinho e ventas em 35 L39, 39 L61, 51 L31, 57 L7 e epílogo L35; o lapso do 44 L13 ("nariz apontado" em cena híbrida) virou "focinho apontado" em 2026-12-07 |
+| Olfato | comum (não fareja) | aguçado (fareja, ventas dilatadas) | aguçado | decisão do autor de 2026-12-07; fera em 21 L57, 26 L5, 29 L13, 31 L171, 34 L1, 38 L75, 43 L58, 44 L13, 51 L31, 57 L7, 60 L37 e epílogo L35; Lakand perdeu metade do faro no incêndio (29 L165; 43 L58), então o dele é "pouco" mesmo nas formas de fera; exceções em forma humana na pendência 11 |
 | Orelhas | de homem | curtas ou pontudas, que baixam ou colam ao crânio | de lobo | 35 L25, 43 L5, 51 L31, 60 L37 |
 | Dentes | de homem | caninos e presas à mostra | presas e mandíbula | 35 L39, 36 L27, 43 L25, 57 L57 |
 | Mãos | "mãos" (13 L213, "mãos calejadas") | "garras" quando ameaça, "unhas" quando não (29 L191, 43 L42, 44 L49) | "patas" (45 L25, 64 L63, 66 L7) | decisão de 2026-11-26 generalizada: "garra" no lugar de "pata" no cap. 57 (`log.md`, rodada 51) |
@@ -93,7 +97,7 @@ O que a tabela mostra:
 - **Regra de entrega:** o marcador é percepção do POV, nunca rótulo do narrador. Sugestão, não decidida: Kate lê o corpo (pelo, postura, dentes) e Mário lê olhos, mãos e voz.
 - **O vocabulário já é o do espelho:** em 43 L25 Lakand diz que Decian "escondeu as unhas, as orelhas e as presas pra parecer menos animal". Unhas, orelhas e presas são canais da régua: em Lakand são marca de forma, em Decian são disfarce. A régua e o espelho usam o mesmo vocabulário.
 - **Amarelo é cor de fera no livro:** os olhos de Estruzzo (12 L149) e os da criatura dos Clãs que examina Mário (47 L22) também são amarelos. Para Lakand o amarelo é o que o sonho do 13 quer deixar de ser; a ressonância ajuda, e basta cuidar das cenas em que Estruzzo e Lakand dividem o POV.
-- "Farejar" não marca forma: ele fareja em todas.
+- **Olfato aguçado só nas formas híbrida e plena** (decisão do autor, 2026-12-07). Na forma humana o daërunmege cheira como gente: "farejar", "ventas" e "focinho" marcam forma de fera. Onde o texto contraria isso em forma humana há exceções para decidir (pendência 11).
 - Epíteto, recomendação nossa e não decidida: "o lobo" para a forma plena nas cenas em que a forma importa; fora delas "lobo" continua sendo o nome comum da espécie (13 L203, 55 L21).
 
 ## Desenvolvimento (cinco perguntas)
@@ -132,6 +136,8 @@ O que a tabela mostra:
    >
    > Os ombros desceram. A respiração perdeu o ritmo de focinho. Os olhos voltaram a ser castanhos, os olhos de quem a esperava.
 
+   **Estado (2026-12-07, 2ª rodada):** o autor mandou aplicar A, B, C, E e F no texto, em PR para revisão linha a linha. Aplicadas: A no 57 L51 (com um ajuste de continuidade: as costelas cedem "sem fazer mais barulho que a água pingando do teto", porque Kate acaba de passar "sem produzir uma única bolha"), B no 64 L67, C no 43 L25 (com um ajuste: Lakand tira uma das mãos de sob a nuca, onde o 43 L5 o deixa) e E e F no 13 L189 e no 20 L155 e L163. A D (39 L137) segue de fora.
+
 ## Espelho de Decian
 
 A cadeia já está na página:
@@ -158,20 +164,40 @@ A cadeia já está na página:
 
 **Como demarcar sem explicar:** os toques B (64), C (43) e D (39) acima. O mais barato e de maior rendimento é o C (15 palavras, retroativo): faz do que já é um eco uma escolha legível. A régua dá o vocabulário: unhas, orelhas e presas (43 L25) são canais de forma em Lakand e disfarce em Decian.
 
+## Decian muda de forma? (pergunta do autor, 2026-12-07)
+
+O autor perguntou: "E quanto a Decian? Ele não muda de forma?" Resposta pelo texto: **na página, depois de Opium, não.** Ele sabe mudar e escolhe não mudar.
+
+| Cap. e linhas | Forma | O que o texto mostra |
+| --- | --- | --- |
+| 11 L5 a L7 | híbrida, depois humana | no massacre de Opium ele e Charles eram "monstros lupinos bípedes"; diante de Mário estão "de volta à forma humana" |
+| 11 L11 a L13; 39 L113 | humana (disfarce) | "antes usava o disfarce de jardineiro"; "se disfarçava de jardineiro antes de revelar o lobo sob a pele" (Opium) |
+| 11 L55 | humana, com faro de fera | "O jardineiro farejou os maços com precisão animal" (exceção à regra do olfato, pendência 11) |
+| 13 L143 a L165; 19 L115 a L133 | humana | cuida de Mário na jaula; na Estalagem do Vau o texto o chama de "o lobisomem" (POV de Nolan), e `visuais/decian.md` o registra em forma humana |
+| 39 L113 a L155 | humana | "reflexo de medo antigo"; mansidão; "Eu não quis sangue de humano nas minhas mãos de novo" |
+| 43 L25; 46 L39 | humana, escondendo | "escondeu as unhas, as orelhas e as presas pra parecer menos animal"; "ter de se esconder para ser aceito ali" |
+| 44 L7 | humana, com um traço que vaza | "com as orelhas coladas ao crânio" (pendência 6) |
+| 64 L67; 66 L45 | humana, sob terror | alavanca de ferro entre Varek e Mário, "os olhos arregalados de terror"; chora com as mãos de resina; o toque B diz que as unhas "continuavam unhas" |
+
+**Leitura (não é decisão):** o espelho já tem a forma que o autor pediu. Lakand desliza para o animal por erosão; Decian se mantém gente por esforço, e o único teste mortal dele em cena é o 64 L67 (Varek), onde ele escolhe a barra e não as garras. O custo dele é esconder o animal (46 L39) e o traço que vaza (44 L7). Pela régua, ele é "humano com vazamentos"; o 11 L55 (faro em forma humana) é um vazamento não marcado.
+
+**Opções, se o autor quiser que Decian mude em cena:** (a) manter como está, ele nunca muda na página (recomendação para o L1); (b) o L2 é o lugar natural: no começo dos 12 anos Decian e Lakand formam a alcateia contra Charles (decisão de 2026-11-17), e para formar uma alcateia ele teria de voltar a mudar. Seria o momento de pagar o espelho (o dia em que Decian muda de novo e o que isso custa). Fica como ideia (amarelo), sem decisão.
+
 ## Pendências de cânone e de texto (ajustadas em 2026-12-07)
 
 O autor mandou ajustar as pendências de cânone. Estado de cada uma:
 
 1. **Resolvida.** `conceitos/daerunmeges.md` e `personagens/lakand.md` registravam a "1ª forma plena" no cap. 21 (Lakand carrega Mário em lobo); o texto não tem isso (ele só "corre na frente", 21 L51). O texto vale: as duas páginas foram corrigidas, e o primeiro lobo pleno em cena é 45 L25.
 2. **Resolvida e aplicada.** A regra "forma plena não fala" fica, confirmada pelo autor: a forma plena é totalmente de lobo. O rascunho foi ajustado onde Lakand falava como lobo, só com palavras e sem fala nova (commit `3520e1a` no livro): 57 L11 ("garra dianteira esquerda" vira "garra esquerda"), 60 L7 ("as garras afiadas do lobo" vira "as garras afiadas"; ele fala no L37 e no L39), 62 L15 ("pelos do dorso" vira "pelos da nuca") e 64 L37 (o grito "Nós temos o rapaz!", do L39, passa a ser de Kate, por cima do rosnado de Lakand, que é lobo desde o L15). O 64 L37 é o único em que mudou quem fala.
-3. **Aberta, depende do autor.** 45 L25 ("mais lobo que homem", "quatro patas") e 46 L39 ("em forma híbrida desde o ataque dos Clãs"). Com a regra confirmada, o 45 é lobo pleno (e ele não fala ali) e o 46 diz que ele ficou híbrido "desde o ataque": se "desde" for lido como "depois do ataque", não há contradição, mas o texto não obriga essa leitura. Para fechar, uma frase no 46 (capítulo já revisado): "Estava em forma híbrida desde o ataque dos Clãs" vira "Voltara à forma híbrida depois do ataque dos Clãs". Recomendação: aplicar.
+3. **Aplicada (2026-12-07, "sim" do autor).** 45 L25 ("mais lobo que homem", "quatro patas") contra 46 L39 ("Estava em forma híbrida desde o ataque dos Clãs"). O 46 L39 agora diz "Voltara à forma híbrida depois do ataque dos Clãs", e o 45 fica lobo pleno (sem fala) sem contradição. `capitulos/capitulo-46.md` e `visuais/lakand.md` acompanham.
 4. **Aplicada.** 64 L63 "o corpo colossal do daërunmege" contra "oitenta quilos" (64 L15 e L59; 57 L57): saiu o adjetivo.
 5. **Resolvida.** Decian: a ficha dizia "sobreviveu a Opium sem matar ninguém, curou os carrascos"; o cap. 11 (L29, L49 e L59) o mostra entre os daërunmeges do massacre ("Eu nunca fiz nada parecido com humanos... a gente meio que passou da conta aqui"; "É medo"), e o 39 L155 diz "sangue de humano nas minhas mãos de novo". O texto vale: a ficha foi corrigida. Importa porque a humanidade dele em Gus é penitência.
-6. **Aberta, depende do autor.** 43 L25 (Decian "escondeu as orelhas") contra 44 L7 ("orelhas coladas ao crânio"). Duas leituras: vazamento deliberado (as orelhas escondidas que ainda se achatam de medo, o que reforça o espelho) ou ajuste no 44. Recomendação: deixar como vazamento.
+6. **Aberta; o autor não entendeu (2026-12-07), explicação refeita.** No 43 L25 Lakand diz que Decian "escondeu as orelhas" (as orelhas de lobo dele não aparecem). No 44 L7, na cena seguinte, Decian aparece "com as orelhas coladas ao crânio", e orelhas coladas ao crânio é o gesto de um lobo com medo. O leitor pode ficar sem saber se ele escondeu as orelhas ou não. Opção A: deixar, e ler como o animal escapando por um instante quando ele tem medo (reforça o espelho). Opção B: trocar o detalhe do 44 por outro que não seja de lobo (por exemplo, "com os ombros encolhidos"), para ele não ter nenhum traço de lobo ali. Recomendação: A. Aguarda o autor.
 7. **Parcial.** `visuais/lakand.md` ganhou os olhos por forma, a régua de marcadores e a leitura da forma no rascunho dos caps. 57 a 66 e do epílogo (2026-12-07); o Mini-INGEST dos caps. 56 a 66 e do epílogo segue pendente.
 8. **Para o lote.** O cap. 57 tem três notas do autor, e nenhuma foi aplicada: L1 (Kate saber que está na galeria mestra das tinturarias), L3 (o que Decian faz ali) e L9 (diálogo sobre o faro). Cruzamentos: o faro de Lakand é parcial desde o incêndio (29 L165; 43 L58), e a galeria de esgoto é onde isso cobra ou alivia. A nota do L3 interessa ao espelho: a presença de Decian no resgate é o que paga no 64 (L17, a bolsa de curandeiro; L67, a barra de ferro entre Varek e Mário). Se ele sair do 57 ao 60, precisa estar no 64 para o toque B funcionar.
 9. **Resolvida.** Numeração: `personagens/lakand.md`, `capitulos/capitulo-23.md` (L88) e `temas/esquema-l1.md` (L392) situavam o "Saramant é cinza" no cap. 26; no livro ele está no cap. 25 L205 (`capitulos/capitulo-25.md` e o próprio esquema já o têm no 25). Corrigido nas três páginas.
-10. **Nova, aberta.** Olhos e nariz no texto, à luz da régua: 13 L203 ("pupilas amareladas" em forma humana), 20 L155 e L163 ("olhos escuros" em forma híbrida) e 44 L13 ("nariz apontado" em cena híbrida; o canal híbrido é "focinho"). Propostas: os toques E e F (acima) e, no 44, "focinho apontado". Todos retroativos e opcionais.
+10. **Aplicada (2026-12-07, "sim" do autor).** Olhos e nariz no texto, à luz da régua: toque E (13 L189, "olhos castanhos do batedor"), toque F (20 L155, "olhos amarelos", e L163, "voltaram a ser castanhos") e "focinho apontado" no 44 L13. Resta o 13 L203 ("pupilas amareladas" em forma humana), que fica como a fera aparecendo em olho de homem.
+11. **Nova, aberta (distinção do autor, 2026-12-07).** Olfato aguçado só nas formas híbrida e plena. As cenas de fera estão certas (ver a linha "Olfato" da tabela de canais). Exceções, com faro em forma humana: (a) 11 L55, Decian "farejou os maços com precisão animal"; (b) 13 L193, Lakand: "Mas eu sinto o seu cheiro. Todo mundo que nasce neste chão carrega a marca de algum deus... Você não. Você é vazio" (o 31 L171 volta a esse cheiro: "Primeiro dia. O cheiro."); (c) 13 L229, "sem que o nariz dele o achasse". O 13 L107 ("as narinas dilatando", Kenod) é gesto, sem faro explícito, e fica de fora. Proposta: (a) "cheirou os maços e escolheu sem hesitar" e (c) "sem que ele o percebesse" (trocas neutras); (b) deixar, lido como a fera aparecendo em corpo de homem, no mesmo registro do "brilho nas pupilas amareladas" do L203 e, se o autor quiser o vazamento explícito, uma frase curta no L193 (as narinas dele mexeram uma vez). Nada aplicado: aguarda o autor.
 
 ## L2
 
@@ -191,12 +217,15 @@ O autor marcou "sim" em todas as decisões propostas (o item 4 como apresentado:
 6. Pendências de cânone: **sim.** Ajustadas (ver acima).
 7. Marcadores por canal, com olhos amarelos na híbrida e castanhos na humana, e pelos e nariz entregues pelo POV (acréscimo do autor): **sim.**
 
-Ainda em aberto, com recomendação:
+8. Segunda rodada (mesmo dia), "sim" a: aplicar as cenas A, B e C nos capítulos, em PR para revisão linha a linha; abrir os PRs; olhos amarelos também na forma plena; toques de olhos E (13 L189) e F (20 L155 e L163); troca do 46 L39; "focinho apontado" no 44 L13.
+9. Distinção nova: olfato aguçado só nas formas híbrida e plena (canal "Olfato").
+10. Pergunta do autor: "E quanto a Decian? Ele não muda de forma?" (ver a seção própria).
 
-- Toques de olhos retroativos (E no 13 L189; F no 20 L155 e L163). Recomendação: sim, porque plantam o código na primeira cena humana e na primeira transição encenada.
-- Olhos da forma plena: amarelos? Recomendação: sim (o olho separa gente de fera; híbrida e lobo se separam pelos outros canais).
-- Pendências 3 e 6: escolha do autor (recomendações acima).
-- Quando aplicar as cenas A, B e C (e E e F, se aprovadas): na revisão dos caps. 57 e 64 (e nos 43, 13 e 20), por PR, para o autor revisar linha a linha.
+Ainda em aberto:
+
+- Pendência 6 (as orelhas de Decian, 43 L25 contra 44 L7): o autor pediu uma explicação mais simples; escolha entre A (deixar, vazamento) e B (trocar o detalhe do 44). Recomendação: A.
+- Pendência 11 (exceções do olfato em forma humana): 11 L55, 13 L193 e 13 L229, com propostas na pendência.
+- Decian muda de forma? Recomendação: não no L1; o L2 é o lugar de pagar o espelho.
 
 ## Conexões
 
@@ -205,6 +234,7 @@ Ainda em aberto, com recomendação:
 - [Decian](../personagens/decian.md) — ficha: corrigida em 2026-12-07 (pendência 5) e com o espelho de Lakand
 - [Daërunmeges](../conceitos/daerunmeges.md) — taxonomia das formas, a regra "forma plena não fala" e a régua de marcadores
 - [Visuais de Lakand](../visuais/lakand.md) — estado visual por capítulo; olhos por forma, régua de marcadores e leitura do rascunho dos caps. 57 a 66 registrados em 2026-12-07; o Mini-INGEST dos caps. 56 a 66 e do epílogo segue pendente
+- [Visuais de Decian](../visuais/decian.md) — forma por capítulo (leitura do texto, 2026-12-07)
 - [Água e Seca](../conceitos/agua-e-seca.md) — a transmorfia queima mais; o preço da travessia do cap. 29
 - [Status quo de abertura do L2](l2-status-quo-de-abertura-gunad-lakand-mario.md) — o racha de Lakand e Decian e a corrupção por Mesmia
 - [Os milagres passam a Decian e Gunad](../decisoes/2026-11-18-l2-milagres-passam-de-mario-a-decian-e-gunad.md) — o destino de Decian no L2
