@@ -3,7 +3,7 @@ type: Decision
 title: Lakand, a forma como régua do sonho de ser gente, e o espelho de Decian (2026-12-07)
 description: Decisão do autor (2026-12-07). A forma de Lakand (humana, híbrida, lobo) mede o abandono do sonho de ser gente do cap. 13, por erosão e não por renúncia, com marcadores por canal entregues pelo POV (olhos castanhos na humana e amarelos na híbrida, pelos, nariz e focinho, orelhas, dentes, mãos, postura, voz), uma transição encenada de híbrido para lobo no cap. 57 e um espelho intencional em Decian. Confirma que a forma plena é totalmente de lobo e não fala.
 tags: [decisao, L1, lakand, decian, forma, daerunmege, arco, espelho, marcadores, olfato, caps-47-66]
-timestamp: 2026-12-07T20:30:00-03:00
+timestamp: 2026-12-07T20:40:00-03:00
 ---
 
 # Lakand, a forma como régua do sonho de ser gente, e o espelho de Decian
@@ -22,6 +22,8 @@ Status: decidido pelo autor em conversa, em 2026-12-07. Avaliação, mapa por ca
 8. **Segunda rodada (mesmo dia), "sim" do autor a:** aplicar as cenas A, B e C nos capítulos, em PR para revisão linha a linha; abrir os PRs; olhos amarelos também na forma plena; toques de olhos retroativos no cap. 13 L189 e no cap. 20 L155 e L163; troca do cap. 46 L39 ("Voltara à forma híbrida depois do ataque dos Clãs"); "focinho apontado" no cap. 44 L13.
 9. **Distinção nova do autor (mesmo dia):** olfato aguçado só nas formas híbrida e plena. Na forma humana, a confirmar: o cap. 13 tem daërunmeges em forma humana farejando Mário de perto, e a leitura em dois degraus está proposta (pendência 11 do insight).
 10. **Terceira rodada (mesmo dia):** item 6, **opção B** (trocar o detalhe do 44 L7), aplicado; olfato, propostas 1 e 2, **"ok"** (11 L55 e 13 L229), aplicadas; sobre o 13 L193 o autor pergunta "Isso não fere nosso canon?": fere ao pé da letra, e o problema é o cap. 13 inteiro (pendência 11 do insight; aguarda o autor).
+11. **Nota do autor no cap. 57 L19** (citada como "47"): "Ela faz sentido?" Avaliada: faz sentido, e o que ela planta é a hesitação de Decian, não a mudança (pendência 12 do insight; a nota entra no lote).
+12. **Arco de Decian no L2**, em decisão própria: [a luta contra os traços naturais e a diversidade como dom](2026-12-07-l2-decian-diversidade-como-dom.md).
 
 ## Regra confirmada: a forma plena não fala
 
@@ -54,7 +56,7 @@ Decian usa os mesmos canais ao contrário: em Lakand, unhas, orelhas e presas s�
 - **Feito no livro, em PR para o autor revisar (2ª rodada, "sim" do autor):** cena A no cap. 57 L51, cena B no cap. 64 L67 e cena C no cap. 43 L25 (rascunhos, para o autor reescrever na própria voz); olhos castanhos no cap. 13 L189 e amarelos e depois castanhos no cap. 20 L155 e L163; "focinho apontado" no cap. 44 L13; "Voltara à forma híbrida depois do ataque dos Clãs" no cap. 46 L39.
 - **Feito no livro, em PR para o autor revisar (3ª rodada, "b" e "ok" do autor):** cap. 44 L7, "com os ombros encolhidos" no lugar de "com as orelhas coladas ao crânio" (item 6, opção B); olfato, cap. 11 L55 ("cheirou os maços e escolheu sem hesitar") e cap. 13 L229 ("sem que ele o percebesse").
 - **A aplicar na revisão:** a régua (inclusive o olfato) em todos os caps. 47 a 66 e epílogo.
-- **Em aberto com o autor:** o olfato em forma humana (o cap. 13 inteiro e o 13 L193, que paga no 31 L171; pendência 11); se Decian muda de forma em cena (o insight recomenda que não no L1); Mini-INGEST dos caps. 56 a 66 em `visuais/lakand.md`; notas `(* ... )` do cap. 57, para o lote.
+- **Em aberto com o autor:** o olfato em forma humana (o cap. 13 inteiro e o 13 L193, que paga no 31 L171; pendência 11); se Decian muda de forma em cena (o insight recomenda que não no L1); Mini-INGEST dos caps. 56 a 66 em `visuais/lakand.md`; notas `(* ... )` do cap. 57, para o lote (a do L19, sobre Decian, avaliada na pendência 12: faz sentido, e planta a hesitação, não a mudança).
 
 ## Alerta de guardrail (não é decisão)
 

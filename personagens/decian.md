@@ -3,7 +3,7 @@ type: Character
 title: Decian
 description: Lobisomem (Daërunmege) curandeiro que passa por gente. Disfarçado de jardineiro em Opium, curandeiro em Gus, humano por medo e culpa e não por pureza. Espelho de Lakand (decisão do autor, 2026-12-07). No L2, a luta dele contra os traços naturais vira reflexão sobre a diversidade como dom (decisão do autor, 2026-12-07).
 tags: [personagem, daerunmege, curandeiro, L1]
-timestamp: 2026-12-07T20:30:00-03:00
+timestamp: 2026-12-07T20:40:00-03:00
 ---
 
 # Decian
@@ -104,10 +104,16 @@ O único teste mortal dele em cena é o 64 L67 (Varek): ele escolhe a barra de
 ferro, e o toque B diz que as unhas "continuavam unhas". Tabela por capítulo em
 [Visuais de Decian](/visuais/decian.md).
 
+Nota do autor no cap. 57 L19, ainda para o lote: Lakand tenta forçar a grade,
+não consegue e pede a ajuda de Decian, que hesita em se transformar para não
+ser visto pelos artífices como lobisomem. Avaliação no insight (pendência 12):
+faz sentido, e o que a nota planta é a hesitação, não a mudança.
+
 Ideia, sem decisão (amarelo): se o autor quiser vê-lo mudar em cena, o lugar
 natural é o L2, quando ele e Lakand formam a alcateia contra Charles (decisão
-de 2026-11-17) e Decian teria de voltar a mudar. Recomendação para o L1: ele
-nunca muda na página.
+de 2026-11-17) e Decian teria de voltar a mudar; a luta contra os traços
+naturais é agora o eixo do arco dele no L2 (decisão de 2026-12-07).
+Recomendação para o L1: ele hesita, mas não muda na página.
 
 ## Relações
 
