@@ -1,9 +1,9 @@
 ---
 type: Character
 title: Decian
-description: Lobisomem (Daërunmege) curandeiro. Sobreviveu a Opium sem matar ninguém — curou os carrascos.
+description: Lobisomem (Daërunmege) curandeiro que passa por gente. Disfarçado de jardineiro em Opium, curandeiro em Gus, humano por medo e culpa e não por pureza. Espelho de Lakand (decisão do autor, 2026-12-07).
 tags: [personagem, daerunmege, curandeiro, L1]
-timestamp: 2026-07-26T12:00:00-03:00
+timestamp: 2026-12-07T12:00:00-03:00
 ---
 
 # Decian
@@ -11,8 +11,17 @@ timestamp: 2026-07-26T12:00:00-03:00
 ## Visão Geral
 
 Decian é um lobisomem (Daërunmege) curandeiro. Magro, dedos manchados de
-resina verde-escura, ombros caídos, evita contato visual. Sobreviveu ao
-massacre de Opium **sem matar ninguém** — curou os carrascos.
+resina verde-escura, ombros caídos, evita contato visual. Estava entre os
+daërunmeges no salão de Opium depois do massacre dos humanos: "Eu nunca fiz
+nada parecido com humanos... Acho que a gente meio que passou da conta aqui"
+(cap. 11 L29), e o que ele sente é "medo" (cap. 11 L59). Na torre de Opium
+disfarçava-se de jardineiro (cap. 39 L113). Em Gus diz que não quis "sangue
+de humano nas minhas mãos de novo" (cap. 39 L155): a humanidade dele é
+penitência, não pureza.
+
+> Correção de 2026-12-07: a ficha dizia que ele "sobreviveu ao massacre de
+> Opium sem matar ninguém — curou os carrascos". O texto não diz isso, e o
+> texto vale.
 
 ## Arco
 
@@ -24,13 +33,58 @@ massacre de Opium **sem matar ninguém** — curou os carrascos.
   que Kate levou Mário ao Castelo de Devour.
   → cap. 39: reencontra Mário na Cidadela de Gus; atua como curandeiro de ervas,
   trata seus ferimentos e traz a notícia de que Kenod morreu e Charles assumiu a alcateia.
+  → cap. 43 L25: Lakand o desqualifica diante de Kate ("Ele só escondeu as
+  unhas, as orelhas e as presas pra parecer menos animal. Tá se passando por
+  gente, mas não é gente de verdade"); cap. 44 L7: recolhe os fardos de ervas
+  "com as orelhas coladas ao crânio".
+  → cap. 64: sobe pela fresta com a bolsa de curandeiro aberta (L17) e se põe
+  entre Varek e Mário com uma alavanca de ferro, "os olhos arregalados de
+  terror" (L67): "Ele é apenas um paciente!" (L69). Cap. 66 L45: chora, com
+  as mãos manchadas de resina, diante do Deus que mata sem tocar.
 - **L2 (Remanescente)**: Percebe a corrupção de Mário antes de todos
 - **Morte**: Tratando feridos na guerra civil
+
+## O espelho de Lakand (decisão do autor, 2026-12-07)
+
+O autor quer que o fato de Decian se assumir como gente em Gus **não soe
+acidental**. Leitura registrada:
+
+- **A ironia:** no cap. 13 Lakand pergunta a Mário se um homem pode viver sem
+  sujar as mãos de sangue; Decian, na mesma jaula, já vive a resposta (trata
+  Mário: "Ninguém merece apodrecer com a carne aberta"). O disfarce de
+  jardineiro de Opium vira o ofício de curandeiro de Gus: a mesma habilidade
+  de passar por humano, que era ferramenta de caçador, vira refúgio de
+  penitente.
+- **Medo e culpa, não pureza** (cap. 11 L59; 39 L155; 44 L7; 64 L67; 66
+  L45): ele não é santo, e a humanidade dele tem custo (esconder o animal para
+  ser aceito, 46 L39).
+- **Os mesmos canais, ao contrário:** em Lakand, unhas, orelhas e presas são
+  marca de forma; em Decian, são o que ele esconde (43 L25). A cidade sem
+  Segregação aceita o daërunmege que esconde o animal e se incomoda com o que
+  não esconde (43 L19; 46 L39). Tabela em
+  [Daërunmeges](/conceitos/daerunmeges.md), "Marcadores de forma".
+- **Eco de frase:** "gente de verdade" é a frase do sonho de Lakand (13 L213)
+  e o veredito dele sobre Decian (43 L25).
+- **Demarcação, sem explicar** (decidida; ainda não aplicada no texto): no
+  cap. 64 L67, "as unhas dele, na barra, continuavam unhas"; no cap. 43 L25,
+  Lakand abre a mão sobre a estopa e as garras saem até o fim. Fora: o toque
+  do cap. 39 L137.
+- **L2:** a Igreja e os milagres herdam o espelho
+  ([decisão de 2026-11-18](/decisoes/2026-11-18-l2-milagres-passam-de-mario-a-decian-e-gunad.md)):
+  quem passou por gente em Gus lidera os que se dizem gente de Deus; o racha
+  com Lakand desdobra o veredito do cap. 43 L25.
+- **Pendência aberta (depende do autor):** 43 L25 (Decian "escondeu as
+  orelhas") contra 44 L7 ("orelhas coladas ao crânio"). Recomendação: deixar
+  como vazamento; as orelhas escondidas que ainda se achatam de medo reforçam
+  o espelho.
+- Detalhe: [insight](/insights/lakand-forma-como-regua-do-sonho-e-espelho-de-decian.md)
+  e [decisão](/decisoes/2026-12-07-lakand-a-forma-como-regua-do-sonho.md).
 
 ## Relações
 
 - [Charles](/personagens/charles.md) — Ex-líder
-- [Lakand](/personagens/lakand.md) — Amizade silenciosa
+- [Lakand](/personagens/lakand.md) — Amizade silenciosa; espelho (Lakand perde
+  o sonho de ser gente, Decian o vive): ver "O espelho de Lakand"
 - [Mário](/personagens/mario.md) — Dívida moral
 
 ## Prompt de Referência Canônica

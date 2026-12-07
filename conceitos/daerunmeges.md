@@ -2,6 +2,7 @@
 type: Concept
 name: Daërunmeges (Lobisomens)
 ultimo_capitulo: 21
+timestamp: 2026-12-07T12:00:00-03:00
 ---
 
 # Daërunmeges
@@ -17,9 +18,16 @@ Criaturas que alternam entre forma humana e de lobo. Também chamados de "lobiso
   (validado no cap. 16 — o lobisomem que captura Mário fala com o focinho em
   forma híbrida). É o continuum fera/homem.
 - **Forma plena (lobo quadrúpede):** pura fisicalidade — velocidade, visão
-  noturna, carga. **Não articula fala (decisão travada 2026-08-04).**
+  noturna, carga. É **totalmente de lobo e não articula fala** (decisão
+  travada 2026-08-04; confirmada pelo autor em 2026-12-07: "a forma plena é
+  uma forma totalmente de lobo, então ele não vai poder falar"). Onde o
+  personagem fala, está humano ou híbrido; em lobo, só rosna.
   Validada pelo canon: no cap. 11 os daërunmeges revertem à forma humana para
   conversar; no cap. 16 a híbrida fala (focinho), mas a plena não.
+- **A forma segue a voz** (regra do próprio texto, cap. 31 L121): "o corpo
+  ficava com quem a voz mandasse. Enquanto o Lakand estivesse falando, quem
+  estava ali com ele era o homem." A fala dele, e a voz de quem o mantém
+  falando, o ancora no homem; quando ninguém o chama, o corpo cede.
 
 ## Lakand — Desmanche (cap. 20, decisão 2026-08-04)
 
@@ -28,15 +36,59 @@ pelagem chamuscada, postura de predador, sangue nas mãos). O **homem volta
 quando ele diz "— Kate."** — o nome é o primeiro som humano; os ombros
 afrouxam, os olhos voltam a ser dele. Quieto, rápido — não compete com o
 clímax da ressurreição. O "franziu a testa" do cap. 20 publicado é o
-micro-desmanche que se expande.
+micro-desmanche que se expande. Na régua de marcadores (2026-12-07) a cor dos
+olhos acompanha a forma; o texto diz "olhos escuros" nos dois lados da
+transição (L155 e L163), e o toque F do insight (opcional) propõe o código
+amarelo e castanho.
 
-## Lakand — 1ª Forma Plena (cap. 21, decisão 2026-08-04)
+## Marcadores de forma (decisão do autor, 2026-12-07)
 
-Primeira aparição de Lakand em **lobo pleno**: carrega Mário pela floresta em
-chamas — velocidade, visão noturna, rasteja rente ao chão na fumaça. Vista
-pelo POV febril de Mário (renderização impressionista). Coerente: Mário já
-viu lobo pleno (Charles, cap. 8). Ironia: a fera carrega o homem que Kate
-escolheu sobre ele — subtexto do "eu perdi".
+A forma **não é dita pelo narrador** ("em forma híbrida", "em forma de lobo"):
+é **lida por marcadores** que entram pela percepção do POV que interage com o
+daërunmege (o que Kate vê, o que Mário sente ou ouve). A primeira aparição na
+cena leva um marcador (dois, se a forma importar para a cena), e de novo só se
+a forma mudar. Decidida a partir de Lakand; aplicada na revisão dos caps. 47 a
+66 e do epílogo, e nos capítulos já revisados só onde o autor aprovar.
+
+| Canal | Humana | Híbrida | Plena (lobo) |
+| --- | --- | --- | --- |
+| Olhos | castanhos | amarelos | amarelos (a confirmar) |
+| Pelos | sem pelagem aparente | pelagem cinzenta nos braços, no peito e nas bochechas | pelagem em todo o corpo |
+| Nariz | "nariz", "narinas" | "focinho", "ventas" | focinho |
+| Orelhas | de homem | curtas ou pontudas, que baixam ou colam ao crânio | de lobo |
+| Dentes | de homem | caninos e presas à mostra | presas e mandíbula |
+| Mãos | "mãos", "unhas" | "garras" quando ameaça, "unhas" quando não | "patas" |
+| Postura | ereto, bípede | bípede e curvado | quadrúpede |
+| Voz | fala normal | fala, grave e rouca ("rosnar") | **não fala** |
+
+- O texto já seguia esse padrão sem regra escrita: "nariz" e "narinas" nas
+  cenas humanas, "focinho" e "ventas" nas híbridas, olhos amarelos só em forma
+  de fera. As exceções (13 L203, 20 L155 e L163, 44 L13) estão no insight.
+- **Olhos da plena:** amarelos é proposta, a confirmar. O olho separa gente de
+  fera; híbrida e lobo se separam pelos outros canais.
+- Amarelo é cor de fera no livro: também os olhos de Estruzzo (12 L149) e os
+  da criatura dos Clãs que examina Mário (47 L22).
+- "Farejar" não marca forma: o daërunmege fareja em todas.
+- **Decian usa os mesmos canais ao contrário:** unhas, orelhas e presas são o
+  que ele esconde "pra parecer menos animal" (43 L25). Ver
+  `personagens/decian.md`.
+- Fontes: `decisoes/2026-12-07-lakand-a-forma-como-regua-do-sonho.md` e o
+  insight `insights/lakand-forma-como-regua-do-sonho-e-espelho-de-decian.md`.
+
+## Forma plena na página (corrigido em 2026-12-07)
+
+O plano de 2026-08-04 punha a **1ª forma plena de Lakand no cap. 21** (carrega
+Mário pela floresta em chamas, no POV febril de Mário). **A cena não existe no
+texto:** no cap. 21 L51 só se lê que "Lakand já corria na frente". O texto
+vale. Em cena, Lakand em lobo aparece a partir do **cap. 45 L25** ("mais lobo
+que homem", "com as quatro patas", contra os Clãs); depois no cap. 57 (L51 a
+L57; a transição está proposta no insight), no 64 (L15 a L63) e no 66 (L7 e
+L45, paralisado por Varek). O epílogo (L35) tem "focinho erguido" e "olhos
+amarelos", e a página não decide entre híbrida e lobo.
+
+Plano antigo, não executado (guardado): a fera carrega o homem que Kate
+escolheu sobre ele (subtexto do "eu perdi"); Mário já viu lobo pleno (Charles,
+cap. 8).
 
 ## Cura e Ferimentos (decisão 2026-10-01)
 
