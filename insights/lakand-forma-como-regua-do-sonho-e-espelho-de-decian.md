@@ -5,7 +5,7 @@ description: O autor (2026-12-07) nota que Lakand quer ser gente no cap. 13 e, d
 tags: [insight, L1, lakand, decian, forma, daerunmege, arco, espelho, ser-gente, marcadores, hibrido, lobo, caps-13-66]
 destino: caps. 47 a 66 e epílogo (ainda não revisados); toques retroativos opcionais nos caps. 39 e 43 (já revisados); L2 (a Hoste devolve a memória do cap. 29; o racha de Lakand e Decian)
 status: aceita pelo autor em 2026-12-07 (as seis decisões, a regra da forma plena, os marcadores por canal, os olhos amarelos também na forma plena e o olfato aguçado só nas formas híbrida e plena); cenas A, B e C e os toques de olhos, de focinho e de forma aplicados no texto em PR para revisão do autor; a régua segue para a revisão dos caps. 47 a 66 e epílogo; decisão formal em decisoes/2026-12-07-lakand-a-forma-como-regua-do-sonho.md
-timestamp: 2026-12-07T12:00:00-03:00
+timestamp: 2026-12-07T20:20:00-03:00
 ---
 
 # Lakand: a forma como régua do sonho de ser gente, e o espelho de Decian
@@ -202,8 +202,8 @@ O autor mandou ajustar as pendências de cânone. Estado de cada uma:
 ## L2
 
 - **Lakand.** A corrupção por Mesmia ("voltar a ser importante") ganha terreno porque o L1 termina com ele na forma que Mesmia lhe deu e sem testemunha. A Hoste devolve a memória do cap. 29: o dia em que ele escolheu ser homem.
-- **Decian.** A Igreja e os milagres (decisão de 2026-11-18) herdam o espelho: quem passou por gente em Gus lidera os que se dizem gente de Deus. O racha com Lakand (que fica com os deuses antigos) desdobra o veredito do cap. 43 L25.
-- **Semente.** Se o autor aceitar, vira semente nova: plantio 11 L11, 13 L153 a L201, 39 L113, 43 L25; colheita 64 L67 e 66 L45; germinação no L2. Não aplicada (ideia não é fato).
+- **Decian.** A Igreja e os milagres (decisão de 2026-11-18) herdam o espelho: quem passou por gente em Gus lidera os que se dizem gente de Deus. O racha com Lakand (que fica com os deuses antigos) desdobra o veredito do cap. 43 L25. **Decisão do autor de 2026-12-07:** a luta de Decian contra os seus traços naturais é a reflexão do L2 sobre como o cristianismo veio trazer vários povos a Cristo e sobre a diversidade como dom, e entender isso é a jornada dele; registro, pontes e alertas em [a decisão do L2](../decisoes/2026-12-07-l2-decian-diversidade-como-dom.md).
+- **Semente.** Registrada em `temas/sementes.md` #36 (2026-12-07), depois da decisão do autor sobre o L2: plantio 11 L11, 13 L153 a L201, 39 L113, 43 L25, 46 L39 e, para o lote, 57 L19; colheita 64 L67 e 66 L45; germinação no L2.
 
 ## Decisões do autor (2026-12-07)
 
@@ -220,12 +220,14 @@ O autor marcou "sim" em todas as decisões propostas (o item 4 como apresentado:
 8. Segunda rodada (mesmo dia), "sim" a: aplicar as cenas A, B e C nos capítulos, em PR para revisão linha a linha; abrir os PRs; olhos amarelos também na forma plena; toques de olhos E (13 L189) e F (20 L155 e L163); troca do 46 L39; "focinho apontado" no 44 L13.
 9. Distinção nova: olfato aguçado só nas formas híbrida e plena (canal "Olfato").
 10. Pergunta do autor: "E quanto a Decian? Ele não muda de forma?" (ver a seção própria).
+14. Detalhe do autor para o L2 (3ª rodada): a luta de Decian contra os traços naturais como reflexão sobre o cristianismo trazendo vários povos a Cristo, com a diversidade como dom, e a jornada dele para entender isso como parte do arco. Decisão própria: [a decisão do L2](../decisoes/2026-12-07-l2-decian-diversidade-como-dom.md).
 
 Ainda em aberto:
 
 - Pendência 6 (as orelhas de Decian, 43 L25 contra 44 L7): o autor pediu uma explicação mais simples; escolha entre A (deixar, vazamento) e B (trocar o detalhe do 44). Recomendação: A.
 - Pendência 11 (exceções do olfato em forma humana): 11 L55, 13 L193 e 13 L229, com propostas na pendência.
 - Decian muda de forma? Recomendação: não no L1; o L2 é o lugar de pagar o espelho.
+- L2: como Decian chega a entender a diversidade como dom, o papel de Lakand nisso, a linha entre povos (dom) e cultos (combatidos, decisão de 2026-11-17) e a leitura do `consultor-teologico`, só com confirmação do autor (ver a decisão do L2).
 
 ## Conexões
 
@@ -238,5 +240,6 @@ Ainda em aberto:
 - [Água e Seca](../conceitos/agua-e-seca.md) — a transmorfia queima mais; o preço da travessia do cap. 29
 - [Status quo de abertura do L2](l2-status-quo-de-abertura-gunad-lakand-mario.md) — o racha de Lakand e Decian e a corrupção por Mesmia
 - [Os milagres passam a Decian e Gunad](../decisoes/2026-11-18-l2-milagres-passam-de-mario-a-decian-e-gunad.md) — o destino de Decian no L2
+- [A luta de Decian contra os traços naturais e a diversidade como dom](../decisoes/2026-12-07-l2-decian-diversidade-como-dom.md) — decisão do autor para o L2 (2026-12-07)
 - [Sementes](../temas/sementes.md) — #23 (a água que cobra a memória) e #24 (a origem revelada a Lakand)
 - [Esquema do L1](../temas/esquema-l1.md) — intenção dos caps. 25 e 36

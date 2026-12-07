@@ -3,7 +3,7 @@ type: Theme
 title: Mapa de Sementes Cross-Livro
 description: Registro do que precisa ser plantado no L1 para colher no L2.
 tags: [tema, sementes, cross-livro, L1, L2]
-timestamp: 2026-11-28T01:00:00-03:00
+timestamp: 2026-12-07T20:20:00-03:00
 ---
 
 # Mapa de Sementes Cross-Livro
@@ -758,3 +758,10 @@ _Atualizar a cada INGEST de capítulo._
 - **Germinação possível (L2):** alguém (Orval, com as luas, ou o calendário da Metrópole) diz quantos meses faz o ano, e Mário refaz a conta: a incógnita se fecha. Sem compromisso.
 - **Cuidado:** conferir as estações do L1 (o frio precisa durar uns 110 dias para valer "sem troca de estação", `decisoes/2026-11-26-dia-mare-e-frio.md`) e a idade dos personagens em "anos" (são anos de Ornick).
 - Ver `decisoes/2026-11-27-cap52-comentarios-em-lote.md` e `temas/cronologia-l1.md` (A12).
+
+## 36. Decian: esconder o animal, e a diversidade como dom (decisão do autor, 2026-12-07)
+
+- **Plantio (L1):** Decian passa por gente à custa de esconder o animal: 11 L11 e L59 (disfarce de jardineiro, medo), 13 L153 a L201 (cura Mário), 39 L113 e L155 (humanidade por culpa), 43 L25 ("Ele só escondeu as unhas, as orelhas e as presas pra parecer menos animal. Tá se passando por gente, mas não é gente de verdade"), 46 L39 (Gus aceita quem esconde), 64 L67 (a barra de ferro; "as unhas continuavam unhas", rascunho em PR). Nota do autor no 57 L19, para o lote: ele hesita em se transformar diante dos artífices.
+- **Germinação (L2):** a luta de Decian contra os traços naturais é a reflexão do livro sobre como o cristianismo veio trazer vários povos a Cristo e sobre a diversidade como dom; entender isso é a jornada dele (decisão do autor, 2026-12-07).
+- **Cuidado:** o L1 planta em gesto, sem moral (risco estrutural 4, tema claro cedo demais): nenhuma fala de Decian ou de Lakand no L1 diz que a diferença é dom. E a diversidade que é dom é a de povos e naturezas, não a de cultos: o desmonte dos cultos (decisão de 2026-11-17) fica de pé.
+- Ver `decisoes/2026-12-07-l2-decian-diversidade-como-dom.md` e `insights/lakand-forma-como-regua-do-sonho-e-espelho-de-decian.md`.

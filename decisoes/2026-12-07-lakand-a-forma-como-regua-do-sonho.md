@@ -65,3 +65,4 @@ Decian usa os mesmos canais ao contrário: em Lakand, unhas, orelhas e presas s�
 - [O insight](../insights/lakand-forma-como-regua-do-sonho-e-espelho-de-decian.md): mapa por capítulo, cenas-exemplo A a F, pendências e recomendações.
 - [Lakand](../personagens/lakand.md) e [Decian](../personagens/decian.md): fichas, com o arco da forma e o espelho.
 - [Os milagres passam a Decian e Gunad](2026-11-18-l2-milagres-passam-de-mario-a-decian-e-gunad.md): o destino de Decian no L2, que herda o espelho.
+- [A luta de Decian contra os traços naturais e a diversidade como dom](2026-12-07-l2-decian-diversidade-como-dom.md): decisão do L2 do mesmo dia, que paga o que o L1 planta.

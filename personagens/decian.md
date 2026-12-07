@@ -1,9 +1,9 @@
 ---
 type: Character
 title: Decian
-description: Lobisomem (Daërunmege) curandeiro que passa por gente. Disfarçado de jardineiro em Opium, curandeiro em Gus, humano por medo e culpa e não por pureza. Espelho de Lakand (decisão do autor, 2026-12-07).
+description: Lobisomem (Daërunmege) curandeiro que passa por gente. Disfarçado de jardineiro em Opium, curandeiro em Gus, humano por medo e culpa e não por pureza. Espelho de Lakand (decisão do autor, 2026-12-07). No L2, a luta dele contra os traços naturais vira reflexão sobre a diversidade como dom (decisão do autor, 2026-12-07).
 tags: [personagem, daerunmege, curandeiro, L1]
-timestamp: 2026-12-07T12:00:00-03:00
+timestamp: 2026-12-07T20:20:00-03:00
 ---
 
 # Decian
@@ -42,6 +42,11 @@ penitência, não pureza.
   terror" (L67): "Ele é apenas um paciente!" (L69). Cap. 66 L45: chora, com
   as mãos manchadas de resina, diante do Deus que mata sem tocar.
 - **L2 (Remanescente)**: Percebe a corrupção de Mário antes de todos
+- **L2, a luta contra os traços naturais (decisão do autor, 2026-12-07)**: o que ele
+  esconde no L1 para passar por gente vira, no L2, a reflexão do livro sobre como
+  o cristianismo veio trazer vários povos a Cristo e sobre a diversidade como dom;
+  a jornada dele para entender isso é parte do arco. Ver
+  [a decisão](/decisoes/2026-12-07-l2-decian-diversidade-como-dom.md).
 - **Morte**: Tratando feridos na guerra civil
 
 ## O espelho de Lakand (decisão do autor, 2026-12-07)
@@ -72,7 +77,10 @@ acidental**. Leitura registrada:
 - **L2:** a Igreja e os milagres herdam o espelho
   ([decisão de 2026-11-18](/decisoes/2026-11-18-l2-milagres-passam-de-mario-a-decian-e-gunad.md)):
   quem passou por gente em Gus lidera os que se dizem gente de Deus; o racha
-  com Lakand desdobra o veredito do cap. 43 L25.
+  com Lakand desdobra o veredito do cap. 43 L25. A decisão de 2026-12-07
+  acrescenta que a luta dele contra os traços naturais vira reflexão sobre a
+  diversidade como dom
+  ([decisão](/decisoes/2026-12-07-l2-decian-diversidade-como-dom.md)).
 - **Pendência aberta (o autor pediu uma explicação mais simples):** no 43 L25
   Lakand diz que Decian "escondeu as orelhas" (as orelhas de lobo dele não
   aparecem). No 44 L7, na cena seguinte, ele aparece "com as orelhas coladas
