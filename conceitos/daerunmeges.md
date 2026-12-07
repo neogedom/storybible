@@ -13,12 +13,12 @@ Criaturas que alternam entre forma humana e de lobo. Também chamados de "lobiso
 
 ## Formas (canon 2026-08-04)
 
-- **Forma humana:** bípede, fala normal (Lakand nos caps. 9 e 13).
-- **Forma híbrida:** bípede, mais fera; **fala** com voz gutural/alterada
+- **Forma humana:** bípede, fala normal (Lakand nos caps. 9 e 13). Olhos castanhos e olfato comum (decisão do autor, 2026-12-07).
+- **Forma híbrida:** bípede, mais fera, olhos amarelos e olfato aguçado; **fala** com voz gutural/alterada
   (validado no cap. 16 — o lobisomem que captura Mário fala com o focinho em
   forma híbrida). É o continuum fera/homem.
 - **Forma plena (lobo quadrúpede):** pura fisicalidade — velocidade, visão
-  noturna, carga. É **totalmente de lobo e não articula fala** (decisão
+  noturna, olfato aguçado, olhos amarelos, carga. É **totalmente de lobo e não articula fala** (decisão
   travada 2026-08-04; confirmada pelo autor em 2026-12-07: "a forma plena é
   uma forma totalmente de lobo, então ele não vai poder falar"). Onde o
   personagem fala, está humano ou híbrido; em lobo, só rosna.
@@ -37,9 +37,9 @@ quando ele diz "— Kate."** — o nome é o primeiro som humano; os ombros
 afrouxam, os olhos voltam a ser dele. Quieto, rápido — não compete com o
 clímax da ressurreição. O "franziu a testa" do cap. 20 publicado é o
 micro-desmanche que se expande. Na régua de marcadores (2026-12-07) a cor dos
-olhos acompanha a forma; o texto diz "olhos escuros" nos dois lados da
-transição (L155 e L163), e o toque F do insight (opcional) propõe o código
-amarelo e castanho.
+olhos acompanha a forma: amarelos na chegada híbrida (L155) e castanhos quando
+o nome devolve o homem (L163), ajustado em 2026-12-07 (antes "olhos escuros"
+nos dois lados).
 
 ## Marcadores de forma (decisão do autor, 2026-12-07)
 
@@ -52,9 +52,10 @@ a forma mudar. Decidida a partir de Lakand; aplicada na revisão dos caps. 47 a
 
 | Canal | Humana | Híbrida | Plena (lobo) |
 | --- | --- | --- | --- |
-| Olhos | castanhos | amarelos | amarelos (a confirmar) |
+| Olhos | castanhos | amarelos | amarelos |
 | Pelos | sem pelagem aparente | pelagem cinzenta nos braços, no peito e nas bochechas | pelagem em todo o corpo |
 | Nariz | "nariz", "narinas" | "focinho", "ventas" | focinho |
+| Olfato | comum (não fareja) | aguçado (fareja) | aguçado |
 | Orelhas | de homem | curtas ou pontudas, que baixam ou colam ao crânio | de lobo |
 | Dentes | de homem | caninos e presas à mostra | presas e mandíbula |
 | Mãos | "mãos", "unhas" | "garras" quando ameaça, "unhas" quando não | "patas" |
@@ -64,11 +65,16 @@ a forma mudar. Decidida a partir de Lakand; aplicada na revisão dos caps. 47 a
 - O texto já seguia esse padrão sem regra escrita: "nariz" e "narinas" nas
   cenas humanas, "focinho" e "ventas" nas híbridas, olhos amarelos só em forma
   de fera. As exceções (13 L203, 20 L155 e L163, 44 L13) estão no insight.
-- **Olhos da plena:** amarelos é proposta, a confirmar. O olho separa gente de
-  fera; híbrida e lobo se separam pelos outros canais.
+- **Olhos da plena:** amarelos, confirmado pelo autor em 2026-12-07. O olho
+  separa gente de fera; híbrida e lobo se separam pelos outros canais.
 - Amarelo é cor de fera no livro: também os olhos de Estruzzo (12 L149) e os
   da criatura dos Clãs que examina Mário (47 L22).
-- "Farejar" não marca forma: o daërunmege fareja em todas.
+- **Olfato aguçado só nas formas híbrida e plena** (decisão do autor,
+  2026-12-07): "farejar", "ventas" e "focinho" marcam forma de fera, e na forma
+  humana o daërunmege cheira como gente. Lakand perdeu metade do faro no
+  incêndio do cap. 20 (29 L165; 43 L58): mesmo nas formas de fera o dele é
+  "pouco". Exceções no texto, em forma humana, para decidir: 11 L55, 13 L193 e
+  13 L229 (insight, pendência 11).
 - **Decian usa os mesmos canais ao contrário:** unhas, orelhas e presas são o
   que ele esconde "pra parecer menos animal" (43 L25). Ver
   `personagens/decian.md`.

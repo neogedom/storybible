@@ -21,7 +21,7 @@ Na sala de traçagem da Academia de Gus, Edgard Lupe'i confronta Nolan: acusa-o 
 - **Kate** — POV; lê o tremor dos dedos de Nolan; desconfia da oferta "limpa demais" do metropolitano; cede a Lakand e propõe o rio; ameaça cobrar de Nolan cada ferida de Mário.
 - **Nolan** — vem atrás do Souhma que Lupe'i mencionou; enfrenta a hostilidade da sala; traça a rota de entrada pelos canais de deságue; fica fora das barcaças e vai por terra.
 - **Edgard Lupe'i** — conselheiro da Metrópole, em Gus; defende uma relação diferente entre leviantares e humanos; confronta Nolan e só se contém por respeito a Orval.
-- **Lakand** — em forma híbrida desde o ataque; recusa seguir os Clãs ao norte; depois fica com Kate e duvida de que Nolan mude de lado.
+- **Lakand** — volta à forma híbrida depois do ataque dos Clãs; recusa seguir os Clãs ao norte; depois fica com Kate e duvida de que Nolan mude de lado.
 - **Mathias** — informa que o risco maior é a Torre do Cran e que dois Espadas da Lei vigiam o parapeito; recebe a ordem de atrelar a carruagem.
 - **Orval** — estima três batelões em quatro horas; levanta o problema da muralha; pede graxa, alavancas e panos.
 - **Ossan** — oferece os quatro rampillas do celeiro, ressalvando que no granito da Metrópole não sentirão a terra.

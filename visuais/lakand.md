@@ -11,7 +11,7 @@ timestamp: 2026-12-07T12:00:00-03:00
 | Atributo   | Valor                              |
 | ---------- | ---------------------------------- |
 | Cabelo     | Desgrenhado, escuro ou acinzentado |
-| Olhos      | Castanhos na forma humana; amarelos na híbrida e na plena (decisão do autor, 2026-12-07; plena a confirmar) |
+| Olhos      | Castanhos na forma humana; amarelos nas formas híbrida e plena (decisão do autor, 2026-12-07) |
 | Pele       | Marcada por cicatrizes             |
 | Roupas     | Peles de animais, couro bruto      |
 | Acessórios | Nenhum                             |
@@ -108,7 +108,7 @@ timestamp: 2026-12-07T12:00:00-03:00
 - Pelagem: **chamuscada em tufos**, grudada nas cicatrizes
 - Mãos: manchadas de sangue fresco (de Devour)
 - Postura: ombros tensos, peso sobre as pontas dos pés — predador
-- Olhos: escuros, percorrem o calabouço; depois "voltam a ser dele"
+- Olhos: amarelos (híbrido) ao percorrer o calabouço; castanhos quando o nome devolve o homem (L155 e L163, ajustado em 2026-12-07)
 - Iluminação: fogo do incêndio, fumaça rente ao teto
 - Fundo: corredor do calabouço em chamas
 
@@ -194,7 +194,7 @@ timestamp: 2026-12-07T12:00:00-03:00
 
 | Atributo   | Estado |
 | ---------- | ------ |
-| Forma      | Híbrida desde o ataque dos Clãs; parece maior do que a sala permite |
+| Forma      | Volta à forma híbrida depois do ataque dos Clãs; parece maior do que a sala permite |
 | Pelagem    | Cinzenta; sangue seco numa orelha e na bochecha |
 | Postura    | Sai da penumbra; depois senta-se numa cadeira ao lado de Kate |
 | Expressão  | Grave; voz como rosnar |
@@ -220,13 +220,13 @@ timestamp: 2026-12-07T12:00:00-03:00
 
 ## Marcadores de forma e leitura do rascunho dos caps. 57 a 66 e epílogo (2026-12-07)
 
-**Régua (decisão do autor, 2026-12-07):** a forma é lida por marcadores entregues pelo POV, sem rótulo do narrador: olhos (castanhos na humana, amarelos na híbrida; plena amarelos, a confirmar), pelos, nariz ou focinho, orelhas, dentes, mãos, garras ou patas, postura e voz. Tabela em [Daërunmeges](/conceitos/daerunmeges.md), "Marcadores de forma". Aplicada na revisão dos caps. 47 a 66 e do epílogo.
+**Régua (decisão do autor, 2026-12-07):** a forma é lida por marcadores entregues pelo POV, sem rótulo do narrador: olhos (castanhos na humana, amarelos na híbrida e na plena), olfato (aguçado só nas formas de fera), pelos, nariz ou focinho, orelhas, dentes, mãos, garras ou patas, postura e voz. Tabela em [Daërunmeges](/conceitos/daerunmeges.md), "Marcadores de forma". Aplicada na revisão dos caps. 47 a 66 e do epílogo.
 
 **Leitura da forma no rascunho** (não é Mini-INGEST: os caps. 56 a 66 e o epílogo seguem pendentes de Mini-INGEST):
 
 | Cap. | Forma lida | Marcadores no texto |
 | --- | --- | --- |
-| 57 | híbrida, depois lobo, sem transição em cena (transição proposta no insight, L51) | focinho erguido (L7); "garra esquerda" e fala (L11 e L13); "o corpo flexível do lobo" (L51); presas e mandíbula (L57) |
+| 57 | híbrida, depois lobo, com a transição em cena no L51 (aplicada no PR, rascunho) | focinho erguido (L7); "garra esquerda" e fala (L11 e L13); "tinha quatro patas" (L51); presas e mandíbula (L57) |
 | 60 | híbrida | garras (L7); orelhas pontudas coladas ao crânio e fala (L37 e L39) |
 | 62 | híbrida | pelos da nuca eriçados e fala (L15) |
 | 64 | lobo desde o L15, sem fala | "oitenta quilos de garras e dentes" (L15); rosnado (L37, e o grito do L39 é de Kate); patas travadas pelo choque (L63) |

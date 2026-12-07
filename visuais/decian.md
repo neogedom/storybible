@@ -59,3 +59,21 @@ Mãos são o traço visual mais distintivo: não são mãos de guerreiro. A suje
 ## Capítulo 49 — A Fatura (Mini-INGEST, 2026-11-20)
 
 - **Não aparece** (descendo o rio com os artífices).
+
+## Forma por capítulo (leitura do texto, 2026-12-07)
+
+Pergunta do autor: "Ele não muda de forma?" Na página, depois de Opium, não. Não é Mini-INGEST dos caps. 64 e 66, que seguem pendentes.
+
+| Cap. | Forma | Marcadores no texto |
+| --- | --- | --- |
+| 11 | híbrida no massacre (L5, "monstros lupinos bípedes"); humana diante de Mário (L7) | "jovem magro e corcunda" (L11); "farejou os maços com precisão animal" (L55, exceção à regra do olfato) |
+| 13 | humana | cuida do ombro de Mário na jaula; sem marcador de forma |
+| 19 | humana (Nolan o chama de "o lobisomem") | encolhido, mãos manchadas de resina |
+| 39 | humana | "reflexo de medo antigo" (L121); "revelar o lobo sob a pele" é lembrança de Opium (L113) |
+| 43 | humana, escondendo | segundo Lakand, escondeu "as unhas, as orelhas e as presas" (L25) |
+| 44 | humana, com um traço que vaza | "orelhas coladas ao crânio" (L7) |
+| 46 | humana | bolsa de couro cru e mãos de resina (L119); Kate lembra que ele teve "de se esconder para ser aceito ali" (L39) |
+| 64 | humana, sob terror | alavanca de ferro entre Varek e Mário (L67); no PR de 2026-12-07: "As unhas dele, na barra, continuavam unhas" |
+| 66 | humana | mãos manchadas de resina (L7 e L45) |
+
+Leitura, sem decisão: ele escolhe não mudar. Ver o insight `insights/lakand-forma-como-regua-do-sonho-e-espelho-de-decian.md`, seção "Decian muda de forma?".

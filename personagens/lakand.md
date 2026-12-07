@@ -20,17 +20,19 @@ Lakand por dever ou contrato — só por instinto. E instinto muda.
 
 - **Forma Humana/Híbrida**: Musculoso, selvagem, cicatrizes de batalha
 - **Olhos** (decisão do autor, 2026-12-07): **castanhos** na forma humana,
-  **amarelos** na híbrida e (proposta, a confirmar) na plena. Intensos,
-  animais. O texto já usa o amarelo só em forma de fera; as exceções são 13
-  L203 ("pupilas amareladas" em forma humana) e 20 L155 e L163 ("olhos
-  escuros" em forma híbrida).
+  **amarelos** nas formas híbrida e plena. Intensos, animais. O texto usava o
+  amarelo só em forma de fera; as exceções foram ajustadas no PR (13 L189,
+  "olhos castanhos do batedor"; 20 L155, "olhos amarelos"; 20 L163, "voltaram
+  a ser castanhos"). Resta o 13 L203 ("pupilas amareladas" em forma humana),
+  lido como a fera aparecendo em olho de homem.
 - **Cabelo**: Desgrenhado, escuro ou acinzentado
 - **Traços fixos**: Cicatrizes visíveis, postura de predador mesmo parado
 
 - **Marcadores de forma** (decisão do autor, 2026-12-07): pelos, nariz ou
-  focinho, orelhas, dentes, mãos, garras ou patas, postura e voz distinguem a
-  forma e entram pela percepção do POV que interage com ele, sem rótulo do
-  narrador. Tabela em [conceitos/daerunmeges.md](/conceitos/daerunmeges.md),
+  focinho, olfato (aguçado só nas formas híbrida e plena; o faro dele é
+  parcial desde o incêndio do cap. 20), orelhas, dentes, mãos, garras ou
+  patas, postura e voz distinguem a forma e entram pela percepção do POV que
+  interage com ele, sem rótulo do narrador. Tabela em [conceitos/daerunmeges.md](/conceitos/daerunmeges.md),
   "Marcadores de forma".
 
 Ver timeline visual completa em [visuais/lakand.md](/visuais/lakand.md).
@@ -176,18 +178,19 @@ régua do abandono do sonho.** O espelho de Decian é intencional (ver
   travessia (cap. 29) foi apagada no cap. 31, e a Hoste a devolve no L2.
 - **A forma segue a voz** (cap. 31 L121). A voz que o mantém no homem é a dele
   ("— Kate.", cap. 20 L161), a de Kate ("Não", cap. 25, que ele não ouve) e a
-  de Mário (caps. 29 e 31). Quando ninguém o chama, o corpo cede: cena proposta
-  no cap. 57 L51 (rascunho; o autor reescreve na própria voz), em que ele muda
-  para lobo na fresta da grade e Kate "abriu a boca para chamá-lo e a fechou".
+  de Mário (caps. 29 e 31). Quando ninguém o chama, o corpo cede: cena aplicada
+  no PR, no cap. 57 L51 (rascunho; o autor reescreve na própria voz), em que
+  ele muda para lobo na fresta da grade e Kate "abriu a boca para chamá-lo e a fechou".
 - **Forma plena é lobo e não fala.** Em 2026-12-07 foram ajustados, só com
   palavras e sem fala nova, os trechos dos caps. 57, 60, 62 e 64 em que o
   rascunho o punha falando como lobo.
-- **Marcadores por canal** (olhos castanhos na humana e amarelos na híbrida;
-  pelos; nariz e focinho; orelhas; dentes; mãos, garras e patas; postura;
-  voz), entregues pelo POV que interage com ele, nunca por rótulo do narrador:
+- **Marcadores por canal** (olhos castanhos na humana e amarelos na híbrida e
+  na plena; pelos; nariz e focinho; olfato aguçado só nas formas de fera;
+  orelhas; dentes; mãos, garras e patas; postura; voz), entregues pelo POV que interage com ele, nunca por rótulo do narrador:
   ver [Daërunmeges](/conceitos/daerunmeges.md), "Marcadores de forma".
 - **A mão mede o uso:** mão (gente) contra garra (arma). Dois toques
-  decididos e **ainda não aplicados no texto** (rascunhos B e C do insight):
+  decididos e **aplicados no PR de 2026-12-07** (rascunhos B e C do insight,
+  para o autor reescrever):
   no cap. 64 L67, Decian entre Varek e Mário com uma barra de ferro e não
   com garras ("as unhas dele, na barra, continuavam unhas"); no cap. 43 L25,
   Lakand abrindo a mão sobre a estopa para mostrar as garras, em eco do gesto

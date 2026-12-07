@@ -65,7 +65,7 @@ acidental**. Leitura registrada:
   [Daërunmeges](/conceitos/daerunmeges.md), "Marcadores de forma".
 - **Eco de frase:** "gente de verdade" é a frase do sonho de Lakand (13 L213)
   e o veredito dele sobre Decian (43 L25).
-- **Demarcação, sem explicar** (decidida; ainda não aplicada no texto): no
+- **Demarcação, sem explicar** (decidida e aplicada no PR de 2026-12-07, como rascunho): no
   cap. 64 L67, "as unhas dele, na barra, continuavam unhas"; no cap. 43 L25,
   Lakand abre a mão sobre a estopa e as garras saem até o fim. Fora: o toque
   do cap. 39 L137.
@@ -73,12 +73,32 @@ acidental**. Leitura registrada:
   ([decisão de 2026-11-18](/decisoes/2026-11-18-l2-milagres-passam-de-mario-a-decian-e-gunad.md)):
   quem passou por gente em Gus lidera os que se dizem gente de Deus; o racha
   com Lakand desdobra o veredito do cap. 43 L25.
-- **Pendência aberta (depende do autor):** 43 L25 (Decian "escondeu as
-  orelhas") contra 44 L7 ("orelhas coladas ao crânio"). Recomendação: deixar
-  como vazamento; as orelhas escondidas que ainda se achatam de medo reforçam
-  o espelho.
+- **Pendência aberta (o autor pediu uma explicação mais simples):** no 43 L25
+  Lakand diz que Decian "escondeu as orelhas" (as orelhas de lobo dele não
+  aparecem). No 44 L7, na cena seguinte, ele aparece "com as orelhas coladas
+  ao crânio", gesto de lobo com medo. Opção A (recomendada): deixar, como o
+  animal escapando por um instante quando ele tem medo, o que reforça o
+  espelho. Opção B: trocar o detalhe do 44 por outro que não seja de lobo.
 - Detalhe: [insight](/insights/lakand-forma-como-regua-do-sonho-e-espelho-de-decian.md)
   e [decisão](/decisoes/2026-12-07-lakand-a-forma-como-regua-do-sonho.md).
+
+## Forma na página (leitura do texto, 2026-12-07)
+
+O autor perguntou se Decian não muda de forma. **Na página, depois de Opium,
+não:** ele sabe mudar (no massacre de Opium era um dos "monstros lupinos
+bípedes", cap. 11 L5, e "revelou o lobo sob a pele", 39 L113) e escolhe não
+mudar. De Saramant (caps. 11, 13 e 19) a Gus (39 a 46) e ao cadafalso (64 e 66)
+ele só aparece humano, escondendo "as unhas, as orelhas e as presas" (43 L25),
+com um traço que vaza (as orelhas coladas, 44 L7) e um faro que não devia
+estar ali em forma humana (11 L55, "farejou os maços com precisão animal").
+O único teste mortal dele em cena é o 64 L67 (Varek): ele escolhe a barra de
+ferro, e o toque B diz que as unhas "continuavam unhas". Tabela por capítulo em
+[Visuais de Decian](/visuais/decian.md).
+
+Ideia, sem decisão (amarelo): se o autor quiser vê-lo mudar em cena, o lugar
+natural é o L2, quando ele e Lakand formam a alcateia contra Charles (decisão
+de 2026-11-17) e Decian teria de voltar a mudar. Recomendação para o L1: ele
+nunca muda na página.
 
 ## Relações
 
