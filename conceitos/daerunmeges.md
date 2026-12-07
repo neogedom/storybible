@@ -2,7 +2,7 @@
 type: Concept
 name: Daërunmeges (Lobisomens)
 ultimo_capitulo: 21
-timestamp: 2026-12-07T12:00:00-03:00
+timestamp: 2026-12-07T20:30:00-03:00
 ---
 
 # Daërunmeges
@@ -13,7 +13,7 @@ Criaturas que alternam entre forma humana e de lobo. Também chamados de "lobiso
 
 ## Formas (canon 2026-08-04)
 
-- **Forma humana:** bípede, fala normal (Lakand nos caps. 9 e 13). Olhos castanhos e olfato comum (decisão do autor, 2026-12-07).
+- **Forma humana:** bípede, fala normal (Lakand nos caps. 9 e 13). Olhos castanhos (decisão do autor, 2026-12-07). Olfato sem a precisão da fera: o cap. 13 mostra daërunmeges em forma humana farejando Mário de perto, e a leitura em dois degraus está a confirmar (ver "Marcadores de forma").
 - **Forma híbrida:** bípede, mais fera, olhos amarelos e olfato aguçado; **fala** com voz gutural/alterada
   (validado no cap. 16 — o lobisomem que captura Mário fala com o focinho em
   forma híbrida). É o continuum fera/homem.
@@ -55,7 +55,7 @@ a forma mudar. Decidida a partir de Lakand; aplicada na revisão dos caps. 47 a
 | Olhos | castanhos | amarelos | amarelos |
 | Pelos | sem pelagem aparente | pelagem cinzenta nos braços, no peito e nas bochechas | pelagem em todo o corpo |
 | Nariz | "nariz", "narinas" | "focinho", "ventas" | focinho |
-| Olfato | comum (não fareja) | aguçado (fareja) | aguçado |
+| Olfato | de perto, sem rastrear (a confirmar) | aguçado (fareja) | aguçado |
 | Orelhas | de homem | curtas ou pontudas, que baixam ou colam ao crânio | de lobo |
 | Dentes | de homem | caninos e presas à mostra | presas e mandíbula |
 | Mãos | "mãos", "unhas" | "garras" quando ameaça, "unhas" quando não | "patas" |
@@ -64,20 +64,29 @@ a forma mudar. Decidida a partir de Lakand; aplicada na revisão dos caps. 47 a
 
 - O texto já seguia esse padrão sem regra escrita: "nariz" e "narinas" nas
   cenas humanas, "focinho" e "ventas" nas híbridas, olhos amarelos só em forma
-  de fera. As exceções (13 L203, 20 L155 e L163, 44 L13) estão no insight.
+  de fera. As exceções que havia (20 L155 e L163, 44 L13) foram ajustadas em 2026-12-07;
+  resta o 13 L203 ("pupilas amareladas do lobo" em olho de homem), lido como a fera aparecendo.
 - **Olhos da plena:** amarelos, confirmado pelo autor em 2026-12-07. O olho
   separa gente de fera; híbrida e lobo se separam pelos outros canais.
 - Amarelo é cor de fera no livro: também os olhos de Estruzzo (12 L149) e os
   da criatura dos Clãs que examina Mário (47 L22).
 - **Olfato aguçado só nas formas híbrida e plena** (decisão do autor,
-  2026-12-07): "farejar", "ventas" e "focinho" marcam forma de fera, e na forma
-  humana o daërunmege cheira como gente. Lakand perdeu metade do faro no
+  2026-12-07): "farejar", "ventas" e "focinho" marcam forma de fera, e a
+  precisão e o rastreio ficam com elas. Lakand perdeu metade do faro no
   incêndio do cap. 20 (29 L165; 43 L58): mesmo nas formas de fera o dele é
-  "pouco". Exceções no texto, em forma humana, para decidir: 11 L55, 13 L193 e
-  13 L229 (insight, pendência 11).
+  "pouco". **Conflito achado em 2026-12-07 (a decidir):** o cap. 13 mostra
+  daërunmeges em forma humana ("usavam a forma humana", L77) farejando Mário
+  de perto: Decian (L35, "O cheiro dele não é daqui. É liso. Artificial."), a
+  mulher alta (L83 e L89), Kenod (L107, "as narinas dilatando") e Lakand (L193,
+  "eu sinto o seu cheiro... Você é vazio"), e o cap. 31 L171 ("Primeiro dia. O
+  cheiro.") paga essa fala. Leitura proposta, a confirmar pelo autor: dois
+  degraus (humana, faro de perto, sem rastrear nem precisão; híbrida e plena,
+  aguçado). Já ajustados, por serem rastreio e precisão de fera: 11 L55 e
+  13 L229. Insight, pendência 11.
 - **Decian usa os mesmos canais ao contrário:** unhas, orelhas e presas são o
-  que ele esconde "pra parecer menos animal" (43 L25). Ver
-  `personagens/decian.md`.
+  que ele esconde "pra parecer menos animal" (43 L25), e em forma humana ele
+  não vaza nenhum deles na página do L1 (44 L7 e 11 L55 ajustados em
+  2026-12-07). Ver `personagens/decian.md`.
 - Fontes: `decisoes/2026-12-07-lakand-a-forma-como-regua-do-sonho.md` e o
   insight `insights/lakand-forma-como-regua-do-sonho-e-espelho-de-decian.md`.
 

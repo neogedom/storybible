@@ -23,7 +23,7 @@ ultimo_capitulo: 44
 | Atributo   | Estado |
 | ---------- | ------ |
 | Postura    | Recolhe fardos de ervas e os aperta contra o peito |
-| Expressão  | Assustado; orelhas coladas ao crânio |
+| Expressão  | Assustado; ombros encolhidos |
 | Fala       | Diz que só ouviu o sino |
 | Fundo      | Pátio de terra batida da carpintaria |
 
@@ -66,12 +66,12 @@ Pergunta do autor: "Ele não muda de forma?" Na página, depois de Opium, não. 
 
 | Cap. | Forma | Marcadores no texto |
 | --- | --- | --- |
-| 11 | híbrida no massacre (L5, "monstros lupinos bípedes"); humana diante de Mário (L7) | "jovem magro e corcunda" (L11); "farejou os maços com precisão animal" (L55, exceção à regra do olfato) |
+| 11 | híbrida no massacre (L5, "monstros lupinos bípedes"); humana diante de Mário (L7) | "jovem magro e corcunda" (L11); "cheirou os maços e escolheu sem hesitar" (L55; era "farejou os maços com precisão animal", ajustado em 2026-12-07 pela regra do olfato) |
 | 13 | humana | cuida do ombro de Mário na jaula; sem marcador de forma |
 | 19 | humana (Nolan o chama de "o lobisomem") | encolhido, mãos manchadas de resina |
 | 39 | humana | "reflexo de medo antigo" (L121); "revelar o lobo sob a pele" é lembrança de Opium (L113) |
 | 43 | humana, escondendo | segundo Lakand, escondeu "as unhas, as orelhas e as presas" (L25) |
-| 44 | humana, com um traço que vaza | "orelhas coladas ao crânio" (L7) |
+| 44 | humana | "com os ombros encolhidos" (L7; era "orelhas coladas ao crânio", trocado em 2026-12-07, opção B do autor) |
 | 46 | humana | bolsa de couro cru e mãos de resina (L119); Kate lembra que ele teve "de se esconder para ser aceito ali" (L39) |
 | 64 | humana, sob terror | alavanca de ferro entre Varek e Mário (L67); no PR de 2026-12-07: "As unhas dele, na barra, continuavam unhas" |
 | 66 | humana | mãos manchadas de resina (L7 e L45) |

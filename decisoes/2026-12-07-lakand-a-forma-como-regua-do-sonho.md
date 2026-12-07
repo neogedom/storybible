@@ -3,7 +3,7 @@ type: Decision
 title: Lakand, a forma como régua do sonho de ser gente, e o espelho de Decian (2026-12-07)
 description: Decisão do autor (2026-12-07). A forma de Lakand (humana, híbrida, lobo) mede o abandono do sonho de ser gente do cap. 13, por erosão e não por renúncia, com marcadores por canal entregues pelo POV (olhos castanhos na humana e amarelos na híbrida, pelos, nariz e focinho, orelhas, dentes, mãos, postura, voz), uma transição encenada de híbrido para lobo no cap. 57 e um espelho intencional em Decian. Confirma que a forma plena é totalmente de lobo e não fala.
 tags: [decisao, L1, lakand, decian, forma, daerunmege, arco, espelho, marcadores, olfato, caps-47-66]
-timestamp: 2026-12-07T12:00:00-03:00
+timestamp: 2026-12-07T20:30:00-03:00
 ---
 
 # Lakand, a forma como régua do sonho de ser gente, e o espelho de Decian
@@ -20,7 +20,8 @@ Status: decidido pelo autor em conversa, em 2026-12-07. Avaliação, mapa por ca
 6. **Pendências de cânone ajustadas:** onde texto e ficha divergiam, o texto vale e as fichas foram corrigidas; as palavras do rascunho que contrariavam a regra da forma plena foram ajustadas.
 7. **Acréscimo do autor, no mesmo dia:** olhos amarelos marcam a forma híbrida e olhos castanhos a forma humana; mais pelos e outro formato de nariz também marcam a forma, e aparecem nos POVs que interagem com ela.
 8. **Segunda rodada (mesmo dia), "sim" do autor a:** aplicar as cenas A, B e C nos capítulos, em PR para revisão linha a linha; abrir os PRs; olhos amarelos também na forma plena; toques de olhos retroativos no cap. 13 L189 e no cap. 20 L155 e L163; troca do cap. 46 L39 ("Voltara à forma híbrida depois do ataque dos Clãs"); "focinho apontado" no cap. 44 L13.
-9. **Distinção nova do autor (mesmo dia):** olfato aguçado só nas formas híbrida e plena. Na forma humana o daërunmege cheira como gente.
+9. **Distinção nova do autor (mesmo dia):** olfato aguçado só nas formas híbrida e plena. Na forma humana, a confirmar: o cap. 13 tem daërunmeges em forma humana farejando Mário de perto, e a leitura em dois degraus está proposta (pendência 11 do insight).
+10. **Terceira rodada (mesmo dia):** item 6, **opção B** (trocar o detalhe do 44 L7), aplicado; olfato, propostas 1 e 2, **"ok"** (11 L55 e 13 L229), aplicadas; sobre o 13 L193 o autor pergunta "Isso não fere nosso canon?": fere ao pé da letra, e o problema é o cap. 13 inteiro (pendência 11 do insight; aguarda o autor).
 
 ## Regra confirmada: a forma plena não fala
 
@@ -37,7 +38,7 @@ A primeira aparição de Lakand em cada cena leva um marcador (dois, se a forma 
 | Olhos | castanhos | amarelos | amarelos |
 | Pelos | sem pelagem aparente | pelagem cinzenta nos braços, no peito e nas bochechas | pelagem em todo o corpo |
 | Nariz | nariz, narinas | focinho, ventas | focinho |
-| Olfato | comum | aguçado | aguçado |
+| Olfato | de perto, a confirmar | aguçado | aguçado |
 | Orelhas | de homem | curtas ou pontudas, que baixam ou colam ao crânio | de lobo |
 | Dentes | de homem | caninos e presas à mostra | presas, mandíbula |
 | Mãos | mãos, unhas | garras (se ameaça) ou unhas (se não) | patas |
@@ -51,8 +52,9 @@ Decian usa os mesmos canais ao contrário: em Lakand, unhas, orelhas e presas s�
 - **Feito na storybible (2026-12-07):** [Daërunmeges](../conceitos/daerunmeges.md) (regra, marcadores, olfato, a "1ª forma plena" do cap. 21 corrigida), [Lakand](../personagens/lakand.md), [Decian](../personagens/decian.md), [Visuais de Lakand](../visuais/lakand.md), [Visuais de Decian](../visuais/decian.md), numeração do "Saramant é cinza" (cap. 25), `_inbox.md`, `log.md`, `index.md`.
 - **Feito no livro, ajustes de palavra (commit `3520e1a`):** cap. 57 L11, cap. 60 L7, cap. 62 L15, cap. 64 L37 e L63.
 - **Feito no livro, em PR para o autor revisar (2ª rodada, "sim" do autor):** cena A no cap. 57 L51, cena B no cap. 64 L67 e cena C no cap. 43 L25 (rascunhos, para o autor reescrever na própria voz); olhos castanhos no cap. 13 L189 e amarelos e depois castanhos no cap. 20 L155 e L163; "focinho apontado" no cap. 44 L13; "Voltara à forma híbrida depois do ataque dos Clãs" no cap. 46 L39.
+- **Feito no livro, em PR para o autor revisar (3ª rodada, "b" e "ok" do autor):** cap. 44 L7, "com os ombros encolhidos" no lugar de "com as orelhas coladas ao crânio" (item 6, opção B); olfato, cap. 11 L55 ("cheirou os maços e escolheu sem hesitar") e cap. 13 L229 ("sem que ele o percebesse").
 - **A aplicar na revisão:** a régua (inclusive o olfato) em todos os caps. 47 a 66 e epílogo.
-- **Em aberto com o autor:** as orelhas de Decian (cap. 43 L25 contra cap. 44 L7; pendência 6, explicação refeita); as exceções do olfato em forma humana (cap. 11 L55, cap. 13 L193 e L229; pendência 11); se Decian muda de forma em cena (o insight recomenda que não no L1); Mini-INGEST dos caps. 56 a 66 em `visuais/lakand.md`; notas `(* ... )` do cap. 57 (L1, L3 e L9), para o lote.
+- **Em aberto com o autor:** o olfato em forma humana (o cap. 13 inteiro e o 13 L193, que paga no 31 L171; pendência 11); se Decian muda de forma em cena (o insight recomenda que não no L1); Mini-INGEST dos caps. 56 a 66 em `visuais/lakand.md`; notas `(* ... )` do cap. 57, para o lote.
 
 ## Alerta de guardrail (não é decisão)
 

@@ -3,7 +3,7 @@ type: Character
 title: Decian
 description: Lobisomem (Daërunmege) curandeiro que passa por gente. Disfarçado de jardineiro em Opium, curandeiro em Gus, humano por medo e culpa e não por pureza. Espelho de Lakand (decisão do autor, 2026-12-07). No L2, a luta dele contra os traços naturais vira reflexão sobre a diversidade como dom (decisão do autor, 2026-12-07).
 tags: [personagem, daerunmege, curandeiro, L1]
-timestamp: 2026-12-07T20:20:00-03:00
+timestamp: 2026-12-07T20:30:00-03:00
 ---
 
 # Decian
@@ -36,7 +36,8 @@ penitência, não pureza.
   → cap. 43 L25: Lakand o desqualifica diante de Kate ("Ele só escondeu as
   unhas, as orelhas e as presas pra parecer menos animal. Tá se passando por
   gente, mas não é gente de verdade"); cap. 44 L7: recolhe os fardos de ervas
-  "com as orelhas coladas ao crânio".
+  "com os ombros encolhidos" (era "com as orelhas coladas ao crânio"; trocado em
+  2026-12-07, a pedido do autor).
   → cap. 64: sobe pela fresta com a bolsa de curandeiro aberta (L17) e se põe
   entre Varek e Mário com uma alavanca de ferro, "os olhos arregalados de
   terror" (L67): "Ele é apenas um paciente!" (L69). Cap. 66 L45: chora, com
@@ -81,12 +82,10 @@ acidental**. Leitura registrada:
   acrescenta que a luta dele contra os traços naturais vira reflexão sobre a
   diversidade como dom
   ([decisão](/decisoes/2026-12-07-l2-decian-diversidade-como-dom.md)).
-- **Pendência aberta (o autor pediu uma explicação mais simples):** no 43 L25
-  Lakand diz que Decian "escondeu as orelhas" (as orelhas de lobo dele não
-  aparecem). No 44 L7, na cena seguinte, ele aparece "com as orelhas coladas
-  ao crânio", gesto de lobo com medo. Opção A (recomendada): deixar, como o
-  animal escapando por um instante quando ele tem medo, o que reforça o
-  espelho. Opção B: trocar o detalhe do 44 por outro que não seja de lobo.
+- **Resolvida (2026-12-07, "b" do autor):** no 43 L25 Lakand diz que Decian
+  "escondeu as orelhas", e o 44 L7 o mostrava "com as orelhas coladas ao
+  crânio", gesto de lobo com medo. O 44 L7 passou a "com os ombros encolhidos":
+  em forma humana, Decian não tem nenhum traço de lobo à mostra na página do L1.
 - Detalhe: [insight](/insights/lakand-forma-como-regua-do-sonho-e-espelho-de-decian.md)
   e [decisão](/decisoes/2026-12-07-lakand-a-forma-como-regua-do-sonho.md).
 
@@ -96,9 +95,11 @@ O autor perguntou se Decian não muda de forma. **Na página, depois de Opium,
 não:** ele sabe mudar (no massacre de Opium era um dos "monstros lupinos
 bípedes", cap. 11 L5, e "revelou o lobo sob a pele", 39 L113) e escolhe não
 mudar. De Saramant (caps. 11, 13 e 19) a Gus (39 a 46) e ao cadafalso (64 e 66)
-ele só aparece humano, escondendo "as unhas, as orelhas e as presas" (43 L25),
-com um traço que vaza (as orelhas coladas, 44 L7) e um faro que não devia
-estar ali em forma humana (11 L55, "farejou os maços com precisão animal").
+ele só aparece humano, escondendo "as unhas, as orelhas e as presas" (43 L25).
+Os dois pontos em que o animal escapava em forma humana, as orelhas coladas
+(44 L7) e o faro de fera (11 L55, "farejou os maços com precisão animal"),
+foram ajustados em 2026-12-07 ("b" do autor na pendência 6; olfato aguçado só
+nas formas de fera): hoje ele não vaza nenhum traço na página do L1.
 O único teste mortal dele em cena é o 64 L67 (Varek): ele escolhe a barra de
 ferro, e o toque B diz que as unhas "continuavam unhas". Tabela por capítulo em
 [Visuais de Decian](/visuais/decian.md).
