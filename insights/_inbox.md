@@ -647,3 +647,13 @@
 - **Capítulos afetados**: Livro 1 em lote (no `cap. 55`, já cortado em `L19`).
 - **Status**: adiada para o congelamento (`Livro/docs/handoff/pendencias-adiadas.md` #12).
 - **Destino**: congelamento-L1.
+
+### 2026-12-07: Lakand, a forma (híbrida ou lobo) como régua do abandono do sonho de ser gente, e o espelho de Decian
+
+- **Data**: 2026-12-07
+- **Ideia (uma linha)**: A forma de Lakand (híbrida ou lobo) passa a ser a régua do abandono do sonho de ser gente do cap. 13, marcada por léxico (mão, garra, pata) e por uma transição encenada, sem rótulo a cada menção; e Decian, que se assume como gente em Gus, vira o espelho intencional dessa perda, e não um acidente.
+- **Capítulos afetados**: 47 a 66 e epílogo (rascunho ainda não revisado: 57 L49, 60 L37, 62 L15, 64 L63 e L67, epílogo L35); toques retroativos opcionais nos caps. 39 (L137) e 43 (L25); L2.
+- **Status**: capturada; direção confirmada pelo autor em conversa (2026-12-07: a forma como marcador da gradação do abandono do sonho; o espelho de Decian a demarcar). Régua, cenas e toques aguardam decisão no checkpoint.
+- **Destino**: caps. 47 a 66 e epílogo (absorve para frente); toques retroativos só se o autor quiser; L2.
+- **Desenvolvimento**: [lakand-forma-como-regua-do-sonho-e-espelho-de-decian.md](lakand-forma-como-regua-do-sonho-e-espelho-de-decian.md). Recomendação: erosão, não renúncia; régua de léxico por forma; transição híbrido para lobo no cap. 57 L49 (o chamado que não vem); toque no cap. 64 L67 e, opcional, no 43 L25. Alerta de guardrail: Voz (Lakand não ganha fala nova nem confissão; a emoção explicada é rara nele). Seis decisões em aberto e nove pendências de cânone.
+- **Relação com o cânone**: `personagens/lakand.md`; `personagens/decian.md`; `conceitos/daerunmeges.md` (regra "forma plena não fala"); `visuais/lakand.md`; `ideias-rejeitadas/lakand-renanthao-decian.md`; `decisoes/2026-11-18-l2-milagres-passam-de-mario-a-decian-e-gunad.md`; `temas/sementes.md` (#23 e #24).
