@@ -5,7 +5,7 @@ description: O autor (2026-12-07) nota que Lakand quer ser gente no cap. 13 e, d
 tags: [insight, L1, lakand, decian, forma, daerunmege, arco, espelho, ser-gente, marcadores, hibrido, lobo, caps-13-66]
 destino: caps. 47 a 66 e epílogo (ainda não revisados); toques retroativos opcionais nos caps. 39 e 43 (já revisados); L2 (a Hoste devolve a memória do cap. 29; o racha de Lakand e Decian)
 status: aceita pelo autor em 2026-12-07 (as seis decisões, a regra da forma plena, os marcadores por canal, os olhos amarelos também na forma plena e o olfato aguçado só nas formas híbrida e plena); cenas A, B e C e os toques de olhos, de focinho e de forma aplicados no texto em PR para revisão do autor; item 6 resolvido (b, orelhas de Decian trocadas por ombros encolhidos) e olfato 1 e 2 aplicados; olfato em dois degraus aprovado em 2026-12-08, com o cap. 13 e o 31 L171 como estão (pendência 11 resolvida); cena do cap. 57 L19 a L41 aplicada em 2026-12-08 (pendência 12); a régua segue para a revisão dos caps. 47 a 66 e epílogo; decisão formal em decisoes/2026-12-07-lakand-a-forma-como-regua-do-sonho.md; arco de Decian no L2 em decisoes/2026-12-07-l2-decian-diversidade-como-dom.md
-timestamp: 2026-12-08T15:00:00-03:00
+timestamp: 2026-12-08T17:30:00-03:00
 ---
 
 # Lakand: a forma como régua do sonho de ser gente, e o espelho de Decian
@@ -235,16 +235,17 @@ O autor marcou "sim" em todas as decisões propostas (o item 4 como apresentado:
 15. Olfato: leitura em dois degraus (humana, faro de perto, sem rastrear nem precisão; híbrida e plena, aguçado): **"Ok"** (2026-12-08). Pendência 11 resolvida; o cap. 13 e o 31 L171 ficam como estão.
 16. Cena do cap. 57 L19 (Lakand força a grade, falha e pede a ajuda de Decian, que hesita e não muda): **"Sim"** ao rascunho (2026-12-08). Aplicada no PR do livro, no lugar da nota.
 17. Arco de Decian no L2: **"Isso mesmo"** à leitura (diversidade de povos, línguas, raças e nações), com o gatilho novo do incômodo de Decian ao ver Mário suprimir o culto dos Clãs porque eram diferentes (2026-12-08). Registro na decisão do L2.
-18. `consultor-teologico` para a base bíblica do arco de Decian no L2: **"Chame"** (2026-12-08). Resultado registrado na decisão do L2, como entrada do consultor a validar pelo autor.
+18. `consultor-teologico` para a base bíblica do arco de Decian no L2: **"Chame"** (2026-12-08). Resultado registrado na decisão do L2, como entrada do consultor, validada pelo autor em 2026-12-08 ("Ok").
 19. Gatilho precisado pelo autor (2026-12-08, depois do parecer): o incômodo é com o método e o motivo, e nasce da igreja que nasce nos Clãs (orgânica, largando o canibalismo), atacada por Mário e Nolan porque é diferente da que Mário conhece. Registro na decisão do L2 (itens 4 a 6).
 20. 5ª rodada (2026-12-08, depois do parecer e do primeiro relatório): a igreja nos Clãs não é errada, é diferente da tradição de Mário e aceita por Deus; Mário usa o canibalismo como desculpa e nisso está errado de verdade; a mensagem do L2 é que Deus, e não Mário, sustenta o evangelho; a forma de Decian no arco é aceitar que não precisa esconder a forma híbrida ou de lobo para ser aceito por Deus, não a violência; Gunad sabe do ataque por carta de Decian e se afasta de Mário também, e "Deus aceita o diferente" é tema especial de Decian. Registro na decisão do L2 (itens 7 a 11).
+21. 6ª rodada (2026-12-08, depois do segundo relatório): a igreja dos Clãs difere da tradição de Mário na liturgia e na teologia, que não é a reformada, nas mudanças de uma igreja sem tutela (o autor pediu ideias; as da storybible estão em [o insight](l2-igreja-dos-clas-liturgia-e-teologia-sem-tutela.md), sem decisão); o ataque cai no L2, depois da partida de Gunad; o parecer do `consultor-teologico` está validado ("Ok"). Registro na decisão do L2 (itens 12 a 14).
 
 Ainda em aberto:
 
 - Pendência 11 (olfato em forma humana): resolvida em 2026-12-08, dois degraus; o cap. 13 e o 31 L171 ficam como estão.
 - Pendência 12 (nota do 57 L19): aplicada em 2026-12-08 (cena do L19 ao L41); a nota do L3 ("onde está Decian?") fica só em parte respondida, e o autor decide.
 - Decian muda de forma? Não no L1. No L2, o autor deu o sentido (aceitar que não precisa esconder a forma híbrida ou de lobo para ser aceito por Deus, não a violência); quando e como ele a mostra em cena fica para o outline.
-- L2: como Decian chega a entender a diversidade como dom, o papel de Lakand nisso, em quê a igreja dos Clãs difere da tradição de Mário, quando e onde Mário a ataca (a carta a Gunad aponta o L2) e a validação do autor sobre o parecer do `consultor-teologico` (ver a decisão do L2 e `insights/l2-decian-base-biblica-povos-e-cultos-parecer-consultor.md`).
+- L2: como Decian chega a entender a diversidade como dom, o papel de Lakand nisso, a escolha entre as ideias para a igreja dos Clãs (que difere na liturgia e na teologia, não reformada; [o insight](l2-igreja-dos-clas-liturgia-e-teologia-sem-tutela.md)) e onde Mário a ataca (o quando está decidido: no L2, depois da partida de Gunad); o parecer do `consultor-teologico` está validado (ver a decisão do L2 e `insights/l2-decian-base-biblica-povos-e-cultos-parecer-consultor.md`).
 
 ## Conexões
 

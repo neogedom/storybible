@@ -1,11 +1,11 @@
 ---
 type: Insight
 title: "L2, Decian: a base bíblica dos povos como dom e da linha entre povo e culto (parecer do consultor teológico)"
-description: Parecer do consultor-teologico, chamado a pedido do autor em 2026-12-08, sobre o arco de Decian no L2 (diversidade de povos, línguas, raças e nações como dom; incômodo ao ver Mário suprimir o culto dos Clãs). Separa o que a Escritura sustenta (povos, línguas, marcas e modos de vida, dom preservado e purificado) do que só ilustra por analogia (o corpo de Decian), propõe a linha entre povo e culto nos Clãs, aponta riscos e dá cinco imagens sem fala. É leitura do consultor, a validar pelo autor; nada decidido e nada aplicado no texto. O parecer foi dado antes de o autor precisar o gatilho (o incômodo é com o método e o motivo, e nasce da igreja que nasce nos Clãs, atacada por Mário e Nolan; decisão do L2, itens 4 a 6), e o que ele diz da igreja de convertidos dos Clãs atacada vale como leitura desse gatilho. Depois do parecer, o autor decidiu que a igreja dos Clãs é aceita por Deus e só diferente da tradição de Mário, e que o canibalismo é desculpa em que Mário está errado de verdade; por isso o motivo misto e o risco real de sincretismo propostos aqui não foram adotados (decisão do L2, itens 7 e 8).
+description: Parecer do consultor-teologico, chamado a pedido do autor em 2026-12-08, sobre o arco de Decian no L2 (diversidade de povos, línguas, raças e nações como dom; incômodo ao ver Mário suprimir o culto dos Clãs). Separa o que a Escritura sustenta (povos, línguas, marcas e modos de vida, dom preservado e purificado) do que só ilustra por analogia (o corpo de Decian), propõe a linha entre povo e culto nos Clãs, aponta riscos e dá cinco imagens sem fala. É leitura do consultor, validada pelo autor em 2026-12-08 ("Ok"); o que ele propõe e o autor recusou (o motivo misto e o risco real de sincretismo) continua recusado; nada aplicado no texto. O parecer foi dado antes de o autor precisar o gatilho (o incômodo é com o método e o motivo, e nasce da igreja que nasce nos Clãs, atacada por Mário e Nolan; decisão do L2, itens 4 a 6), e o que ele diz da igreja de convertidos dos Clãs atacada vale como leitura desse gatilho. Depois do parecer, o autor decidiu que a igreja dos Clãs é aceita por Deus e só diferente da tradição de Mário, e que o canibalismo é desculpa em que Mário está errado de verdade; por isso o motivo misto e o risco real de sincretismo propostos aqui não foram adotados (decisão do L2, itens 7 e 8).
 tags: [insight, L2, decian, teologia, povos, diversidade, clas-de-sangue, consultor-teologico, base-biblica, mario, nolan]
 destino: L2 (outline do arco de Decian e prosa apostólica das cenas); absorve para frente
-status: parecer recebido em 2026-12-08, a validar pelo autor (o autor precisou o gatilho no mesmo dia, depois do parecer, e decidiu em seguida que a igreja dos Clãs é aceita por Deus e que o motivo de Mário não é misto; o motivo misto e o risco de sincretismo propostos aqui não foram adotados); as referências bíblicas não foram abertas no texto nesta sessão (conferir na versão do autor antes de entrar em prosa); as afirmações sobre o cânone foram conferidas pela storybible (seção "Conferência"); nada aplicado no livro
-timestamp: 2026-12-08T15:00:00-03:00
+status: parecer recebido em 2026-12-08, validado pelo autor no mesmo dia, com o "Ok" (leitura da storybible, e não do autor, de que o Ok vale também para as recomendações do consultor nos pontos que ficaram em aberto, menos a marca de rosto); o autor precisou o gatilho no mesmo dia, depois do parecer, e decidiu em seguida que a igreja dos Clãs é aceita por Deus e que o motivo de Mário não é misto; o motivo misto e o risco de sincretismo propostos aqui não foram adotados; as referências bíblicas não foram abertas no texto nesta sessão (conferir na versão do autor antes de entrar em prosa); as afirmações sobre o cânone foram conferidas pela storybible (seção "Conferência"); nada aplicado no livro
+timestamp: 2026-12-08T17:30:00-03:00
 ---
 
 # L2, Decian: a base bíblica dos povos como dom e da linha entre povo e culto
@@ -91,11 +91,11 @@ A tese se sustenta se o livro mantiver **dois registros separados**: (1) povos, 
 
 1. **O gatilho. Respondida pelo autor em 2026-12-08:** o incômodo é com o método e o motivo (leitura (a)), e Decian não tem motivo para defender o culto de Hícse; o item 9 de 2026-11-17 fica intacto.
 2. **O motivo de Mário. Respondida pelo autor em 2026-12-08 (segunda resposta):** é a diferença, e o canibalismo é desculpa em que ele está errado de verdade; não há motivo misto, porque a igreja é aceita por Deus. Mário está envenenado pelas ideias de Nolan e acostumado à igreja que a pregação patrocinada por ele molda.
-3. **A forma de Decian. Respondida em substância pelo autor (2026-12-08, segunda resposta):** o arco é ele aceitar que não precisa esconder a forma híbrida ou de lobo para ser aceito por Deus, e não a violência. O destino da forma (permanece, ou Rm 8.19 a 23) o autor não disse; o consultor recomendava deixá-lo aberto.
-4. **O impulso de caçar gente. Respondida em substância (segunda resposta):** a forma não é a violência. De onde vem o impulso, e como a culpa dele se trata à parte da forma, o autor não disse; o consultor recomenda que não venha do corpo.
-5. **Guerra e gradiente.** A expulsão dos Clãs nos 12 anos é uma guerra (Davi contra os filisteus) ou o degrau 1 do gradiente? Hoje "expulsão" nomeia as duas coisas.
-6. **A marca de rosto.** O desenho de clã é do povo (fica) ou selo de juramento de sangue (cai)? O consultor deixa ao autor.
-7. **A heterodoxia. Respondida em parte (segunda resposta):** não é erro, é diferença da tradição de Mário, e a igreja é aceita por Deus. Fica em aberto, como pergunta nova: em quê a igreja difere (liturgia, língua, cantiga, ênfase de teologia) e onde passa a linha entre tradição de Mário e evangelho. O consultor pode ser chamado de novo para isso, só com confirmação do autor.
+3. **A forma de Decian. Respondida em substância pelo autor (2026-12-08, segunda resposta):** o arco é ele aceitar que não precisa esconder a forma híbrida ou de lobo para ser aceito por Deus, e não a violência. O destino da forma (permanece, ou Rm 8.19 a 23) o autor não disse; o consultor recomendava deixá-lo aberto (com o "Ok" da 6ª rodada, a recomendação vale; leitura da storybible).
+4. **O impulso de caçar gente. Respondida em substância (segunda resposta):** a forma não é a violência. De onde vem o impulso, e como a culpa dele se trata à parte da forma, o autor não disse; o consultor recomenda que não venha do corpo (com o "Ok" da 6ª rodada, a recomendação vale; leitura da storybible).
+5. **Guerra e gradiente. Validada com o parecer ("Ok", 6ª rodada; leitura da storybible):** a expulsão dos Clãs nos 12 anos fica no degrau 1 do gradiente, com Decian apoiando a queda dos cultos, calando na guerra e abalando-se com o depois (os que ficaram, os cativos), como o consultor sugeriu. O autor só disse "Ok"; se não era isso, ele corrige.
+6. **A marca de rosto. Segue em aberto:** o desenho de clã é do povo (fica) ou selo de juramento de sangue (cai)? O consultor a deixou ao autor, e o "Ok" valida o parecer sem decidir isso.
+7. **A heterodoxia. Respondida em parte (segunda e terceira respostas):** não é erro, é diferença da tradição de Mário, e a igreja é aceita por Deus (segunda resposta). Na 6ª rodada o autor disse que a diferença está na liturgia e na teologia, que não é a reformada, e pediu ideias: estão em [o insight](l2-igreja-dos-clas-liturgia-e-teologia-sem-tutela.md), sem decisão e sem o veto do consultor. Onde passa a linha entre tradição de Mário e evangelho fica como proposta, a confirmar. O consultor pode ser chamado para vetá-las, só com confirmação do autor.
 
 ## Resposta do autor (2026-12-08, depois do parecer)
 
@@ -120,6 +120,18 @@ Registradas em [a decisão do L2](../decisoes/2026-12-07-l2-decian-diversidade-c
 - **As imagens (D).** A 4 (a mão aberta: as garras para lancetar um abscesso ou cortar uma corda, não para ferir) cabe no arco da forma sem violência; as 1, 3 e 5 cabem na igreja dos Clãs; a 2 (o fogo e a cantiga) cabe no que Mário e Nolan fazem com ela.
 - **A carta e o tema de Decian.** Decian não teria POV próprio no L2 (três linhas de POV em avaliação); a carta a Gunad é um veículo possível, sem enunciar a tese (decisão do L2, item 11 e "Pontes").
 
+## Terceira resposta do autor (2026-12-08, depois do segundo relatório)
+
+> "1. A liturgia. E também a teologia não é a reformada. Mudanças que são típicas de uma igreja que nasce sem a tutela de alguém teologicamente informado que possa dar uma estrutura para ela. Me dê ideias.
+> 2. No L2, depois da partida de Gunad.
+> 3. Ok"
+
+Registradas em [a decisão do L2](../decisoes/2026-12-07-l2-decian-diversidade-como-dom.md) (itens 12 a 14). O que isso faz com o parecer:
+
+- **O parecer está validado ("Ok", resposta 3).** Leitura da storybible, a confirmar: o "Ok" vale também para as recomendações do consultor nos pontos que ele deixou em aberto (o destino da forma de Decian fica aberto; o impulso de caçar gente não vem do corpo; a "expulsão" dos doze anos fica no degrau 1 do gradiente). A marca de rosto segue em aberto, porque o consultor a deixou ao autor. O que o autor já recusara (o motivo misto e o risco real de sincretismo) continua recusado.
+- **A pergunta 7 ganha resposta em parte.** A igreja difere na liturgia e na teologia, que não é a reformada, nas mudanças de uma igreja sem tutela (resposta 1). As ideias da storybible estão em [o insight](l2-igreja-dos-clas-liturgia-e-teologia-sem-tutela.md), sem decisão e sem o veto do consultor; as imagens D1 a D5 deste parecer são o que elas alimentam (a D2, a melodia sem a letra; a D3, a mesa; a D5, o Nome em garganta alheia).
+- **O ataque cai no L2, depois da partida de Gunad (resposta 2).** Isso fecha o quando e deixa o onde em aberto.
+
 ## Conexões
 
 - [A decisão do L2](../decisoes/2026-12-07-l2-decian-diversidade-como-dom.md): o que o autor decidiu, com o gatilho dos Clãs e as pontes.
@@ -130,3 +142,4 @@ Registradas em [a decisão do L2](../decisoes/2026-12-07-l2-decian-diversidade-c
 - [Sementes](../temas/sementes.md) #36.
 - [Gunad](../personagens/gunad.md): sabe do ataque por carta de Decian e se afasta de Mário (decisão do L2, item 11).
 - [A igreja dos Clãs com erro real e Mário com motivo misto](../ideias-rejeitadas/igreja-dos-clas-com-erro-real-e-motivo-misto-de-mario.md): ideia rejeitada pelo autor depois do parecer.
+- [A igreja dos Clãs: liturgia e teologia sem tutela](l2-igreja-dos-clas-liturgia-e-teologia-sem-tutela.md): ideias da storybible para o que difere (resposta 1 da 6ª rodada), sem decisão.

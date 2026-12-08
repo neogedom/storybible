@@ -3,7 +3,7 @@ type: Concept
 title: Clãs de Sangue
 description: Povos tribais antigos de Ornick, dispersos e isolados; vários clãs habitam as Montanhas Esquecidas e veneram Hícse.
 tags: [conceito, povo, hicse, clans, L1, L2]
-timestamp: 2026-12-08T15:00:00-03:00
+timestamp: 2026-12-08T17:30:00-03:00
 ---
 
 # Clãs de Sangue
@@ -63,7 +63,7 @@ timestamp: 2026-12-08T15:00:00-03:00
 ## No L2: a igreja que nasce entre eles (ideia do autor, 2026-11-18; precisada em 2026-12-08)
 
 - A igreja nos Clãs nasce organicamente (ver a semente #32, o rapaz curado do cap. 47). Eles vão abandonando as práticas ruins, como o canibalismo, mas são heterodoxos quanto à teologia e à liturgia, **aos olhos da tradição de Mário**: ela não é errada, é diferente e é aceita por Deus (autor, 2026-12-08).
-- Mário, envenenado pelas ideias de Nolan, avança contra ela porque é muito diferente da igreja a que está acostumado, e usa o canibalismo que eles praticaram como desculpa; nisso ele está errado de verdade. Decian não tem motivo para defender o culto de Hícse, e o incômodo dele é com o método e o motivo. Gunad sabe do ataque por carta de Decian e se afasta de Mário também. Detalhe e alertas em [a decisão do L2](../decisoes/2026-12-07-l2-decian-diversidade-como-dom.md); em aberto: em quê a igreja difere da tradição de Mário, e se nasce entre os Clãs expulsos ou entre os que ficaram.
+- Mário, envenenado pelas ideias de Nolan, avança contra ela porque é muito diferente da igreja a que está acostumado, e usa o canibalismo que eles praticaram como desculpa; nisso ele está errado de verdade. Decian não tem motivo para defender o culto de Hícse, e o incômodo dele é com o método e o motivo. Gunad sabe do ataque por carta de Decian e se afasta de Mário também. Detalhe e alertas em [a decisão do L2](../decisoes/2026-12-07-l2-decian-diversidade-como-dom.md); a igreja difere na liturgia e na teologia, que não é a reformada, nas mudanças de uma igreja sem tutela (autor, 2026-12-08; ideias da storybible, sem decisão, em [o insight](../insights/l2-igreja-dos-clas-liturgia-e-teologia-sem-tutela.md)); o ataque cai no L2, depois da partida de Gunad (autor); em aberto: se a igreja nasce entre os Clãs expulsos ou entre os que ficaram.
 
 ## Rumores não confirmados
 
@@ -88,6 +88,7 @@ O canibalismo não entra nesses rumores: é fato do texto do L1, na narração e
 
 - [Hícse](hicse.md)
 - [Decian e a diversidade como dom (L2)](../decisoes/2026-12-07-l2-decian-diversidade-como-dom.md): o incômodo de Decian nasce ao ver Mário atacar a igreja que nasce nos Clãs, diferente da tradição dele e aceita por Deus (decisão do autor, 2026-12-08); a decisão separa o povo (dom) do culto de outros deuses (combatido)
+- [A igreja dos Clãs: liturgia e teologia sem tutela](../insights/l2-igreja-dos-clas-liturgia-e-teologia-sem-tutela.md): ideias da storybible para o que difere da tradição de Mário (autor, 2026-12-08), sem decisão
 - [Vonos](vonos.md)
 - [Glossário de Ornick](glossario.md)
 - [Timeline de Ornick](../temas/timeline.md)

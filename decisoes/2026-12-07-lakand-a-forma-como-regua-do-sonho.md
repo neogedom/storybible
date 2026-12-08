@@ -3,7 +3,7 @@ type: Decision
 title: Lakand, a forma como régua do sonho de ser gente, e o espelho de Decian (2026-12-07)
 description: Decisão do autor (2026-12-07). A forma de Lakand (humana, híbrida, lobo) mede o abandono do sonho de ser gente do cap. 13, por erosão e não por renúncia, com marcadores por canal entregues pelo POV (olhos castanhos na humana e amarelos na híbrida, pelos, nariz e focinho, orelhas, dentes, mãos, postura, voz), uma transição encenada de híbrido para lobo no cap. 57 e um espelho intencional em Decian. Confirma que a forma plena é totalmente de lobo e não fala.
 tags: [decisao, L1, lakand, decian, forma, daerunmege, arco, espelho, marcadores, olfato, caps-47-66]
-timestamp: 2026-12-08T15:00:00-03:00
+timestamp: 2026-12-08T17:30:00-03:00
 ---
 
 # Lakand, a forma como régua do sonho de ser gente, e o espelho de Decian
@@ -26,6 +26,7 @@ Status: decidido pelo autor em conversa, em 2026-12-07; as respostas de 2026-12-
 12. **Arco de Decian no L2**, em decisão própria: [a luta contra os traços naturais e a diversidade como dom](2026-12-07-l2-decian-diversidade-como-dom.md).
 13. **Quarta rodada (2026-12-08):** "Ok" ao olfato em dois degraus (item 9); "Isso mesmo" à leitura do L2 (povos, línguas, raças e nações), com o gatilho novo do incômodo de Decian ao ver Mário suprimir o culto dos Clãs porque eram diferentes, depois precisado pelo autor no mesmo dia (o incômodo é com o método e o motivo, e nasce da igreja que nasce nos Clãs; decisão do L2); "Sim" à cena do cap. 57 L19 (item 11); e "Chame" ao `consultor-teologico` para a base bíblica do arco de Decian no L2 (registrada na decisão do L2).
 14. **Quinta rodada (2026-12-08, depois do parecer do consultor e do primeiro relatório):** a igreja nos Clãs não é errada, é diferente da tradição de Mário e aceita por Deus; Mário usa o canibalismo como desculpa e nisso está errado de verdade; a mensagem do L2 é que Deus, e não Mário, sustenta o evangelho; a forma de Decian no arco é aceitar que não precisa esconder a forma híbrida ou de lobo para ser aceito por Deus, não a violência; Gunad sabe do ataque por carta de Decian e se afasta de Mário também, e "Deus aceita o diferente" é tema especial de Decian (decisão do L2, itens 7 a 11).
+15. **Sexta rodada (2026-12-08, depois do segundo relatório):** a igreja nos Clãs difere da tradição de Mário na liturgia e na teologia, que não é a reformada, nas mudanças de uma igreja sem tutela (o autor pediu ideias; as da storybible estão em `insights/l2-igreja-dos-clas-liturgia-e-teologia-sem-tutela.md`, sem decisão); o ataque cai no L2, depois da partida de Gunad; o parecer do consultor está validado ("Ok") (decisão do L2, itens 12 a 14).
 
 ## Regra confirmada: a forma plena não fala
 
