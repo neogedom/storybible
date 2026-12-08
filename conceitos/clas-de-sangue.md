@@ -3,7 +3,7 @@ type: Concept
 title: Clãs de Sangue
 description: Povos tribais antigos de Ornick, dispersos e isolados; vários clãs habitam as Montanhas Esquecidas e veneram Hícse.
 tags: [conceito, povo, hicse, clans, L1, L2]
-timestamp: 2026-12-08T17:30:00-03:00
+timestamp: 2026-12-08T19:00:00-03:00
 ---
 
 # Clãs de Sangue
@@ -63,7 +63,8 @@ timestamp: 2026-12-08T17:30:00-03:00
 ## No L2: a igreja que nasce entre eles (ideia do autor, 2026-11-18; precisada em 2026-12-08)
 
 - A igreja nos Clãs nasce organicamente (ver a semente #32, o rapaz curado do cap. 47). Eles vão abandonando as práticas ruins, como o canibalismo, mas são heterodoxos quanto à teologia e à liturgia, **aos olhos da tradição de Mário**: ela não é errada, é diferente e é aceita por Deus (autor, 2026-12-08).
-- Mário, envenenado pelas ideias de Nolan, avança contra ela porque é muito diferente da igreja a que está acostumado, e usa o canibalismo que eles praticaram como desculpa; nisso ele está errado de verdade. Decian não tem motivo para defender o culto de Hícse, e o incômodo dele é com o método e o motivo. Gunad sabe do ataque por carta de Decian e se afasta de Mário também. Detalhe e alertas em [a decisão do L2](../decisoes/2026-12-07-l2-decian-diversidade-como-dom.md); a igreja difere na liturgia e na teologia, que não é a reformada, nas mudanças de uma igreja sem tutela (autor, 2026-12-08; ideias da storybible, sem decisão, em [o insight](../insights/l2-igreja-dos-clas-liturgia-e-teologia-sem-tutela.md)); o ataque cai no L2, depois da partida de Gunad (autor); em aberto: se a igreja nasce entre os Clãs expulsos ou entre os que ficaram.
+- Mário, envenenado pelas ideias de Nolan, avança contra ela porque é muito diferente da igreja a que está acostumado, e usa o canibalismo que eles praticaram como desculpa; nisso ele está errado de verdade. Decian não tem motivo para defender o culto de Hícse, e o incômodo dele é com o método e o motivo. Gunad sabe do ataque por carta de Decian e se afasta de Mário também. Detalhe e alertas em [a decisão do L2](../decisoes/2026-12-07-l2-decian-diversidade-como-dom.md); a igreja difere na liturgia e na teologia, que não é a reformada, nas mudanças de uma igreja sem tutela (autor, 2026-12-08; ideias da storybible, sem decisão, em [o insight](../insights/l2-igreja-dos-clas-liturgia-e-teologia-sem-tutela.md)); o ataque cai no L2, depois da partida de Gunad (autor); a igreja nasce entre os Clãs que ficaram no Reino de Genocydo, e Mário os expulsa ou tenta convertê-los à força (autor, 2026-12-08, 7ª rodada).
+- **Os que ficaram, e o que eles têm (autor, 2026-12-08, 7ª rodada).** A igreja é a dos Clãs que ficaram no Reino de Genocydo, nas Montanhas Esquecidas, e não a dos expulsos para além das fronteiras nos doze anos (decisão de 2026-11-17, item 2; leitura da storybible: aquela expulsão não foi total). Mário os expulsa, ou tenta convertê-los à força (o "ou" está a confirmar: sequência ou dois destinos). O batismo que eles têm é o provisório do cap. 34 (renúncia e água, sem a fórmula trinitária), e eles não sabem que é provisório: só Mário sabe. Não têm a Bíblia traduzida. A refeição deles pode ser mais completa que a Ceia por símbolo da tradição de Mário (que batiza crianças e rejeita a transformação real dos elementos), e eles podem não tomar o domingo como o Dia do Senhor. Detalhes e ideias, sem decisão, em [o insight](../insights/l2-igreja-dos-clas-liturgia-e-teologia-sem-tutela.md).
 
 ## Rumores não confirmados
 

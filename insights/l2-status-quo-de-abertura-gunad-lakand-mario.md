@@ -5,7 +5,7 @@ description: Notas do autor (2026-11-17), seus comentários de review e suas res
 tags: [insight, L2, status-quo, doze-anos, clas, segregacao, progresso, cristianismo, igreja, gunad, lakand, decian, charles, mario, davi, traducao, koda, joachin]
 destino: L2
 status: capturada, avaliada e atualizada com os comentários de review e as respostas em conversa do autor (2026-11-17); esquema do L2 e fichas não alterados
-timestamp: 2026-12-08T17:30:00-03:00
+timestamp: 2026-12-08T19:00:00-03:00
 ---
 
 # Status quo de abertura do L2 — os 12 anos, Gunad, Lakand com Decian e Mário
@@ -59,6 +59,7 @@ Mário lida com os Clãs de Sangue, em forma inspirada em Davi contra os filiste
 - **O que o cânone já diz.** Os Clãs são dezenas de tribos que veneram Hícse, sem líder geral e com as decisões comuns num conselho de chefes (Karrk, o mais diplomático, trata com a Coroa); o contrato que os instalou na planície sul foi assinado por Genocydo ([Clãs de Sangue](../conceitos/clas-de-sangue.md); [signatário do contrato](../decisoes/2026-11-13-signatario-contrato-claos.md)). Expulsá-los é lidar com esse contrato e com um conselho de chefes, não com um exército único.
 - **É o Davi rei, não o pastor.** O cap. 66 já usou o Golias (Varek, o "Golias" de Alavria, cai sem a mão de Mário). Os filisteus de 2 Sm 5 e 8 são guerra de reinado, com a vitória atribuída ao Senhor (2 Sm 5:20) e os ídolos tomados e queimados (2 Sm 5:21; 1 Cr 14:12).
 - **Preço: os expulsos viram a Hoste.** A Hoste de Hícse reúne gornads, lobisomens e Clãs de Sangue ([esquema do L1](../temas/esquema-l1.md), tabela de sementes). Como os filisteus de 2 Sm 21:15-22, eles voltam: a expulsão é a semente do inimigo do L2.
+- **A expulsão não foi total (autor, 2026-12-08, 7ª rodada).** O autor disse que a igreja dos Clãs nasce entre os que ficaram no Reino de Genocydo, e que no L2 Mário os expulsa ou tenta convertê-los à força. Leitura da storybible, a confirmar: a expulsão dos doze anos alcançou os Clãs da Hoste, e não os que ficaram; o L2 segue com o que o resumo deixou de fora. Ver [a decisão do L2](../decisoes/2026-12-07-l2-decian-diversidade-como-dom.md), itens 15 a 18.
 - **Alerta de Voz.** Se a expulsão é por armas, é a primeira vez que Mário usa o poder de Estado e a espada, o "método do mundo caído" que ele recusou no L1 ([recrutamento da Kate](recrutamento-da-kate.md)). A decisão de ir à guerra e, se houver, a primeira morte dele não cabem em panorama: decisão crucial sem reflexão interior é erro, então pedem uma cena com a cabeça dele.
 - **Alerta de Teologia.** Vencer não pode confirmar o plano de Mário (Deus confirmar plano do personagem é erro). A vitória precisa custar, e a leitura do sucesso como bênção tem de ser dos personagens, não do texto.
 - **Regra de Ouro.** Registrar quem concordou com a guerra: quando dois dos três (Mário, Nolan, Kate) concordam, o mundo piora.
