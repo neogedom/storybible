@@ -389,7 +389,7 @@ o **O desprezo antigo:** Kate ainda sente nojo deles — corpos frágeis, cheiro
 
 o **A mudança sutil:** Pela primeira vez, Kate não pensa neles como "künerv" inúteis. Pensa como matéria-prima. Ainda não é empatia — mas já não é desprezo puro. É o começo de algo.
 
-o **Lakand (canon 2026-08-22 — primeira fala pós-endurecimento):** Lakand fala pela primeira vez desde o endurecimento (caps. 20 - 21 = fera silenciosa): "O que ele está fazendo?" / "Ele... curou? Com magia?" — falas curtas, funcionais, de testemunha. Não quebra o endurecimento (não é confissão emocional), mas o cap. 26 ("Saramant é cinza") não deve repetir o "primeiro som".
+o **Lakand (canon 2026-08-22 — primeira fala pós-endurecimento):** Lakand fala pela primeira vez desde o endurecimento (caps. 20 - 21 = fera silenciosa): "O que ele está fazendo?" / "Ele... curou? Com magia?" — falas curtas, funcionais, de testemunha. Não quebra o endurecimento (não é confissão emocional), mas o cap. 25 ("Saramant é cinza") não deve repetir o "primeiro som".
 
 #### Capítulo 24 (PoV de Mário) — Novo (A Feira de Tronk)
 

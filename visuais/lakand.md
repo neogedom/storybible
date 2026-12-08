@@ -3,7 +3,7 @@ type: VisualState
 title: Lakand — Timeline Visual
 character: Lakand
 tags: [visual, timeline, lakand]
-timestamp: 2026-07-24T12:00:00-03:00
+timestamp: 2026-12-07T12:00:00-03:00
 ---
 
 ## Estado Canônico (Linha de Base)
@@ -11,7 +11,7 @@ timestamp: 2026-07-24T12:00:00-03:00
 | Atributo   | Valor                              |
 | ---------- | ---------------------------------- |
 | Cabelo     | Desgrenhado, escuro ou acinzentado |
-| Olhos      | Intensos, animais                  |
+| Olhos      | Castanhos na forma humana; amarelos nas formas híbrida e plena (decisão do autor, 2026-12-07) |
 | Pele       | Marcada por cicatrizes             |
 | Roupas     | Peles de animais, couro bruto      |
 | Acessórios | Nenhum                             |
@@ -108,7 +108,7 @@ timestamp: 2026-07-24T12:00:00-03:00
 - Pelagem: **chamuscada em tufos**, grudada nas cicatrizes
 - Mãos: manchadas de sangue fresco (de Devour)
 - Postura: ombros tensos, peso sobre as pontas dos pés — predador
-- Olhos: escuros, percorrem o calabouço; depois "voltam a ser dele"
+- Olhos: amarelos (híbrido) ao percorrer o calabouço; castanhos quando o nome devolve o homem (L155 e L163, ajustado em 2026-12-07)
 - Iluminação: fogo do incêndio, fumaça rente ao teto
 - Fundo: corredor do calabouço em chamas
 
@@ -194,7 +194,7 @@ timestamp: 2026-07-24T12:00:00-03:00
 
 | Atributo   | Estado |
 | ---------- | ------ |
-| Forma      | Híbrida desde o ataque dos Clãs; parece maior do que a sala permite |
+| Forma      | Volta à forma híbrida depois do ataque dos Clãs; parece maior do que a sala permite |
 | Pelagem    | Cinzenta; sangue seco numa orelha e na bochecha |
 | Postura    | Sai da penumbra; depois senta-se numa cadeira ao lado de Kate |
 | Expressão  | Grave; voz como rosnar |
@@ -217,3 +217,20 @@ timestamp: 2026-07-24T12:00:00-03:00
 - **Capítulo 53 — A Véspera do Julgamento:** _não aparece._
 - **Capítulo 54 — O Quarto do Rei (Mini-INGEST, 2026-12-04):** _não aparece._ (Aguardando com Kate na cisterna.)
 - **Capítulo 55 — A Cisterna (Mini-INGEST, 2026-12-05):** em forma híbrida na penumbra da cisterna; deitado/agachado sem se levantar; abre os olhos amarelos quietos ao som das quatro badaladas do sino.
+
+## Marcadores de forma e leitura do rascunho dos caps. 57 a 66 e epílogo (2026-12-07)
+
+**Régua (decisão do autor, 2026-12-07):** a forma é lida por marcadores entregues pelo POV, sem rótulo do narrador: olhos (castanhos na humana, amarelos na híbrida e na plena), olfato (aguçado só nas formas de fera), pelos, nariz ou focinho, orelhas, dentes, mãos, garras ou patas, postura e voz. Tabela em [Daërunmeges](/conceitos/daerunmeges.md), "Marcadores de forma". Aplicada na revisão dos caps. 47 a 66 e do epílogo.
+
+**Leitura da forma no rascunho** (não é Mini-INGEST: os caps. 56 a 66 e o epílogo seguem pendentes de Mini-INGEST):
+
+| Cap. | Forma lida | Marcadores no texto |
+| --- | --- | --- |
+| 57 | híbrida, depois lobo, com a transição em cena no L73 (aplicada no PR, rascunho) | focinho erguido (L7); "garra esquerda" e fala (L11 e L13); garras na grade, "pelo cinzento", "focinho", fala grave, olhos amarelos e ventas (L19 a L39, cena da nota do L19, 2026-12-08); "tinha quatro patas" (L73); presas e mandíbula (L79) |
+| 60 | híbrida | garras (L7); orelhas pontudas coladas ao crânio e fala (L37 e L39) |
+| 62 | híbrida | pelos da nuca eriçados e fala (L15) |
+| 64 | lobo desde o L15, sem fala | "oitenta quilos de garras e dentes" (L15); rosnado (L37, e o grito do L39 é de Kate); patas travadas pelo choque (L63) |
+| 66 | lobo, paralisado | patas (L7); presas tremendo e olhos amarelos (L45) |
+| Epílogo | híbrida ou lobo, a página não decide | focinho erguido e olhos amarelos (L35) |
+
+Em 2026-12-07 foram ajustados, só com palavras, os trechos dos caps. 57, 60, 62 e 64 em que Lakand falava em forma de lobo (commit `3520e1a` no livro).

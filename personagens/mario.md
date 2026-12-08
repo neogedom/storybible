@@ -4,7 +4,7 @@ title: Mário
 description: Protagonista, Souhma (estrangeiro) trazido à força para Ornick. Estudante e profeta involuntário.
 tags: [protagonista, souhma, humano, L1]
 resource: https://github.com/neogedom/storybible/blob/main/personagens/mario.md
-timestamp: 2026-12-02T02:10:00-08:00
+timestamp: 2026-12-08T23:00:00-03:00
 ---
 
 ## Visão Geral
@@ -147,6 +147,7 @@ novo?"
   mas não controlam a ação soberana de Deus.
 - **L2**: a corrupção do próprio reinado; nem a teologia mais apurada
   imuniza contra o pecado.
+- **L2, a mensagem do livro (autor, 2026-12-08):** Deus, e não Mário, sustenta o evangelho. O ataque à igreja que nasce nos Clãs, aceita por Deus e diferente da tradição dele, a encena (Mário usa o canibalismo como desculpa e nisso está errado), no L2, depois da partida de Gunad (autor, 2026-12-08): a igreja nasce no território dos Clãs, e os Clãs que ficam no Reino de Genocydo são mortos, expulsos ou convertidos à força ao cristianismo dele, com o édito "Convertam-se ou saiam", para impedir que os convertidos voltem ao culto idólatra (7ª e 8ª rodadas). Na 9ª rodada o autor disse que, se alguém recair, Mário interpreta que ele nunca foi convertido, que é Nolan quem leva a ele a premissa de Josué sobre Canaã para começar a expulsar os Clãs, que na conversão à força o batismo já é completo porque ele já introduziu a ideia de Jesus e da Trindade, e que o ataque tem duas frentes, as pessoas no Reino, perto da Metrópole, e o culto no território (leitura da storybible, a confirmar: o erro dele está no que faz, e não no que crê, porque guarda com a espada o que, pela própria doutrina dele, Deus guarda, e é isso que a mensagem do L2 desmonta). A tradição dele batiza crianças e toma a Ceia por símbolo, e só ele sabe que o batismo dos Clãs é o provisório do cap. 34 e que a Bíblia está por traduzir (autor, 2026-12-08). Na 10ª rodada o autor disse que a igreja no território dos Clãs não precisa ter batismo até Decian explicar Jesus (item 32; leitura da storybible, a confirmar: o provisório é o rito que Mário deu nos assentamentos, e o território não o tem até lá; a tensão com o item 17 segue em aberto). Ver [a decisão do L2](../decisoes/2026-12-07-l2-decian-diversidade-como-dom.md).
 - **Resolução**: a rendição — obedecer sem entender; "Eu Sou" decide.
 
 ### Regra de Escrita

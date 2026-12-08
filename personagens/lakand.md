@@ -4,7 +4,7 @@ title: Lakand
 description: Daërunmege (lobisomem), aliado/antagonista ambíguo. Selvagem, cicatrizado, instintivo.
 tags: [personagem, daerunmege, lobisomem, ambiguo, L1]
 resource: https://github.com/neogedom/storybible/blob/main/personagens/lakand.md
-timestamp: 2026-07-24T12:00:00-03:00
+timestamp: 2026-12-08T10:00:00-03:00
 ---
 
 ## Visão Geral
@@ -19,9 +19,22 @@ Lakand por dever ou contrato — só por instinto. E instinto muda.
 ## Aparência Canônica
 
 - **Forma Humana/Híbrida**: Musculoso, selvagem, cicatrizes de batalha
-- **Olhos**: Intensos, animais
+- **Olhos** (decisão do autor, 2026-12-07): **castanhos** na forma humana,
+  **amarelos** nas formas híbrida e plena. Intensos, animais. O texto usava o
+  amarelo só em forma de fera; as exceções foram ajustadas no PR (13 L189,
+  "olhos castanhos do batedor"; 20 L155, "olhos amarelos"; 20 L163, "voltaram
+  a ser castanhos"). Resta o 13 L203 ("pupilas amareladas" em forma humana),
+  lido como a fera aparecendo em olho de homem.
 - **Cabelo**: Desgrenhado, escuro ou acinzentado
 - **Traços fixos**: Cicatrizes visíveis, postura de predador mesmo parado
+
+- **Marcadores de forma** (decisão do autor, 2026-12-07): pelos, nariz ou
+  focinho, olfato (aguçado só nas formas híbrida e plena; em forma humana, faro de
+  perto, sem rastrear nem precisão, decidido em 2026-12-08; o faro dele é
+  parcial desde o incêndio do cap. 20), orelhas, dentes, mãos, garras ou
+  patas, postura e voz distinguem a forma e entram pela percepção do POV que
+  interage com ele, sem rótulo do narrador. Tabela em [conceitos/daerunmeges.md](/conceitos/daerunmeges.md),
+  "Marcadores de forma".
 
 Ver timeline visual completa em [visuais/lakand.md](/visuais/lakand.md).
 
@@ -47,11 +60,13 @@ Ver timeline visual completa em [visuais/lakand.md](/visuais/lakand.md).
   ele está fazendo?" / "Ele... curou? Com magia?" — falas curtas, funcionais,
   de testemunha da cura da criança paralítica. Não quebra o endurecimento
   (não é confissão emocional).
-- **Confissão emocional (cap. 26 — movida pela decisão 2026-08-30):**
+- **Confissão emocional (cap. 25 L205 — movida pela decisão 2026-08-30):**
   "Saramant é cinza. Por você." — Lakand nomeia a ruína e o motivo. É a
   ÚNICA confissão de interioridade no L1 além do monólogo do cap. 13.
-  O cap. 25 (Tronk) não repete o "primeiro som" — a confissão ficou no 26
-  por consequência natural da cadeia causal (oposição movida para o 26).
+  O cap. 24 (Tronk) não repete o "primeiro som" — a confissão ficou no 25
+  por consequência natural da cadeia causal (oposição movida para o 25).
+  (Numeração do livro: o plano antigo dizia 25 e 26. Alinhada ao texto em
+  2026-12-07.)
 - **L2**: a corrupção por Mesmia é mais trágica por termos visto o Lakand
   "gente" — o discurso do recrutador da Hoste ecoa o desejo de ser
   importante ("voltar a ser importante").
@@ -80,6 +95,10 @@ Ver timeline visual completa em [visuais/lakand.md](/visuais/lakand.md).
   uma dívida emocional com ele.
 - [Benjamim](/personagens/benjamim.md) — aliado futuro. No L2, Lakand se
   alia a Benjamim.
+- [Decian](/personagens/decian.md) — o espelho (decisão do autor,
+  2026-12-07): Lakand é quem abandona o sonho de ser gente, Decian quem
+  passa por gente em Gus; no cap. 43 L25 Lakand o desqualifica ("não é gente
+  de verdade").
 
 ## Arco Narrativo
 
@@ -108,29 +127,32 @@ Ver timeline visual completa em [visuais/lakand.md](/visuais/lakand.md).
   descontrolado; na fuga o faro dele fica inutilizado pela fumaça — ele se
   desorienta e rasteja rente ao chão (fumaça sobe). Semente de deslocamento
   que culmina na aliança com Benjamim no L2.
-- **Confissão (semente, cap. 26 POV Kate):** em momento de quietude, Lakand
+- **Confissão (semente, cap. 25 POV Kate):** em momento de quietude, Lakand
   nomeia a ruína: "Saramant é cinza." / "E por quê?" / "Por você." Entrega
   a DEVASTAÇÃO (mortes, deslocados, a floresta que ele mesmo caçava), não o
   amor (já percebido por Kate no cap. 20). Dívida em aberto — nunca resolvida
   no L1.
 - Permanece com Kate e Mário na fuga (pergunta em aberto: por quanto tempo?)
 
-### Capítulo 21 — A Fuga (forma plena)
+### Capítulo 21 — A Fuga
 
-- **1ª aparição em forma plena de lobo (canon 2026-08-04):** carrega Mário
-  pela floresta em chamas — velocidade, visão noturna, rasteja rente ao chão
-  na fumaça. Vista pelo POV febril de Mário (renderização impressionista).
-  Ironia: a fera carrega o homem que Kate escolheu sobre ele — subtexto do
-  "eu perdi".
-- **Forma plena NÃO fala (decisão travada 2026-08-04):** na floresta, ele é
-  silêncio e movimento — comunicação por gestos e olhar. Ver
-  `conceitos/daerunmeges.md`.
+- **Correção de 2026-12-07:** o plano de 2026-08-04 punha aqui a 1ª aparição
+  em forma plena (Lakand carrega Mário pela floresta em chamas, no POV febril
+  de Mário). **A cena não existe no texto:** no cap. 21 L51 só se lê que
+  "Lakand já corria na frente". O texto vale. O primeiro lobo pleno de Lakand
+  em cena é o cap. 45 L25; ver `conceitos/daerunmeges.md`, "Forma plena na
+  página".
+- **Forma plena NÃO fala (decisão travada 2026-08-04; confirmada pelo autor
+  em 2026-12-07: "totalmente de lobo")**: em lobo ele é silêncio e movimento,
+  comunicação por gestos e olhar. Onde ele fala, está humano ou híbrido.
+- Plano antigo, não executado (guardado): a fera carrega o homem que Kate
+  escolheu sobre ele — subtexto do "eu perdi".
 
 ### Capítulo 29 — Moribundos (obediência e ferimento)
 
 - **O custo na carne:** na travessia, obedece ao Mário e **fecha as garras** — e é ele quem **paga**: um eco o fere com um corte oblíquo, da cintura às costelas (sangramento forte; o fecho do capítulo). A rachadura com o Mário deixa de depender só do batismo: ela tem **causa concreta**. (A formulação "obedeci e paguei" é do esquema — na página ele ainda não verbaliza.)
 - **Fato de passado revelado na página:** "— O fogo levou parte do meu nariz. Lá em Saramant." — **perda parcial e permanente do faro** (ele próprio diz que sente "pouco" o bicho). Executa o custo do incêndio do cap. 20.
-- **A relação com a Kate (fala):** "Eu falei uma coisa. Acho que ela não gostou. / Que ela mudou. / Deixou de gostar." — nomeia o afastamento percebido (causa: o Theodore; ver cap. 26).
+- **A relação com a Kate (fala):** "Eu falei uma coisa. Acho que ela não gostou. / Que ela mudou. / Deixou de gostar." — nomeia o afastamento percebido (causa: o Theodore; ver cap. 25).
 - **A frase que fica (semente #24):** sobre o tiro do Inquiridor no Mário — "Trouxe uma vez. (...) Pode ser que ele só te deixe no meio do caminho." O "trouxe de onde?" começa aqui.
 
 ### Capítulo 31 — Uma Noite (o salvamento e a memória)
@@ -142,6 +164,45 @@ Ver timeline visual completa em [visuais/lakand.md](/visuais/lakand.md).
 - Depois de beber a água destilada dos Moribundos, perde a lembrança da
   travessia, incluindo a obediência e o golpe. A cicatriz permanece sem
   história; a desconfiança de Mário permanece sem que Lakand saiba por quê.
+
+### Arco da forma (decisão do autor, 2026-12-07)
+
+O sonho do cap. 13 ("Eu quero ser gente. Gente de verdade. Com capacidade de
+ter filhos. Não uma arma que uiva.") e a forma que ele assume do meio do livro
+em diante (híbrido ou lobo, quase sempre) são lidos juntos: **a forma é a
+régua do abandono do sonho.** O espelho de Decian é intencional (ver
+[Decian](/personagens/decian.md)).
+
+- **Erosão, não renúncia.** Ele nunca declara que desistiu e **não ganha fala
+  nova nem confissão** (guardrail de voz). O abandono aparece como perda de
+  terreno: a testemunha do sonho, Mário, some do cap. 44 ao 64; a memória da
+  travessia (cap. 29) foi apagada no cap. 31, e a Hoste a devolve no L2.
+- **A forma segue a voz** (cap. 31 L121). A voz que o mantém no homem é a dele
+  ("— Kate.", cap. 20 L161), a de Kate ("Não", cap. 25, que ele não ouve) e a
+  de Mário (caps. 29 e 31). Quando ninguém o chama, o corpo cede: cena aplicada
+  no PR, no cap. 57 L73 (rascunho; o autor reescreve na própria voz), em que
+  ele muda para lobo na fresta da grade e Kate "abriu a boca para chamá-lo e a fechou".
+- **Forma plena é lobo e não fala.** Em 2026-12-07 foram ajustados, só com
+  palavras e sem fala nova, os trechos dos caps. 57, 60, 62 e 64 em que o
+  rascunho o punha falando como lobo.
+- **Marcadores por canal** (olhos castanhos na humana e amarelos na híbrida e
+  na plena; pelos; nariz e focinho; olfato aguçado só nas formas de fera;
+  orelhas; dentes; mãos, garras e patas; postura; voz), entregues pelo POV que interage com ele, nunca por rótulo do narrador:
+  ver [Daërunmeges](/conceitos/daerunmeges.md), "Marcadores de forma".
+- **A mão mede o uso:** mão (gente) contra garra (arma). Dois toques
+  decididos e **aplicados no PR de 2026-12-07** (rascunhos B e C do insight,
+  para o autor reescrever):
+  no cap. 64 L67, Decian entre Varek e Mário com uma barra de ferro e não
+  com garras ("as unhas dele, na barra, continuavam unhas"); no cap. 43 L25,
+  Lakand abrindo a mão sobre a estopa para mostrar as garras, em eco do gesto
+  do cap. 13, ao dizer que Decian "não é gente de verdade".
+- **Cap. 57 L19 a L41 (cena aplicada em 2026-12-08, rascunho em PR):** em forma híbrida, Lakand
+  tenta abrir a grade da galeria em silêncio e não consegue; chama Decian ("Eu puxo
+  a barra de cá e você puxa a de lá"), que recusa ("Não com eles olhando"), e ele
+  não insiste. Sem fala nova nem confissão de Lakand (erosão, não renúncia).
+- Mapa por capítulo, cenas-rascunho e pendências:
+  [insight](/insights/lakand-forma-como-regua-do-sonho-e-espelho-de-decian.md)
+  e [decisão](/decisoes/2026-12-07-lakand-a-forma-como-regua-do-sonho.md).
 
 ## Notas de Coerência — Como Lakand Soube (canon 2026-08-04)
 

@@ -3,7 +3,7 @@ type: Decision
 title: L2, os milagres deixam Mário e passam a Decian e Gunad (2026-11-18)
 description: Decisão do autor para o L2. Decian e Gunad também começam a fazer milagres, e os milagres por meio de Mário cessam, seguindo o Desvanecentismo Concêntrico (BTCast 621, A Casa da Teologia; o nome é de Yago Martins, a imagem concêntrica é de Daniel Wallace e a abertura cautelosa, de Robert Saucy), uma posição intermediária entre o cessacionismo e o continuísmo. Enquanto a Palavra chega a um lugar onde nunca esteve, quem a leva recebe o poder de fazer milagres para testificar a autoridade do que diz. Fonte conferida em 2026-11-20 (a fonte diz desvanecer, não cessar).
 tags: [decisao, L2, milagre, mario, decian, gunad, sinais, tese, canon]
-timestamp: 2026-11-20T14:50:50-03:00
+timestamp: 2026-12-07T20:20:00-03:00
 ---
 
 # L2, os milagres deixam Mário e passam a Decian e Gunad
@@ -27,7 +27,7 @@ O autor colou a transcrição do episódio ([vídeo no YouTube](https://www.yout
 
 - **Quando e por que os milagres de Mário cessam.** Recomendação: por desvanecimento (os últimos nos 12 anos, cada um menor e mais raro); o primeiro "não acontece" no Tema Declarado; a falha pública no Catalisador ou no Debate; a Voz só silencia no Midpoint; os três motivos (abandono e castigo, como leitura de Mário; a Palavra seguindo adiante; o fundamento lançado) juntos e sem veredito.
 - **Cessar × desvanecer (nova).** A fonte é contra "cessaram"; a tese do autor diz "cessam". Recomendação: ler "cessam" como o fim do sinal que atesta (público, de escala e poder), chegando por desvanecimento, com os dons humildes seguindo no centro.
-- **Onde Gunad e Decian recebem.** Candidatas: Gunad em Alavria; Decian entre os lobisomens ou nos Clãs expulsos.
+- **Onde Gunad e Decian recebem.** Candidatas: Gunad em Alavria; Decian entre os lobisomens ou nos Clãs expulsos. Ligação com a [decisão de 2026-12-07 sobre a luta de Decian contra os traços naturais](2026-12-07-l2-decian-diversidade-como-dom.md): a Palavra chegando ao povo dele, como povo, combina com a candidata "entre os lobisomens" (ponte possível, sem decisão).
 - **Se ouvem a Voz.** Recomendação: não.
 - **Como o Estado reage** (reivindicar ou falsificar os sinais). Critério da fonte para discernir: o genuíno é raro e humilde; o falsificado é frequente e agendado.
 - **O dom de línguas de Mário (caps. 5 e 13).** Recomendação: fica como está; o sinal de borda de Gunad e de Decian tem outra forma, para não repetir a mecânica.

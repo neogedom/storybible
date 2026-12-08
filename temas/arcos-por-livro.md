@@ -3,7 +3,7 @@ type: Theme
 title: Arcos por Livro
 description: Resumo dos arcos dos personagens secundários por livro (L1, entre L1/L2, L2).
 tags: [tema, arcos, personagens, L1, L2]
-timestamp: 2026-07-24T12:00:00-03:00
+timestamp: 2026-12-07T20:20:00-03:00
 ---
 
 # Arcos por Livro
@@ -56,4 +56,4 @@ timestamp: 2026-07-24T12:00:00-03:00
 | Fase   | Arco                                                                              |
 | ------ | --------------------------------------------------------------------------------- |
 | **L1** | Cuida de Mário → deserta de Charles → reencontra Mário em Gus                     |
-| **L2** | Percebe corrupção → busca Gunad e Lupe'i → morre tratando feridos na guerra civil |
+| **L2** | Percebe corrupção → busca Gunad e Lupe'i → morre tratando feridos na guerra civil. Eixo, sem ordem fixada: a luta contra os traços naturais e a diversidade como dom (decisão de 2026-12-07) |

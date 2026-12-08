@@ -3,7 +3,7 @@ type: Character
 title: Gunad Deltëra
 description: Músico de rua, primogênito dos Deltëra que abdicou. Líder do Remanescente no L2.
 tags: [personagem, remanescente, musico, L1, L2]
-timestamp: 2026-11-24T12:00:00-03:00
+timestamp: 2026-12-08T22:00:00-03:00
 ---
 
 # Gunad Deltëra
@@ -32,6 +32,7 @@ conquista poder, Gunad canta nos becos. O contraste é a tese central do L2.
 - **L2**: Vive anônimo → perseguidos o procuram → Nolan descobre →
   Koda intercede → lidera rede de esconderijos → sobrevive → vê Mário
   partir peregrino
+- **L2, o ataque à igreja nos Clãs (decisão do autor, 2026-12-08):** sabe da atitude de Mário por carta de Decian, e isso o afasta de Mário também. A questão "Deus aceita o diferente" é tema especial de Decian, e não dele. O ataque cai no L2, depois da partida dele (autor, 2026-12-08). Na 9ª rodada o autor disse que Decian vai ao território dos Clãs acertar a doutrina e preencher as lacunas de conhecimento, e que o papel de Gunad nisso segue em aberto, porque ele estará em Alavria. Ver [a decisão do L2](../decisoes/2026-12-07-l2-decian-diversidade-como-dom.md).
 - **Direção L2 em avaliação:** possível POV recorrente; Gunad investiga o
   desaparecimento de Koda e o destino de Joachin, talvez viajando a Alavria.
   Essa busca precisa conflitar com suas responsabilidades no Remanescente.
