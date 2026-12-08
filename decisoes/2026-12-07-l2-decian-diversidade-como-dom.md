@@ -8,7 +8,7 @@ timestamp: 2026-12-08T10:00:00-03:00
 
 # L2, a luta de Decian contra os seus traços naturais e a diversidade como dom
 
-Status: decidido pelo autor em conversa, em 2026-12-07; leitura da storybible confirmada e gatilho acrescentado pelo autor em 2026-12-08. Este registro separa o que o autor disse, a leitura da storybible (marcada como leitura) e o que segue em aberto. Nada foi aplicado no texto do livro: é decisão para o L2.
+Status: decidido pelo autor em conversa, em 2026-12-07; leitura da storybible confirmada e gatilho acrescentado pelo autor em 2026-12-08. Este registro separa o que o autor disse, a leitura da storybible (marcada como leitura) e o que segue em aberto. Nada do arco do L2 foi aplicado no texto do livro: é decisão para o L2. O que já está no L1 é só o que planta o problema, sem explicar (o toque do cap. 57 L19 a L41 entrou em 2026-12-08, em rascunho no PR).
 
 ## Decisão
 
@@ -49,7 +49,7 @@ O L1 mostra o problema e não o explica. A cadeia de Decian escondendo o animal:
 
 ## Alertas de guardrail (não são decisão; nada aplicado)
 
-- **Tema claro cedo demais (risco estrutural 4):** no L1 ninguém diz que a diferença é dom. Os toques ficam em gesto (43 L25, 57 L19, 64 L67), sem moral e sem fala que feche em lição.
+- **Tema claro cedo demais (risco estrutural 4):** no L1 ninguém diz que a diferença é dom. Os toques ficam em gesto (43 L25, 57 L19 a L41, 64 L67), sem moral e sem fala que feche em lição; no 57 a única fala que dá o motivo é "Não com eles olhando", e o autor pode cortá-la.
 - **Voz:** "diversidade" é palavra de hoje. No livro a ideia entra por povos, línguas, sangue e marcas, o vocabulário de Ornick, sem jargão e sem tom de autoajuda ou YA. Nenhuma fala de Decian termina em aforismo.
 - **Teologia:** o entendimento não pode virar Deus confirmando a preferência do personagem, nem a fé como superpoder, e tem de custar algo a Decian (Regra de Ouro: sofrer é parte da prosa). A linha entre povos (dom) e cultos (combatidos) precisa ficar nítida.
 - **Final justo demais (risco estrutural 5):** a tese moral não fecha limpa; fica uma ferida aberta (por exemplo, o que Lakand perde nisso).
