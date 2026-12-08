@@ -651,7 +651,9 @@ timestamp: 2026-12-07T20:20:00-03:00
 - **A terceira ancoragem (nova):** o **cheiro** — no cap. 13 o Decian diz do
   Mário *"O cheiro dele não é daqui. É liso. Artificial."*, e o **cheiro é o
   sentido do Lakand**, que perdeu parte do nariz em Saramant. Ele sentiu a
-  mesma coisa e não teve nariz para confirmar.
+  mesma coisa e não teve nariz para confirmar. (Olfato, 2026-12-08: o cap. 13 é
+  faro de perto em forma humana, o primeiro degrau da regra aprovada pelo
+  autor; a ancoragem fica como está.)
 - **A Kate está fora da revelação** e não aparece no cap. 31; Mário ora por
   ela. O reencontro ocorre no cap. 32, depois da conta paga.
 - **Fecho:** a revelação → e o preço da água por cima, sem que ninguém entenda.
@@ -761,7 +763,7 @@ _Atualizar a cada INGEST de capítulo._
 
 ## 36. Decian: esconder o animal, e a diversidade como dom (decisão do autor, 2026-12-07)
 
-- **Plantio (L1):** Decian passa por gente à custa de esconder o animal: 11 L11 e L59 (disfarce de jardineiro, medo), 13 L153 a L201 (cura Mário), 39 L113 e L155 (humanidade por culpa), 43 L25 ("Ele só escondeu as unhas, as orelhas e as presas pra parecer menos animal. Tá se passando por gente, mas não é gente de verdade"), 46 L39 (Gus aceita quem esconde), 64 L67 (a barra de ferro; "as unhas continuavam unhas", rascunho em PR). Nota do autor no 57 L19, para o lote: ele hesita em se transformar diante dos artífices.
-- **Germinação (L2):** a luta de Decian contra os traços naturais é a reflexão do livro sobre como o cristianismo veio trazer vários povos a Cristo e sobre a diversidade como dom; entender isso é a jornada dele (decisão do autor, 2026-12-07).
+- **Plantio (L1):** Decian passa por gente à custa de esconder o animal: 11 L11 e L59 (disfarce de jardineiro, medo), 13 L153 a L201 (cura Mário), 39 L113 e L155 (humanidade por culpa), 43 L25 ("Ele só escondeu as unhas, as orelhas e as presas pra parecer menos animal. Tá se passando por gente, mas não é gente de verdade"), 46 L39 (Gus aceita quem esconde), 64 L67 (a barra de ferro; "as unhas continuavam unhas", rascunho em PR). 57 L19 a L41 (cena aplicada em 2026-12-08, rascunho em PR): ele hesita em se transformar diante dos artífices e diz "Não com eles olhando".
+- **Germinação (L2):** a luta de Decian contra os traços naturais é a reflexão do livro sobre como o cristianismo veio trazer vários povos a Cristo e sobre a diversidade (de povos, línguas, raças e nações) como dom; entender isso é a jornada dele (decisão do autor, 2026-12-07, confirmada em 2026-12-08). O incômodo que a dispara: ver Mário suprimir o culto dos Clãs porque eram diferentes.
 - **Cuidado:** o L1 planta em gesto, sem moral (risco estrutural 4, tema claro cedo demais): nenhuma fala de Decian ou de Lakand no L1 diz que a diferença é dom. E a diversidade que é dom é a de povos e naturezas, não a de cultos: o desmonte dos cultos (decisão de 2026-11-17) fica de pé.
 - Ver `decisoes/2026-12-07-l2-decian-diversidade-como-dom.md` e `insights/lakand-forma-como-regua-do-sonho-e-espelho-de-decian.md`.

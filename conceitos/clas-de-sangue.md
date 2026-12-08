@@ -3,7 +3,7 @@ type: Concept
 title: Clãs de Sangue
 description: Povos tribais antigos de Ornick, dispersos e isolados; vários clãs habitam as Montanhas Esquecidas e veneram Hícse.
 tags: [conceito, povo, hicse, clans, L1, L2]
-timestamp: 2026-11-09T14:55:00Z
+timestamp: 2026-12-08T10:00:00-03:00
 ---
 
 # Clãs de Sangue
@@ -80,6 +80,7 @@ confirmados.
 ## Conexões
 
 - [Hícse](hicse.md)
+- [Decian e a diversidade como dom (L2)](../decisoes/2026-12-07-l2-decian-diversidade-como-dom.md): o incômodo de Decian nasce ao ver Mário suprimir o culto dos Clãs porque eram diferentes (decisão do autor, 2026-12-08); a decisão separa o povo (dom) do culto (combatido)
 - [Vonos](vonos.md)
 - [Glossário de Ornick](glossario.md)
 - [Timeline de Ornick](../temas/timeline.md)
