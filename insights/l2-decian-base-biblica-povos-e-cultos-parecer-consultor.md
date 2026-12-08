@@ -1,0 +1,113 @@
+---
+type: Insight
+title: L2, Decian: a base bíblica dos povos como dom e da linha entre povo e culto (parecer do consultor teológico)
+description: Parecer do consultor-teologico, chamado a pedido do autor em 2026-12-08, sobre o arco de Decian no L2 (diversidade de povos, línguas, raças e nações como dom; incômodo ao ver Mário suprimir o culto dos Clãs). Separa o que a Escritura sustenta (povos, línguas, marcas e modos de vida, dom preservado e purificado) do que só ilustra por analogia (o corpo de Decian), propõe a linha entre povo e culto nos Clãs, aponta riscos e dá cinco imagens sem fala. É leitura do consultor, a validar pelo autor; nada decidido e nada aplicado no texto. O parecer foi dado antes de o autor precisar o gatilho (o incômodo é com o método e o motivo, e nasce da igreja heterodoxa que nasce nos Clãs, atacada por Mário e Nolan; decisão do L2, itens 4 a 6), e o que ele diz da igreja de convertidos dos Clãs atacada vale como leitura desse gatilho.
+tags: [insight, L2, decian, teologia, povos, diversidade, clas-de-sangue, consultor-teologico, base-biblica, mario, nolan]
+destino: L2 (outline do arco de Decian e prosa apostólica das cenas); absorve para frente
+status: parecer recebido em 2026-12-08, a validar pelo autor (o autor precisou o gatilho no mesmo dia, depois do parecer); as referências bíblicas não foram abertas no texto nesta sessão (conferir na versão do autor antes de entrar em prosa); as afirmações sobre o cânone foram conferidas pela storybible (seção "Conferência"); nada aplicado no livro
+timestamp: 2026-12-08T11:30:00-03:00
+---
+
+# L2, Decian: a base bíblica dos povos como dom e da linha entre povo e culto
+
+Parecer do `consultor-teologico`, chamado em 2026-12-08 ("4. Chame", do autor; a delegação só dispara com confirmação). É a leitura do consultor, não decisão. O que o autor decidiu está em [a decisão do L2](../decisoes/2026-12-07-l2-decian-diversidade-como-dom.md).
+
+## O pedido
+
+Base bíblica do arco de Decian no L2: a diversidade de povos, línguas, raças e nações como dom (decisão do autor, 2026-12-07 e 2026-12-08), o incômodo de Decian ao ver Mário suprimir o culto dos Clãs porque eram diferentes (formulação que o autor precisou depois: o que Mário ataca é a igreja que nasce nos Clãs), a linha entre povo (dom) e culto (combatido, decisão de 2026-11-17), a natureza contra o pecado em Decian, imagens sem fala, o veredito sobre os alertas de guardrail e as tensões com o que já está decidido.
+
+## Síntese do consultor
+
+A tese se sustenta se o livro mantiver **dois registros separados**: (1) povos, línguas, marcas e modos de vida, dom preservado e purificado, com base bíblica forte; (2) o corpo e o impulso de Decian, que não é vergonha nem culto e não apaga a culpa, com base só por analogia. A ponte entre os dois é o ponto frágil. A leitura "o incômodo é com o motivo e o método, e não com a queda dos cultos" é sólida e convive com a decisão de 2026-11-17 (item 9), com três ajustes (B1).
+
+## A. O que é sólido e bem sustentado
+
+**Povos, línguas e nações como dom preservado na redenção.**
+
+- Firmes: Gn 10.5, 20 e 31 (famílias, línguas, terras e nações, fruto de Gn 1.28 e 9.1); At 2.6, 8 e 11 (cada um ouve "na sua própria língua", sem língua única; "inverte Babel" é plausível, mas Lucas não cita Gn 11); Ap 5.9 e 7.9 (os remidos seguem de tribo, língua, povo e nação); Ap 21.24 a 27 (as nações trazem glória e honra, e nada contaminado entra: povo e ídolo na mesma passagem; "glória das nações" é debatido) e 22.2 (folhas "para a cura das nações"); At 15.19; Ef 2.14 a 19. Mt 28.19, Sl 67 e Ef 3.10 são só pano de fundo.
+- Os melhores, que a lista de partida não tinha: **Is 19.1 e 24 a 25** (os ídolos do Egito tremem, e o Egito é "meu povo", a Assíria "obra das minhas mãos"); **Sl 87.4 a 6** ("este nasceu ali", dito de Filístia, Tiro e Cuxe); **1 Co 7.17 a 20**: o circuncidado não desfaça a marca (a palavra do verso, *mē epispasthō*, é lida em geral como epispasmo, a cirurgia para passar por grego; conferir), o incircunciso não se circuncide, "a circuncisão nada é, a incircuncisão nada é". A marca do povo não dá título diante de Deus (nem orgulho, nem vergonha) e, mesmo assim, não se esconde nem se impõe. É o texto mais próximo de Decian.
+- Mal usados ou só analogia: **Gl 3.28 e Cl 3.11** afirmam igualdade de posição e herança (Gl 3.26 a 29), não "a diferença é dom" nem "a diferença some" (Paulo segue distinguindo, Gl 2.7 a 9). **1 Co 12** trata de dons na igreja (12.22 a 25 serve contra hierarquia). **At 10**: Pedro lê o lençol sobre pessoas (10.28) e depois como "purificando pela fé os corações" (15.9).
+- **Babel**: juízo sobre a unidade orgulhosa que recusa se espalhar (Gn 11.4 a 9) e, na leitura reformada, freio de graça comum (o consultor atribui a Kuyper e a Bavinck, sem ter conferido). At 17.26 e 27 dá a finalidade dos limites: "para que buscassem a Deus". Lidos como "Deus quis os povos separados", esses textos sustentaram o apartheid (a Aliança Reformada Mundial o declarou heresia em 1982; conferir).
+
+**Natureza e pecado.** A criatura é boa (1 Tm 4.4 e 5); o pecado não é substância, é corrupção do coração e do uso (Agostinho; Calvino, *Institutas* 2.1.10 e 11, conferir a numeração); a graça restaura a natureza sem trocá-la (fórmula de Bavinck, citação literal não conferida). O que contamina sai do coração (Mc 7.20 a 23); mortificam-se as obras do corpo, não o corpo (Rm 8.13).
+
+**Povo e culto, juntos no NT.** At 15.19 e 20 e 29 (não impor o marco de Israel; abster-se de ídolos e sangue, termo debatido); At 17.22 a 31 (parte do altar e de um poeta, depois manda arrepender-se); 1 Co 10.20 e 21, 27 e 28 (come-se sem inquirir; avisado "foi sacrificado", recusa-se); At 19.18 a 20 (os conversos queimam os próprios livros, a preço deles; os apóstolos não blasfemaram da deusa, 19.37).
+
+**Contra a coerção.** 2 Co 10.3 a 5; Jo 18.36; Lc 9.54 e 55 (a repreensão é segura; "não sabeis de que espírito sois" é variante ausente dos manuscritos mais antigos); Mt 13.24 a 30 (limite do discernimento, sobre pessoas e o fim: prudência, não proibição ao magistrado). O mais forte: **2 Tm 2.24 a 26** (corrige-se com mansidão, "se porventura Deus lhes der arrependimento"). Se o arrependimento é dado, a espada só produz dissimulação, que é o que Gus produziu em Decian (o cap. 66 L69, a coroa nascida do medo, já aponta nisso).
+
+**Estrangeiros acolhidos.** Pessoas e alianças, não "povo preservado": Rute segue "a moabita" depois de incorporada (Rt 1.22); Raabe (Js 6.25) e Nínive (Jn 3.8) abrem porta onde havia condenação; Naamã (2 Rs 5.17 a 19) é ambíguo (usa a terra nas mulas, não o curvar-se em Rimom); os gibeonitas (Js 9.18 a 20; 2 Sm 21.1 e 2): juramento rompido por Saul "por zelo", motivo de aliança, não de diferença.
+
+**No mundo do livro.** As nações são herança do Criador e os deuses, usurpadores (Dt 32.8; Sl 82.8; Gl 4.8 e 9: deuses "que por natureza não o são" escravizam), então derrubar o culto devolve o povo. Os Clãs veneraram Hícse enquanto ela estava presa, sem confirmação de que os ouvisse (At 17.23, "o que adorais sem conhecer"); solta, a devoção ganha dono (1 Co 10.20).
+
+## B. Interpretação do consultor, a confirmar pelo autor
+
+1. **O incômodo de Decian é sólido, com três ajustes.**
+   - (a) Mais exato que "motivo e método": a espada não distingue o que o evangelho distingue; só a Palavra separa ídolo e povo, por dentro e na língua da pessoa.
+   - (b) O motivo de Mário tem de ser misto: os Clãs atacaram Gus e, segundo Layla, o decreto lhes permite levar humanos "como comida" (53 L47). Vira "diferença" quando o culto já acabou e o povo é punido assim mesmo. A prova mais limpa é a igreja de convertidos dos Clãs atacada (inbox de 2026-11-18), com risco real de sincretismo para manter a ambiguidade (Apolo, At 18.24 a 26: ensina-se "com mais exatidão", não se queima). **O autor escolheu esse caminho em 2026-12-08:** a igreja nos Clãs é heterodoxa em teologia e liturgia, e Mário a ataca porque é diferente da que ele conhece.
+   - (c) Não vira arrependimento de ter derrubado os cultos.
+   - **Separar, no culto dos Clãs** (o parecer trata do culto de Hícse; vale também, por analogia, para o que a igreja dos Clãs conserva e larga) (critério do consultor: a quem se dirige, quem sangra, se pode ser oferecido com ação de graças, 1 Tm 4.4 e 5; Ap 21.26): **cai** o que é endereçado a Hícse e o sangue humano derramado ou comido (Gn 9.4 a 6, lei de todo povo; a espada pode refrear isso sem policiar adoração, Rm 13.4). **Fica, purificado:** língua e dialetos, a cantiga como forma com a palavra trocada (At 17.28; Ap 5.9; é a ideia do inbox), os modos de vida e as marcas de rosto, se forem de clã e não selo de juramento de sangue ou de morto (Lv 19.28). O autor decide o que a marca significa.
+2. **O objeto do arrependimento** (para ele pagar): ter servido de modelo do esconder ("se o lobisomem pode, os Clãs podem"), a moeda de Gus que a Igreja passou a cobrar. Vergonha é o que ele esconde (a forma); culpa é o que fez com ela e o temor dos homens que o fez esconder-se (Pv 29.25; Gl 2.12), o amor desordenado de ser recebido. Opium foi obediência a Mesmia, não natureza. O cânone já separa forma e maldição (a esterilidade é de Mesmia, 9 L105 a L107); falta dizer de onde vem o impulso de caçar gente (o consultor recomenda: não do corpo).
+3. **Pedro:** Decian é Pedro antes de ser Cornélio; carrega o veredito de Lakand contra si e o aplica aos Clãs (cf. Mt 18.33). A visão ensina por casa e mesa (At 11.3), repetição (10.16) e recaída (Gl 2.11 a 14). "Animal que Deus limpou" é ofensiva (iguala pessoa e besta); a leitura segura é At 15.9: Deus purifica o coração pela fé, e "comum" é veredito falso sobre pessoas, inclusive o dele sobre si.
+4. **A ponte frágil:** Gn 10 e Ap 7 falam de povos; garras e faro são corpo, e para corpo só há analogia: Is 56.3 a 8 e At 8.26 a 39 (estrangeiro e eunuco, "um nome melhor do que filhos e filhas", a ferida de Lakand); Jo 9.2 e 3 (a condição não é pecado de ninguém, mas o cego é curado). O autor escolhe: forma que permanece (Is 11.6 e 65.25, o lobo segue lobo; Calvino lê ali o homem feroz mudado, conferir), aflição como a esterilidade, ou aberto (Rm 8.19 a 23). O consultor recomenda **aberto**: Decian recebe veredito sobre vergonha e culpa, não sobre o destino da forma. Para os daërunmeges serem "povo" falta cultura (língua, cantos, costumes de alcateia).
+
+## C. Riscos e armadilhas
+
+- **Segregação.** Nolan pode citar At 17.26 e Babel ("cada povo no seu lugar", em saúde pública) e acertar na letra, o que serve ao risco estrutural 2 (Nolan nunca intelectualmente errado). O livro precisa separar hierarquia e separação (Ef 2.14; Gl 2.12), uniformidade (Gl 2.14, forçar a "judaizar") e comunhão na diferença (Ef 2.19; Ap 7.9); sem isso, a desmontagem da Segregação por Mário parece o erro.
+- **"Dom" vira expressividade** ("seja quem você é") **ou elogio da violência** (Ef 2.3; o predador cabe na ordem de Deus, Sl 104.21; matar gente não, Gn 9.5 e 6). **"Imundo" vira ascese** (Cl 2.20 a 23; Rm 6.13: os membros servem a uma causa ou a outra). Esconder-se é resposta à queda (Gn 3.7 a 10); quem veste é Deus (3.21).
+- **Tema cedo e final justo.** Ninguém enuncia a tese na primeira metade do L2; Decian erra primeiro (adere ao uniforme), sem epifania (Pedro precisou de três vezes e recaiu). A tese lisonjeia o leitor moderno: os Clãs não viram incompreendidos, os moradores humanos que levaram como alimento no Gerdialias seguem presentes, e a reconciliação não absolve. **Custo de Decian:** perde a Igreja (era o modelo), não ganha os Clãs (há lobisomens na Hoste), "perigos entre patrícios, perigos entre gentios" (2 Co 11.26), e carrega o luto por Lakand sem pagamento (Rm 9.1 a 3).
+- **Deus confirmando.** O sinal de Decian não pode rimar com o entendimento dele nem premiá-lo; atesta a Palavra, não a leitura dele dos Clãs; que venha antes de ele entender, sem merecer, com custo. Que Deus faça bem do mal (Gn 50.20; At 8.1 a 4) não ratifica a expulsão: o ato segue mau. Se os Clãs o tomarem por espírito-lobo, Listra manda recusar (At 14.11 a 15).
+- **Tensões com o decidido** (o consultor não propõe mudar o cânone):
+  - (i) Item 16 de 2026-11-17 (a violência só no Catalisador e no Break Into 2) e a guerra aos Clãs nos 12 anos (itens 2 e 6: Mário "lida com os Clãs" e luta na frente de combate): "expulsão" nomeia a guerra e a queda dos cultos; definir se é o mesmo evento. Sugestão do consultor: Decian apoia a queda dos cultos, cala na guerra, e o abalo vem do depois (os que ficaram, os cativos), que cabe no degrau 1.
+  - (ii) A Hoste é catolicidade falsa, e "tribo, povo, língua, nação" serve ao Cordeiro (Ap 5.9; 7.9) e à Besta (13.7; 17.15): diversidade não é sinal de remido.
+  - (iii) Davi queimou ídolos e teve filisteus de Gate na guarda (2 Sm 15.18 a 22): o modelo de Mário já contém a linha povo e ídolo.
+  - (iv) "Raças" não é categoria bíblica (povos, línguas, tribos, "de um só", At 17.26); no texto, povos, língua, sangue, marcas.
+
+## D. Imagens e gestos (sem fala)
+
+**O incômodo**
+
+1. **O pano sobre as marcas.** Na porta da casa de oração ou da enfermaria, um homem dos Clãs puxa um pano sobre o rosto escarificado antes de entrar. Ninguém mandou; era assim que se passava. Decian reconhece, em mãos que não são as dele, o gesto das suas (unhas aparadas rente). Subtexto: 1 Co 7.18.
+2. **O fogo e a cantiga.** Queima o poste do culto, e uma velha segue com a melodia, já sem a letra. Decian aperta o punho para segurar o que esconde; as garras sob as unhas furam a palma e o sangue pinga. O rigor com o corpo sangra e não vale nada (Cl 2.23), e "sangue" é o nome do povo.
+
+**O entendimento**
+
+3. **A mesa.** Numa casa dos Clãs, Decian come sem esconder orelha nem dente e, avisado de que uma tigela é de Hícse, deixa a colher nela e come das outras. Em povo faminto (47 L9, "rostos magros", sem ódio), a recusa custa honra e comida. A cantiga do 47 já tem "mesa" (L8). Base: 1 Co 10.27 e 28; At 11.3.
+4. **A mão aberta.** Ele abre os dedos e as garras saem para lancetar um abscesso ou cortar uma corda. Rima com a mão de Lakand sobre a estopa (43 L25) e com "as unhas continuavam unhas" (64 L67): a pergunta deixa de ser "esconder ou mostrar" e vira "para quê" (Rm 6.13). Depois ele olha as garras e não sabe se as lava; o passado não sai. O povo agradece as mãos e evita o nariz (ser recebido por utilidade é Gus outra vez).
+5. **O Nome em garganta alheia.** Ele ouve o Nome dito no dialeto gutural de um convertido, áspero como cascalho, e o primeiro movimento é corrigir (reflexo do uniforme; subtexto do shibolete, Jz 12.6). Fecha a boca com a mão (At 2.11).
+
+## Conferência da storybible (2026-12-08)
+
+**Confirmado no cânone e no texto:** 53 L47 (a voz que diz "O decreto de Genocydo permite que levem moradores humanos como comida!" é a de quem traz a notícia a Nolan; [Segregação](../conceitos/segregacao.md) a identifica como Layla); 47 L8 e L9 (a cantiga com a "mesa" e os "rostos magros" sem ódio); 66 L69 (a coroa que nasce do medo); 9 L105 a L107 (daërunmeges estéreis por Mesmia); o inbox de 2026-11-18 (o rapaz curado do 47 e a igreja nos Clãs, atacada); os itens 2, 4, 6, 9, 15 e 16 da decisão de 2026-11-17.
+
+**Ajustes e dúvidas:**
+
+- **Canibalismo.** O texto trata os Clãs como canibais na narração e nas falas (45 L7, L15, L19, L37 e L46; 44 L31, L69 e L105), e o cânone também ("canibais", em `conceitos/milagre.md` e no inbox de 2026-11-18). O que o conceito [Clãs de Sangue](../conceitos/clas-de-sangue.md) manda tratar como boato atribuído, nunca como fato confirmado, são os "monstros inomináveis, rituais sangrentos e profanos e magia extremamente sombria". O critério do consultor para o que cai (o sangue humano derramado ou comido) convive com isso, e o autor confirmou em 2026-12-08 que a igreja que nasce nos Clãs vai largando o canibalismo.
+- **"Davi queimou ídolos (2 Sm 5.21; 1 Cr 14.12)".** A queima está em 1 Cr 14.12; 2 Sm 5.21 diz que Davi e os seus os levaram.
+- **"Os mortos de Gerdialias".** Não há cena de mortos no Gerdialias no cânone: há os moradores humanos que os Clãs levaram como alimento (53 L47; 58 L53) e as baixas dos Clãs nas arcadas (64 L49; 66 L41). Fica escrito aqui como "moradores humanos levados como alimento"; o consultor pode ter pensado em outra coisa.
+- **Citações a conferir:** Kuyper e Bavinck (Babel como freio de graça comum; a graça restaura a natureza), Calvino (*Institutas* 2.1.10 e 11; comentário a Isaías), a Aliança Reformada Mundial (1982) e a leitura de *epispasthō* em 1 Co 7.18. O consultor marcou "conferir"; nenhuma foi aberta nesta sessão.
+- **"Raças".** É a palavra do autor para a ideia, e o consultor só lembra que não é categoria bíblica. Para o texto do livro vale o vocabulário de Ornick (povos, língua, sangue, marcas), como já dizia o alerta de Voz da decisão do L2.
+
+## Perguntas para o autor (nada disso está decidido)
+
+1. **O gatilho. Respondida pelo autor em 2026-12-08:** o incômodo é com o método e o motivo (leitura (a)), e Decian não tem motivo para defender o culto de Hícse; o item 9 de 2026-11-17 fica intacto.
+2. **O motivo de Mário. Respondida em parte pelo autor em 2026-12-08:** é a diferença, e a diferença é real (a igreja dos Clãs é heterodoxa em teologia e liturgia); Mário está envenenado pelas ideias de Nolan e acostumado à igreja que a pregação patrocinada por ele molda. Fica em aberto se há também o motivo misto do consultor (os Clãs que atacaram Gus e levaram humanos como alimento no Gerdialias, 53 L47 e 58 L53), o que daria a Mário uma razão que não é só a diferença.
+3. **A forma de Decian.** O corpo que permanece, uma aflição como a esterilidade de Mesmia, ou aberto? O consultor recomenda aberto.
+4. **O impulso de caçar gente.** Não vir do corpo (recomendação do consultor), com forma e maldição separadas como o cânone já faz com a esterilidade.
+5. **Guerra e gradiente.** A expulsão dos Clãs nos 12 anos é uma guerra (Davi contra os filisteus) ou o degrau 1 do gradiente? Hoje "expulsão" nomeia as duas coisas.
+6. **A marca de rosto.** O desenho de clã é do povo (fica) ou selo de juramento de sangue (cai)? O consultor deixa ao autor.
+7. **A heterodoxia (nova, a partir da resposta do autor).** Em quê a igreja dos Clãs é heterodoxa em teologia e em liturgia? Onde passa a linha entre o que é forma (liturgia, língua, cantiga) e o que é doutrina? O consultor pode ser chamado de novo para isso, só com confirmação do autor.
+
+## Resposta do autor (2026-12-08, depois do parecer)
+
+> "O incômodo de Decian é com o método e o motivo. Decian não tem motivos para defender o culto a Hícse. Mário, envenenado pelas ideias de Nolan, avança contra a igreja que nasce nos Clãs porque é muito diferente da igreja com o qual está acostumado, e que molda o culto nos lugares onde o evangelho chega por causa da pregação patrocinada por ele. A igreja nos Clãs nasce organicamente e eles vão abandonando as práticas ruins, como o canibalismo, mas são heterodoxos quanto à teologia e liturgia"
+
+Registrada em [a decisão do L2](../decisoes/2026-12-07-l2-decian-diversidade-como-dom.md) (itens 4 a 6). O que isso faz com o parecer: a pergunta 1 está respondida; o ajuste (c) do consultor (o incômodo não vira arrependimento de ter derrubado os cultos) já vale por decisão do autor; as imagens 1, 3 e 5 do item D (o pano sobre as marcas, a mesa, o Nome no dialeto do convertido) cabem na igreja dos Clãs, e a 2 (o fogo e a cantiga, com a queima do poste do culto) cabe no que Mário e Nolan fazem com ela; o risco "tema cedo e final justo" cresce, porque a heterodoxia real tira o caso do preto e branco.
+
+## Conexões
+
+- [A decisão do L2](../decisoes/2026-12-07-l2-decian-diversidade-como-dom.md): o que o autor decidiu, com o gatilho dos Clãs e as pontes.
+- [Decian](../personagens/decian.md): ficha, com o arco do L2.
+- [Clãs de Sangue](../conceitos/clas-de-sangue.md): o povo, a língua, a cantiga e o culto de Hícse.
+- [Os doze anos em resumo e a partida de Gunad](../decisoes/2026-11-17-l2-os-doze-anos-em-resumo-e-a-partida-de-gunad.md): itens 2, 4, 6, 9, 15 e 16.
+- [Segregação](../conceitos/segregacao.md): a separação entre povos como política do Reino, que Nolan pode defender com a Escritura.
+- [Sementes](../temas/sementes.md) #36.
