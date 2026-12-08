@@ -4,7 +4,7 @@ title: Nolan
 description: Juiz da Metrópole, conselheiro do Rei, estrategista e conspirador. Antagonista intelectual.
 tags: [antagonista, juiz, leviantar, estrategista, L1]
 resource: https://github.com/neogedom/storybible/blob/main/personagens/nolan.md
-timestamp: 2026-07-24T12:00:00-03:00
+timestamp: 2026-12-08T22:00:00-03:00
 ---
 
 ## Visão Geral
@@ -102,6 +102,7 @@ como rei; o plano de Vonos).
   pacto com Terbs é também o abandono do próprio deus.
 - **L2**: comanda a Inquisição com os rampillas — a burocracia vira máquina
   de morte; a salvação pela ordem se revela condenação.
+- **L2, a expulsão dos Clãs (autor, 2026-12-08, 9ª rodada):** é ele quem usa a premissa do trabalho de Josué sobre Canaã para começar a expulsar os Clãs e convencer Mário a expulsá-los (os Clãs que ficam no Reino, perto da Metrópole, e o culto no território). O erro está na premissa (a conquista de Canaã foi ordem de Deus a Israel, e não regra para outro povo; Westminster 19.4), e não na citação: ele cita certo e aplica errado (guardrail do risco 2). Ver [a decisão do L2](/decisoes/2026-12-07-l2-decian-diversidade-como-dom.md), item 27.
 - **Resolução**: a queda — o controle que ele buscava o destrói.
 
 ### Regra de Escrita

@@ -3,7 +3,7 @@ type: Decision
 title: L2 abre com os 12 anos em resumo e Gunad só parte depois deles (2026-11-17)
 description: Decisões do autor em comentários de review do PR da storybible e em conversa. Os 12 anos são o intervalo entre o L1 e o L2, contado em capítulos-resumo (Clãs expulsos com Mário na frente de combate, Segregação desmontada, progresso, cristianismo fundado); Lakand, que fica com os deuses antigos (Mesmia), e Decian racham dentro deles; Gunad só parte para Alavria quando surge uma pista muito promissora (alguém de Alavria que reconhece o sobrenome Deltëra) e volta por volta do Jogos, e o grupo que ele tutela, o resto fiel dentro da Igreja, só é um remanescente depois (substantivo do narrador, não nome dado em Ornick); o combate ao culto é um gradiente (defensável biblicamente, depois ameaça com poder estatal, depois violência); Decian pode se arrepender da tirania de Mário e não do desmonte dos cultos.
 tags: [decisao, L2, doze-anos, resumo, gunad, decian, lakand, mario, clas, segregacao, cristianismo, remanescente, heiser, alavria, canon]
-timestamp: 2026-12-08T21:00:00-03:00
+timestamp: 2026-12-08T22:00:00-03:00
 ---
 
 # L2 abre com os 12 anos em resumo e Gunad só parte depois deles
@@ -14,7 +14,7 @@ Status: decidido pelo autor em 2026-11-17: os itens 1 a 3 em comentários de rev
 
 1. **Os 12 anos são o intervalo depois do final do L1.** O L2 abre com um ou mais capítulos que contam esses anos em resumo, e o L2 propriamente dito começa no ano 12. Responde à pendência registrada em 2026-11-17 ("intervalo ou duração do L2?").
 2. **O que acontece nos 12 anos (lista do autor):**
-   - Mário lida com os Clãs, em forma inspirada em Davi contra os filisteus, e os expulsa para além das fronteiras. (Nota de 2026-12-08: a expulsão não foi total (leitura da storybible); ficam Clãs no Reino de Genocydo, e no L2 eles são mortos, expulsos ou convertidos à força (autor, itens 18 a 21 e 23 da [decisão do L2](2026-12-07-l2-decian-diversidade-como-dom.md)); a igreja que Mário ataca nasce no território dos Clãs, além da divisa (autor, item 19).)
+   - Mário lida com os Clãs, em forma inspirada em Davi contra os filisteus, e os expulsa para além das fronteiras. (Nota de 2026-12-08: a expulsão não foi total (leitura da storybible); ficam Clãs no Reino de Genocydo, perto da Metrópole (autor, 9ª rodada, item 29), e no L2 eles são mortos, expulsos ou convertidos à força (autor, itens 18 a 21 e 23 da [decisão do L2](2026-12-07-l2-decian-diversidade-como-dom.md)); a igreja que Mário ataca nasce no território dos Clãs, além da divisa (autor, item 19).)
    - Mário desmonta a Segregação, espalha leviantares por todo o Reino e traz humanos para dentro da Metrópole.
    - O conhecimento do século XXI de Mário leva o Reino de Genocydo a um progresso nunca visto em várias áreas e o torna potência continental.
    - O cristianismo é fundado, igrejas são abertas e o culto aos deuses de Ornick é combatido. Gunad participa; depois, Decian.

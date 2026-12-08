@@ -3,7 +3,7 @@ type: Character
 title: Decian
 description: Lobisomem (Daërunmege) curandeiro que passa por gente. Disfarçado de jardineiro em Opium, curandeiro em Gus, humano por medo e culpa e não por pureza. Espelho de Lakand (decisão do autor, 2026-12-07). No L2, a luta dele contra os traços naturais vira reflexão sobre a diversidade de povos, línguas, raças e nações como dom (decisão do autor, 2026-12-07, confirmada em 2026-12-08); o incômodo nasce quando ele vê Mário, envenenado pelas ideias de Nolan, avançar contra a igreja que nasce nos Clãs porque é muito diferente da que ele conhece (é com o método e o motivo; Decian não tem motivo para defender o culto de Hícse).
 tags: [personagem, daerunmege, curandeiro, L1]
-timestamp: 2026-12-08T21:00:00-03:00
+timestamp: 2026-12-08T22:00:00-03:00
 ---
 
 # Decian
@@ -57,7 +57,7 @@ penitência, não pureza.
   por Deus, não a violência. Escreve a Gunad sobre o ataque (o que Mário faz aos Clãs que
   ficam no Reino, a morte, a expulsão ou a conversão à força, e à igreja do território dos Clãs; 7ª e 8ª rodadas), que cai no L2,
   depois da partida de Gunad (autor, 2026-12-08), e Gunad se afasta de Mário
-  também. Ver
+  também. Na 9ª rodada o autor disse que Decian vai ao território dos Clãs para acertar a doutrina e preencher as lacunas de conhecimento da igreja que nasce lá, depois de os que fogem começarem a levar o Filho; o papel de Gunad nisso segue em aberto, porque ele estará em Alavria. Ver
   [a decisão](/decisoes/2026-12-07-l2-decian-diversidade-como-dom.md).
 - **Morte**: Tratando feridos na guerra civil
 
