@@ -5,7 +5,7 @@ description: O autor (2026-12-07) nota que Lakand quer ser gente no cap. 13 e, d
 tags: [insight, L1, lakand, decian, forma, daerunmege, arco, espelho, ser-gente, marcadores, hibrido, lobo, caps-13-66]
 destino: caps. 47 a 66 e epílogo (ainda não revisados); toques retroativos opcionais nos caps. 39 e 43 (já revisados); L2 (a Hoste devolve a memória do cap. 29; o racha de Lakand e Decian)
 status: aceita pelo autor em 2026-12-07 (as seis decisões, a regra da forma plena, os marcadores por canal, os olhos amarelos também na forma plena e o olfato aguçado só nas formas híbrida e plena); cenas A, B e C e os toques de olhos, de focinho e de forma aplicados no texto em PR para revisão do autor; item 6 resolvido (b, orelhas de Decian trocadas por ombros encolhidos) e olfato 1 e 2 aplicados; olfato em dois degraus aprovado em 2026-12-08, com o cap. 13 e o 31 L171 como estão (pendência 11 resolvida); cena do cap. 57 L19 a L41 aplicada em 2026-12-08 (pendência 12); a régua segue para a revisão dos caps. 47 a 66 e epílogo; decisão formal em decisoes/2026-12-07-lakand-a-forma-como-regua-do-sonho.md; arco de Decian no L2 em decisoes/2026-12-07-l2-decian-diversidade-como-dom.md
-timestamp: 2026-12-08T22:00:00-03:00
+timestamp: 2026-12-08T23:00:00-03:00
 ---
 
 # Lakand: a forma como régua do sonho de ser gente, e o espelho de Decian
@@ -242,6 +242,7 @@ O autor marcou "sim" em todas as decisões propostas (o item 4 como apresentado:
 22. 7ª rodada (2026-12-08, depois do insight das ideias): a tradição de Mário batiza crianças e toma a Ceia por símbolo; os Clãs podem fazer uma refeição mais completa e não tomar o domingo como Dia do Senhor; o batismo deles é o provisório do cap. 34, que só Mário sabe provisório, e eles não têm a Bíblia traduzida; Mário expulsa os que ficaram no Reino de Genocydo, ou tenta convertê-los à força (a primeira leitura da storybible, de que a igreja nasce entre eles, foi corrigida na 8ª rodada); o consultor examinou as ideias. Registro na decisão do L2 (itens 15 a 18).
 23. 8ª rodada (2026-12-08, depois do relatório da 7ª): a igreja dos Clãs nasce no território dos Clãs; os Clãs que ficam no Reino são mortos (alusão a Josué), expulsos ou convertidos à força, com o édito "Convertam-se ou saiam", e a motivação de Mário é impedir que os convertidos voltem ao culto idólatra; os Clãs não têm o Filho nem a Ressurreição e adoram só pelo que ouviram (a Música e as falas de Mário) e pela Criação; a mesa não tem teoria, liturgia nem frequência fixa. Registro na decisão do L2 (itens 19 a 25).
 24. 9ª rodada (2026-12-08, depois do relatório da 8ª): se alguém recair, Mário interpreta que ele nunca foi convertido, e Nolan é quem leva a Mário a premissa de Josué sobre Canaã para começar a expulsar os Clãs; na conversão à força o batismo já é completo, porque Mário já introduziu a ideia de Jesus e da Trindade; o ataque tem duas frentes, as pessoas no Reino, perto da Metrópole, e o culto no território; os que fogem começam a levar o Filho, e Decian vai acertar a doutrina e preencher as lacunas de conhecimento; a mesa é refeição para comunhão, e sem Bíblia e sem Jesus não há Ceia. Registro na decisão do L2 (itens 26 a 31).
+25. 10ª rodada (2026-12-08, depois do relatório da 9ª): a igreja no território dos Clãs não precisa ter batismo, até Decian explicar Jesus. Registro na decisão do L2 (item 32).
 
 Ainda em aberto:
 
