@@ -5,7 +5,7 @@ description: Parecer do consultor-teologico, chamado a pedido do autor em 2026-1
 tags: [insight, L2, decian, teologia, povos, diversidade, clas-de-sangue, consultor-teologico, base-biblica, mario, nolan]
 destino: L2 (outline do arco de Decian e prosa apostólica das cenas); absorve para frente
 status: parecer recebido em 2026-12-08, validado pelo autor no mesmo dia, com o "Ok" (leitura da storybible, e não do autor, de que o Ok vale também para as recomendações do consultor nos pontos que ficaram em aberto, menos a marca de rosto); o autor precisou o gatilho no mesmo dia, depois do parecer, e decidiu em seguida que a igreja dos Clãs é aceita por Deus e que o motivo de Mário não é misto; o motivo misto e o risco de sincretismo propostos aqui não foram adotados; as referências bíblicas não foram abertas no texto nesta sessão (conferir na versão do autor antes de entrar em prosa); as afirmações sobre o cânone foram conferidas pela storybible (seção "Conferência"); nada aplicado no livro
-timestamp: 2026-12-08T22:00:00-03:00
+timestamp: 2026-12-08T23:00:00-03:00
 ---
 
 # L2, Decian: a base bíblica dos povos como dom e da linha entre povo e culto
@@ -177,10 +177,20 @@ Registradas em [a decisão do L2](../decisoes/2026-12-07-l2-decian-diversidade-c
 
 - **Josué na boca de Nolan (item 27).** A seção E do parecer traz Josué entre o que Nolan pode citar de boa-fé, com a Westminster 19.4 e Mt 16.18 contra, e o autor pôs Josué na boca de Nolan, para convencer Mário: o parecer segue valendo. A premissa falsa que o parecer deu a Nolan (que o evangelho precisa de guardião armado) é dele, e Mário a toma.
 - **A recaída (item 26).** Mário interpreta quem recai como alguém que nunca foi convertido. A leitura da 8ª rodada, de que a premissa dele seria negar a perseverança dos santos, foi retirada.
-- **O batismo (item 28).** A seção C (o batismo provisório e a igreja ensinável) vale para o território. Na conversão à força, no Reino, o batismo já é completo, porque Mário já introduziu a ideia de Jesus e da Trindade.
+- **O batismo (item 28).** A seção C (o batismo provisório e a igreja ensinável) valia, nesta leitura da 9ª rodada, para o território (retirado na 10ª rodada: o território não tem batismo até Decian explicar Jesus; ver a sétima resposta, abaixo). Na conversão à força, no Reino, o batismo já é completo, porque Mário já introduziu a ideia de Jesus e da Trindade.
 - **O ataque e quem leva o Filho (itens 29 e 30).** O ataque tem duas frentes, e a igreja do território é alvo da investida contra o culto. Os que fogem começam a levar o Filho, e Decian vai acertar a doutrina e preencher as lacunas: Barnabé e Priscila e Áquila com Apolo, que o parecer e o insight trazem, cabem nele.
 - **A mesa (item 31).** O parecer pediu a mesa aberta, sem teoria, e a Ceia distinta da refeição (B); o autor fez da mesa refeição para comunhão, pautada no amor ao próximo, e disse que sem Bíblia e sem Jesus não há Ceia.
 - **O consultor não foi chamado para a 9ª rodada.** A storybible sugere chamá-lo sobre Josué na boca de Nolan, a leitura de Mário sobre a recaída, o batismo completo no Reino e Decian a acertar a doutrina.
+
+## Sétima resposta do autor (2026-12-08, 10ª rodada, depois do relatório da 9ª)
+
+> "A igreja no território dos Clãs não precisa ter batismo, até Decian explicar Jesus"
+
+Registrada em [a decisão do L2](../decisoes/2026-12-07-l2-decian-diversidade-como-dom.md) (item 32). O que isso faz com o parecer:
+
+- **A seção C (o batismo provisório e a igreja ensinável).** Vale para o batismo provisório onde ele existe, o rito que Mário deu nos assentamentos (cap. 34), e para o remédio ("ensino e batismo no Nome, nunca expulsão nem coerção"). A igreja no território não tem batismo até Decian explicar Jesus, e o que cabe a ela é o que cabe a quem ainda não ouviu o Filho: ensino, e o batismo depois, completo. A leitura da 9ª rodada, de que o território seguia com o provisório, foi retirada.
+- **O teste de Apolo (At 18.25 e 26).** Vale para quem recebeu o rito provisório e foi exposto "com mais exatidão"; para o território, o caso é o do etíope (At 8.35 a 38) e o dos doze de Éfeso (At 19.1 a 7), ensinados e batizados. Leitura da storybible, a confirmar; de memória.
+- **O consultor não foi chamado para a 10ª rodada.** A storybible sugere chamá-lo, junto das questões da 8ª e da 9ª, sobre a igreja sem batismo até o Filho ser explicado (Mt 28.19; Westminster 28.1 e 28.5).
 
 ## Conexões
 
