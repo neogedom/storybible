@@ -5,7 +5,7 @@ description: Parecer do consultor-teologico, chamado a pedido do autor em 2026-1
 tags: [insight, L2, decian, teologia, povos, diversidade, clas-de-sangue, consultor-teologico, base-biblica, mario, nolan]
 destino: L2 (outline do arco de Decian e prosa apostólica das cenas); absorve para frente
 status: parecer recebido em 2026-12-08, validado pelo autor no mesmo dia, com o "Ok" (leitura da storybible, e não do autor, de que o Ok vale também para as recomendações do consultor nos pontos que ficaram em aberto, menos a marca de rosto); o autor precisou o gatilho no mesmo dia, depois do parecer, e decidiu em seguida que a igreja dos Clãs é aceita por Deus e que o motivo de Mário não é misto; o motivo misto e o risco de sincretismo propostos aqui não foram adotados; as referências bíblicas não foram abertas no texto nesta sessão (conferir na versão do autor antes de entrar em prosa); as afirmações sobre o cânone foram conferidas pela storybible (seção "Conferência"); nada aplicado no livro
-timestamp: 2026-12-08T21:00:00-03:00
+timestamp: 2026-12-08T22:00:00-03:00
 ---
 
 # L2, Decian: a base bíblica dos povos como dom e da linha entre povo e culto
@@ -159,10 +159,28 @@ Registradas em [a decisão do L2](../decisoes/2026-12-07-l2-decian-diversidade-c
 
 - **O lugar da igreja (item 19).** A igreja nasce no território dos Clãs, e não entre os que ficaram no Reino: a leitura da 7ª rodada era da storybible e foi corrigida.
 - **As três sortes e Josué (item 20).** O parecer (E) trouxe Josué entre o que Nolan e Mário podem citar de boa-fé e disse que a Westminster 19.4 o derruba sem que ninguém o diga. A morte dos que ficam no Reino, "alusão à expulsão estrangeira de Josué em Canaã", é um degrau que o parecer não previa, e o consultor não examinou a morte nem a motivação. A storybible sugere chamá-lo para isso, com a autorização do autor.
-- **A motivação (item 21).** Impedir que os convertidos voltem ao culto idólatra. O parecer recusava o motivo misto (item 8 da decisão); a storybible lê a motivação como motivo único de Mário, com o formato da de Josué (Dt 7.4; Js 23.12 e 13; Jz 2) e uma premissa falsa, a de que os convertidos só não recaem se ele os guardar. Leitura, a confirmar.
+- **A motivação (item 21).** Impedir que os convertidos voltem ao culto idólatra. O parecer recusava o motivo misto (item 8 da decisão); a storybible lê a motivação como motivo único de Mário, com o formato da de Josué (Dt 7.4; Js 23.12 e 13; Jz 2) e, na 8ª rodada, uma premissa falsa, a de que os convertidos só não recaem se ele os guardar; essa leitura foi retirada na 9ª rodada (abaixo).
 - **O édito e os Clãs sem o Filho (itens 22 e 23).** "Convertam-se ou saiam" é o édito. Os Clãs não têm o Filho nem a Ressurreição e adoram só pelo que ouviram e pela Criação (Rm 1.18 a 20): é a resposta ao alerta H1 do consultor sobre o insight das ideias (sinal sem Palavra, Rm 10.17), e a igreja é a de Apolo, ensinável; o teste dele (parecer C) é que cruza a linha se, ensinada, recusa o Filho.
 - **A mesa (itens 24 e 25).** O consultor recomendou a igreja sem teoria da Ceia; o autor decidiu sem teoria nenhuma, sem liturgia e sem frequência fixa.
 - **O consultor não foi chamado para a 8ª rodada.** O parecer sobre as ideias está em [o insight](l2-igreja-dos-clas-liturgia-e-teologia-sem-tutela.md); a storybible sugere chamá-lo sobre a morte, a alusão a Josué, a motivação de Mário e a fé que se apoia só no hino, nas falas de Mário e na Criação.
+
+## Sexta resposta do autor (2026-12-08, 9ª rodada, depois do relatório da 8ª)
+
+> "3. Se alguém recair, a interpretação de Mário é que ele nunca foi convertido. Nolan é quem usa a premissa do trabalho de Josué sobre Canaã para começar a expulsar os clãs, convencer o Mário a expulsar os clãs.
+> 4. Nessa ocasião, o batismo já é completo, porque Mário já introduziu a ideia de Jesus e da Trindade.
+> 9. O que é o "ataque"? A expulsão, conversão ou morte é aos que ficaram no Reino, perto da Metrópole, mas a investida contra o culto é no território dos Clãs
+> 10. v. 3
+> 11. a + b. Os que fogem começam, mas Decian (Gunad ainda não sei, porque ele vai estar em Alavria) vai para acertar a doutrina e preencher as lacunas de conhecimento
+> 12. É refeição para comunhão, pautada no amor ao próximo. Sem Bíblia e sem Jesus não tem como ter Ceia"
+
+Registradas em [a decisão do L2](../decisoes/2026-12-07-l2-decian-diversidade-como-dom.md) (itens 26 a 31). O que isso faz com o parecer:
+
+- **Josué na boca de Nolan (item 27).** A seção E do parecer traz Josué entre o que Nolan pode citar de boa-fé, com a Westminster 19.4 e Mt 16.18 contra, e o autor pôs Josué na boca de Nolan, para convencer Mário: o parecer segue valendo. A premissa falsa que o parecer deu a Nolan (que o evangelho precisa de guardião armado) é dele, e Mário a toma.
+- **A recaída (item 26).** Mário interpreta quem recai como alguém que nunca foi convertido. A leitura da 8ª rodada, de que a premissa dele seria negar a perseverança dos santos, foi retirada.
+- **O batismo (item 28).** A seção C (o batismo provisório e a igreja ensinável) vale para o território. Na conversão à força, no Reino, o batismo já é completo, porque Mário já introduziu a ideia de Jesus e da Trindade.
+- **O ataque e quem leva o Filho (itens 29 e 30).** O ataque tem duas frentes, e a igreja do território é alvo da investida contra o culto. Os que fogem começam a levar o Filho, e Decian vai acertar a doutrina e preencher as lacunas: Barnabé e Priscila e Áquila com Apolo, que o parecer e o insight trazem, cabem nele.
+- **A mesa (item 31).** O parecer pediu a mesa aberta, sem teoria, e a Ceia distinta da refeição (B); o autor fez da mesa refeição para comunhão, pautada no amor ao próximo, e disse que sem Bíblia e sem Jesus não há Ceia.
+- **O consultor não foi chamado para a 9ª rodada.** A storybible sugere chamá-lo sobre Josué na boca de Nolan, a leitura de Mário sobre a recaída, o batismo completo no Reino e Decian a acertar a doutrina.
 
 ## Conexões
 
