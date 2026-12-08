@@ -4,7 +4,7 @@ title: Mário
 description: Protagonista, Souhma (estrangeiro) trazido à força para Ornick. Estudante e profeta involuntário.
 tags: [protagonista, souhma, humano, L1]
 resource: https://github.com/neogedom/storybible/blob/main/personagens/mario.md
-timestamp: 2026-12-08T19:00:00-03:00
+timestamp: 2026-12-08T21:00:00-03:00
 ---
 
 ## Visão Geral
@@ -147,7 +147,7 @@ novo?"
   mas não controlam a ação soberana de Deus.
 - **L2**: a corrupção do próprio reinado; nem a teologia mais apurada
   imuniza contra o pecado.
-- **L2, a mensagem do livro (autor, 2026-12-08):** Deus, e não Mário, sustenta o evangelho. O ataque à igreja que nasce nos Clãs, aceita por Deus e diferente da tradição dele, a encena (Mário usa o canibalismo como desculpa e nisso está errado), no L2, depois da partida de Gunad (autor, 2026-12-08): ele expulsa os Clãs que ficaram no Reino de Genocydo, ou tenta convertê-los à força (7ª rodada). A tradição dele batiza crianças e toma a Ceia por símbolo, e só ele sabe que o batismo dos Clãs é o provisório do cap. 34 e que a Bíblia está por traduzir (autor, 2026-12-08). Ver [a decisão do L2](../decisoes/2026-12-07-l2-decian-diversidade-como-dom.md).
+- **L2, a mensagem do livro (autor, 2026-12-08):** Deus, e não Mário, sustenta o evangelho. O ataque à igreja que nasce nos Clãs, aceita por Deus e diferente da tradição dele, a encena (Mário usa o canibalismo como desculpa e nisso está errado), no L2, depois da partida de Gunad (autor, 2026-12-08): a igreja nasce no território dos Clãs, e os Clãs que ficam no Reino de Genocydo são mortos, expulsos ou convertidos à força ao cristianismo dele, com o édito "Convertam-se ou saiam", para impedir que os convertidos voltem ao culto idólatra (7ª e 8ª rodadas; leitura da storybible, a confirmar: a premissa dele, que os convertidos só não recaem se ele os guardar, é o erro que a mensagem do L2 desmonta; em aberto: o alvo do ataque). A tradição dele batiza crianças e toma a Ceia por símbolo, e só ele sabe que o batismo dos Clãs é o provisório do cap. 34 e que a Bíblia está por traduzir (autor, 2026-12-08). Ver [a decisão do L2](../decisoes/2026-12-07-l2-decian-diversidade-como-dom.md).
 - **Resolução**: a rendição — obedecer sem entender; "Eu Sou" decide.
 
 ### Regra de Escrita

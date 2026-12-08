@@ -5,7 +5,7 @@ description: Parecer do consultor-teologico, chamado a pedido do autor em 2026-1
 tags: [insight, L2, decian, teologia, povos, diversidade, clas-de-sangue, consultor-teologico, base-biblica, mario, nolan]
 destino: L2 (outline do arco de Decian e prosa apostólica das cenas); absorve para frente
 status: parecer recebido em 2026-12-08, validado pelo autor no mesmo dia, com o "Ok" (leitura da storybible, e não do autor, de que o Ok vale também para as recomendações do consultor nos pontos que ficaram em aberto, menos a marca de rosto); o autor precisou o gatilho no mesmo dia, depois do parecer, e decidiu em seguida que a igreja dos Clãs é aceita por Deus e que o motivo de Mário não é misto; o motivo misto e o risco de sincretismo propostos aqui não foram adotados; as referências bíblicas não foram abertas no texto nesta sessão (conferir na versão do autor antes de entrar em prosa); as afirmações sobre o cânone foram conferidas pela storybible (seção "Conferência"); nada aplicado no livro
-timestamp: 2026-12-08T19:00:00-03:00
+timestamp: 2026-12-08T21:00:00-03:00
 ---
 
 # L2, Decian: a base bíblica dos povos como dom e da linha entre povo e culto
@@ -141,10 +141,28 @@ Registradas em [a decisão do L2](../decisoes/2026-12-07-l2-decian-diversidade-c
 
 Registradas em [a decisão do L2](../decisoes/2026-12-07-l2-decian-diversidade-como-dom.md) (itens 15 a 18). O que isso faz com o parecer:
 
-- **O onde cabe na imagem D1.** A igreja dos Clãs que ficaram no Reino, sob a lei do Estado, é o lugar onde o pano sobre as marcas na porta da casa de oração estava previsto.
+- **O onde cabe na imagem D1 (corrigido na 8ª rodada).** A primeira versão deste ponto punha a igreja entre os Clãs que ficaram no Reino, sob a lei do Estado. O autor disse na 8ª rodada que a igreja nasce no território dos Clãs: o pano sobre as marcas na porta da casa de oração cabe, então, nas casas dos Clãs que ficam no Reino sob a lei do Estado, que escondem o que têm de diferente para viver (a conversão à força), e não na igreja do território.
 - **O risco da uniformidade (Gl 2.14) vira o ataque.** Converter à força é impor à igreja aceita por Deus o marco da tradição de Mário, o erro que o parecer já nomeava (At 15.9, 19 e 20); e é o espelho do esforço de Decian de esconder o que é diferente para ser aceito.
-- **A "expulsão" dos doze anos não foi total.** O parecer (pergunta 5) a deixou no degrau 1 do gradiente; a resposta 3 diz que ficaram Clãs no Reino, e a igreja nasce entre eles. Leitura da storybible, a confirmar.
+- **A "expulsão" dos doze anos não foi total.** O parecer (pergunta 5) a deixou no degrau 1 do gradiente; a resposta 3 diz que Mário expulsa os que ficaram no Reino, ou tenta convertê-los à força, o que supõe que ficaram Clãs no Reino. Leitura da storybible, a confirmar. A igreja não nasce entre eles: nasce no território dos Clãs (8ª rodada, abaixo).
 - **O consultor foi chamado de novo, agora para as ideias da igreja dos Clãs** (resposta 4): o parecer está em [o insight](l2-igreja-dos-clas-liturgia-e-teologia-sem-tutela.md).
+
+## Quinta resposta do autor (2026-12-08, 8ª rodada, depois do relatório da 7ª)
+
+> "Na verdade, a igreja dos Clãs nasce no território dos Clãs. Os membros dos Clãs que ficam no Reino de Genocydo, ou são mortos (alusão à expulsão estrangeira de Josué em Canaã), ou são expulsos ou são convertidos à força para o cristianismo de Mário. A motivação de Mário para isso é impedir que os convertidos voltem ao culto idólatra."
+>
+> "1. De acordo. Os Clãs adoram só pelo que conhecem do que ouviram (Música e falas de Mário) e pelo que se pode conhecer da Criação (Rm 1:18 - 20)
+> 2. Sim. Convertam-se ou saiam.
+> 3. Sem teoria nenhuma.
+> 4. Mesa sem frequência fixa e sem liturgia. Sentam-se para comer toda vez que um grupo senta para falar de Javé"
+
+Registradas em [a decisão do L2](../decisoes/2026-12-07-l2-decian-diversidade-como-dom.md) (itens 18 a 25). O que isso faz com o parecer:
+
+- **O lugar da igreja (item 19).** A igreja nasce no território dos Clãs, e não entre os que ficaram no Reino: a leitura da 7ª rodada era da storybible e foi corrigida.
+- **As três sortes e Josué (item 20).** O parecer (E) trouxe Josué entre o que Nolan e Mário podem citar de boa-fé e disse que a Westminster 19.4 o derruba sem que ninguém o diga. A morte dos que ficam no Reino, "alusão à expulsão estrangeira de Josué em Canaã", é um degrau que o parecer não previa, e o consultor não examinou a morte nem a motivação. A storybible sugere chamá-lo para isso, com a autorização do autor.
+- **A motivação (item 21).** Impedir que os convertidos voltem ao culto idólatra. O parecer recusava o motivo misto (item 8 da decisão); a storybible lê a motivação como motivo único de Mário, com o formato da de Josué (Dt 7.4; Js 23.12 e 13; Jz 2) e uma premissa falsa, a de que os convertidos só não recaem se ele os guardar. Leitura, a confirmar.
+- **O édito e os Clãs sem o Filho (itens 22 e 23).** "Convertam-se ou saiam" é o édito. Os Clãs não têm o Filho nem a Ressurreição e adoram só pelo que ouviram e pela Criação (Rm 1.18 a 20): é a resposta ao alerta H1 do consultor sobre o insight das ideias (sinal sem Palavra, Rm 10.17), e a igreja é a de Apolo, ensinável; o teste dele (parecer C) é que cruza a linha se, ensinada, recusa o Filho.
+- **A mesa (itens 24 e 25).** O consultor recomendou a igreja sem teoria da Ceia; o autor decidiu sem teoria nenhuma, sem liturgia e sem frequência fixa.
+- **O consultor não foi chamado para a 8ª rodada.** O parecer sobre as ideias está em [o insight](l2-igreja-dos-clas-liturgia-e-teologia-sem-tutela.md); a storybible sugere chamá-lo sobre a morte, a alusão a Josué, a motivação de Mário e a fé que se apoia só no hino, nas falas de Mário e na Criação.
 
 ## Conexões
 
