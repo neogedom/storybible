@@ -5,7 +5,7 @@ description: Parecer do consultor-teologico, chamado a pedido do autor em 2026-1
 tags: [insight, L2, decian, teologia, povos, diversidade, clas-de-sangue, consultor-teologico, base-biblica, mario, nolan]
 destino: L2 (outline do arco de Decian e prosa apostólica das cenas); absorve para frente
 status: parecer recebido em 2026-12-08, validado pelo autor no mesmo dia, com o "Ok" (leitura da storybible, e não do autor, de que o Ok vale também para as recomendações do consultor nos pontos que ficaram em aberto, menos a marca de rosto); o autor precisou o gatilho no mesmo dia, depois do parecer, e decidiu em seguida que a igreja dos Clãs é aceita por Deus e que o motivo de Mário não é misto; o motivo misto e o risco de sincretismo propostos aqui não foram adotados; as referências bíblicas não foram abertas no texto nesta sessão (conferir na versão do autor antes de entrar em prosa); as afirmações sobre o cânone foram conferidas pela storybible (seção "Conferência"); nada aplicado no livro
-timestamp: 2026-12-08T17:30:00-03:00
+timestamp: 2026-12-08T19:00:00-03:00
 ---
 
 # L2, Decian: a base bíblica dos povos como dom e da linha entre povo e culto
@@ -95,7 +95,7 @@ A tese se sustenta se o livro mantiver **dois registros separados**: (1) povos, 
 4. **O impulso de caçar gente. Respondida em substância (segunda resposta):** a forma não é a violência. De onde vem o impulso, e como a culpa dele se trata à parte da forma, o autor não disse; o consultor recomenda que não venha do corpo (com o "Ok" da 6ª rodada, a recomendação vale; leitura da storybible).
 5. **Guerra e gradiente. Validada com o parecer ("Ok", 6ª rodada; leitura da storybible):** a expulsão dos Clãs nos 12 anos fica no degrau 1 do gradiente, com Decian apoiando a queda dos cultos, calando na guerra e abalando-se com o depois (os que ficaram, os cativos), como o consultor sugeriu. O autor só disse "Ok"; se não era isso, ele corrige.
 6. **A marca de rosto. Segue em aberto:** o desenho de clã é do povo (fica) ou selo de juramento de sangue (cai)? O consultor a deixou ao autor, e o "Ok" valida o parecer sem decidir isso.
-7. **A heterodoxia. Respondida em parte (segunda e terceira respostas):** não é erro, é diferença da tradição de Mário, e a igreja é aceita por Deus (segunda resposta). Na 6ª rodada o autor disse que a diferença está na liturgia e na teologia, que não é a reformada, e pediu ideias: estão em [o insight](l2-igreja-dos-clas-liturgia-e-teologia-sem-tutela.md), sem decisão e sem o veto do consultor. Onde passa a linha entre tradição de Mário e evangelho fica como proposta, a confirmar. O consultor pode ser chamado para vetá-las, só com confirmação do autor.
+7. **A heterodoxia. Respondida em parte (segunda e terceira respostas):** não é erro, é diferença da tradição de Mário, e a igreja é aceita por Deus (segunda resposta). Na 6ª rodada o autor disse que a diferença está na liturgia e na teologia, que não é a reformada, e pediu ideias: estão em [o insight](l2-igreja-dos-clas-liturgia-e-teologia-sem-tutela.md), sem decisão e sem o veto do consultor. Onde passa a linha entre tradição de Mário e evangelho fica como proposta, a confirmar. O consultor examinou as ideias em 2026-12-08, com a autorização do autor ("Sim", 7ª rodada); o parecer sobre elas está no insight das ideias.
 
 ## Resposta do autor (2026-12-08, depois do parecer)
 
@@ -131,6 +131,20 @@ Registradas em [a decisão do L2](../decisoes/2026-12-07-l2-decian-diversidade-c
 - **O parecer está validado ("Ok", resposta 3).** Leitura da storybible, a confirmar: o "Ok" vale também para as recomendações do consultor nos pontos que ele deixou em aberto (o destino da forma de Decian fica aberto; o impulso de caçar gente não vem do corpo; a "expulsão" dos doze anos fica no degrau 1 do gradiente). A marca de rosto segue em aberto, porque o consultor a deixou ao autor. O que o autor já recusara (o motivo misto e o risco real de sincretismo) continua recusado.
 - **A pergunta 7 ganha resposta em parte.** A igreja difere na liturgia e na teologia, que não é a reformada, nas mudanças de uma igreja sem tutela (resposta 1). As ideias da storybible estão em [o insight](l2-igreja-dos-clas-liturgia-e-teologia-sem-tutela.md), sem decisão e sem o veto do consultor; as imagens D1 a D5 deste parecer são o que elas alimentam (a D2, a melodia sem a letra; a D3, a mesa; a D5, o Nome em garganta alheia).
 - **O ataque cai no L2, depois da partida de Gunad (resposta 2).** Isso fecha o quando e deixa o onde em aberto.
+
+## Quarta resposta do autor (2026-12-08, 7ª rodada, depois do insight das ideias)
+
+> "1. Sim. Mário batiza crianças e toma a ceia por símbolo, não pela transformação real dos elementos em carne e sangue de Cristo. Os Clãs podem fazer uma refeição mais completa. Além disso, não tomar o domingo como o Dia do Senhor.
+> 2. Sim. Mas os Clãs não tem noção disso, só Mário. Eles não tem a Bíblia traduzida.
+> 3. Mário expulsa os que ficaram no Reino de Genocydo, ou tenta converter eles a força.
+> 4. Sim"
+
+Registradas em [a decisão do L2](../decisoes/2026-12-07-l2-decian-diversidade-como-dom.md) (itens 15 a 18). O que isso faz com o parecer:
+
+- **O onde cabe na imagem D1.** A igreja dos Clãs que ficaram no Reino, sob a lei do Estado, é o lugar onde o pano sobre as marcas na porta da casa de oração estava previsto.
+- **O risco da uniformidade (Gl 2.14) vira o ataque.** Converter à força é impor à igreja aceita por Deus o marco da tradição de Mário, o erro que o parecer já nomeava (At 15.9, 19 e 20); e é o espelho do esforço de Decian de esconder o que é diferente para ser aceito.
+- **A "expulsão" dos doze anos não foi total.** O parecer (pergunta 5) a deixou no degrau 1 do gradiente; a resposta 3 diz que ficaram Clãs no Reino, e a igreja nasce entre eles. Leitura da storybible, a confirmar.
+- **O consultor foi chamado de novo, agora para as ideias da igreja dos Clãs** (resposta 4): o parecer está em [o insight](l2-igreja-dos-clas-liturgia-e-teologia-sem-tutela.md).
 
 ## Conexões
 
