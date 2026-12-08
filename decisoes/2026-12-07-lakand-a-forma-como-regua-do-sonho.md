@@ -3,12 +3,12 @@ type: Decision
 title: Lakand, a forma como régua do sonho de ser gente, e o espelho de Decian (2026-12-07)
 description: Decisão do autor (2026-12-07). A forma de Lakand (humana, híbrida, lobo) mede o abandono do sonho de ser gente do cap. 13, por erosão e não por renúncia, com marcadores por canal entregues pelo POV (olhos castanhos na humana e amarelos na híbrida, pelos, nariz e focinho, orelhas, dentes, mãos, postura, voz), uma transição encenada de híbrido para lobo no cap. 57 e um espelho intencional em Decian. Confirma que a forma plena é totalmente de lobo e não fala.
 tags: [decisao, L1, lakand, decian, forma, daerunmege, arco, espelho, marcadores, olfato, caps-47-66]
-timestamp: 2026-12-08T10:00:00-03:00
+timestamp: 2026-12-08T15:00:00-03:00
 ---
 
 # Lakand, a forma como régua do sonho de ser gente, e o espelho de Decian
 
-Status: decidido pelo autor em conversa, em 2026-12-07; as respostas de 2026-12-08 (olfato, nota do cap. 57 L19 e arco de Decian no L2) estão nos itens 9, 11 e 13. Avaliação, mapa por capítulo, cenas-exemplo e pendências em [o insight](../insights/lakand-forma-como-regua-do-sonho-e-espelho-de-decian.md).
+Status: decidido pelo autor em conversa, em 2026-12-07; as respostas de 2026-12-08 (olfato, nota do cap. 57 L19 e arco de Decian no L2) estão nos itens 9, 11, 13 e 14. Avaliação, mapa por capítulo, cenas-exemplo e pendências em [o insight](../insights/lakand-forma-como-regua-do-sonho-e-espelho-de-decian.md).
 
 ## Decisão
 
@@ -24,7 +24,8 @@ Status: decidido pelo autor em conversa, em 2026-12-07; as respostas de 2026-12-
 10. **Terceira rodada (mesmo dia):** item 6, **opção B** (trocar o detalhe do 44 L7), aplicado; olfato, propostas 1 e 2, **"ok"** (11 L55 e 13 L229), aplicadas; sobre o 13 L193 o autor pergunta "Isso não fere nosso canon?": fere ao pé da letra, e o problema é o cap. 13 inteiro (pendência 11 do insight; resolvida em 2026-12-08, item 9).
 11. **Nota do autor no cap. 57 L19** (citada como "47"): "Ela faz sentido?" Avaliada: faz sentido, e o que ela planta é a hesitação de Decian, não a mudança (pendência 12 do insight). **Aplicada em 2026-12-08, com o "Sim" do autor ao rascunho:** a nota deu lugar à cena do cap. 57 L19 a L41, em POV de Kate (Lakand híbrido tenta abrir a grade em silêncio e não consegue; chama Decian; Decian olha as próprias mãos e os homens de Gus, e diz "Não com eles olhando"; não muda de forma; Kate chama Orval). As outras notas do cap. 57 ficam intactas, e a do L3 ("onde está Decian?") só é respondida em parte.
 12. **Arco de Decian no L2**, em decisão própria: [a luta contra os traços naturais e a diversidade como dom](2026-12-07-l2-decian-diversidade-como-dom.md).
-13. **Quarta rodada (2026-12-08):** "Ok" ao olfato em dois degraus (item 9); "Isso mesmo" à leitura do L2 (povos, línguas, raças e nações), com o gatilho novo do incômodo de Decian ao ver Mário suprimir o culto dos Clãs porque eram diferentes, depois precisado pelo autor no mesmo dia (o incômodo é com o método e o motivo, e nasce da igreja heterodoxa que nasce nos Clãs; decisão do L2); "Sim" à cena do cap. 57 L19 (item 11); e "Chame" ao `consultor-teologico` para a base bíblica do arco de Decian no L2 (registrada na decisão do L2).
+13. **Quarta rodada (2026-12-08):** "Ok" ao olfato em dois degraus (item 9); "Isso mesmo" à leitura do L2 (povos, línguas, raças e nações), com o gatilho novo do incômodo de Decian ao ver Mário suprimir o culto dos Clãs porque eram diferentes, depois precisado pelo autor no mesmo dia (o incômodo é com o método e o motivo, e nasce da igreja que nasce nos Clãs; decisão do L2); "Sim" à cena do cap. 57 L19 (item 11); e "Chame" ao `consultor-teologico` para a base bíblica do arco de Decian no L2 (registrada na decisão do L2).
+14. **Quinta rodada (2026-12-08, depois do parecer do consultor e do primeiro relatório):** a igreja nos Clãs não é errada, é diferente da tradição de Mário e aceita por Deus; Mário usa o canibalismo como desculpa e nisso está errado de verdade; a mensagem do L2 é que Deus, e não Mário, sustenta o evangelho; a forma de Decian no arco é aceitar que não precisa esconder a forma híbrida ou de lobo para ser aceito por Deus, não a violência; Gunad sabe do ataque por carta de Decian e se afasta de Mário também, e "Deus aceita o diferente" é tema especial de Decian (decisão do L2, itens 7 a 11).
 
 ## Regra confirmada: a forma plena não fala
 
@@ -58,7 +59,7 @@ Decian usa os mesmos canais ao contrário: em Lakand, unhas, orelhas e presas s�
 - **Feito no livro, em PR para o autor revisar (3ª rodada, "b" e "ok" do autor):** cap. 44 L7, "com os ombros encolhidos" no lugar de "com as orelhas coladas ao crânio" (item 6, opção B); olfato, cap. 11 L55 ("cheirou os maços e escolheu sem hesitar") e cap. 13 L229 ("sem que ele o percebesse").
 - **Feito no livro, em PR para o autor revisar (4ª rodada, "Sim" do autor):** cap. 57 L19 a L41, a cena da grade forçada e da hesitação de Decian, no lugar da nota do L19. A inserção desloca em 22 linhas o que vem depois dela no cap. 57 (a cena A, que era L51, é agora L73).
 - **A aplicar na revisão:** a régua (inclusive o olfato em dois degraus) em todos os caps. 47 a 66 e epílogo.
-- **Em aberto com o autor:** se Decian muda de forma em cena (a cena do 57 L19 a L41 o mostra hesitando, e o insight recomenda que a mudança fique para o L2); Mini-INGEST dos caps. 56 a 66 em `visuais/lakand.md`; as demais notas `(* ... )` do cap. 57, para o lote (a do L3, "onde está Decian?", ficou só em parte respondida pela cena).
+- **Em aberto com o autor:** se Decian muda de forma em cena (a cena do 57 L19 a L41 o mostra hesitando, para o L2 o autor deu o sentido no item 14, e quando e como ele a mostra fica para o outline); Mini-INGEST dos caps. 56 a 66 em `visuais/lakand.md`; as demais notas `(* ... )` do cap. 57, para o lote (a do L3, "onde está Decian?", ficou só em parte respondida pela cena).
 
 ## Alerta de guardrail (não é decisão)
 

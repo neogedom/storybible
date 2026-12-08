@@ -4,7 +4,7 @@ title: Mário
 description: Protagonista, Souhma (estrangeiro) trazido à força para Ornick. Estudante e profeta involuntário.
 tags: [protagonista, souhma, humano, L1]
 resource: https://github.com/neogedom/storybible/blob/main/personagens/mario.md
-timestamp: 2026-12-02T02:10:00-08:00
+timestamp: 2026-12-08T15:00:00-03:00
 ---
 
 ## Visão Geral
@@ -147,6 +147,7 @@ novo?"
   mas não controlam a ação soberana de Deus.
 - **L2**: a corrupção do próprio reinado; nem a teologia mais apurada
   imuniza contra o pecado.
+- **L2, a mensagem do livro (autor, 2026-12-08):** Deus, e não Mário, sustenta o evangelho. O ataque à igreja que nasce nos Clãs, aceita por Deus e diferente da tradição dele, a encena (Mário usa o canibalismo como desculpa e nisso está errado). Ver [a decisão do L2](../decisoes/2026-12-07-l2-decian-diversidade-como-dom.md).
 - **Resolução**: a rendição — obedecer sem entender; "Eu Sou" decide.
 
 ### Regra de Escrita

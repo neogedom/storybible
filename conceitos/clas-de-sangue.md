@@ -3,7 +3,7 @@ type: Concept
 title: Clãs de Sangue
 description: Povos tribais antigos de Ornick, dispersos e isolados; vários clãs habitam as Montanhas Esquecidas e veneram Hícse.
 tags: [conceito, povo, hicse, clans, L1, L2]
-timestamp: 2026-12-08T10:00:00-03:00
+timestamp: 2026-12-08T15:00:00-03:00
 ---
 
 # Clãs de Sangue
@@ -62,8 +62,8 @@ timestamp: 2026-12-08T10:00:00-03:00
 
 ## No L2: a igreja que nasce entre eles (ideia do autor, 2026-11-18; precisada em 2026-12-08)
 
-- A igreja nos Clãs nasce organicamente (ver a semente #32, o rapaz curado do cap. 47). Eles vão abandonando as práticas ruins, como o canibalismo, mas são heterodoxos quanto à teologia e à liturgia.
-- Mário, envenenado pelas ideias de Nolan, avança contra ela porque é muito diferente da igreja a que está acostumado. Decian não tem motivo para defender o culto de Hícse, e o incômodo dele é com o método e o motivo. Detalhe e alertas em [a decisão do L2](../decisoes/2026-12-07-l2-decian-diversidade-como-dom.md); em aberto: em quê a igreja é heterodoxa, e se nasce entre os Clãs expulsos ou entre os que ficaram.
+- A igreja nos Clãs nasce organicamente (ver a semente #32, o rapaz curado do cap. 47). Eles vão abandonando as práticas ruins, como o canibalismo, mas são heterodoxos quanto à teologia e à liturgia, **aos olhos da tradição de Mário**: ela não é errada, é diferente e é aceita por Deus (autor, 2026-12-08).
+- Mário, envenenado pelas ideias de Nolan, avança contra ela porque é muito diferente da igreja a que está acostumado, e usa o canibalismo que eles praticaram como desculpa; nisso ele está errado de verdade. Decian não tem motivo para defender o culto de Hícse, e o incômodo dele é com o método e o motivo. Gunad sabe do ataque por carta de Decian e se afasta de Mário também. Detalhe e alertas em [a decisão do L2](../decisoes/2026-12-07-l2-decian-diversidade-como-dom.md); em aberto: em quê a igreja difere da tradição de Mário, e se nasce entre os Clãs expulsos ou entre os que ficaram.
 
 ## Rumores não confirmados
 
@@ -71,6 +71,8 @@ Há lendas sobre monstros inomináveis, rituais sangrentos e profanos e magia
 extremamente sombria entre os Clãs. A verdade desses relatos permanece em
 aberto. Na prosa, tratá-los como boatos atribuídos, nunca como fatos
 confirmados.
+
+O canibalismo não entra nesses rumores: é fato do texto do L1, na narração e nas falas (cap. 44 L31, L69 e L105; cap. 45 L7, L15, L19, L37 e L46, entre outras linhas).
 
 ## Território e rota no L1 (decisão do autor, 2026-11-14)
 
@@ -85,7 +87,7 @@ confirmados.
 ## Conexões
 
 - [Hícse](hicse.md)
-- [Decian e a diversidade como dom (L2)](../decisoes/2026-12-07-l2-decian-diversidade-como-dom.md): o incômodo de Decian nasce ao ver Mário atacar a igreja que nasce nos Clãs, heterodoxa e diferente da que ele conhece (decisão do autor, 2026-12-08); a decisão separa o povo (dom) do culto de outros deuses (combatido)
+- [Decian e a diversidade como dom (L2)](../decisoes/2026-12-07-l2-decian-diversidade-como-dom.md): o incômodo de Decian nasce ao ver Mário atacar a igreja que nasce nos Clãs, diferente da tradição dele e aceita por Deus (decisão do autor, 2026-12-08); a decisão separa o povo (dom) do culto de outros deuses (combatido)
 - [Vonos](vonos.md)
 - [Glossário de Ornick](glossario.md)
 - [Timeline de Ornick](../temas/timeline.md)

@@ -5,7 +5,7 @@ description: Notas do autor (2026-11-17), seus comentários de review e suas res
 tags: [insight, L2, status-quo, doze-anos, clas, segregacao, progresso, cristianismo, igreja, gunad, lakand, decian, charles, mario, davi, traducao, koda, joachin]
 destino: L2
 status: capturada, avaliada e atualizada com os comentários de review e as respostas em conversa do autor (2026-11-17); esquema do L2 e fichas não alterados
-timestamp: 2026-11-18T21:20:00-03:00
+timestamp: 2026-12-08T15:00:00-03:00
 ---
 
 # Status quo de abertura do L2 — os 12 anos, Gunad, Lakand com Decian e Mário
@@ -167,7 +167,7 @@ A tradução com os eruditos da Academia dos Artífices e o ensino do português
 - **Hoste.** Os Clãs expulsos e os lobisomens que ficam com Lakand são a matéria da Hoste de Hícse; os 12 anos dão a ela o tempo que a decisão de 2026-11-12 pede.
 - **Alavria.** O progresso do Reino é o motivo da segunda onda, e a pista de Gunad pode ser o primeiro sinal dela.
 - **Milagres.** A tese do autor para o L2 (os milagres deixam Mário e passam a Decian e Gunad) liga-se à Igreja, ao gradiente do combate ao culto e ao resto fiel: ver [o insight](l2-milagres-passam-de-mario-a-decian-e-gunad.md).
-- **O rapaz curado do cap. 47.** A ideia de 2026-11-18 no inbox (uma igreja nos Clãs, fora da tutela de Mário, e o ataque que racha Gunad ou Decian de vez com Mário) cruza com este insight em três pontos. (a) A igreja nos Clãs é a Palavra chegando onde nunca esteve: candidata forte à fronteira de Decian e ao primeiro sinal fora de Mário. (b) O ataque é violência de Estado e, pela distribuição acordada do gradiente (item 16 da decisão dos 12 anos), cai no L2, não nos 12 anos; caberia depois das leis de sangue do Break Into 2 (hipótese nossa). (c) A ideia já prevê Gunad longe, lendo cartas de Decian, o que bate com a partida dele no começo do L2: o racha de Gunad com Mário viria por carta, e o de Decian em cena.
+- **O rapaz curado do cap. 47.** A ideia de 2026-11-18 no inbox (uma igreja nos Clãs, fora da tutela de Mário, e o ataque que racha Gunad ou Decian de vez com Mário) cruza com este insight em três pontos. (a) A igreja nos Clãs é a Palavra chegando onde nunca esteve: candidata forte à fronteira de Decian e ao primeiro sinal fora de Mário. (b) O ataque é violência de Estado e, pela distribuição acordada do gradiente (item 16 da decisão dos 12 anos), cai no L2, não nos 12 anos; caberia depois das leis de sangue do Break Into 2 (hipótese nossa). (c) A ideia já prevê Gunad longe, lendo cartas de Decian, o que bate com a partida dele no começo do L2: o racha de Gunad com Mário viria por carta, e o de Decian em cena. **Confirmado pelo autor em 2026-12-08:** Gunad sabe da atitude de Mário por carta de Decian e se afasta de Mário também, e "Deus aceita o diferente" é tema especial de Decian (decisão do L2, item 11).
 
 ## Não alterar agora
 

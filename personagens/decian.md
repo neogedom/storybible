@@ -3,7 +3,7 @@ type: Character
 title: Decian
 description: Lobisomem (Daërunmege) curandeiro que passa por gente. Disfarçado de jardineiro em Opium, curandeiro em Gus, humano por medo e culpa e não por pureza. Espelho de Lakand (decisão do autor, 2026-12-07). No L2, a luta dele contra os traços naturais vira reflexão sobre a diversidade de povos, línguas, raças e nações como dom (decisão do autor, 2026-12-07, confirmada em 2026-12-08); o incômodo nasce quando ele vê Mário, envenenado pelas ideias de Nolan, avançar contra a igreja que nasce nos Clãs porque é muito diferente da que ele conhece (é com o método e o motivo; Decian não tem motivo para defender o culto de Hícse).
 tags: [personagem, daerunmege, curandeiro, L1]
-timestamp: 2026-12-08T10:00:00-03:00
+timestamp: 2026-12-08T15:00:00-03:00
 ---
 
 # Decian
@@ -49,10 +49,13 @@ penitência, não pureza.
   (de povos, línguas, raças e nações, confirmado em 2026-12-08); a jornada dele
   para entender isso é parte do arco, e o incômodo que a dispara é ver Mário,
   envenenado pelas ideias de Nolan, avançar contra a igreja que nasce nos Clãs
-  (orgânica, heterodoxa em teologia e liturgia, largando o canibalismo) porque
-  é muito diferente da igreja a que ele está acostumado. Decian não tem motivo
+  (orgânica, diferente da tradição de Mário e aceita por Deus, largando o canibalismo)
+  porque é muito diferente da igreja a que ele está acostumado. Decian não tem motivo
   para defender o culto de Hícse. A diversidade que é dom não é a de cultos: o
-  desmonte dos cultos fica de pé. Ver
+  desmonte dos cultos fica de pé. O tema especial dele é "Deus aceita o diferente": a forma
+  dele no arco é aceitar que não precisa esconder a forma híbrida ou de lobo para ser aceito
+  por Deus, não a violência. Escreve a Gunad sobre o ataque, e Gunad se afasta de Mário
+  também. Ver
   [a decisão](/decisoes/2026-12-07-l2-decian-diversidade-como-dom.md).
 - **Morte**: Tratando feridos na guerra civil
 
