@@ -4,7 +4,7 @@ title: Lakand
 description: Daërunmege (lobisomem), aliado/antagonista ambíguo. Selvagem, cicatrizado, instintivo.
 tags: [personagem, daerunmege, lobisomem, ambiguo, L1]
 resource: https://github.com/neogedom/storybible/blob/main/personagens/lakand.md
-timestamp: 2026-12-07T12:00:00-03:00
+timestamp: 2026-12-08T10:00:00-03:00
 ---
 
 ## Visão Geral
@@ -29,7 +29,8 @@ Lakand por dever ou contrato — só por instinto. E instinto muda.
 - **Traços fixos**: Cicatrizes visíveis, postura de predador mesmo parado
 
 - **Marcadores de forma** (decisão do autor, 2026-12-07): pelos, nariz ou
-  focinho, olfato (aguçado só nas formas híbrida e plena; o faro dele é
+  focinho, olfato (aguçado só nas formas híbrida e plena; em forma humana, faro de
+  perto, sem rastrear nem precisão, decidido em 2026-12-08; o faro dele é
   parcial desde o incêndio do cap. 20), orelhas, dentes, mãos, garras ou
   patas, postura e voz distinguem a forma e entram pela percepção do POV que
   interage com ele, sem rótulo do narrador. Tabela em [conceitos/daerunmeges.md](/conceitos/daerunmeges.md),
@@ -179,7 +180,7 @@ régua do abandono do sonho.** O espelho de Decian é intencional (ver
 - **A forma segue a voz** (cap. 31 L121). A voz que o mantém no homem é a dele
   ("— Kate.", cap. 20 L161), a de Kate ("Não", cap. 25, que ele não ouve) e a
   de Mário (caps. 29 e 31). Quando ninguém o chama, o corpo cede: cena aplicada
-  no PR, no cap. 57 L51 (rascunho; o autor reescreve na própria voz), em que
+  no PR, no cap. 57 L73 (rascunho; o autor reescreve na própria voz), em que
   ele muda para lobo na fresta da grade e Kate "abriu a boca para chamá-lo e a fechou".
 - **Forma plena é lobo e não fala.** Em 2026-12-07 foram ajustados, só com
   palavras e sem fala nova, os trechos dos caps. 57, 60, 62 e 64 em que o
@@ -195,6 +196,10 @@ régua do abandono do sonho.** O espelho de Decian é intencional (ver
   com garras ("as unhas dele, na barra, continuavam unhas"); no cap. 43 L25,
   Lakand abrindo a mão sobre a estopa para mostrar as garras, em eco do gesto
   do cap. 13, ao dizer que Decian "não é gente de verdade".
+- **Cap. 57 L19 a L41 (cena aplicada em 2026-12-08, rascunho em PR):** em forma híbrida, Lakand
+  tenta abrir a grade da galeria em silêncio e não consegue; chama Decian ("Eu puxo
+  a barra de cá e você puxa a de lá"), que recusa ("Não com eles olhando"), e ele
+  não insiste. Sem fala nova nem confissão de Lakand (erosão, não renúncia).
 - Mapa por capítulo, cenas-rascunho e pendências:
   [insight](/insights/lakand-forma-como-regua-do-sonho-e-espelho-de-decian.md)
   e [decisão](/decisoes/2026-12-07-lakand-a-forma-como-regua-do-sonho.md).
