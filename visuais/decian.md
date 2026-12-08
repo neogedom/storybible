@@ -73,7 +73,7 @@ Pergunta do autor: "Ele não muda de forma?" Na página, depois de Opium, não. 
 | 43 | humana, escondendo | segundo Lakand, escondeu "as unhas, as orelhas e as presas" (L25) |
 | 44 | humana | "com os ombros encolhidos" (L7; era "orelhas coladas ao crânio", trocado em 2026-12-07, opção B do autor) |
 | 46 | humana | bolsa de couro cru e mãos de resina (L119); Kate lembra que ele teve "de se esconder para ser aceito ali" (L39) |
-| 57 | humana, hesitando (nota do autor, para o lote) | no texto ele ainda não aparece (51 L5 o põe entre os artífices); a nota do L19 pede que Lakand peça a ajuda dele diante da grade e que ele hesite em se transformar para não ser visto pelos artífices como lobisomem |
+| 57 | humana, hesitando (cena do L19 ao L41, aplicada em 2026-12-08, rascunho em PR) | entre os artífices (51 L5); bolsa de couro cru apertada contra o quadril, não olha o focinho de Lakand (L29); pontas dos dedos verdes de resina, mãos fechadas com os polegares para dentro (L33); "Não com eles olhando", quase sem voz (L37); não muda de forma |
 | 64 | humana, sob terror | alavanca de ferro entre Varek e Mário (L67); no PR de 2026-12-07: "As unhas dele, na barra, continuavam unhas" |
 | 66 | humana | mãos manchadas de resina (L7 e L45) |
 

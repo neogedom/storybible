@@ -226,7 +226,7 @@ timestamp: 2026-12-07T12:00:00-03:00
 
 | Cap. | Forma lida | Marcadores no texto |
 | --- | --- | --- |
-| 57 | híbrida, depois lobo, com a transição em cena no L51 (aplicada no PR, rascunho) | focinho erguido (L7); "garra esquerda" e fala (L11 e L13); "tinha quatro patas" (L51); presas e mandíbula (L57) |
+| 57 | híbrida, depois lobo, com a transição em cena no L73 (aplicada no PR, rascunho) | focinho erguido (L7); "garra esquerda" e fala (L11 e L13); garras na grade, "pelo cinzento", "focinho", fala grave, olhos amarelos e ventas (L19 a L39, cena da nota do L19, 2026-12-08); "tinha quatro patas" (L73); presas e mandíbula (L79) |
 | 60 | híbrida | garras (L7); orelhas pontudas coladas ao crânio e fala (L37 e L39) |
 | 62 | híbrida | pelos da nuca eriçados e fala (L15) |
 | 64 | lobo desde o L15, sem fala | "oitenta quilos de garras e dentes" (L15); rosnado (L37, e o grito do L39 é de Kate); patas travadas pelo choque (L63) |

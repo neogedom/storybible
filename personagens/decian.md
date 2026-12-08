@@ -1,9 +1,9 @@
 ---
 type: Character
 title: Decian
-description: Lobisomem (Daërunmege) curandeiro que passa por gente. Disfarçado de jardineiro em Opium, curandeiro em Gus, humano por medo e culpa e não por pureza. Espelho de Lakand (decisão do autor, 2026-12-07). No L2, a luta dele contra os traços naturais vira reflexão sobre a diversidade como dom (decisão do autor, 2026-12-07).
+description: Lobisomem (Daërunmege) curandeiro que passa por gente. Disfarçado de jardineiro em Opium, curandeiro em Gus, humano por medo e culpa e não por pureza. Espelho de Lakand (decisão do autor, 2026-12-07). No L2, a luta dele contra os traços naturais vira reflexão sobre a diversidade de povos, línguas, raças e nações como dom (decisão do autor, 2026-12-07, confirmada em 2026-12-08); o incômodo nasce quando ele vê Mário suprimir o culto dos Clãs porque eram diferentes.
 tags: [personagem, daerunmege, curandeiro, L1]
-timestamp: 2026-12-07T20:40:00-03:00
+timestamp: 2026-12-08T10:00:00-03:00
 ---
 
 # Decian
@@ -45,8 +45,11 @@ penitência, não pureza.
 - **L2 (Remanescente)**: Percebe a corrupção de Mário antes de todos
 - **L2, a luta contra os traços naturais (decisão do autor, 2026-12-07)**: o que ele
   esconde no L1 para passar por gente vira, no L2, a reflexão do livro sobre como
-  o cristianismo veio trazer vários povos a Cristo e sobre a diversidade como dom;
-  a jornada dele para entender isso é parte do arco. Ver
+  o cristianismo veio trazer vários povos a Cristo e sobre a diversidade como dom
+  (de povos, línguas, raças e nações, confirmado em 2026-12-08); a jornada dele
+  para entender isso é parte do arco, e o incômodo que a dispara é ver Mário
+  suprimir o culto dos Clãs porque eram diferentes. A diversidade que é dom não
+  é a de cultos: o desmonte dos cultos fica de pé. Ver
   [a decisão](/decisoes/2026-12-07-l2-decian-diversidade-como-dom.md).
 - **Morte**: Tratando feridos na guerra civil
 
@@ -104,10 +107,12 @@ O único teste mortal dele em cena é o 64 L67 (Varek): ele escolhe a barra de
 ferro, e o toque B diz que as unhas "continuavam unhas". Tabela por capítulo em
 [Visuais de Decian](/visuais/decian.md).
 
-Nota do autor no cap. 57 L19, ainda para o lote: Lakand tenta forçar a grade,
-não consegue e pede a ajuda de Decian, que hesita em se transformar para não
-ser visto pelos artífices como lobisomem. Avaliação no insight (pendência 12):
-faz sentido, e o que a nota planta é a hesitação, não a mudança.
+Cap. 57 L19 a L41, cena aplicada em 2026-12-08 no lugar da nota do autor (rascunho,
+em PR): Lakand tenta forçar a grade, não consegue e chama Decian, que olha as
+próprias mãos (pontas verdes de resina) e os homens de Gus, vê um aprendiz recuar
+meio passo e diz "Não com eles olhando", sem mudar de forma. Kate não pergunta o
+motivo e chama Orval. Avaliação no insight (pendência 12): o que a cena planta é a
+hesitação, não a mudança.
 
 Ideia, sem decisão (amarelo): se o autor quiser vê-lo mudar em cena, o lugar
 natural é o L2, quando ele e Lakand formam a alcateia contra Charles (decisão
