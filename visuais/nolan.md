@@ -229,6 +229,10 @@ timestamp: 2026-11-25T13:34:00-03:00
 
 - _Não aparece._ Citado na cisterna por Kate e pelo artífice de avental chamuscado (temor de terem sido traídos pelo Juiz).
 
+## Capítulo 57 — A Galeria (Mini-INGEST, 2026-12-09)
+
+- _Não aparece._ (Na Torre dos Ventos com Mário, cap. 56; citado por Kate ao reconhecer os condutos do aqueduto marcados por ele na planta em Gus.)
+
 ## Histórico por Capítulo
 
 <!-- Atualizado a cada INGEST de capítulo -->

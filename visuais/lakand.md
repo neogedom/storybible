@@ -217,16 +217,17 @@ timestamp: 2026-12-07T12:00:00-03:00
 - **Capítulo 53 — A Véspera do Julgamento:** _não aparece._
 - **Capítulo 54 — O Quarto do Rei (Mini-INGEST, 2026-12-04):** _não aparece._ (Aguardando com Kate na cisterna.)
 - **Capítulo 55 — A Cisterna (Mini-INGEST, 2026-12-05):** em forma híbrida na penumbra da cisterna; deitado/agachado sem se levantar; abre os olhos amarelos quietos ao som das quatro badaladas do sino.
+- **Capítulo 57 — A Galeria (Mini-INGEST, 2026-12-09):** inicia em forma híbrida (focinho erguido, garra esquerda, pelo cinzento nos braços e costas, palmas manchadas de ferrugem molhada, olhos amarelos, ventas, fala grave/rosnada); na fresta de meio metro da grade, agacha-se na lama e muda para forma plena de lobo (quatro patas, sem falas após a mudança), caindo sobre o segundo guarda e fechando a mandíbula na garganta.
 
 ## Marcadores de forma e leitura do rascunho dos caps. 57 a 66 e epílogo (2026-12-07)
 
 **Régua (decisão do autor, 2026-12-07):** a forma é lida por marcadores entregues pelo POV, sem rótulo do narrador: olhos (castanhos na humana, amarelos na híbrida e na plena), olfato (aguçado só nas formas de fera), pelos, nariz ou focinho, orelhas, dentes, mãos, garras ou patas, postura e voz. Tabela em [Daërunmeges](/conceitos/daerunmeges.md), "Marcadores de forma". Aplicada na revisão dos caps. 47 a 66 e do epílogo.
 
-**Leitura da forma no rascunho** (não é Mini-INGEST: os caps. 56 a 66 e o epílogo seguem pendentes de Mini-INGEST):
+**Leitura da forma no rascunho** (os caps. 58 a 66 e o epílogo seguem pendentes de Mini-INGEST; cap. 57 fechado em 2026-12-09):
 
 | Cap. | Forma lida | Marcadores no texto |
 | --- | --- | --- |
-| 57 | híbrida, depois lobo, com a transição em cena no L73 (aplicada no PR, rascunho) | focinho erguido (L7); "garra esquerda" e fala (L11 e L13); garras na grade, "pelo cinzento", "focinho", fala grave, olhos amarelos e ventas (L19 a L39, cena da nota do L19, 2026-12-08); "tinha quatro patas" (L73); presas e mandíbula (L79) |
+| 57 | híbrida, depois lobo (Mini-INGEST, 2026-12-09) | focinho erguido (L5); "garra esquerda" e fala (L13–L15); garras na grade, pelo cinzento, ferrugem nas palmas, focinho, olhos amarelos e ventas (L21–L41); quatro patas na fresta (L79); mandíbula do lobo (L85) |
 | 60 | híbrida | garras (L7); orelhas pontudas coladas ao crânio e fala (L37 e L39) |
 | 62 | híbrida | pelos da nuca eriçados e fala (L15) |
 | 64 | lobo desde o L15, sem fala | "oitenta quilos de garras e dentes" (L15); rosnado (L37, e o grito do L39 é de Kate); patas travadas pelo choque (L63) |

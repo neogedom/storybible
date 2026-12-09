@@ -17,7 +17,7 @@ O **Templo de Vonos**, casa do culto de Vonos e sede da **Ordem dos Inquiridores
 
 ## Posição
 
-Garganta do baixo Cran, a oeste da Metrópole, a cerca de dois dias de barca. O templo de cúpulas brancas fica no penhasco; as fundições, ao longo das corredeiras. O quartzo da Mina desce de barcaça pelo rio. O nome é literal: uma fenda no leito do rio.
+Garganta do baixo Cran, a oeste da Metrópole, a cerca de dois dias de barca. O templo de cúpulas brancas fica no penhasco; o quartzo da Mina desce de barcaça pelo rio. O nome é literal: uma fenda no leito do rio.
 
 ## Como encaixa no texto
 
@@ -26,9 +26,8 @@ Garganta do baixo Cran, a oeste da Metrópole, a cerca de dois dias de barca. O 
 - **Cap. 28:** em todos os anos de ofício, o Templo nunca negara informação a Nolan.
 - **Cap. 14:** Nuh d'Teraghar, Sumo Sacerdote de Vonos, senta no Conselho do Rei, como representante do Templo.
 - **Cap. 49:** o Santuário de Vonos, na Metrópole, funciona como capela e representação do enclave.
-- **Cap. 57:** a comporta da cisterna foi forjada "nas fundições de Rifte".
 - **Caps. 42 e 48:** os "diapasões de Rifte" e a exportação do quartzo.
-- Nenhuma frase do livro chama Rifte de "reino"; não há texto a mudar.
+- Nenhuma frase do livro chama Rifte de "reino"; não há texto a mudar. *(Nota 2026-12-09: a referência antiga à comporta do cap. 57 nas "fundições de Rifte" foi removida na Rodada 57 e atribuída à Guilda dos Fundidores.)*
 
 ## Em aberto
 
