@@ -82,7 +82,7 @@ timestamp: 2026-09-10T12:00:00-03:00
 | 54       | Noite Escura da Alma (inferido)     | Mário        | —                      | ~97,8%               | 1.404    |
 | 55       | Noite Escura da Alma (inferido)     | Kate         | —                      | ~98,7%               | 1.276    |
 | 56       | Noite Escura da Alma (inferido)     | Mário        | —                      | a recalcular         | 1.262    |
-| 57       | Noite Escura da Alma (inferido)     | Kate         | —                      | a recalcular         | 1.025    |
+| 57       | Noite Escura da Alma (inferido)     | Kate         | —                      | a recalcular         | 1.578    |
 | 58       | Noite Escura da Alma (inferido)     | a confirmar  | —                      | a recalcular         | 1.127    |
 | 59       | Break Into 3 (inferido)             | Nolan        | —                      | a recalcular         | 949      |
 | 60       | Break Into 3 (inferido)             | Kate         | —                      | a recalcular         | 920      |
@@ -93,6 +93,8 @@ timestamp: 2026-09-10T12:00:00-03:00
 | 65       | Final (inferido)                    | Nolan        | —                      | a recalcular         | 1.098    |
 | 66       | Final (inferido)                    | Mário        | —                      | a recalcular         | 1.281    |
 | epílogo  | Imagem Final (inferido)             | a confirmar  | —                      | a recalcular         | 883      |
+
+> **Atualização 2026-12-09 — Mini-INGEST do cap. 57.** Contagem por tokens separados por espaço: cap. 57 (Kate), **1.578 palavras** (acumulado caps. 0–57: **140.866 palavras**; percentual a recalcular após fechamento dos caps. 56 e 57), fecha em decisão/movimento e corte **A** (Kate ordena subir o poço em silêncio).
 
 > **Atualização 2026-12-05 — Mini-INGEST do cap. 55.** Contagem por tokens separados por espaço: cap. 55 (Kate), **1.276 palavras**, acumulado **135.702 (~98,7%)**, fecha em decisão/movimento e corte **A** (Kate ordena acordar os homens e iniciar a subida na quarta vigília).
 

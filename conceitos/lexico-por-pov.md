@@ -79,12 +79,11 @@ termo "dom" para a Voz (ver [personagens/mario.md](../personagens/mario.md)).
 Conhece ofício, arma, arreio e oficina por uso. Não conhece vocabulário
 erudito de arquitetura, de heráldica ou de leis.
 
-**Já trocados:** `cantaria` (caps. 51, 55, 57 e 60), `gonzos` por "dobradiças
-pesadas" (cap. 57), "braçada" por "puxada" (cap. 60).
+**Já trocados:** `cantaria` (caps. 51, 55, 57 e 60), `gonzos` por "dobradiças pesadas" (cap. 57), "braçada" por "puxada" (cap. 60), `alvenaria` por "quina da parede" (cap. 57; ocorrências em `51:53` e `62:43` a auditar), `trompa` por "corneta" (cap. 57).
 
 **Livres**, porque são coisas que ela usa, vigia ou vê no dia a dia: guarita
 (onde faz guarda), cilha (correia da sela), seleiro (arreios, o ofício
-de Theodore), adaga, bainha, soleira, beiral, cisterna, alvenaria, abóbada e
+de Theodore), adaga, bainha, soleira, beiral, cisterna, abóbada e
 tinturaria.
 
 **Em atenção:** palavras abstratas ou latinas em cena de ação (ex.:
