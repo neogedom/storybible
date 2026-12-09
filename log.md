@@ -1,5 +1,11 @@
 # Log de Atualizações
 
+## 2026-12-09 (o Sinal falha pela Cruz: voz, onda gravitacional e Espírito)
+
+- **Decisões do autor (conversa)**: a causa da falha do Sinal é a vitória na Cruz, e não Mário; a leitura "a frequência de Mário" é uma leitura errada dos ornickenhos. Opção A, com o Espírito Santo em Mário como o que embaralha os diapasões; a onda derruba o Sinal, e o Espírito o mantém caído (sem Mário, ele voltaria). Aceito: o Espírito vale para todo convertido, e isso dá aos Inquiridores uma razão de existir no L2 (remontar o Sinal, descobrir que a igreja o atrapalha, caçá-la). Quem sustenta é o Espírito. A onda é a voz (Hb 12:26); o veículo físico é a onda gravitacional (velocidade da luz), nunca dito no livro.
+- **Registro**: `insights/l1-sinal-falha-pela-cruz-voz-e-espirito.md` (novo) e entrada em `insights/_inbox.md`. Semáforo amarelo; nenhum conceito, decisão ou capítulo alterado.
+- **Pendente**: propagar para `conceitos/sinal-de-vonos.md`, `decisoes/sinal-permanentemente-instavel.md`, `conceitos/vonos.md`, `conceitos/cosmologia.md`, o insight do epílogo e `temas/esquema-l2.md`, depois do "sim" do autor; conferir os diapasões dos caps. 18 e 28 diante dos convertidos do L1.
+
 ## 2026-12-08 (4ª a 10ª rodadas: olfato em dois degraus, cena do cap. 57 L19, arco de Decian no L2, igreja dos Clãs, forma de Decian, carta a Gunad, a igreja sem tutela, o ataque aos Clãs que ficam no Reino, a correção do lugar da igreja, as duas frentes do ataque e a igreja do território sem batismo até Decian explicar Jesus)
 
 - **Respostas do autor**: "1. Ok" (olfato em dois degraus); "2. Isso mesmo. Diversidade de povos, línguas, raças e nações. Casa inclusive com o incômodo que nasce dele ver Mário suprimindo o culto dos Clãs, porque eram diferentes."; "3. Sim" (rascunhar a cena da nota do cap. 57 L19); "4. Chame" (`consultor-teologico`, para a base bíblica do arco de Decian no L2).

@@ -669,3 +669,13 @@
 - **Decidido (2026-12-07)**: [2026-12-07-l2-decian-diversidade-como-dom.md](../decisoes/2026-12-07-l2-decian-diversidade-como-dom.md).
 - **Alerta de guardrail**: tema claro cedo demais (o L1 planta em gesto, sem moral); voz (sem jargão moderno, nenhuma fala em aforismo); teologia (não pode virar Deus confirmando o plano do personagem, e tem de custar; Deus aceita a igreja sem milagre que vença o ataque); a forma de Decian não vira violência; final justo demais.
 - **Relação com o cânone**: `personagens/decian.md`; `decisoes/2026-11-17-l2-os-doze-anos-em-resumo-e-a-partida-de-gunad.md`; `decisoes/2026-11-18-l2-milagres-passam-de-mario-a-decian-e-gunad.md`; `conceitos/segregacao.md`; `temas/sementes.md` (#36); `temas/arcos-por-livro.md`.
+
+### 2026-12-09: O Sinal falha pela Cruz (voz e onda gravitacional), e o Espírito em Mário o mantém caído
+
+- **Data**: 2026-12-09
+- **Ideia (uma linha)**: a causa da falha do Sinal é o Está Consumado, uma voz (Hb 12:26) que viaja pelo espaço como onda gravitacional, e não a "frequência de Mário"; Mário chega porque o amarrar de Satanás abriu a pregação às nações, e o Espírito Santo que ele carrega (como todo convertido) impede o Sinal de voltar; no L2, a igreja atrapalhar a remontagem do Sinal dá razão de existir aos Inquiridores e inicia a caçada.
+- **Capítulos afetados**: nenhum do L1 já revisado; epílogo (cena de Orval e Piet, "abalo nas estrelas fixas"); L2 (Inquiridores, igreja, explicação de Mário). Conferir os diapasões dos caps. 18 e 28 diante dos convertidos do L1.
+- **Status**: decidida pelo autor em conversa (2026-12-09); semáforo amarelo (alerta de Risco 1 e Risco 4); propagação para conceitos e decisões pendente do "sim" do autor.
+- **Destino**: epílogo e L2 (absorve para frente).
+- **Desenvolvimento**: [l1-sinal-falha-pela-cruz-voz-e-espirito.md](l1-sinal-falha-pela-cruz-voz-e-espirito.md). Decidido: a leitura "a frequência de Mário" é causa segunda, dos ornickenhos; opção A (a Cruz causa a falha, Mário é onde ela se concentra, pelo Espírito); o Espírito vale para todo convertido; quem sustenta é o Espírito; a onda é a voz, e o veículo físico é a onda gravitacional (velocidade da luz, cerca de 2000 anos-luz, nunca dito no livro).
+- **Relação com o cânone**: `conceitos/sinal-de-vonos.md` (a "Camada 1" é revista); `decisoes/sinal-permanentemente-instavel.md` (2026-09-05); `conceitos/vonos.md`; `conceitos/cosmologia.md`; `insights/l1-epilogo-orval-e-piet-sinal-e-esta-consumado.md`.
