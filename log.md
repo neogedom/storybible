@@ -1,5 +1,13 @@
 # Log de Atualizações
 
+## 2026-12-10 (rodada 58 — /fechar-rodada: Terbs, Benjamim único de Plyshar e baronia de Elysia)
+
+- **Fechamento da Rodada 58 (`ccr-ag-rodada58`):** aplicadas **42** decisões em `Livro/Livro 1/capitulo58.md`, **2** adiadas (`c58-45`, `c58-46` registradas como `#19` e `#20` em `Livro/docs/handoff/pendencias-adiadas.md`) e **2** mantidas como dúvida (`c58-09`, `c58-16`).
+- **Canon atualizado nesta branch (`storybible`):**
+  - [conceitos/terbs.md](conceitos/terbs.md): canonizado o emblema da **serpente entrelaçada** (`c58-27`, `cap. 58:53`, `epílogo:21`) e registrado que os demais clérigos de túnica púrpura no Reino (`caps. 48, 58, 59`) são convertidos locais (`c58-11`, `c58-27`).
+  - [personagens/benjamim.md](personagens/benjamim.md): registrado que Benjamim Cressadar é o **único** natural/clérigo de Plyshar no Reino (`c58-11`, `c58-27`).
+  - [personagens/elysia.md](personagens/elysia.md): corrigido que **a baronia de Elysia não passa fome — quem passa fome é a Metrópole**, com a safra retida além do bloqueio dos Clãs na estrada sul (`c58-12`).
+
 ## 2026-12-08 (4ª a 10ª rodadas: olfato em dois degraus, cena do cap. 57 L19, arco de Decian no L2, igreja dos Clãs, forma de Decian, carta a Gunad, a igreja sem tutela, o ataque aos Clãs que ficam no Reino, a correção do lugar da igreja, as duas frentes do ataque e a igreja do território sem batismo até Decian explicar Jesus)
 
 - **Respostas do autor**: "1. Ok" (olfato em dois degraus); "2. Isso mesmo. Diversidade de povos, línguas, raças e nações. Casa inclusive com o incômodo que nasce dele ver Mário suprimindo o culto dos Clãs, porque eram diferentes."; "3. Sim" (rascunhar a cena da nota do cap. 57 L19); "4. Chame" (`consultor-teologico`, para a base bíblica do arco de Decian no L2).

@@ -1,10 +1,10 @@
 ---
 type: Character
 title: Elysia
-description: Baroa cuja baronia no sudeste abastecia a Metrópole de cereais, frutas e leguminosas. Vem à Metrópole pedir grão e conhecer o Souhma, e contesta a licença dada aos Clãs.
+description: Baroa cuja baronia no sudeste abastecia a Metrópole de cereais, frutas e leguminosas. Convocada pelo Conselho por causa da falta de grãos na capital, contesta a licença dada aos Clãs.
 tags: [personagem, baroa, baronia, fome, clas-de-sangue, L1]
 resource: https://github.com/neogedom/storybible/blob/main/personagens/elysia.md
-timestamp: 2026-12-01T13:00:00-03:00
+timestamp: 2026-12-10T08:40:00-03:00
 ---
 
 # Elysia
@@ -16,7 +16,7 @@ Elysia é baroa de terras agrícolas ao sul/sudeste. Sua baronia é a fonte dos 
 ## O que o texto diz
 
 - **Cap. 48 (Valinor a Nolan):** os carregamentos das terras de Elysia pararam de chegar depois que os Clãs de Sangue desceram e que um comboio inteiro foi massacrado na estrada. Genocydo desautorizou qualquer intervenção militar.
-- **Cap. 58:** está na Grande Câmara com o pedido de grão no colo. Viera por causa da fome em sua baronia e por curiosidade de ver o famoso Souhma. Ao vê-lo ferido e amarrado, levanta-se e pergunta aos nobres: "Minha baronia veio pedir grão, e a Coroa responde que não há o bastante. Enquanto isso, os Clãs circulam armados pelo Gerdialias por licença real, levam moradores humanos como alimento e recebem provisões. A quem devo pedir proteção?"
+- **Cap. 58 (correção de canon, 2026-12-10, `c58-12`):** está na Grande Câmara com os autos do comboio perdido no colo. **A baronia de Elysia não passa fome — quem passa fome é a Metrópole**, porque os Clãs armaram paliçada na estrada sul e impedem que a safra da baronia chegue aos silos da capital. Convocada pelo Conselho para explicar a falta de grãos, viera também por curiosidade de ver o Souhma; na sessão, levanta-se para contestar a licença real e o bloqueio da estrada sul.
 
 - **Caps. 48, 53 e 58 (Mini-INGEST cap. 50, 2026-11-21; atualizado em 2026-12-01):** Elysia é convocada pelo Conselho para a assembleia, para explicar o grão que não chega. Valinor anuncia a convocação (cap. 48); Nolan lembra a Layla que a Grande Câmara já se reúne pela pauta do grão de Elysia (cap. 53, L37).
 
@@ -24,7 +24,7 @@ Elysia é baroa de terras agrícolas ao sul/sudeste. Sua baronia é a fonte dos 
 
 - As terras de Elysia ficam do lado sul/sudeste do Cran, junto à serra dos Clãs. A estrada do grão chega à planície sul, ao pé da serra.
 - O comboio de mercadores de Elysia foi massacrado nessa estrada, semanas antes, em território dos Clãs. É por isso que Nolan, que só andou pelo lado norte (caps. 28 a 40), não viu sinal deles.
-- A ironia: a Coroa instalou os Clãs na planície onde o grão chegava e ainda lhes manda farinha, enquanto a baronia de Elysia passa fome. Valinor o diz no cap. 48: eles "armaram paliçada em cima da estrada do grão".
+- A ironia (corrigida em 2026-12-10, `c58-12`): a Coroa instalou os Clãs na planície sul, onde a estrada do grão entra no perímetro da capital, e ainda lhes manda provisões da cidade, enquanto os silos da **Metrópole** ficam com duas semanas de trigo e a safra da baronia de Elysia (território dentro do Reino, ao sudeste) fica retida além do bloqueio. Valinor o diz no cap. 48: eles "armaram paliçada em cima da estrada do grão".
 - Mapa em `lugares/mapa-cran-metropole.svg`; contexto regional em `lugares/mapa-do-reino.md` (Baronia de Elysia, no sudeste, e estrada do grão por Valoran).
 
 ## Função

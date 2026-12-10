@@ -4,7 +4,7 @@ title: Benjamim Cressadar
 description: Feiticeiro de Plyshar, clérigo de Terbs, manipulador infiltrado no círculo íntimo de Genocydo.
 tags: [antagonista, feiticeiro, clerigo, terbs, L1]
 resource: https://github.com/neogedom/storybible/blob/main/personagens/benjamim.md
-timestamp: 2026-07-24T12:00:00-03:00
+timestamp: 2026-12-10T08:40:00-03:00
 ---
 
 ## Visão Geral
@@ -17,6 +17,8 @@ do Rei Genocydo como "conselheiro espiritual".
 Sua função narrativa é ser a **cobra no jardim**: enquanto Genocydo acredita
 estar buscando a apoteose, Benjamim está plantando as distorções que servirão
 a Terbs.
+
+Por decisão do autor (2026-12-10, Rodada 58, `c58-11` e `c58-27`), Benjamim é o **único** natural/clérigo de Plyshar presente no Reino; os clérigos e acólitos de túnica púrpura que o acompanham na Metrópole (`caps. 48, 58, 59`) são convertidos locais ao culto de [Terbs](/conceitos/terbs.md).
 
 ## Aparência Canônica
 
