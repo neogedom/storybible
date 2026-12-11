@@ -64,7 +64,7 @@ Arquivos editáveis: `mapa-do-reino-referencia.svg` (com rótulos) e `mapa-do-re
 
 ## Fora do mapa, só como divisa ou seta
 
-Gondor (oeste); Clãs além da serra (leste); Alavria, a semanas pelo mar (sul), com Sucontinente e Arquipélago do Fogo; Garyun, Vitysh e Landorp, além-mar ao norte; Velho Continente (Vikindar e Bos-Bosnya), além do estreito ocidental. Ver `lugares/landorp.md`.
+Gondor (oeste); Clãs além da serra (leste); Alavria, a semanas pelo mar (sul), com Sucontinente e Arquipélago do Fogo; Garyun, Landorp e o arquipélago que reúne **Vitysh** e **Plyshar** (decisão do autor em 2026-12-10), além-mar ao norte; Velho Continente (Vikindar e Bos-Bosnya), além do estreito ocidental. Ver `lugares/landorp.md`.
 
 ## Pontos de L2 que dependem de posição
 
@@ -120,7 +120,7 @@ Serifa clássica (Cormorant Garamond, EB Garamond ou IM Fell), caixa-alta espaç
 - **Médios:** Rio Cran, Cidadela de Gus, Mina de Quartzo, Rifte, Porto Sul, Planície Sul, Baronia de Cerdän, Terras dos Daërunmeges.
 - **Pequenos, em itálico:** Tronk, Campo dos Moribundos, A Subida, Castelo de Devour, Estalagem do Vau, Opium, Ponte de Pedra, Valoran, Duannis, Ilton, Ulna, Floresta dos Deltëras. Só na referência: Taverna do Porto Seco, casa de Uorier, posto de comércio, assentamento dos refugiados.
 - **Divisas, em caixa-alta pequena, ao longo das linhas:** Divisa com Gondor, Divisa com os Clãs, Fronteira aberta do Norte.
-- **Margens:** "Mares de Garyun, ilhas de Vitysh e Landorp, além-mar"; "Estreito Ocidental (Velho Continente além)"; "Mar do Sul (Alavria, a semanas de viagem)".
+- **Margens:** "Mares de Garyun, ilhas de Vitysh, Plyshar e Landorp, além-mar"; "Estreito Ocidental (Velho Continente além)"; "Mar do Sul (Alavria, a semanas de viagem)".
 
 ## Conexões
 

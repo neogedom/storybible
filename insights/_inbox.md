@@ -674,10 +674,6 @@
 
 - **Data**: 2026-12-10
 - **Ideia (uma linha)**: Trazer para o texto o fato canônico de que "Benjamim Cressadar" não é o nome real do feiticeiro (`Phegatvagrorn Lyshaazorruul`, em `personagens/benjamim.md:12`), acrescentando a observação cultural de que os nativos de Plyshar adotam nomes de fachada fora de sua ilha — *"talvez para esconderem quem realmente são"*.
-- **Status**: ideia registrada pelo autor (2026-12-10); aguardando escolha do local e POV.
-- **Candidatos no L1**:
-  1. `cap. 7:63` (POV Nolan, jogo de xadrez com Genocydo — **melhor encaixe**: Nolan já diz literalmente `"Além disso, ninguém sabe mais nada sobre ele."` ao tentar semear desconfiança no rei; observar que o trecho cita "o arquipélago" de Vitysh/Landorp, distinguindo Plyshar se necessário).
-  2. `cap. 4:155` (POV Nolan falando a Koda nas catacumbas: `"Cressadar e seus dogmas bizarros de Plyshar"`).
-  3. `cap. 62:33` (POV Kate na fresta sob o cadafalso, lembrando das aulas/venda em Saramant — ainda não revisado) ou `epílogo:11–31` (eco irônico de Nolan aceitando o sinete de um homem cujo nome real nem conhece — ainda não revisado).
-- **Destino**: L1 (escolha do autor entre toque pontual em cap. fechado ou entrada em `cap. 62`/`epílogo`) + `personagens/benjamim.md` (costume cultural de Plyshar, se confirmado).
-- **Relação com o cânone**: `personagens/benjamim.md:12`; `conceitos/terbs.md:71` (único de Plyshar no Reino).
+- **Status**: **aceita e aplicada em 2026-12-10** em `Livro/Livro 1/capitulo7.md:63` e `epilogo.md:29–31` (PR #44), além do registro geográfico/de personagem (**Plyshar** e **Vitysh** no mesmo arquipélago ao norte) em `lugares/landorp.md`, `lugares/mapa-do-reino.md` e `personagens/benjamim.md` (PR #29).
+- **Destino**: concluída (`cap. 7:63`, `epílogo:29–31`, `lugares/landorp.md`, `lugares/mapa-do-reino.md` e `personagens/benjamim.md`).
+- **Relação com o cânone**: `personagens/benjamim.md:12, 21–23`; `conceitos/terbs.md:71` (único de Plyshar no Reino); `lugares/landorp.md:18`; `lugares/mapa-do-reino.md:67, 123`.
