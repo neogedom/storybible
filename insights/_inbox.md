@@ -737,3 +737,73 @@
 6. Chamar o `consultor-teologico` para conferir as bases abaixo?
 
 **Bases bíblicas e confessionais citadas (de memória, a conferir fora da sessão):** Confissão de Westminster V.3 (Deus age por meios, mas é livre para agir sem eles, acima deles ou contra eles); Dn 3:17-18 ("se não"); Hb 11:35-38 (alguns foram livrados, outros não aceitaram o livramento); Mt 27:42 ("desça da cruz"); Jo 6:15 (Jesus se retira para não ser feito rei); Mt 4:8-9; 2 Rs 19:35 e 2 Cr 20 (Senaqueribe e Josafá). A palavra de Hb 11:35 na ARA é "livramento", e na conversa da avaliação saiu "resgate".
+
+### 2026-12-11: Alavria no clímax do L1 (escala, Varek, Renath e círculo partido), pensada para o L1 e o L2
+
+- **Data**: 2026-12-11
+- **Ideia (uma linha)**: Manter Alavria como o instrumento do clímax (a vara que Deus usa e depois quebra, nunca a salvação de Mário) e pagar na página o que o rascunho dos caps. 64 a 66 hoje só afirma: fixar a escala da força, plantar Varek por nome em uma fala solta e cedo na Metrópole, pagar o círculo partido no 64 e no 65, fazer Nolan reconhecer Koda no 65 e deixar o eco renanthao/Renath legível. Tudo em dose mínima, porque o que se planta agora é o que o L2 vai cobrar.
+- **Capítulos afetados**: 4 (L143 a L147, a conversa de Nolan e Koda em que Alavria e o renanthao já estão em fala; lugar preferido para a menção de Varek); 7 (L283) e 10, alternativas para a menção; 60 e 62 (a chegada da leva alavriana e, opcional, a assinatura física de Varek sem nome); 64 (o círculo partido na couraça e nos escudos; Varek invoca Renath); 65 (Nolan reconhece a marca e reconhece Koda; a queda de Genocydo ligada a Koda e a Terbs); 66 (a escala dos "seiscentos").
+- **Status**: capturada, **sem decisão** (amarelo do semáforo). Origem: conversa de 2026-12-11 sobre Alavria como "agente externo" do clímax. O autor corrigiu duas leituras minhas (o círculo partido já está na página, nos caps. 42, 48 e 58; o eco renanthao/Renath é proposital) e trouxe a direção da menção de Varek.
+- **Destino**: o plantio no cap. 4 cabe na revisão de abertura (caps. 1 a 4, prioridade do congelamento em `docs/handoff/estado-estrategico.md`); o resto, no checkpoint de bloco dos caps. 59 a 66, junto com a entrada acima (a perda no vão). Tudo antes do congelamento do L1: depois dele, as mudanças só absorvem para frente.
+- **Relação com o cânone**: `lugares/alavria.md` (destacamento oculto, "não há exército externo", incursão frontal só no L2; Varek morre com o destacamento no 66; renanthao e Renath, L68 a L72); `decisoes/2026-11-12-logistica-alavria.md` (tamanho da força, rota e chegada pendentes; "a tropa veio pelo mar"); `decisoes/2026-11-12-l2-escala-tempo.md` ("segunda onda de Alavria"); `decisoes/2026-11-12-l2-coalizao-hicse.md` (aliança instável entre Hícse e Renath); `personagens/varek.md`; `conceitos/renath.md`; `temas/sementes.md` #34 (o círculo partido "fica pago" pela confissão de Koda no 60 e pela vanguarda nos caps. finais); `conceitos/vonos.md` (plano de Vonos e Lunus, 2026-11-12).
+- **Alerta de guardrail**: risco 4 (tema claro cedo: a menção de Varek não pode explicar Alavria nem anunciar a invasão); risco 2 (Nolan ouve a lenda e descarta; reconhece a marca e Koda tarde: isso paga); risco 5 (mapa arrumado demais: um deus, uma facção, um chefe); teologia (Alavria não pode ser o que "salva" Mário: é o instrumento do juízo, e o que cala o destacamento é só o milagre, guardrails 1 e 2).
+
+**O que o texto já tem (conferido)**
+
+- **Círculo partido**: cap. 42 L115 (Mathias acha o fragmento: núcleo de metal escuro, fios em espiral, "um círculo partido"); cap. 48 L117 (Nolan o lê como obra de nação com metalurgia avançada; a mão de Koda vai ao colete); cap. 58 L81 e L83 (Nolan o apresenta à Assembleia). **Não aparece nos caps. 64 a 66.**
+- **Renanthao** nos caps. 4 (L147), 6, 49 e no epílogo; **Renath** por nome só nos caps. 64 e 66. **Varek** só nos caps. 64 e 66.
+- **Alavria** tem cerca de nove menções antes do cap. 64, contra 18 nos caps. 64 a 66. O leitor chega ao clímax com a nação pouco presente.
+
+**Escala da força (o ponto mais frágil)**
+
+- Cap. 60 (L40 a L50): cerca de cinquenta alavrianos armados, o "destacamento de Koda", sob as arcadas. Caps. 64 a 66: "centenas de soldados de infantaria pesada", "regimentos alavrianos", "quinhentos lanceiros e besteiros", "todos os seiscentos".
+- `lugares/alavria.md` diz o contrário: destacamento oculto, sem exército externo. Mas `decisoes/2026-11-12-logistica-alavria.md` deixa o tamanho em aberto (sugere vanguarda pequena e infantaria maior, em duas levas), e a decisão do L2 já chama a incursão do L2 de "segunda onda", o que supõe uma primeira. O texto que destoa é o `lugares/alavria.md`, o mais antigo.
+- **Opção A (inclinação):** manter a ordem de grandeza e mostrar a chegada. Os cerca de cinquenta do cap. 60 são os infiltrados; a leva da vanguarda desce o Cran à noite em barcaças dos Deltëra, com Koda (Mestre da Moeda) liberando os registros; uma ou duas frases no 62 ou no 64. `lugares/alavria.md` passa a dizer "primeira onda". A foz a "dois dias de barco" é só proposta (log de 2026-11-26) e precisa de confirmação.
+- **Opção B:** reduzir os números dos caps. 64 a 66 a um destacamento de verdade (vanguarda e infiltrados, na casa de uma centena). Preserva o `lugares/alavria.md`, mas encolhe o milagre, e o L2 escala por contraste.
+- **Opção C:** deixar como está. O leitor vê um exército que não viu chegar.
+- Conferir antes de decidir: se o número se amarra ao eco do sonho do cap. 1 (o `esquema-l1.md` fala em "eco exato da carnificina nos portões").
+
+**Varek (direção do autor, 2026-12-11)**
+
+- Uma menção solta, nos primeiros capítulos, ainda na Metrópole, numa conversa casual em que se fala de como Alavria é forte e de como tem um homem como Varek: grande, quase mito, quase lenda.
+- **Onde cabe (conferido no texto):** cap. 4, L143 a L147, logo depois de Nolan dizer que "os Alavrianos vão sentir o cheiro de rapina"; Alavria e o renanthao já estão na conversa, e o interlocutor é Koda, o espião que depois abre o portão (na releitura, quem conta a lenda é quem traz a tropa). O cap. 4 também cai na janela de revisão prioritária (caps. 1 a 4). Alternativas: cap. 7 L283 (Nolan e Koda falando dos "investimentos pesados na força militar" de Genocydo) e cap. 10 (jantar com Valinor, o general), onde a conversa é sobre os hegralianos e a fala teria de ser conduzida até lá.
+- **Regras:** só o nome, um traço físico e a dúvida ("conversa de porto"); nada de ozônio, armadura ou galvanismo (isso se paga no 64); sem Renath; Nolan ouve e descarta, sem sinal de que "isto vai importar"; a fala não termina em frase de efeito.
+- **Rascunho (NÃO inserido; função, não voz; o autor reescreve):** "— Dizem nos portos que Alavria tem um homem chamado Varek, grande como uma porta de estábulo, que atravessa uma fileira de lanceiros como quem atravessa trigo. — Koda fez um gesto vago, sem tirar os olhos do livro. — Conversa de marinheiro."
+- **Opcional, sem nome:** nos caps. 60 ou 62, um vulto muito maior que os outros entre os cerca de cinquenta, com cheiro de metal queimado. Kate não sabe quem é; o 64 paga.
+- **Pagamento:** cap. 64, primeira aparição de Varek. A lenda só impede que ele surja "do nada"; não promete nada.
+
+**Renath e o renanthao**
+
+- O autor confirmou: o renanthao leva o nome de Renath, de propósito (`lugares/alavria.md` L70 já registra). Falta a ligação chegar à página: Renath só aparece nos caps. 64 e 66, porque Alavria apareceu pouco antes. No L2 ele aparece mais (aliança instável entre Hícse e Renath).
+- **Dose mínima (inclinação):** deixar o eco renanthao/Renath como está até o 64, onde Varek invoca Renath, e no 65 Nolan, o homem de letras, liga o nome do metal ao nome do deus. Aprender o nome junto com o inimigo é mais forte que aprendê-lo antes.
+- **Dose maior (se o autor quiser Renath antes):** uma oração de glosa em fala de personagem, por exemplo no cap. 4 L147, em que Koda desdenha o "metal estrangeiro" dos diapasões: "o metal que eles batizaram com o nome do deus deles". O nome fica sem ser dito, o eco fica à vista.
+
+**Círculo partido e Koda no 65**
+
+- **Círculo partido:** no 64, a marca (traços retos e um círculo partido) aparece na couraça de Varek e nos escudos da vanguarda. No 65, Nolan, o único que examinou o fragmento, a reconhece. Isso fecha a semente 34 e paga o risco 2 (ele leu a pista como obra de "nação estrangeira" e descartou o aviso). Eco opcional: Mathias achou o fragmento (cap. 42); se estiver na praça, também a reconhece. Cuidado com a simetria arrumada demais.
+- **Koda:** no 65, Nolan reconhece que o sócio da conspiração dos caps. 4, 7 e 14 foi quem abriu o portão. Conferir antes o que o cap. 60 já entrega (a confissão parcial de Koda) para o 65 não repetir.
+- **Genocydo:** a morte dele por um capitão anônimo é ligada a escolhas dele: o confisco das terras dos Deltëra é o motivo de Koda, e o 65 já tem as "legiões de Terbs que nunca chegaram". Uma frase ligando as duas coisas faz da queda uma consequência, não um acaso.
+
+**Os elohins contra o que Mário traz (observação do autor)**
+
+- É tese, não defeito: todos os elohins perdem para o Nome acima do Limbo (a premissa do cap. 20). Mas contra "o que Mário traz" não é o mesmo que contra Mário: no canon, Vonos quer Mário como governante do Reino (`conceitos/renath.md`, tabela de agendas) e Lunus é parceiro do plano de Vonos de trazer terráqueos para governar (`conceitos/vonos.md` L71 a L74, decidido em 2026-11-12). Os motivos são diferentes: Vonos e Lunus usam, Terbs corrompe, Hícse quer guerra, Renath quer anexar.
+- Lunus, no canon, está com Vonos (parceiro do plano e, com Terbs, ajudou a prender Hícse em Gaviorn'l, `conceitos/vonos.md` L26). Ele só parece sem posição porque aparece nos caps. 7 e 10. Um Lunus em aberto de verdade mexe na decisão de 2026-11-12.
+
+**L1 e L2 (a pergunta do autor: o ajuste deve olhar os dois livros?)**
+
+- **Sim.** Os dois livros são uma história só, o L1 ainda não está congelado (os caps. 47 em diante seguem sem revisão) e o congelamento decidido no estado estratégico absorve para frente: o que o L2 precisa tem de ser plantado antes dele, e plantar custa uma frase, não uma reescrita.
+- **Plantar no L1 só o que o L2 paga, em dose mínima.** Varek: o nome e a lenda; o L2 recebe uma Alavria que perdeu o seu Golias. Renath: o eco do nome, que no L2 vira presença. O círculo partido: no L2 pode reaparecer na frota ou no selo da segunda onda, sem custo novo.
+- **Não explicar o L2 no L1** (risco 4). O leitor do L1 sabe que Alavria é forte e que Koda é espião; não precisa saber da segunda onda nem da aliança com Hícse.
+- **O L2 precisa escalar:** se o L1 mostra uma primeira onda de centenas, a frota e o porte da segunda onda têm de ser maiores. Vale registrar o número do L1 em `lugares/alavria.md` para o L2 saber de onde sobe.
+- **Varek morre no L1.** Isso abre uma pergunta que o L2 terá de responder: quem é o rosto de Alavria depois dele (Koda, que vai a Alavria, é candidato; não decidido).
+
+**Perguntas ao autor**
+
+1. Escala: A (manter a ordem de grandeza e mostrar a chegada, com `lugares/alavria.md` virando "primeira onda"), B (reduzir a um destacamento) ou C (deixar como está)?
+2. A menção de Varek vai no cap. 4 (Koda, depois do L143) ou no cap. 10 (Valinor)? Minha inclinação: cap. 4.
+3. Quer a assinatura física de Varek (vulto grande, cheiro de metal) nos caps. 60 ou 62, ou só o nome no cap. 4?
+4. Renath: eco implícito até o 64 e Nolan liga o nome no 65 (dose mínima), ou uma glosa já no cap. 4 (dose maior)?
+5. O círculo partido entra na couraça de Varek e nos escudos no 64, com Nolan reconhecendo no 65? E Mathias, se estiver na praça?
+6. O que o cap. 60 já entrega do que Koda fez, para o reconhecimento do 65 não repetir?
+7. Lunus: fica com Vonos (canon) ou em aberto?
+8. Quem é o rosto de Alavria no L2 depois de Varek? Pode ficar para o L2, mas a lenda do cap. 4 já cria a pergunta.
