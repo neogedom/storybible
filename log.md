@@ -6,6 +6,7 @@
 - **Registrado**: `insights/_inbox.md`, entrada "Cap. 66, uma morte em cena no vão entre a prece e o zumbido" (capturada, sem decisão; destino: checkpoint de bloco dos caps. 59 a 66). Cinco perguntas, tabela de candidatos checada contra o L2 e o epílogo, cinco condições e quatro perguntas ao autor.
 - **Achado de continuidade, a conferir**: o cap. 63 L11 e o 64 L41 põem Genocydo e Benjamim na tribuna da praça; o 65 L11 mata o rei em "antecâmara" e "trono de quartzo"; o 66 L55 tem a coroa dele no chão da praça.
 - **Correção (mesmo dia, objeção do autor):** Genocydo não é perda para Mário (é o inimigo; a morte dele é alívio para o leitor e reforça "vilão cai, herói é coroado"). A tabela do inbox passa a ter Decian (peso máximo, custo alto no L2) e o curado de Tronk replantado (sem custo no L2) como candidatos à perda.
+- **Versão principal (proposta do autor, 2026-12-11):** Mathias muda para a causa de Mário (virada nos caps. 60 a 62, por um ato que lhe custa) e morre no vão do cap. 66, sem atrasar o machado; a morte sai do cap. 65 e do epílogo L7. Genocydo, Decian, o curado de Tronk, Karrk e a mutilação ficam como alternativas na tabela. Mathias não aparece nos caps. 60 a 64 do rascunho e não tem papel no esquema do L2.
 - **Nada aplicado no livro.** Referências bíblicas e confessionais da entrada vieram de memória e seguem a conferir.
 
 ## 2026-12-10 (rodada 58 — /fechar-rodada + revisão do PR #44: Terbs, Baronia de Cerdän, regra do trema, Valinor e insight de Benjamim)
