@@ -677,3 +677,133 @@
 - **Status**: **aceita e aplicada em 2026-12-10** em `Livro/Livro 1/capitulo7.md:63` e `epilogo.md:29–31` (PR #44), além do registro geográfico/de personagem (**Plyshar** e **Vitysh** no mesmo arquipélago ao norte) em `lugares/landorp.md`, `lugares/mapa-do-reino.md` e `personagens/benjamim.md` (PR #29).
 - **Destino**: concluída (`cap. 7:63`, `epílogo:29–31`, `lugares/landorp.md`, `lugares/mapa-do-reino.md` e `personagens/benjamim.md`).
 - **Relação com o cânone**: `personagens/benjamim.md:12, 21–23`; `conceitos/terbs.md:71` (único de Plyshar no Reino); `lugares/landorp.md:18`; `lugares/mapa-do-reino.md:67, 123`.
+
+### 2026-12-11: Cap. 66, uma perda em cena no vão entre a prece e o zumbido (quebra do encadeamento prece e resposta); versão principal: Mathias
+
+- **Data**: 2026-12-11
+- **Ideia (uma linha)**: Mathias passa para a causa de Mário (virada plantada nos caps. 60 a 62, durante o Garfo, por um ato que lhe custa e sem discurso) e morre no vão do cap. 66, depois da prece e antes de o zumbido parar, por mão humana e sem atrasar o machado; o milagre chega depois e não compensa a perda. A morte sai do cap. 65. É a fórmula do cap. 20 aplicada ao clímax: "ela morre, e apesar disso o bebê vive".
+- **Capítulos afetados**: 60 a 62 (a virada de Mathias, em capítulos onde ele não aparece hoje); 66 (L23, o vão, onde ele morre); 65 (L17 a L41 e L57: sai a morte de Mathias aos pés de Nolan); epílogo (L7, "onde Mathias morrera a seus pés"); 59 (L81, a semente: "o punho frouxo sobre a espada"); 64 (a posição das Espadas da Lei no cordão). Para as alternativas: 63 (L11 e L35) e 64 (L41), onde o rei e Benjamim estão na tribuna da praça; 65 (L11 a L13, a morte do rei).
+- **Status**: capturada, **sem decisão** (amarelo do semáforo). Origem: a avaliação do projeto pedida pelo autor em 2026-12-11 (leitura de IA, sem beta) apontou que o clímax se lê como "salvo no último segundo" e que a sequência prece, resposta e coroa se lê como causa e efeito. O autor perguntou se a quebra pode ser "uma morte importante depois da oração de Mário", descartou Genocydo ("não seria uma perda para Mário") e, depois de considerar a mutilação, propôs Mathias, com "a mudança para a causa de Mário e a morte não sendo no mesmo capítulo para não soar como conveniência para a morte de impacto".
+- **Destino**: checkpoint de bloco dos caps. 59 a 66 (fronteira de ato, com o Arquiteto de Densidade completo), antes de revisar esses capítulos. Se aceita, a cena é reescrita no rascunho antes da revisão.
+- **Relação com o cânone**: `conceitos/milagre.md` ("O Custo como Testemunho": o milagre chega depois do preço, sem compensá-lo; guardrails 1 a 4; "Cap. 66, o vão", decisão do autor: a prece é ocasião, Deus é a causa); cap. 20 (Dagmar morre, o bebê vive); cap. 52 (a graça oferecida a Kraviam, que entende e recusa; `temas/arco-stc.md`, Noite Escura); cap. 63 L11 (Genocydo e Benjamim na tribuna da praça) e L35 (a mulher com a criança no colo que se junta ao hino); cap. 64 L41; cap. 65 L11 a L15; cap. 66 L23 e L55; `personagens/karrk.md` (pendências); `temas/esquema-l2.md` e `temas/arcos-por-livro.md` (quem precisa estar vivo no L2); `decisoes/2026-11-20-prologo-so-a-falha-e-epilogo-so-orval-e-piet.md`.
+- **Alerta de guardrail**: teologia (a morte não pode virar preço do milagre nem punição, guardrail 4; o milagre não pode vingá-la nem confirmá-la, guardrails 1 e 2); risco estrutural 5 (final justo demais: a morte do vilão como justiça poética); voz (nenhuma fala final em aforismo ou frase de efeito).
+
+**Desenvolvimento**
+
+1. **O que muda?** O vão do cap. 66 já é decisão do autor, mas hoje só contém o machado descendo ("um palmo, meio palmo"), e o livramento ainda chega antes do golpe, o que mantém a leitura de "último segundo". A ideia dá conteúdo ao vão: uma morte em cena, por mão humana, antes de o zumbido parar. A prece deixa de ter resposta imediata e passa a ter perda; o milagre vem depois, sem desfazer a perda. É a fórmula do cap. 20 aplicada ao clímax. Não resolve sozinha o duplo último segundo (o resgate de Orval no cap. 64 e o zumbido no 66); só torna visível o custo do segundo.
+2. **Em quais capítulos?** No 66 (L23), onde a morte acontece. No 65 (L11 a L13), se for Genocydo: a morte do rei sai de lá. No 63 e no 64, se for preciso confirmar onde o rei e Benjamim estão. Nos caps. 59 a 63, se a escolha for um personagem que precisa ser plantado.
+3. **Qual o custo?** Cerca de 150 a 300 palavras no cap. 66 (1.307 palavras, que já precisa crescer) e, se for Genocydo, o mesmo tanto a menos no 65. Se for Genocydo, falta resolver o espaço: o 63 L11 e o 64 L41 põem o rei e Benjamim na tribuna da praça; o 65 L11 abre "Na tribuna real", mas o parágrafo seguinte fala de antecâmara e de trono de quartzo; e o 66 L55 já tem a coroa dele no chão da praça "após a morte do rei". Conferir onde o rei morre. Benjamim também precisaria sair da tribuna (hoje, 65 L15, escorrega "pelas passagens secretas da torre").
+4. **O que paga?** O guardrail 4 no clímax, hoje preenchido só pelo custo difuso (guerreiros dos Clãs mortos pelas bestas, ninguém se ajoelha, a coroa que nasce do medo); o risco 5 (o final deixa de ser limpo); o risco 1 (Mário vê a morte e ora sem saber se haverá resposta, em vez de só se render); e, se for Genocydo, o fio do cap. 52 (a graça oferecida a Kraviam e recusada) e o buraco de hoje (o rei morre fora de cena, por um capitão anônimo).
+5. **Cena exemplo** (esboço de função, não de voz; o autor reescreve na própria): "Mário terminou, e nada respondeu. Na tribuna, um capitão de capa verde puxou a cabeça do rei para trás. Genocydo procurou a praça com os olhos e achou o rapaz de joelhos no cadafalso. Moveu a boca, e o que saiu não era ornickenho; Mário não alcançou a frase. O machado de Varek descia, um palmo, meio palmo. Só então o zumbido parou." (Esboço com Genocydo, que não é a perda de Mário; com outro personagem a estrutura da cena é a mesma.)
+
+**Versão principal: Mathias (proposta do autor, 2026-12-11)**
+
+- **A virada já está plantada:** cap. 20 (desce com o bebê morto e soluça com ele no peito); cap. 22 L19 ("Eu estava lá, senhor. Eu o segurei. Ele não respirava, e agora respira.") e L131; `personagens/mathias.md` (testemunha do "Eu Sou", relato plano e militar, a confiabilidade dele é o peso do relato); cap. 56 L5 a L11 (tira as cordas de Mário); cap. 59 L81 ("olhava para o chão com o punho frouxo sobre a espada"). Nos caps. 60 a 64 do rascunho ele não aparece (busca por nome): o espaço está livre.
+- **Peso:** para Mário, alguém paga por ele na forma da substituição do cap. 1 (a dívida do rapaz) e da ferida de Lucas; para Nolan, perde o último homem para o Estrangeiro que ele usava, o que dá ao pacto com Terbs (cap. 65, epílogo) um motivo específico e paga o risco 2 (Nolan leu mal o próprio homem). Sem custo no L2: Mathias não tem papel no esquema do L2 e já morre no L1 no rascunho.
+- **Regras da virada:** separada da morte por pelo menos dois capítulos (virada em 60 ou 61, morte em 66); por um ato que lhe custa (desobedecer a Valinor ou a Nolan), não por discurso; se houver fala, uma frase plana e militar, sem aforismo; segue sendo "o homem de Nolan" no texto até o fim; o narrador não endossa "Mário não merece" (é juízo de soldado; o próprio Mário, no cap. 52, lê a si mesmo pela culpa de Lucas).
+- **Regras da morte (somam-se às condições abaixo):** no vão, depois do "nada respondeu"; o gesto não é interpor o corpo (Decian já o faz no cap. 64 e Kate tenta; seria a terceira vez), e sim o que é dele, a lâmina de fogo (limite do cap. 22: "o fogo responde, mas não obedece"); o gesto não pode atrasar o machado, para a causa seguir sendo Deus (o eco do "um palmo, dois palmos" do cap. 22 com o "um palmo, meio palmo" do cap. 66 é possível, mas não pode virar mérito dele).
+- **O que muda no texto:** o cap. 65 perde a morte de Mathias aos pés de Nolan (L17 a L41; a lista de mortos no L57) e Nolan fica só no pátio; o epílogo L7 perde "onde Mathias morrera a seus pés"; o cap. 66 cresce cerca de 150 a 250 palavras; Nolan descobre como Mathias morreu tarde ou nunca (o leitor sabe e ele não). A decisão de 2026-11-15 já registra o aperto dos caps. 65 e 66.
+- **Riscos:** o soldado do vilão que troca de lado e morre pelo herói é figura conhecida (as regras acima são a defesa); risco 1 (Mathias age e Mário reage; a ação de Mário continua sendo a prece); risco 5 (final justo demais: não fechar a dívida com fala de Mário).
+- **Cena exemplo** (função, não prosa): no vão, o Espada da Lei que guardava o cordão abandona a posição e corre para o cadafalso com a lâmina acesa; o machado o encontra no caminho; Mário, de joelhos, vê cair o homem que segurou Saboc, e só então o zumbido para.
+
+**Quem pode morrer (checado contra o cânone)**
+
+| Candidato | Situação no cânone | Custo | Risco |
+| --- | --- | --- | --- |
+| **Mathias (proposta do autor)** | Já morre no L1 (cap. 65); testemunha do milagre do cap. 20; virada plantada (ver acima) | Reposicionar a morte do 65 para o 66; plantar a virada em 60 a 62; ajustar o 65 e o epílogo L7 | Soldado do vilão que muda de lado (figura conhecida); gesto de interpor já usado por Decian; não pode atrasar o machado |
+| Genocydo (Kraviam) | Já morre no L1; é o espelho de Mário; a graça oferecida a ele no cap. 52 fecha aqui | Mover a morte do 65 para o 66 e resolver o espaço (item 3) | **Não é perda para Mário** (objeção do autor, 2026-12-11; a primeira versão desta tabela o tratava como a melhor opção, e o erro foi confundir peso com perda). É o inimigo e o carrasco, e para o leitor a morte é alívio: reforça a leitura "o vilão cai e o herói é coroado" (risco 5) em vez de quebrá-la. Só serve como luto de Mário por um inimigo (Ez 33:11), que o texto teria de ganhar. Pode morrer na praça por outro motivo (a morte fora de cena), mas não como a morte que quebra o encadeamento |
+| Decian | A perda de maior peso: cuida de Mário no L1, já está ferido pelo choque de Varek (64: "tossindo sangue"; 66: "costelas fraturadas"), e o milagre que mata seiscentos não o cura | O mais alto: o L2 de Decian (decisões de 2026-11-18 e 2026-12-07, a igreja dos Clãs, a carta a Gunad) perde o personagem, e Gunad e Lakand teriam de absorver o eixo | Só com decisão do autor sobre o L2 |
+| O curado de Tronk (cap. 24) | Sem nome; primeiro convertido genuíno ("Eu quero entender. Eu quero saber mais."); disse "A Metrópole levou tudo"; os convertidos de Tronk se perderam na fuga (cap. 25). Conferir no texto; os dados vêm do resumo da storybible | Nenhum no L2. Precisa de nome e de replantio nos caps. 60 a 63 (por exemplo, entre os que cantam o hino, 63 L35); a presença na praça se explica por ser da Metrópole | Peso menor que o de Decian, e só vira perda se o leitor o reconhecer; cuidado com a morte de figurante |
+| Karrk | Em seis capítulos (47, 58, 61, 63, 64, 66); a ficha deixa o L2 dele em aberto (pendência: o que as baixas do 64 fazem com a posição dele no conselho) | Tira dos Clãs o interlocutor diplomático antes da igreja do território; conferir com `insights/l2-igreja-dos-clas-liturgia-e-teologia-sem-tutela.md` | Mário mal o conhece; o peso é dos Clãs, não dele |
+| A mulher com a criança no colo (63 L35) | Anônima, plantada no hino | Baixo, não toca o L2 | Pouco peso, a menos que volte em mais uma cena (60 a 63) |
+| Kate, Lakand, Gunad, Orval, Piet, Koda, Benjamim, Nolan, Layla, Lupe'i | Todos têm função no L2 ou no epílogo (Kate morre pela mão de Lakand; Gunad é o eixo espiritual; Orval e Piet são o epílogo; Koda vai a Alavria; Benjamim e Nolan têm o pacto; Layla e Lupe'i entram no Remanescente) | Qualquer um deles mudaria o L2 | Fora, salvo decisão do autor de mexer no L2 |
+| Mutilação em vez de morte (considerada em 2026-12-11) | Kate, braço direito (o da adaga): o choque de Varek já o deixa dormente (64, 66). Outras: mãos de Decian (toca a decisão de 2026-11-18), Lakand (régua de forma). Mário (olhos ou mão): desaconselhado, lê-se como estigma de Cristo depois do Lc 23:46 do cap. 63 e conflita com o Rei Docente e com "as mesmas mãos que ensinaram letras a Kate" no L2 | Sem custo no L2 para Kate; precisa explicar por que Mário não cura (caps. 24, 34, 47 e 56): a cura não vem (regra nova, semente da perda dos sinais no L2) ou Kate recusa (o tique dispara com oferta e toque) | Não quebra o encadeamento se o golpe cair antes da prece (o dano do 64 é anterior). A cena de perda de Kate já foi descartada em 2026-12-01 (`ideias-rejeitadas/perda-adicional-kate-barcaca-cap51.md`), então o golpe teria de nascer do clímax. No cap. 64 o polegar vai ao "pulso dormente" (o direito) e o tique canônico é no esquerdo: conferir |
+
+**Condições para a morte funcionar**
+
+1. Dentro do vão: depois da prece, antes do zumbido. Antes da prece não quebra o encadeamento; depois do zumbido vira pagamento.
+2. Por mão humana. Nunca pelo milagre, nunca como "preço" nomeado, para Deus não aparecer como quem leva o aliado.
+3. Sem ligação em cena: o narrador não une a morte e o milagre, e ninguém diz que Deus levou ou vingou. Se um personagem ler como vingança, é leitura dele (como Kate lê o milagre como poder).
+4. Sem defeito de prece: nada sugere que ela chegaria a tempo se Mário tivesse orado antes ou melhor.
+5. Sem alívio: o milagre chega e a morte fica ("interrompe o veredito, não apaga a fatura").
+
+**Perguntas ao autor**
+
+1. Mathias é a perda principal (confirmar), ou fica uma das alternativas da tabela?
+2. Que ato custa a Mathias na virada (caps. 60 a 62), e onde ele está (o cordão das Espadas da Lei)?
+3. Nolan descobre como Mathias morreu (epílogo ou L2), ou nunca?
+4. Genocydo morre na praça (e a morte sai do cap. 65), à parte da escolha acima?
+5. Mário reage à morte antes da coroa, e quanto do cap. 66 vai para isso?
+6. Chamar o `consultor-teologico` para conferir as bases abaixo?
+
+**Bases bíblicas e confessionais citadas (de memória, a conferir fora da sessão):** Confissão de Westminster V.3 (Deus age por meios, mas é livre para agir sem eles, acima deles ou contra eles); Dn 3:17-18 ("se não"); Hb 11:35-38 (alguns foram livrados, outros não aceitaram o livramento); Mt 27:42 ("desça da cruz"); Jo 6:15 (Jesus se retira para não ser feito rei); Mt 4:8-9; 2 Rs 19:35 e 2 Cr 20 (Senaqueribe e Josafá). A palavra de Hb 11:35 na ARA é "livramento", e na conversa da avaliação saiu "resgate".
+
+### 2026-12-11: Alavria no clímax do L1 (escala, Varek, Renath e círculo partido), pensada para o L1 e o L2
+
+- **Data**: 2026-12-11
+- **Ideia (uma linha)**: Manter Alavria como o instrumento do clímax (a vara que Deus usa e depois quebra, nunca a salvação de Mário) e pagar na página o que o rascunho dos caps. 64 a 66 hoje só afirma: fixar a escala da força, plantar Varek por nome em uma fala solta e cedo na Metrópole, pagar o círculo partido no 64 e no 65, fazer Nolan reconhecer Koda no 65 e deixar o eco renanthao/Renath legível. Tudo em dose mínima, porque o que se planta agora é o que o L2 vai cobrar.
+- **Capítulos afetados**: 4 (L143 a L147, a conversa de Nolan e Koda em que Alavria e o renanthao já estão em fala; lugar preferido para a menção de Varek); 7 (L283) e 10, alternativas para a menção; 60 e 62 (a chegada da leva alavriana e, opcional, a assinatura física de Varek sem nome); 64 (o círculo partido na couraça e nos escudos; Varek invoca Renath); 65 (Nolan reconhece a marca e reconhece Koda; a queda de Genocydo ligada a Koda e a Terbs); 66 (a escala dos "seiscentos").
+- **Status**: capturada, **sem decisão** (amarelo do semáforo). Origem: conversa de 2026-12-11 sobre Alavria como "agente externo" do clímax. O autor corrigiu duas leituras minhas (o círculo partido já está na página, nos caps. 42, 48 e 58; o eco renanthao/Renath é proposital) e trouxe a direção da menção de Varek.
+- **Destino**: o plantio no cap. 4 cabe na revisão de abertura (caps. 1 a 4, prioridade do congelamento em `docs/handoff/estado-estrategico.md`); o resto, no checkpoint de bloco dos caps. 59 a 66, junto com a entrada acima (a perda no vão). Tudo antes do congelamento do L1: depois dele, as mudanças só absorvem para frente.
+- **Relação com o cânone**: `lugares/alavria.md` (destacamento oculto, "não há exército externo", incursão frontal só no L2; Varek morre com o destacamento no 66; renanthao e Renath, L68 a L72); `decisoes/2026-11-12-logistica-alavria.md` (tamanho da força, rota e chegada pendentes; "a tropa veio pelo mar"); `decisoes/2026-11-12-l2-escala-tempo.md` ("segunda onda de Alavria"); `decisoes/2026-11-12-l2-coalizao-hicse.md` (aliança instável entre Hícse e Renath); `personagens/varek.md`; `conceitos/renath.md`; `temas/sementes.md` #34 (o círculo partido "fica pago" pela confissão de Koda no 60 e pela vanguarda nos caps. finais); `conceitos/vonos.md` (plano de Vonos e Lunus, 2026-11-12).
+- **Alerta de guardrail**: risco 4 (tema claro cedo: a menção de Varek não pode explicar Alavria nem anunciar a invasão); risco 2 (Nolan ouve a lenda e descarta; reconhece a marca e Koda tarde: isso paga); risco 5 (mapa arrumado demais: um deus, uma facção, um chefe); teologia (Alavria não pode ser o que "salva" Mário: é o instrumento do juízo, e o que cala o destacamento é só o milagre, guardrails 1 e 2).
+
+**O que o texto já tem (conferido)**
+
+- **Círculo partido**: cap. 42 L115 (Mathias acha o fragmento: núcleo de metal escuro, fios em espiral, "um círculo partido"); cap. 48 L117 (Nolan o lê como obra de nação com metalurgia avançada; a mão de Koda vai ao colete); cap. 58 L81 e L83 (Nolan o apresenta à Assembleia). **Não aparece nos caps. 64 a 66.**
+- **Renanthao** nos caps. 4 (L147), 6, 49 e no epílogo; **Renath** por nome só nos caps. 64 e 66. **Varek** só nos caps. 64 e 66.
+- **Alavria** tem cerca de nove menções antes do cap. 64, contra 18 nos caps. 64 a 66. O leitor chega ao clímax com a nação pouco presente.
+
+**Escala da força (o ponto mais frágil)**
+
+- Cap. 60 (L40 a L50): cerca de cinquenta alavrianos armados, o "destacamento de Koda", sob as arcadas. Caps. 64 a 66: "centenas de soldados de infantaria pesada", "regimentos alavrianos", "quinhentos lanceiros e besteiros", "todos os seiscentos".
+- `lugares/alavria.md` diz o contrário: destacamento oculto, sem exército externo. Mas `decisoes/2026-11-12-logistica-alavria.md` deixa o tamanho em aberto (sugere vanguarda pequena e infantaria maior, em duas levas), e a decisão do L2 já chama a incursão do L2 de "segunda onda", o que supõe uma primeira. O texto que destoa é o `lugares/alavria.md`, o mais antigo.
+- **Opção A (inclinação):** manter a ordem de grandeza e mostrar a chegada. Os cerca de cinquenta do cap. 60 são os infiltrados; a leva da vanguarda desce o Cran à noite em barcaças dos Deltëra, com Koda (Mestre da Moeda) liberando os registros; uma ou duas frases no 62 ou no 64. `lugares/alavria.md` passa a dizer "primeira onda". A foz a "dois dias de barco" é só proposta (log de 2026-11-26) e precisa de confirmação.
+- **Opção B:** reduzir os números dos caps. 64 a 66 a um destacamento de verdade (vanguarda e infiltrados, na casa de uma centena). Preserva o `lugares/alavria.md`, mas encolhe o milagre, e o L2 escala por contraste.
+- **Opção C:** deixar como está. O leitor vê um exército que não viu chegar.
+- Conferir antes de decidir: se o número se amarra ao eco do sonho do cap. 1 (o `esquema-l1.md` fala em "eco exato da carnificina nos portões").
+
+**Varek (direção do autor, 2026-12-11)**
+
+- Uma menção solta, nos primeiros capítulos, ainda na Metrópole, numa conversa casual em que se fala de como Alavria é forte e de como tem um homem como Varek: grande, quase mito, quase lenda.
+- **Onde cabe (conferido no texto):** cap. 4, L143 a L147, logo depois de Nolan dizer que "os Alavrianos vão sentir o cheiro de rapina"; Alavria e o renanthao já estão na conversa, e o interlocutor é Koda, o espião que depois abre o portão (na releitura, quem conta a lenda é quem traz a tropa). O cap. 4 também cai na janela de revisão prioritária (caps. 1 a 4). Alternativas: cap. 7 L283 (Nolan e Koda falando dos "investimentos pesados na força militar" de Genocydo) e cap. 10 (jantar com Valinor, o general), onde a conversa é sobre os hegralianos e a fala teria de ser conduzida até lá.
+- **Regras:** só o nome, um traço físico e a dúvida ("conversa de porto"); nada de ozônio, armadura ou galvanismo (isso se paga no 64); sem Renath; Nolan ouve e descarta, sem sinal de que "isto vai importar"; a fala não termina em frase de efeito.
+- **Rascunho (NÃO inserido; função, não voz; o autor reescreve):** "— Dizem nos portos que Alavria tem um homem chamado Varek, grande como uma porta de estábulo, que atravessa uma fileira de lanceiros como quem atravessa trigo. — Koda fez um gesto vago, sem tirar os olhos do livro. — Conversa de marinheiro."
+- **Opcional, sem nome:** nos caps. 60 ou 62, um vulto muito maior que os outros entre os cerca de cinquenta, com cheiro de metal queimado. Kate não sabe quem é; o 64 paga.
+- **Pagamento:** cap. 64, primeira aparição de Varek. A lenda só impede que ele surja "do nada"; não promete nada.
+
+**Renath e o renanthao**
+
+- O autor confirmou: o renanthao leva o nome de Renath, de propósito (`lugares/alavria.md` L70 já registra). Falta a ligação chegar à página: Renath só aparece nos caps. 64 e 66, porque Alavria apareceu pouco antes. No L2 ele aparece mais (aliança instável entre Hícse e Renath).
+- **Dose mínima (inclinação):** deixar o eco renanthao/Renath como está até o 64, onde Varek invoca Renath, e no 65 Nolan, o homem de letras, liga o nome do metal ao nome do deus. Aprender o nome junto com o inimigo é mais forte que aprendê-lo antes.
+- **Dose maior (se o autor quiser Renath antes):** uma oração de glosa em fala de personagem, por exemplo no cap. 4 L147, em que Koda desdenha o "metal estrangeiro" dos diapasões: "o metal que eles batizaram com o nome do deus deles". O nome fica sem ser dito, o eco fica à vista.
+
+**Círculo partido e Koda no 65**
+
+- **Círculo partido:** no 64, a marca (traços retos e um círculo partido) aparece na couraça de Varek e nos escudos da vanguarda. No 65, Nolan, o único que examinou o fragmento, a reconhece. Isso fecha a semente 34 e paga o risco 2 (ele leu a pista como obra de "nação estrangeira" e descartou o aviso). Eco opcional: Mathias achou o fragmento (cap. 42); se estiver na praça, também a reconhece. Cuidado com a simetria arrumada demais.
+- **Koda:** no 65, Nolan reconhece que o sócio da conspiração dos caps. 4, 7 e 14 foi quem abriu o portão. Conferir antes o que o cap. 60 já entrega (a confissão parcial de Koda) para o 65 não repetir.
+- **Genocydo:** a morte dele por um capitão anônimo é ligada a escolhas dele: o confisco das terras dos Deltëra é o motivo de Koda, e o 65 já tem as "legiões de Terbs que nunca chegaram". Uma frase ligando as duas coisas faz da queda uma consequência, não um acaso.
+
+**Os elohins contra o que Mário traz (observação do autor)**
+
+- É tese, não defeito: todos os elohins perdem para o Nome acima do Limbo (a premissa do cap. 20). Mas contra "o que Mário traz" não é o mesmo que contra Mário: no canon, Vonos quer Mário como governante do Reino (`conceitos/renath.md`, tabela de agendas) e Lunus é parceiro do plano de Vonos de trazer terráqueos para governar (`conceitos/vonos.md` L71 a L74, decidido em 2026-11-12). Os motivos são diferentes: Vonos e Lunus usam, Terbs corrompe, Hícse quer guerra, Renath quer anexar.
+- Lunus, no canon, está com Vonos (parceiro do plano e, com Terbs, ajudou a prender Hícse em Gaviorn'l, `conceitos/vonos.md` L26). Ele só parece sem posição porque aparece nos caps. 7 e 10. Um Lunus em aberto de verdade mexe na decisão de 2026-11-12.
+
+**L1 e L2 (a pergunta do autor: o ajuste deve olhar os dois livros?)**
+
+- **Sim.** Os dois livros são uma história só, o L1 ainda não está congelado (os caps. 47 em diante seguem sem revisão) e o congelamento decidido no estado estratégico absorve para frente: o que o L2 precisa tem de ser plantado antes dele, e plantar custa uma frase, não uma reescrita.
+- **Plantar no L1 só o que o L2 paga, em dose mínima.** Varek: o nome e a lenda; o L2 recebe uma Alavria que perdeu o seu Golias. Renath: o eco do nome, que no L2 vira presença. O círculo partido: no L2 pode reaparecer na frota ou no selo da segunda onda, sem custo novo.
+- **Não explicar o L2 no L1** (risco 4). O leitor do L1 sabe que Alavria é forte e que Koda é espião; não precisa saber da segunda onda nem da aliança com Hícse.
+- **O L2 precisa escalar:** se o L1 mostra uma primeira onda de centenas, a frota e o porte da segunda onda têm de ser maiores. Vale registrar o número do L1 em `lugares/alavria.md` para o L2 saber de onde sobe.
+- **Varek morre no L1.** Isso abre uma pergunta que o L2 terá de responder: quem é o rosto de Alavria depois dele (Koda, que vai a Alavria, é candidato; não decidido).
+
+**Perguntas ao autor**
+
+1. Escala: A (manter a ordem de grandeza e mostrar a chegada, com `lugares/alavria.md` virando "primeira onda"), B (reduzir a um destacamento) ou C (deixar como está)?
+2. A menção de Varek vai no cap. 4 (Koda, depois do L143) ou no cap. 10 (Valinor)? Minha inclinação: cap. 4.
+3. Quer a assinatura física de Varek (vulto grande, cheiro de metal) nos caps. 60 ou 62, ou só o nome no cap. 4?
+4. Renath: eco implícito até o 64 e Nolan liga o nome no 65 (dose mínima), ou uma glosa já no cap. 4 (dose maior)?
+5. O círculo partido entra na couraça de Varek e nos escudos no 64, com Nolan reconhecendo no 65? E Mathias, se estiver na praça?
+6. O que o cap. 60 já entrega do que Koda fez, para o reconhecimento do 65 não repetir?
+7. Lunus: fica com Vonos (canon) ou em aberto?
+8. Quem é o rosto de Alavria no L2 depois de Varek? Pode ficar para o L2, mas a lenda do cap. 4 já cria a pergunta.
