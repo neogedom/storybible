@@ -694,16 +694,18 @@
 2. **Em quais capítulos?** No 66 (L23), onde a morte acontece. No 65 (L11 a L13), se for Genocydo: a morte do rei sai de lá. No 63 e no 64, se for preciso confirmar onde o rei e Benjamim estão. Nos caps. 59 a 63, se a escolha for um personagem que precisa ser plantado.
 3. **Qual o custo?** Cerca de 150 a 300 palavras no cap. 66 (1.307 palavras, que já precisa crescer) e, se for Genocydo, o mesmo tanto a menos no 65. Se for Genocydo, falta resolver o espaço: o 63 L11 e o 64 L41 põem o rei e Benjamim na tribuna da praça; o 65 L11 abre "Na tribuna real", mas o parágrafo seguinte fala de antecâmara e de trono de quartzo; e o 66 L55 já tem a coroa dele no chão da praça "após a morte do rei". Conferir onde o rei morre. Benjamim também precisaria sair da tribuna (hoje, 65 L15, escorrega "pelas passagens secretas da torre").
 4. **O que paga?** O guardrail 4 no clímax, hoje preenchido só pelo custo difuso (guerreiros dos Clãs mortos pelas bestas, ninguém se ajoelha, a coroa que nasce do medo); o risco 5 (o final deixa de ser limpo); o risco 1 (Mário vê a morte e ora sem saber se haverá resposta, em vez de só se render); e, se for Genocydo, o fio do cap. 52 (a graça oferecida a Kraviam e recusada) e o buraco de hoje (o rei morre fora de cena, por um capitão anônimo).
-5. **Cena exemplo** (esboço de função, não de voz; o autor reescreve na própria): "Mário terminou, e nada respondeu. Na tribuna, um capitão de capa verde puxou a cabeça do rei para trás. Genocydo procurou a praça com os olhos e achou o rapaz de joelhos no cadafalso. Moveu a boca, e o que saiu não era ornickenho; Mário não alcançou a frase. O machado de Varek descia, um palmo, meio palmo. Só então o zumbido parou."
+5. **Cena exemplo** (esboço de função, não de voz; o autor reescreve na própria): "Mário terminou, e nada respondeu. Na tribuna, um capitão de capa verde puxou a cabeça do rei para trás. Genocydo procurou a praça com os olhos e achou o rapaz de joelhos no cadafalso. Moveu a boca, e o que saiu não era ornickenho; Mário não alcançou a frase. O machado de Varek descia, um palmo, meio palmo. Só então o zumbido parou." (Esboço com Genocydo, que não é a perda de Mário; com outro personagem a estrutura da cena é a mesma.)
 
 **Quem pode morrer (checado contra o cânone)**
 
 | Candidato | Situação no cânone | Custo | Risco |
 | --- | --- | --- | --- |
-| Genocydo (Kraviam) | Já morre no L1; é o espelho de Mário; a graça oferecida a ele no cap. 52 fecha aqui | Mover a morte do 65 para o 66 e resolver o espaço (item 3) | Justiça poética (risco 5): a morte tem de ser sem dignidade e sem triunfo, Mário não pode sair satisfeito, e nenhuma fala sua termina em frase de efeito |
+| Genocydo (Kraviam) | Já morre no L1; é o espelho de Mário; a graça oferecida a ele no cap. 52 fecha aqui | Mover a morte do 65 para o 66 e resolver o espaço (item 3) | **Não é perda para Mário** (objeção do autor, 2026-12-11; a primeira versão desta tabela o tratava como a melhor opção, e o erro foi confundir peso com perda). É o inimigo e o carrasco, e para o leitor a morte é alívio: reforça a leitura "o vilão cai e o herói é coroado" (risco 5) em vez de quebrá-la. Só serve como luto de Mário por um inimigo (Ez 33:11), que o texto teria de ganhar. Pode morrer na praça por outro motivo (a morte fora de cena), mas não como a morte que quebra o encadeamento |
+| Decian | A perda de maior peso: cuida de Mário no L1, já está ferido pelo choque de Varek (64: "tossindo sangue"; 66: "costelas fraturadas"), e o milagre que mata seiscentos não o cura | O mais alto: o L2 de Decian (decisões de 2026-11-18 e 2026-12-07, a igreja dos Clãs, a carta a Gunad) perde o personagem, e Gunad e Lakand teriam de absorver o eixo | Só com decisão do autor sobre o L2 |
+| O curado de Tronk (cap. 24) | Sem nome; primeiro convertido genuíno ("Eu quero entender. Eu quero saber mais."); disse "A Metrópole levou tudo"; os convertidos de Tronk se perderam na fuga (cap. 25). Conferir no texto; os dados vêm do resumo da storybible | Nenhum no L2. Precisa de nome e de replantio nos caps. 60 a 63 (por exemplo, entre os que cantam o hino, 63 L35); a presença na praça se explica por ser da Metrópole | Peso menor que o de Decian, e só vira perda se o leitor o reconhecer; cuidado com a morte de figurante |
 | Karrk | Em seis capítulos (47, 58, 61, 63, 64, 66); a ficha deixa o L2 dele em aberto (pendência: o que as baixas do 64 fazem com a posição dele no conselho) | Tira dos Clãs o interlocutor diplomático antes da igreja do território; conferir com `insights/l2-igreja-dos-clas-liturgia-e-teologia-sem-tutela.md` | Mário mal o conhece; o peso é dos Clãs, não dele |
 | A mulher com a criança no colo (63 L35) | Anônima, plantada no hino | Baixo, não toca o L2 | Pouco peso, a menos que volte em mais uma cena (60 a 63) |
-| Kate, Lakand, Decian, Gunad, Orval, Piet, Koda, Benjamim, Nolan, Layla, Lupe'i | Todos têm função no L2 ou no epílogo (Kate morre pela mão de Lakand; Decian morre na guerra civil; Gunad é o eixo espiritual; Orval e Piet são o epílogo; Koda vai a Alavria; Benjamim e Nolan têm o pacto; Layla e Lupe'i entram no Remanescente) | Qualquer um deles mudaria o L2 | Fora, salvo decisão do autor de mexer no L2 |
+| Kate, Lakand, Gunad, Orval, Piet, Koda, Benjamim, Nolan, Layla, Lupe'i | Todos têm função no L2 ou no epílogo (Kate morre pela mão de Lakand; Gunad é o eixo espiritual; Orval e Piet são o epílogo; Koda vai a Alavria; Benjamim e Nolan têm o pacto; Layla e Lupe'i entram no Remanescente) | Qualquer um deles mudaria o L2 | Fora, salvo decisão do autor de mexer no L2 |
 
 **Condições para a morte funcionar**
 
@@ -715,8 +717,8 @@
 
 **Perguntas ao autor**
 
-1. Qual morte: Genocydo, Karrk, uma figura plantada, ou nenhuma?
-2. Se for Genocydo, ele morre na praça (e a morte sai do cap. 65)?
+1. Qual perda: Decian (peso máximo, com custo no L2), o curado de Tronk replantado (perda real, sem custo no L2), Karrk, ou nenhuma?
+2. Genocydo morre na praça (e a morte sai do cap. 65), à parte da escolha acima?
 3. Mário reage à morte antes da coroa, e quanto do cap. 66 vai para isso?
 4. Chamar o `consultor-teologico` para conferir as bases abaixo?
 
