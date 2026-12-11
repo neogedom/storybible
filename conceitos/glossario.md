@@ -3,7 +3,7 @@ type: Concept
 title: Glossário de Ornick
 description: Termos, nomes e conceitos do universo. Referência para ortografia e consistência terminológica.
 tags: [conceito, glossario, termos, ortografia]
-timestamp: 2026-07-24T12:00:00-03:00
+timestamp: 2026-12-10T22:45:00-03:00
 ---
 
 # Glossário de Ornick
@@ -20,7 +20,7 @@ timestamp: 2026-07-24T12:00:00-03:00
 | **Gnock**               | Leviantar atrófico nascido sem poder — produto RARO de hibridizações (canon 2026-08-12); o normal é nascer com potencial em um elemento. Em cena, Kate é o único gnock confirmado; Nolan chama Genocydo de gnock por engano (cap. 7: é humano, sem a marca do Ar) e não rotula como gnock os humanos dos burgos (decisão do autor, 2026-11-20) |
 | **Guarda civil**        | A guarda ordinária da cidade ("guarda civil da cidade", caps. 49 e 60; "guarda civil", caps. 50, 53 e 63): uma divisão **inferior**, comandada pelo Rei (decisão do autor, 2026-11-20). Os **Espadas da Lei** são a divisão de **elite** (leviantares da Chama, treinados pela linhagem Addorbek; o general é Valinor; Mathias é um). Os guardas da chancelaria são a guarda pessoal de Nolan, e os guardas de Genocydo, a guarda do rei. Nolan, Juiz da Metrópole, requisita a guarda civil (cap. 49). |
 | **Chancelaria**         | O gabinete e a guarda pessoal do magistrado (Nolan, Juiz da Metrópole): emite editais, sinetes e intimações, e custodia presos por instrução processual ("chancelaria da magistratura", cap. 49; "guardas da chancelaria", caps. 50 e 58). |
-| **Baronia**             | Unidade territorial senhorial do Reino (ex.: Saramant sob Devour, Mina de Quartzo sob Uorier, Baronia de Elysia no sudeste e Baronia de Gus fundada pelos Lupe'i no norte; decisão do autor em 2026-12-01, substituindo "capitania" em todo o L1). |
+| **Baronia**             | Unidade territorial senhorial do Reino (ex.: Saramant sob Devour, Mina de Quartzo sob Uorier, Baronia de Cerdän (de Elysia) no sudeste e Baronia de Gus fundada pelos Lupe'i no norte; decisão do autor em 2026-12-01, substituindo "capitania" em todo o L1). |
 | **Conselho do Trono**   | Gabinete restrito de Estado junto ao Rei, composto pelos cinco ministros/conselheiros: Nolan (Magistratura), Koda Deltëra (Tesouraria), Nuh d'Teraghar (Templo de Vonos), Valinor Addorbek (Espadas da Lei) e Edgard Lupe'i (Academia/Gus). Ver `grande-assembleia-e-guildas.md`. |
 | **Grande Assembleia**   | Plenário solene ou extraordinário de cinquenta cadeiras na Grande Câmara do Trono (cap. 14, L69; caps. 49, 53, 56, 58 e 59): 5 conselheiros do Trono, 6 comandantes de brigada, 7 mestres das Sete Guildas, 12 juízes presidentes das cortes civis e 20 senhores de baronias e cidades (com os assentos vagos de Saramant e da Mina no cap. 58). Reúne-se por convocação real ou pelo artigo quarto das Ordenanças da Fundação. Ver `grande-assembleia-e-guildas.md`. |
 | **Sete Guildas**        | As sete guildas de ofício da Metrópole com fachadas na Praça Central (prólogo, L3), tributadas pela Coroa (cap. 14, L49) e com sete assentos na Grande Assembleia (caps. 53 e 58): Lapidários e Relojoeiros, Ferreiros e Fundidores, Tintureiros, Curtidores e Seleiros, Tecelões e Mercadores de Panos, Canteiros e Carpinteiros, e Moleiros e Padeiros. Ver `grande-assembleia-e-guildas.md`. |
@@ -62,7 +62,8 @@ timestamp: 2026-07-24T12:00:00-03:00
 | Gaviorn'l          | Gaviornl, Gaviornal |
 | Lakand             | Lacand, Lakam       |
 | Lupe'i             | Lupei, Lupeí        |
-| Hícse              | Hicse, Hickse       |
+| Hícse              | Hicse, Hickse (no congelamento do L1, migrar para `Hïcse`; pendência `#21`) |
+| Cerdän             | Cerdan, Cerdán      |
 
 ## Termos de Produção (planejamento → prosa)
 
@@ -76,3 +77,4 @@ timestamp: 2026-07-24T12:00:00-03:00
 ## Regras de escrita (decisão do autor, 2026-11-21)
 
 - **Elohim, elohins**: não aparecem no Livro 1. No Livro 1 se diz "deuses". "Elohins" é termo do Livro 2.
+- **Ortografia do ornickenho (decisão do autor, 2026-12-10):** o ornickenho não usa acento agudo nem circunflexo; o **trema** marca a sílaba tônica sem alterar o timbre vocálico (ver [fonetica.md](fonetica.md)). A troca de `Hícse` → `Hïcse` fica para o congelamento do L1 (pendência `#21`).

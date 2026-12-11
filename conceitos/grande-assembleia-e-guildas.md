@@ -1,10 +1,10 @@
 ---
 type: Concept
 title: Grande Assembleia e as Sete Guildas da Metrópole
-description: Estrutura institucional do Reino de Genocydo: distinção entre o Conselho do Trono (5 ministros) e a Grande Assembleia (50 cadeiras na Grande Câmara), e a composição das Sete Guildas de Ofício da Metrópole.
+description: "Estrutura institucional do Reino de Genocydo: distinção entre o Conselho do Trono (5 ministros) e a Grande Assembleia (50 cadeiras na Grande Câmara), e a composição das Sete Guildas de Ofício da Metrópole."
 tags: [conceito, instituicoes, conselho, grande-assembleia, guildas, metropole, L1, L2]
 resource: https://github.com/neogedom/storybible/blob/main/conceitos/grande-assembleia-e-guildas.md
-timestamp: 2026-12-01T14:00:00-03:00
+timestamp: 2026-12-10T22:45:00-03:00
 ---
 
 # Grande Assembleia e as Sete Guildas da Metrópole
@@ -45,7 +45,7 @@ Plenário solene e extraordinário do Reino, reunido na **Grande Câmara do Tron
 | **Comando Militar** | **6** | Seis comandantes de brigada no flanco direito, ao lado de Valinor (`cap. 58, L5`) |
 | **Guildas da Metrópole** | **7** | Os mestres das Sete Guildas de Ofício (`prólogo, L3`; `cap. 14, L49`; `cap. 53, L37`; `cap. 58, L5`) |
 | **Cortes Civis** | **12** | Os juízes presidentes das cortes civis do Reino (`cap. 58, L5`; `cap. 59, L39`) |
-| **Baronias e Cidades** | **20** | Os senhores das demais baronias e cidades históricas do Reino (`cap. 58, L3 e L7`: Saramant, Mina de Quartzo, Baronia de Elysia, Duannis, Valoran, Ilton, Porto Sul e demais domínios; a Baronia de Gus teve seu assento territorial cassado — ver abaixo) |
+| **Baronias e Cidades** | **20** | Os senhores das demais baronias e cidades históricas do Reino (`cap. 58, L3 e L7`: Saramant, Mina de Quartzo, Baronia de Cerdän (Elysia), Duannis, Valoran, Ilton, Porto Sul e demais domínios; a Baronia de Gus teve seu assento territorial cassado — ver abaixo) |
 | **Total** | **50** | Semicírculo completo da Grande Câmara do Trono |
 
 #### Assentos vagos e assento cassado na sessão do cap. 58

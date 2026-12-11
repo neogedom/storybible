@@ -669,3 +669,11 @@
 - **Decidido (2026-12-07)**: [2026-12-07-l2-decian-diversidade-como-dom.md](../decisoes/2026-12-07-l2-decian-diversidade-como-dom.md).
 - **Alerta de guardrail**: tema claro cedo demais (o L1 planta em gesto, sem moral); voz (sem jargão moderno, nenhuma fala em aforismo); teologia (não pode virar Deus confirmando o plano do personagem, e tem de custar; Deus aceita a igreja sem milagre que vença o ataque); a forma de Decian não vira violência; final justo demais.
 - **Relação com o cânone**: `personagens/decian.md`; `decisoes/2026-11-17-l2-os-doze-anos-em-resumo-e-a-partida-de-gunad.md`; `decisoes/2026-11-18-l2-milagres-passam-de-mario-a-decian-e-gunad.md`; `conceitos/segregacao.md`; `temas/sementes.md` (#36); `temas/arcos-por-livro.md`.
+
+### 2026-12-10: Nome falso de Benjamim Cressadar e costume de nomes de fachada em Plyshar
+
+- **Data**: 2026-12-10
+- **Ideia (uma linha)**: Trazer para o texto o fato canônico de que "Benjamim Cressadar" não é o nome real do feiticeiro (`Phegatvagrorn Lyshaazorruul`, em `personagens/benjamim.md:12`), acrescentando a observação cultural de que os nativos de Plyshar adotam nomes de fachada fora de sua ilha — *"talvez para esconderem quem realmente são"*.
+- **Status**: **aceita e aplicada em 2026-12-10** em `Livro/Livro 1/capitulo7.md:63` e `epilogo.md:29–31` (PR #44), além do registro geográfico/de personagem (**Plyshar** e **Vitysh** no mesmo arquipélago ao norte) em `lugares/landorp.md`, `lugares/mapa-do-reino.md` e `personagens/benjamim.md` (PR #29).
+- **Destino**: concluída (`cap. 7:63`, `epílogo:29–31`, `lugares/landorp.md`, `lugares/mapa-do-reino.md` e `personagens/benjamim.md`).
+- **Relação com o cânone**: `personagens/benjamim.md:12, 21–23`; `conceitos/terbs.md:71` (único de Plyshar no Reino); `lugares/landorp.md:18`; `lugares/mapa-do-reino.md:67, 123`.

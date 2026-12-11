@@ -3,7 +3,7 @@ type: Concept
 title: Terbs
 description: Elohim da Corrupção/Apoteose. Promete poder, cria vampiros, joga dos dois lados da Guerra Milenar.
 tags: [conceito, elohim, terbs, corrupcao, apoteose]
-timestamp: 2026-07-24T12:00:00-03:00
+timestamp: 2026-12-10T08:40:00-03:00
 ---
 
 # Terbs
@@ -64,6 +64,11 @@ por pacto de poder nem negação da cruz.
 aos Clãs de Sangue (cap. 43). Estruzzo o chama de "Rei fantoche" porque
 Terbs o move por meio de Benjamim Cressadar. Nolan não é signatário desse
 contrato; o pacto dele com Terbs, no final do L1, é um evento separado.
+
+## Símbolo e culto no Reino (decisão do autor, 2026-12-10, Rodada 58)
+
+- **Símbolo canônico (`c58-27`):** a **serpente entrelaçada**, estampada no estandarte negro dos clérigos na Grande Assembleia (`cap. 58:53`) e no sinete do pacto (`epílogo:21`).
+- **Clérigos no Reino (`c58-11`, `c58-27`):** [Benjamim Cressadar](/personagens/benjamim.md) é o **único** natural/clérigo de Plyshar no Reino. Os demais clérigos e acólitos de túnica púrpura que o acompanham (`caps. 48:135`, `58:53`, `59:67`) são convertidos locais do próprio Reino, não estrangeiros de Plyshar.
 
 ## Relações
 

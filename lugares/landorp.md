@@ -4,7 +4,7 @@ title: Landorp
 description: Cidade-estado ou reino estrangeiro, fora do Reino de Genocydo, onde estudantes derrubaram uma coroa e implantaram conselhos que falharam.
 tags: [lugar, estrangeiro, landorp, hegralismo]
 resource: https://github.com/neogedom/storybible/blob/main/lugares/landorp.md
-timestamp: 2026-11-14T22:00:00-03:00
+timestamp: 2026-12-10T22:55:00-03:00
 ---
 
 # Landorp
@@ -15,7 +15,7 @@ timestamp: 2026-11-14T22:00:00-03:00
 
 ## Posição e papel (decisão do autor, 2026-11-14)
 
-- Não é do Reino. Fica fora do mapa, como seta ao norte, além-mar, junto de Garyun e Vitysh, de onde vem o hegralismo (`conceitos/glossario.md`).
+- Não é do Reino. Fica fora do mapa, como seta ao norte, além-mar, junto de Garyun e do arquipélago que reúne **Vitysh** (de onde vem o hegralismo, `conceitos/glossario.md`) e **Plyshar** (ilha de origem de [Benjamim Cressadar](/personagens/benjamim.md); decisão do autor em 2026-12-10).
 - Exemplo, para Nolan, de revolta estudantil que derruba uma coroa.
 
 ## Em aberto

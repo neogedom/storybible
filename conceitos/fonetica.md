@@ -3,7 +3,7 @@ type: Concept
 title: Dicionário Fonético
 description: Pronúncia canônica dos nomes de Ornick. Substituir termos originais pela versão fonética na leitura (humana ou TTS).
 tags: [conceito, fonetica, pronuncia, nomes]
-timestamp: 2026-07-24T12:00:00-03:00
+timestamp: 2026-12-10T22:45:00-03:00
 ---
 
 # Dicionário Fonético
@@ -47,6 +47,17 @@ timestamp: 2026-07-24T12:00:00-03:00
 | Gerdialias      | Gerdiálias    |       |
 | Dagmar          | Dagmár        |       |
 | Ornickenho      | Ornikênho     |       |
+| Cerdän          | Cerdán        | Baronia de Elysia; trema marca a sílaba tônica (decisão 2026-12-10) |
+| Hïcse           | Hícse         | Forma futura para o congelamento do L1 (atualmente `Hícse` em 14 ocorrências; pendência #21) |
+
+---
+
+## Ortografia do ornickenho — regra do trema (decisão do autor, 2026-12-10)
+
+- A língua ornickenha não usa acento agudo (`´`) nem circunflexo (`^`).
+- Quando a grafia de um termo ou nome próprio ornickenho precisa indicar a sílaba tônica, usa-se **trema** (`ä, ë, ï, ö, ü`), **sem alterar o timbre da vogal** (como já ocorre em `Deltëra` / *Deltéra*, `Daërunmege` / *Daérunmedh*, `Künervs` / *Kúnervs* e `Cerdän` / *Cerdán*).
+- Regra econômica: não exige inserir trema em nomes ornickenhos consolidados sem diacrítico (`Vonos`, `Valoran`, `Saramant`, `Valinor`, `Elysia` etc.).
+- A troca retroativa de `Hícse` → `Hïcse` (único nome ornickenho com acento agudo no L1, 14 ocorrências em 8 arquivos + Story Bible) foi adiada pelo autor para o passe em lote do congelamento do L1 (`Livro/docs/handoff/pendencias-adiadas.md`, pendência `#21`).
 
 ---
 
