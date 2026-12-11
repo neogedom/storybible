@@ -669,3 +669,15 @@
 - **Decidido (2026-12-07)**: [2026-12-07-l2-decian-diversidade-como-dom.md](../decisoes/2026-12-07-l2-decian-diversidade-como-dom.md).
 - **Alerta de guardrail**: tema claro cedo demais (o L1 planta em gesto, sem moral); voz (sem jargão moderno, nenhuma fala em aforismo); teologia (não pode virar Deus confirmando o plano do personagem, e tem de custar; Deus aceita a igreja sem milagre que vença o ataque); a forma de Decian não vira violência; final justo demais.
 - **Relação com o cânone**: `personagens/decian.md`; `decisoes/2026-11-17-l2-os-doze-anos-em-resumo-e-a-partida-de-gunad.md`; `decisoes/2026-11-18-l2-milagres-passam-de-mario-a-decian-e-gunad.md`; `conceitos/segregacao.md`; `temas/sementes.md` (#36); `temas/arcos-por-livro.md`.
+
+### 2026-12-10: Nome falso de Benjamim Cressadar e costume de nomes de fachada em Plyshar
+
+- **Data**: 2026-12-10
+- **Ideia (uma linha)**: Trazer para o texto o fato canônico de que "Benjamim Cressadar" não é o nome real do feiticeiro (`Phegatvagrorn Lyshaazorruul`, em `personagens/benjamim.md:12`), acrescentando a observação cultural de que os nativos de Plyshar adotam nomes de fachada fora de sua ilha — *"talvez para esconderem quem realmente são"*.
+- **Status**: ideia registrada pelo autor (2026-12-10); aguardando escolha do local e POV.
+- **Candidatos no L1**:
+  1. `cap. 7:63` (POV Nolan, jogo de xadrez com Genocydo — **melhor encaixe**: Nolan já diz literalmente `"Além disso, ninguém sabe mais nada sobre ele."` ao tentar semear desconfiança no rei; observar que o trecho cita "o arquipélago" de Vitysh/Landorp, distinguindo Plyshar se necessário).
+  2. `cap. 4:155` (POV Nolan falando a Koda nas catacumbas: `"Cressadar e seus dogmas bizarros de Plyshar"`).
+  3. `cap. 62:33` (POV Kate na fresta sob o cadafalso, lembrando das aulas/venda em Saramant — ainda não revisado) ou `epílogo:11–31` (eco irônico de Nolan aceitando o sinete de um homem cujo nome real nem conhece — ainda não revisado).
+- **Destino**: L1 (escolha do autor entre toque pontual em cap. fechado ou entrada em `cap. 62`/`epílogo`) + `personagens/benjamim.md` (costume cultural de Plyshar, se confirmado).
+- **Relação com o cânone**: `personagens/benjamim.md:12`; `conceitos/terbs.md:71` (único de Plyshar no Reino).

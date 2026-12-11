@@ -3,7 +3,7 @@ type: Character
 title: Valinor Addorbek
 description: General dos Espadas da Lei, sogro de Nolan. Defende a Coroa como instituição.
 tags: [personagem, general, espadas-da-lei, L1]
-timestamp: 2026-07-24T12:00:00-03:00
+timestamp: 2026-12-10T22:45:00-03:00
 ---
 
 # Valinor Addorbek
@@ -13,6 +13,8 @@ timestamp: 2026-07-24T12:00:00-03:00
 Valinor Addorbek é o General dos Espadas da Lei, sogro de Nolan (pai de
 Dagmar) e membro do Conselho. Defende a Coroa como instituição, não Genocydo
 como homem.
+
+Sob a rigidez militar e institucional em serviço (`caps. 14, 48, 58, 59, 65`), Valinor mantém uma vida privada marcadamente **hedonista**: aprecia os banquetes e benesses patrocinados por Genocydo (`cap. 7:283`), come com gula desinibida à mesa familiar (`cap. 10:61, 67, 125`) e frequenta prostitutas chamando-as de "trabalho", motivo de desprezo explícito de Dagmar (`cap. 17:105–107`; `cap. 22:61`). Essa dupla face explica tanto o apego inicial ao reinado de Genocydo quanto o rigor com que separa a honra da farda de sua conduta pessoal.
 
 ## Arco
 

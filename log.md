@@ -1,12 +1,15 @@
 # Log de Atualizações
 
-## 2026-12-10 (rodada 58 — /fechar-rodada: Terbs, Benjamim único de Plyshar e baronia de Elysia)
+## 2026-12-10 (rodada 58 — /fechar-rodada + revisão do PR #44: Terbs, Baronia de Cerdän, regra do trema, Valinor e insight de Benjamim)
 
-- **Fechamento da Rodada 58 (`ccr-ag-rodada58`):** aplicadas **44** decisões em `Livro/Livro 1/capitulo58.md` (incluindo o fechamento de `c58-09` e `c58-16`), **2** adiadas (`c58-45`, `c58-46` registradas como `#19` e `#20` em `Livro/docs/handoff/pendencias-adiadas.md`) e **0** dúvidas em aberto.
+- **Fechamento da Rodada 58 (`ccr-ag-rodada58`):** aplicadas **44** decisões em `Livro/Livro 1/capitulo58.md` (incluindo o fechamento de `c58-09` e `c58-16`), **2** adiadas (`c58-45`, `c58-46` registradas como `#19` e `#20` em `Livro/docs/handoff/pendencias-adiadas.md`) e **0** dúvidas em aberto; lote completo de review do PR #44 tratado (`20/20` threads resolvidas) e troca retroativa `Hícse` → `Hïcse` registrada como pendência `#21` para o congelamento do L1.
 - **Canon atualizado nesta branch (`storybible`):**
   - [conceitos/terbs.md](conceitos/terbs.md): canonizado o emblema da **serpente entrelaçada** (`c58-27`, `cap. 58:53`, `epílogo:21`) e registrado que os demais clérigos de túnica púrpura no Reino (`caps. 48, 58, 59`) são convertidos locais (`c58-11`, `c58-27`).
   - [personagens/benjamim.md](personagens/benjamim.md): registrado que Benjamim Cressadar é o **único** natural/clérigo de Plyshar no Reino (`c58-11`, `c58-27`).
-  - [personagens/elysia.md](personagens/elysia.md): corrigido que **a baronia de Elysia não passa fome — quem passa fome é a Metrópole**, com a safra retida além do bloqueio dos Clãs na estrada sul (`c58-12`).
+  - [personagens/elysia.md](personagens/elysia.md), [lugares/mapa-do-reino.md](lugares/mapa-do-reino.md), [lugares/valoran.md](lugares/valoran.md) e [conceitos/grande-assembleia-e-guildas.md](conceitos/grande-assembleia-e-guildas.md): corrigido que **a baronia não passa fome — quem passa fome é a Metrópole**, com a safra retida além do bloqueio dos Clãs na estrada sul (`c58-12`), e batizada oficialmente a baronia de Elysia como **Baronia de Cerdän** (pronúncia: *Cerdán*; aplicada também em `Livro/Livro 1/capitulo48.md:81`, `capitulo56.md:17` e `capitulo58.md:7, 33`).
+  - [conceitos/fonetica.md](conceitos/fonetica.md) e [conceitos/glossario.md](conceitos/glossario.md): formalizada a **regra ortográfica do trema em ornickenho** (sem acento agudo nem circunflexo; trema marca a sílaba tônica sem alterar timbre vocálico; entradas de `Cerdän` → *Cerdán* e `Hïcse` → *Hícse*, com troca de `Hícse` no L1 adiada para o congelamento na pendência `#21`).
+  - [personagens/valinor.md](personagens/valinor.md): documentado o **hedonismo privado** de Valinor Addorbek (`caps. 7:283`, `10:61, 67, 125`, `17:105–107` e `22:61`) em contraste com sua rigidez militar/institucional em serviço.
+  - [insights/_inbox.md](insights/_inbox.md): capturada a ideia de trazer para o texto o **nome falso de Benjamim Cressadar** e o costume de Plyshar de adotar nomes de fachada (candidatos mapeados em `caps. 7:63`, `4:155`, `62:33` e `epílogo:11–31`).
 
 ## 2026-12-08 (4ª a 10ª rodadas: olfato em dois degraus, cena do cap. 57 L19, arco de Decian no L2, igreja dos Clãs, forma de Decian, carta a Gunad, a igreja sem tutela, o ataque aos Clãs que ficam no Reino, a correção do lugar da igreja, as duas frentes do ataque e a igreja do território sem batismo até Decian explicar Jesus)
 
