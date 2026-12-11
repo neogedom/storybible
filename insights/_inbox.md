@@ -677,3 +677,47 @@
 - **Status**: **aceita e aplicada em 2026-12-10** em `Livro/Livro 1/capitulo7.md:63` e `epilogo.md:29–31` (PR #44), além do registro geográfico/de personagem (**Plyshar** e **Vitysh** no mesmo arquipélago ao norte) em `lugares/landorp.md`, `lugares/mapa-do-reino.md` e `personagens/benjamim.md` (PR #29).
 - **Destino**: concluída (`cap. 7:63`, `epílogo:29–31`, `lugares/landorp.md`, `lugares/mapa-do-reino.md` e `personagens/benjamim.md`).
 - **Relação com o cânone**: `personagens/benjamim.md:12, 21–23`; `conceitos/terbs.md:71` (único de Plyshar no Reino); `lugares/landorp.md:18`; `lugares/mapa-do-reino.md:67, 123`.
+
+### 2026-12-11: Cap. 66, uma morte em cena no vão entre a prece e o zumbido (quebra do encadeamento prece e resposta)
+
+- **Data**: 2026-12-11
+- **Ideia (uma linha)**: dentro do vão do cap. 66 (depois de "Mário terminou, e nada respondeu" e antes de o zumbido parar), alguém que importa morre em cena, por mão humana, de modo que a prece não é seguida de resposta e sim de perda, e o milagre chega depois do preço, sem compensá-lo (a fórmula do cap. 20: "ela morre, e apesar disso o bebê vive").
+- **Capítulos afetados**: 66 (L23, o vão); 65 (L11 a L13, a morte do rei, se a escolha for ele); 63 (L11) e 64 (L41), onde o rei e Benjamim estão na tribuna da praça; 59 a 63, se a escolha for um personagem a plantar.
+- **Status**: capturada, **sem decisão** (amarelo do semáforo). Origem: a avaliação do projeto pedida pelo autor em 2026-12-11 (leitura de IA, sem beta) apontou que o clímax se lê como "salvo no último segundo" e que a sequência prece, resposta e coroa se lê como causa e efeito; o autor perguntou se a quebra pode ser "uma morte importante depois da oração de Mário".
+- **Destino**: checkpoint de bloco dos caps. 59 a 66 (fronteira de ato, com o Arquiteto de Densidade completo), antes de revisar esses capítulos. Se aceita, a cena é reescrita no rascunho antes da revisão.
+- **Relação com o cânone**: `conceitos/milagre.md` ("O Custo como Testemunho": o milagre chega depois do preço, sem compensá-lo; guardrails 1 a 4; "Cap. 66, o vão", decisão do autor: a prece é ocasião, Deus é a causa); cap. 20 (Dagmar morre, o bebê vive); cap. 52 (a graça oferecida a Kraviam, que entende e recusa; `temas/arco-stc.md`, Noite Escura); cap. 63 L11 (Genocydo e Benjamim na tribuna da praça) e L35 (a mulher com a criança no colo que se junta ao hino); cap. 64 L41; cap. 65 L11 a L15; cap. 66 L23 e L55; `personagens/karrk.md` (pendências); `temas/esquema-l2.md` e `temas/arcos-por-livro.md` (quem precisa estar vivo no L2); `decisoes/2026-11-20-prologo-so-a-falha-e-epilogo-so-orval-e-piet.md`.
+- **Alerta de guardrail**: teologia (a morte não pode virar preço do milagre nem punição, guardrail 4; o milagre não pode vingá-la nem confirmá-la, guardrails 1 e 2); risco estrutural 5 (final justo demais: a morte do vilão como justiça poética); voz (nenhuma fala final em aforismo ou frase de efeito).
+
+**Desenvolvimento**
+
+1. **O que muda?** O vão do cap. 66 já é decisão do autor, mas hoje só contém o machado descendo ("um palmo, meio palmo"), e o livramento ainda chega antes do golpe, o que mantém a leitura de "último segundo". A ideia dá conteúdo ao vão: uma morte em cena, por mão humana, antes de o zumbido parar. A prece deixa de ter resposta imediata e passa a ter perda; o milagre vem depois, sem desfazer a perda. É a fórmula do cap. 20 aplicada ao clímax. Não resolve sozinha o duplo último segundo (o resgate de Orval no cap. 64 e o zumbido no 66); só torna visível o custo do segundo.
+2. **Em quais capítulos?** No 66 (L23), onde a morte acontece. No 65 (L11 a L13), se for Genocydo: a morte do rei sai de lá. No 63 e no 64, se for preciso confirmar onde o rei e Benjamim estão. Nos caps. 59 a 63, se a escolha for um personagem que precisa ser plantado.
+3. **Qual o custo?** Cerca de 150 a 300 palavras no cap. 66 (1.307 palavras, que já precisa crescer) e, se for Genocydo, o mesmo tanto a menos no 65. Se for Genocydo, falta resolver o espaço: o 63 L11 e o 64 L41 põem o rei e Benjamim na tribuna da praça; o 65 L11 abre "Na tribuna real", mas o parágrafo seguinte fala de antecâmara e de trono de quartzo; e o 66 L55 já tem a coroa dele no chão da praça "após a morte do rei". Conferir onde o rei morre. Benjamim também precisaria sair da tribuna (hoje, 65 L15, escorrega "pelas passagens secretas da torre").
+4. **O que paga?** O guardrail 4 no clímax, hoje preenchido só pelo custo difuso (guerreiros dos Clãs mortos pelas bestas, ninguém se ajoelha, a coroa que nasce do medo); o risco 5 (o final deixa de ser limpo); o risco 1 (Mário vê a morte e ora sem saber se haverá resposta, em vez de só se render); e, se for Genocydo, o fio do cap. 52 (a graça oferecida a Kraviam e recusada) e o buraco de hoje (o rei morre fora de cena, por um capitão anônimo).
+5. **Cena exemplo** (esboço de função, não de voz; o autor reescreve na própria): "Mário terminou, e nada respondeu. Na tribuna, um capitão de capa verde puxou a cabeça do rei para trás. Genocydo procurou a praça com os olhos e achou o rapaz de joelhos no cadafalso. Moveu a boca, e o que saiu não era ornickenho; Mário não alcançou a frase. O machado de Varek descia, um palmo, meio palmo. Só então o zumbido parou."
+
+**Quem pode morrer (checado contra o cânone)**
+
+| Candidato | Situação no cânone | Custo | Risco |
+| --- | --- | --- | --- |
+| Genocydo (Kraviam) | Já morre no L1; é o espelho de Mário; a graça oferecida a ele no cap. 52 fecha aqui | Mover a morte do 65 para o 66 e resolver o espaço (item 3) | Justiça poética (risco 5): a morte tem de ser sem dignidade e sem triunfo, Mário não pode sair satisfeito, e nenhuma fala sua termina em frase de efeito |
+| Karrk | Em seis capítulos (47, 58, 61, 63, 64, 66); a ficha deixa o L2 dele em aberto (pendência: o que as baixas do 64 fazem com a posição dele no conselho) | Tira dos Clãs o interlocutor diplomático antes da igreja do território; conferir com `insights/l2-igreja-dos-clas-liturgia-e-teologia-sem-tutela.md` | Mário mal o conhece; o peso é dos Clãs, não dele |
+| A mulher com a criança no colo (63 L35) | Anônima, plantada no hino | Baixo, não toca o L2 | Pouco peso, a menos que volte em mais uma cena (60 a 63) |
+| Kate, Lakand, Decian, Gunad, Orval, Piet, Koda, Benjamim, Nolan, Layla, Lupe'i | Todos têm função no L2 ou no epílogo (Kate morre pela mão de Lakand; Decian morre na guerra civil; Gunad é o eixo espiritual; Orval e Piet são o epílogo; Koda vai a Alavria; Benjamim e Nolan têm o pacto; Layla e Lupe'i entram no Remanescente) | Qualquer um deles mudaria o L2 | Fora, salvo decisão do autor de mexer no L2 |
+
+**Condições para a morte funcionar**
+
+1. Dentro do vão: depois da prece, antes do zumbido. Antes da prece não quebra o encadeamento; depois do zumbido vira pagamento.
+2. Por mão humana. Nunca pelo milagre, nunca como "preço" nomeado, para Deus não aparecer como quem leva o aliado.
+3. Sem ligação em cena: o narrador não une a morte e o milagre, e ninguém diz que Deus levou ou vingou. Se um personagem ler como vingança, é leitura dele (como Kate lê o milagre como poder).
+4. Sem defeito de prece: nada sugere que ela chegaria a tempo se Mário tivesse orado antes ou melhor.
+5. Sem alívio: o milagre chega e a morte fica ("interrompe o veredito, não apaga a fatura").
+
+**Perguntas ao autor**
+
+1. Qual morte: Genocydo, Karrk, uma figura plantada, ou nenhuma?
+2. Se for Genocydo, ele morre na praça (e a morte sai do cap. 65)?
+3. Mário reage à morte antes da coroa, e quanto do cap. 66 vai para isso?
+4. Chamar o `consultor-teologico` para conferir as bases abaixo?
+
+**Bases bíblicas e confessionais citadas (de memória, a conferir fora da sessão):** Confissão de Westminster V.3 (Deus age por meios, mas é livre para agir sem eles, acima deles ou contra eles); Dn 3:17-18 ("se não"); Hb 11:35-38 (alguns foram livrados, outros não aceitaram o livramento); Mt 27:42 ("desça da cruz"); Jo 6:15 (Jesus se retira para não ser feito rei); Mt 4:8-9; 2 Rs 19:35 e 2 Cr 20 (Senaqueribe e Josafá). A palavra de Hb 11:35 na ARA é "livramento", e na conversa da avaliação saiu "resgate".

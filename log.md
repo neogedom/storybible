@@ -1,5 +1,12 @@
 # Log de Atualizações
 
+## 2026-12-11 (avaliação do projeto e ideia do vão do cap. 66)
+
+- **Pedido do autor**: avaliação técnica e mercadológica do projeto; depois, "salvo no último segundo" no clímax e a pergunta se a quebra do encadeamento prece e resposta pode ser "uma morte importante depois da oração de Mário". O autor mandou registrar no inbox.
+- **Registrado**: `insights/_inbox.md`, entrada "Cap. 66, uma morte em cena no vão entre a prece e o zumbido" (capturada, sem decisão; destino: checkpoint de bloco dos caps. 59 a 66). Cinco perguntas, tabela de candidatos checada contra o L2 e o epílogo, cinco condições e quatro perguntas ao autor.
+- **Achado de continuidade, a conferir**: o cap. 63 L11 e o 64 L41 põem Genocydo e Benjamim na tribuna da praça; o 65 L11 mata o rei em "antecâmara" e "trono de quartzo"; o 66 L55 tem a coroa dele no chão da praça.
+- **Nada aplicado no livro.** Referências bíblicas e confessionais da entrada vieram de memória e seguem a conferir.
+
 ## 2026-12-10 (rodada 58 — /fechar-rodada + revisão do PR #44: Terbs, Baronia de Cerdän, regra do trema, Valinor e insight de Benjamim)
 
 - **Fechamento da Rodada 58 (`ccr-ag-rodada58`):** aplicadas **44** decisões em `Livro/Livro 1/capitulo58.md` (incluindo o fechamento de `c58-09` e `c58-16`), **2** adiadas (`c58-45`, `c58-46` registradas como `#19` e `#20` em `Livro/docs/handoff/pendencias-adiadas.md`) e **0** dúvidas em aberto; lote completo de review do PR #44 tratado (`20/20` threads resolvidas) e troca retroativa `Hícse` → `Hïcse` registrada como pendência `#21` para o congelamento do L1.
