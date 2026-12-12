@@ -1,5 +1,11 @@
 # Log de Atualizações
 
+## 2026-12-12 (rodada 59 — /fechar-rodada: reescrita do cap. 59 e casa Tanässer)
+
+- **Fechamento da Rodada 59 (`ccr-ag-rodada59`):** aplicadas **34** decisões em `Livro/Livro 1/capitulo59.md` (Blocos 1, 2 e 3 reescritos com reações das bancadas, Nuh d'Teraghar, Elysia, Edgard Lupe'i, Koda, Karrk, Benjamim e recuo dos 4 rampillas/Ossan preservando sobrevida para o cap. 65), **1** adiada (`c59-37`, `Hícse` → `Hïcse` na pendência `#21`), **3** dúvidas mantidas em aberto (`c59-24` defesa sobre Dagmar/prata raspada, `c59-25` sinal de acionamento dos rampillas e `c59-38` suficiência da semente de Mathias) e **1** sem marcação (`c59-39`, Mini-INGEST/baixa da `#19` e plantio prévio de `Tanässer`).
+- **Canon atualizado nesta branch (`storybible`, decisão `c59-15`):**
+  - [personagens/genocydo.md](personagens/genocydo.md), [temas/timeline.md](temas/timeline.md), [conceitos/glossario.md](conceitos/glossario.md), [personagens/nolan.md](personagens/nolan.md) e [personagens/koda.md](personagens/koda.md): precisado que o **Antigo Rei** chama-se **Genocydo Tanässer**, pai de **Vicent Tanässer**, **Gabbriel Tanässer** e **Sylvana Tanässer** (Vicent e Gabbriel são os irmãos do sonho de Mário no cap. 1, ligados à ação de Lunus para prender Hícse e vencer a Guerra Milenar), enquanto **Genocydo I** é o título real de **Mark Kraviam**.
+
 ## 2026-12-11 (avaliação do projeto e ideia do vão do cap. 66)
 
 - **Pedido do autor**: avaliação técnica e mercadológica do projeto; depois, "salvo no último segundo" no clímax e a pergunta se a quebra do encadeamento prece e resposta pode ser "uma morte importante depois da oração de Mário". O autor mandou registrar no inbox.
