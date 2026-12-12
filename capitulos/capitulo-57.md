@@ -41,7 +41,7 @@ Kate, Lakand, Decian, Orval e os quarenta artífices de Gus avançam em fila pel
 - **Erosão de Lakand (`personagens/lakand.md`):** a regra `"a forma segue a voz"` (`cap. 31:121`) opera pelo silêncio de Kate (`L79`); Lakand passa a lobo pleno sem falar mais no capítulo.
 - **Continuidade material (`cap. 51:13, 39` e `cap. 46:69`):** feltro dos remos, banha de carneiro das roldanas e condutos do aqueduto marcados por Nolan em Gus são pagos em cena.
 - **Fome na Metrópole (`cap. 48`, `cap. 56:17`):** primeiro indício físico direto para Kate de que a escassez atingiu até os guardas da corte, contrariando a imagem de fartura passada por Benjamim e Gaviorn'l.
-- **Descolamento no ramo sul (`cap. 57:101-105`):** ao alcançar a rede seca superior, Kate manda Orval destacar cinco homens para o ramo sul rumo à saída da rampa do castelo; Orval escolhe cinco dos homens vindos da Mina — os que não recuaram diante do sangue no posto e carregam a caixa menor com serrote de fita e calços de reserva. Dá origem à célula sapadora que se separa antes da subida da coluna principal.
+- **Descolamento no ramo sul (`cap. 57:101-109`):** ao alcançar a rede seca superior, Kate pede cinco homens para o ramo sul rumo à saída da rampa do castelo; antes que Orval aponte alguém, cinco dos vindos da Mina se oferecem com a caixa menor de serra sobressalente e calços de reserva (preservando Orval fora de qualquer suspeita de conluio). Dá origem à célula sapadora que se separa antes da subida da coluna principal.
 
 ## Fronteira
 
