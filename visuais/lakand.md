@@ -218,6 +218,7 @@ timestamp: 2026-12-07T12:00:00-03:00
 - **Capítulo 54 — O Quarto do Rei (Mini-INGEST, 2026-12-04):** _não aparece._ (Aguardando com Kate na cisterna.)
 - **Capítulo 55 — A Cisterna (Mini-INGEST, 2026-12-05):** em forma híbrida na penumbra da cisterna; deitado/agachado sem se levantar; abre os olhos amarelos quietos ao som das quatro badaladas do sino.
 - **Capítulo 57 — A Galeria (Mini-INGEST, 2026-12-09):** inicia em forma híbrida (focinho erguido, garra esquerda, pelo cinzento nos braços e costas, palmas manchadas de ferrugem molhada, olhos amarelos, ventas, fala grave/rosnada); na fresta de meio metro da grade, agacha-se na lama e muda para forma plena de lobo (quatro patas, sem falas após a mudança), caindo sobre o segundo guarda e fechando a mandíbula na garganta.
+- **Capítulo 59 — O Depoimento (Mini-INGEST, 2026-12-12):** _não aparece._ (Em campo com Kate e os artífices.)
 
 ## Marcadores de forma e leitura do rascunho dos caps. 57 a 66 e epílogo (2026-12-07)
 

@@ -52,6 +52,10 @@ timestamp: 2026-07-24T12:00:00-03:00
 
 - _Não aparece._ Citado por Kate na cisterna (memória das moedas que seus pais aceitaram de Benjamim Cressadar em Saramant).
 
+## Capítulo 59 — O Depoimento (Mini-INGEST, 2026-12-12)
+
+- **Postura e acessórios:** atrás do trono, contém Genocydo pelo ombro e pela manga do manto com rosto impassível; depois toma o turíbulo de prata da mão de um dos dois clérigos de túnica púrpura e desce os degraus do estrado à frente deles e dos guardas reais para conduzir Mário ao Garfo.
+
 ## Histórico por Capítulo
 
 <!-- Atualizado a cada INGEST de capítulo -->
