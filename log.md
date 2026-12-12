@@ -1,14 +1,14 @@
 # Log de Atualizações
 
-## 2026-12-12 (escala de Alavria decidida em ~250–300; célula nos 40 de Gus e alerta de Nolan no inbox)
+## 2026-12-12 (escala de Alavria decidida em ~250–300; célula nos 40 de Gus, disfarce de mercenários e alerta de Nolan no inbox)
 
-- **Decisão do autor (`ccr-alavria-celula-gus`)**: fixada a escala da força de Alavria no clímax do L1 em **~250 a 300 homens ao todo** (~50 infiltrados na cidade com Koda + ~200–250 da força de choque e besteiros com Varek), substituindo `"quinhentos"` e `"seiscentos"` por **"centenas"** na revisão dos caps. 64–66. Atualizados `decisoes/2026-11-12-logistica-alavria.md` (adicionado frontmatter OKF), `lugares/alavria.md`, `decisoes/2026-11-14-geografia-cran-clas-metropole.md` (item 8) e as entradas de `2026-12-11` e `2026-12-12` em `insights/_inbox.md`.
-- **Registrado no inbox (`ccr-alavria-celula-gus`)**: `insights/_inbox.md`, entrada "2026-12-12: Célula alavriana entre os 40 artífices de Gus, sabotagem de engenharia e alerta no POV de Nolan" (capturada, **sem decisão** no conjunto, salvo a escala acima; destino: checkpoint de bloco dos caps. 59 a 66).
+- **Decisão do autor (`ccr-alavria-celula-gus`, PR #32)**: fixada a escala da força de Alavria no clímax do L1 em **~250 a 300 homens ao todo**, substituindo `"quinhentos"` e `"seiscentos"` por **"centenas"** na revisão dos caps. 64–66. Atualizados `decisoes/2026-11-12-logistica-alavria.md` (adicionado frontmatter OKF), `lugares/alavria.md`, `decisoes/2026-11-14-geografia-cran-clas-metropole.md` (item 8) e as entradas de `2026-12-11` e `2026-12-12` em `insights/_inbox.md`.
+- **Registrado no inbox (`ccr-alavria-celula-gus`, PR #32)**: `insights/_inbox.md`, entrada "2026-12-12: Célula alavriana entre os 40 artífices de Gus, disfarce de mercenários, cadeia causal sem coincidência e alerta no POV de Nolan" (capturada, **sem decisão** no conjunto, salvo a escala acima; destino: checkpoint de bloco dos caps. 59 a 66 + congelamento L1).
 - **Pontos registrados no inbox**:
-  - Célula de 4 a 6 engenheiros alavrianos comuns entre os ~40 artífices de Gus (descartado Varek na célula por porte colossal, poço estreito do cap. 60, papel de comando e impacto do cap. 64);
-  - Três ações técnicas com as ferramentas silenciosas de Orval e a planta de Nolan (cap. 46 L69): travar contrapesos/grade levadiça do Portão Sul por baixo (principal), abrir acesso de aqueduto sob a rampa do Castelo (cap. 65) e sabotar giro da balista/comporta na Torre do Cran;
-  - Cena de alerta e controles falhando no POV de Nolan entre os caps. 59 e 64, cobrindo o vão de 24h dele e pagando a ruptura com Valinor no cap. 59;
-  - Restam 3 perguntas em aberto ao autor no inbox.
+  - Cadeia causal sem coincidência temporal: força já dispersa ao sul sob o disfarce de mercenários da Recompensa Maior (semear nos caps. 10, 19 — Estalagem do Vau — e 28 — rumor de Valoran/planície sul; nunca Koda no cap. 4), operadores urbanos clandestinos de Koda (~8–15 sem farda, os da prata raspada de Juleen, no lugar dos 50 fardados dos caps. 60 e 62) e 4–6 engenheiros egressos da Mina nos batelões de Kate (oportunismo + planta de Nolan no cap. 46);
+  - Varek descartado da célula de Gus (porte colossal, poço estreito do cap. 60, comando no cap. 64);
+  - Três ações técnicas no subsolo (travar contrapesos/grade levadiça do Portão Sul, abrir passagem do Castelo e sabotar Torre do Cran/comporta);
+  - Cena de alerta e controles falhando no POV de Nolan entre os caps. 59 e 64; restam 4 perguntas em aberto ao autor (itens 2 a 5).
 - **Nada aplicado no livro.**
 
 ## 2026-12-11 (avaliação do projeto e ideia do vão do cap. 66)

@@ -20,7 +20,7 @@ Status: em aplicação. Decidido: renanthao de Alavria (caps. 4 e 6 ajustados); 
 
 ## Decisões tomadas
 
-- **Tamanho da força no L1 (decisão do autor, 2026-12-12):** **~250 a 300 homens ao todo** (~50 infiltrados já dentro com Koda no cap. 60 + ~200–250 da força de choque e besteiros liderados por Varek entrando pelo Portão Sul). Na revisão do cap. 66 (hoje o rascunho diz `"quinhentos"` e `"seiscentos"`), usar **"centenas"** pelos olhos de Mário. Mantém a escala plausível para ocultação antes do cap. 64 e preserva margem para a **segunda onda** frontal de Alavria no L2.
+- **Tamanho da força no L1 (decisão do autor, 2026-12-12):** **~250 a 300 homens ao todo** (força de choque e besteiros liderados por Varek + rede urbana clandestina de Koda na cidade e eventuais engenheiros infiltrados via Gus; no rascunho atual dos caps. 60–62 há ~50 fardados na praça, cuja redução para ~8–15 operadores sem farda com tropa dispersa ao sul sob disfarce de mercenários está em pauta em `insights/_inbox.md`). Na revisão do cap. 66 (hoje o rascunho diz `"quinhentos"` e `"seiscentos"`), usar **"centenas"** pelos olhos de Mário. Mantém a escala plausível para ocultação antes do cap. 64 e preserva margem para a **segunda onda** frontal de Alavria no L2.
 
 ## Decisões pendentes
 
