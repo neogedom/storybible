@@ -4,7 +4,7 @@ title: Nolan
 description: Juiz da Metrópole, conselheiro do Rei, estrategista e conspirador. Antagonista intelectual.
 tags: [antagonista, juiz, leviantar, estrategista, L1]
 resource: https://github.com/neogedom/storybible/blob/main/personagens/nolan.md
-timestamp: 2026-12-08T22:00:00-03:00
+timestamp: 2026-12-12T09:00:00-03:00
 ---
 
 ## Visão Geral
@@ -21,7 +21,7 @@ quanto mais tenta controlar, mais perde.
 ## Família Guenayer (canon 2026-08-12)
 
 A casa Guenayer é notadamente hábil em política e detentora de conhecimento —
-amantes da burocracia. Durante o interregno (~950 anos entre Genocydo I e
+amantes da burocracia. Durante o interregno (~950 anos entre Genocydo Tanässer e
 Kraviam), sob o jugo da dominação estrangeira (Gondor), os Guenayer ocuparam
 posição de liderança tentando remontar o Reino pela **retomada das
 instituições** (mesmos nomes e funções), preservadas por tradição de família.

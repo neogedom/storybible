@@ -1275,7 +1275,7 @@ Nolan, desprovido de seu cargo, humilhado pelo colapso de sua ordem racional e r
 | 5. O lugar é o mesmo        | Monólito real com os mesmos entalhes; inscrição legível; micro-beat de "o símbolo sobreviveu" (castelo foi reconstruído)                                               | ~75%       | ✅ planejado   |
 | 6. A guerra volta           | Hícse solta + Alavria; "o mesmo som distante" (Mário não teme)                                                                                                         | Final L1   | ✅ planejado   |
 | 7. O exército volta         | Hoste da Purgação RECONSTRUÍDA com outras criaturas (gornads, lobisomens, Clãs de Sangue + UM único vampiro — o último Lorde Defunto, veterano do monte de Gondor) — mesmo nome, outra composição | L2         | ✅ planejado   |
-| 8. As pessoas são reais     | Registros reais da casa de Genocydo I (retrato/busto/monumento/biblioteca) — Mário reconhece Gabbriel e Vicent                                                         | L2 (rei)   | ✅ planejado   |
+| 8. As pessoas são reais     | Registros reais da casa de Genocydo Tanässer (retrato/busto/monumento/biblioteca) — Mário reconhece Gabbriel e Vicent                                                         | L2 (rei)   | ✅ planejado   |
 
 ### Notas de execução (confirmação do leitor)
 
@@ -1294,7 +1294,7 @@ Nolan, desprovido de seu cargo, humilhado pelo colapso de sua ordem racional e r
    leitor) para a germinação do L2 ser sentida.
 3. **O reconhecimento (L2, biblioteca + gravura da família real — decisão
    2026-08-12) é a execução mais arriscada:** linha seca, sem exposição. O
-   livro traz a gravura com o pai Genocydo I, a irmã Sylvana (que NÃO estava
+   livro traz a gravura com o pai Genocydo Tanässer, a irmã Sylvana (que NÃO estava
    no sonho) e os irmãos Gabbriel e Vicent. Mário reconhece os dois rostos
    do sonho e segue — a catarse fica com o leitor que lembra do sonho. A
    presença de Sylvana (alguém que ele não poderia ter inventado) reforça a

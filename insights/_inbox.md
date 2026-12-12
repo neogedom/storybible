@@ -450,13 +450,13 @@
 - **Data**: 2026-11-21
 - **Ideia (uma linha)**: no cap. 54, Mário defende que só há um Deus. Kraviam responde com os deuses de Ornick ("O que dizer dos deuses daqui?"). Mário replica que deve haver outra explicação para eles, que não a de deuses. Kraviam não conhece a natureza exata dos elohins.
 - **Capítulos afetados**: 54 (conversa já existente, sobre pecado original e graça; entra na reescrita pendente do início do cap. 54, item 4 de `docs/handoff/pendencias-adiadas.md`).
-- **Status**: adiada (`c54-48`, rodada 54, em 2026-12-03 — pendente em `Livro/docs/handoff/pendencias-adiadas.md` #9)
-- **Destino**: revisão posterior / congelamento de arco (cap. 54 fechado sem este diálogo; ver `c54-48`).
+- **Status**: aceita e aplicada pelo autor em 2026-12-12 (Opção A no PR #45 do Livro; baixa da pendência `#9`).
+- **Destino**: concluída (`Livro/Livro 1/capitulo54.md:59–65`, entre `L57` e a oferta de graça em `L69`).
 - **Relação com o cânone**: `personagens/genocydo.md` (Mark Kraviam é o rei, linha 12; formação em química e bancos reformados, linha 30); `conceitos/milagre.md`, linhas 34-40 (poder dos elohim é delegado e criatural) e 101-108 (b'nei elohim: os filhos de Deus que receberam nações); `capitulos/capitulo-54` (conversa atual).
 - **Guardrails**: Mário não nega que os deuses existam, só que sejam deuses. Não pode virar argumento vencedor, e a conversa não confirma plano nenhum. Risco 4: o núcleo temático está na Noite Escura (caps. 52 a 58), e a tese não pode ficar clara cedo.
 - **Dúvidas para o autor**:
   1. **Resolvida (2026-11-21):** no Livro 1 só se fala em "deuses". "Elohins" só aparece no Livro 2.
-  2. A conversa substitui parte da conversa atual do cap. 54, ou entra como nova fala depois da oferta de Mário?
+  2. **Resolvida (2026-12-12, Opção A):** entra em 4 falas curtas entre `cap. 54:57` e a oferta de graça (`cap. 54:69`).
   3. **Resolvida (2026-11-21):** a cena só fica se couber no PoV de Mário. Mário não nega que as entidades existam; afirma que não são deuses. Kraviam não sabe o que elas são, e a cena não resolve isso.
 - **Cena exemplo (cap. 54, esboço)**:
   — Não é verdade — disse Kraviam. — O que dizer dos deuses daqui? Vonos fala com os homens. Terbs cumpre o que promete.
@@ -705,6 +705,9 @@
 - **O que muda no texto:** o cap. 65 perde a morte de Mathias aos pés de Nolan (L17 a L41; a lista de mortos no L57) e Nolan fica só no pátio; o epílogo L7 perde "onde Mathias morrera a seus pés"; o cap. 66 cresce cerca de 150 a 250 palavras; Nolan descobre como Mathias morreu tarde ou nunca (o leitor sabe e ele não). A decisão de 2026-11-15 já registra o aperto dos caps. 65 e 66.
 - **Riscos:** o soldado do vilão que troca de lado e morre pelo herói é figura conhecida (as regras acima são a defesa); risco 1 (Mathias age e Mário reage; a ação de Mário continua sendo a prece); risco 5 (final justo demais: não fechar a dívida com fala de Mário).
 - **Cena exemplo** (função, não prosa): no vão, o Espada da Lei que guardava o cordão abandona a posição e corre para o cadafalso com a lâmina acesa; o machado o encontra no caminho; Mário, de joelhos, vê cair o homem que segurou Saboc, e só então o zumbido para.
+- **Desenho aprovado dos 2 atos nos caps. 61 e 62 (autor, 2026-12-12, a aplicar no checkpoint 59–66):**
+  - **Ato 1 (`cap. 61`, noite na praça, POV Mário):** no turno do cordão, quando pregoeiro e carrascos descem, Mathias sobe ao cadafalso sem ordem de Valinor (e contra o decreto real) e encosta um cantil nos lábios de Mário sem soltar o colar. Pode verbalizar em **uma frase seca e militar** que é pelo que Mário fez a Saboc (ex.: `"— Saboc ainda respira. Beba."` ou `"— Pelo que fez por Saboc. Beba."`), sem discurso nem aforismo, pagando depois com a desconfiança/advertência de Valinor. (Mário já conhece o nome de Saboc desde `cap. 34:13`.)
+  - **Ato 2 (`cap. 62`, amanhecer, POV Kate):** no trecho do cordão voltado para a grelha lateral, Kate reconhece *"o homem do juiz"* (visto em Gus nos caps. 44/46); um soldado nota movimento/poeira na fresta da grade, Mathias vê o brilho lá embaixo e, em vez de dar o alarme, manda o soldado cobrir o lado oposto (entregando a própria cobertura militar e explicando sua posição no cordão da praça no cap. 66 em vez do pátio no cap. 65).
 
 **Quem pode morrer (checado contra o cânone)**
 
