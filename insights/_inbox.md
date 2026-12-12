@@ -799,7 +799,7 @@
 
 **Perguntas ao autor**
 
-1. Escala: A (manter a ordem de grandeza e mostrar a chegada, com `lugares/alavria.md` virando "primeira onda"), B (reduzir a um destacamento) ou C (deixar como está)?
+1. ~~Escala: A, B ou C?~~ **Decidido em 2026-12-12:** reduzir para **~250 a 300 homens ao todo** (~50 infiltrados já dentro com Koda + ~200–250 da força de choque com Varek), usando **"centenas"** no cap. 66 (pendente de aplicação na revisão dos caps. 64–66; ver `decisoes/2026-11-12-logistica-alavria.md` e `lugares/alavria.md`).
 2. A menção de Varek vai no cap. 4 (Koda, depois do L143) ou no cap. 10 (Valinor)? Minha inclinação: cap. 4.
 3. Quer a assinatura física de Varek (vulto grande, cheiro de metal) nos caps. 60 ou 62, ou só o nome no cap. 4?
 4. Renath: eco implícito até o 64 e Nolan liga o nome no 65 (dose mínima), ou uma glosa já no cap. 4 (dose maior)?
@@ -813,9 +813,9 @@
 - **Data**: 2026-12-12
 - **Ideia (uma linha)**: Uma célula pequena de engenheiros alavrianos (4 a 6 homens de porte comum, vindos dos sobreviventes da Mina ou já infiltrados em Gus) entra na Metrópole nos batelões de Kate (cap. 51) sem armas e usando o mapa de Nolan (cap. 46) para executar ações técnicas no subsolo; antes da invasão, a aproximação da força externa e as falhas nos controles chegam ao POV de Nolan (entre os caps. 59 e 64), que liga as peças tarde demais e não é ouvido por Valinor.
 - **Capítulos afetados**: 46 e 51 (plantio sutil entre os recém-chegados/desconhecidos de Kate, sem armamento militar); 55 e 57 (separação nos ramais secos do aqueduto após a subida do poço vertical); 60 a 63 (nova cena/capítulo no POV de Nolan entre o 59 e o 64: avistamento ambíguo no sul + controles falhando + tentativa frustrada de avisar Valinor); 64 e 65 (efeito no Portão Sul e na antecâmara do Castelo); 66 (os infiltrados da célula também caem mortos sem ferida na ação divina, ao lado dos colegas mortos em combate).
-- **Status**: capturada, **sem decisão** (amarelo do semáforo). Complementa a entrada `2026-12-11: Alavria no clímax do L1` acima e operacionaliza o cânone de fundo de `insights/nolan-sufoca-boatos-sinal.md` e `lugares/cidadela-de-gus.md` (infiltrados de Alavria entre os hegralianos de Gus).
+- **Status**: capturada, **sem decisão** no conjunto (amarelo do semáforo), **salvo a escala da tropa externa (~250–300 homens ao todo), já decidida pelo autor em 2026-12-12**. Complementa a entrada `2026-12-11: Alavria no clímax do L1` acima e operacionaliza o cânone de fundo de `insights/nolan-sufoca-boatos-sinal.md` e `lugares/cidadela-de-gus.md` (infiltrados de Alavria entre os hegralianos de Gus).
 - **Destino**: checkpoint de bloco dos caps. 59 a 66 (junto com as entradas de 2026-12-11), antes da revisão desses capítulos; toques mínimos nos caps. 46, 51, 55 e 57 na revisão do bloco correspondente ou no congelamento do L1.
-- **Relação com o cânone**: `insights/nolan-sufoca-boatos-sinal.md` (camada Koda/Alavria, 2026-09-05); `lugares/cidadela-de-gus.md` ("infiltrados entre os hegralianos" e "alavrianos entre os devedores" da Mina); `lugares/alavria.md`; `conceitos/renath.md` (engenharia pesada e precisão técnica); `personagens/varek.md` (estatura colossal — descartado como membro da célula); `capitulo46.md` (L1: "dois artífices que Kate não conhecia"; L69: planta do aqueduto sob a rampa do castelo, o mercado e a praça); `capitulo51.md` (L5-L7: cerca de 40 artífices); `capitulo55.md` (L41-L49: o artífice de avental chamuscado segue legítimo de Gus); `capitulo59.md` (L82: ruptura pública entre Valinor e Nolan).
+- **Relação com o cânone**: `insights/nolan-sufoca-boatos-sinal.md` (camada Koda/Alavria, 2026-09-05); `lugares/cidadela-de-gus.md` ("infiltrados entre os hegralianos" e "alavrianos entre os devedores" da Mina); `lugares/alavria.md`; `decisoes/2026-11-12-logistica-alavria.md` (escala de ~250–300 homens fixada em 2026-12-12); `conceitos/renath.md` (engenharia pesada e precisão técnica); `personagens/varek.md` (estatura colossal — descartado como membro da célula); `capitulo46.md` (L1: "dois artífices que Kate não conhecia"; L69: planta do aqueduto sob a rampa do castelo, o mercado e a praça); `capitulo51.md` (L5-L7: cerca de 40 artífices); `capitulo55.md` (L41-L49: o artífice de avental chamuscado segue legítimo de Gus); `capitulo59.md` (L82: ruptura pública entre Valinor e Nolan).
 - **Alerta de guardrail**: Risco 2 (Nolan finalmente junta os fios tarde demais e perde a voz diante de Valinor por ter destruído a própria credibilidade no cap. 59); Risco 4 (plantio sutil sem anunciar traição antes da hora, e sem Nolan deduzir tudo cedo demais); Risco 5 (mantém o sacrifício genuíno da maioria dos artífices de Gus); Teologia (a engenharia explica o rompimento humano das defesas, nunca a resolução do clímax; todos os alavrianos, inclusive a célula infiltrada, morrem sem ferida no cap. 66).
 
 **Desenvolvimento (cinco perguntas)**
@@ -831,9 +831,9 @@
 2. **Em quais capítulos?**
    - **Plantio leve:** cap. 46 (L1 já tem "dois artífices que Kate não conhecia"), cap. 51 (L5-L7), cap. 55 (sem incriminar o artífice de avental chamuscado), cap. 57 (separação no alto do poço para os ramais do aqueduto).
    - **Cena nova / expansão:** entre o cap. 61 e o cap. 63 (POV de Nolan na manhã da Festa da Poda, antes do meio-dia; conecta também se a virada de Mathias da entrada de 2026-12-11 for usada).
-   - **Colheita:** caps. 64 e 65 (Portão Sul travado aberto, morte de Valinor, acesso ao Castelo); cap. 66 (Kate e Orval reconhecem rostos dos seus "artífices" caídos sem ferida no meio dos alavrianos, em contraste com os colegas reais abatidos por bestas na boca da cisterna no cap. 64 L51).
+   - **Colheita:** caps. 64 e 65 (Portão Sul travado aberto, morte de Valinor, acesso ao Castelo); cap. 66 (Kate e Orval reconhecem rostos dos seus "artífices" caídos sem ferida no meio dos alavrianos, em contraste com os colegas reais abatidos por bestas na boca da cisterna no cap. 64 L51; trocar `"quinhentos"`/`"seiscentos"` por `"centenas"`).
 3. **Qual o custo?**
-   - Cerca de 600 a 1.000 palavras para a cena de Nolan (preenchendo o vão de POV entre 59 e 65) + 150 a 250 palavras somadas nos toques de plantio (caps. 51, 57, 64 e 66). Exige escolher a escala final da tropa externa de Alavria (ver pergunta abaixo).
+   - Cerca de 600 a 1.000 palavras para a cena de Nolan (preenchendo o vão de POV entre 59 e 65) + 150 a 250 palavras somadas nos toques de plantio (caps. 51, 57, 64 e 66). A escala externa já está decidida (~250–300).
 4. **O que paga?**
    - Executa o cânone de fundo de 2026-09-05 (infiltrados de Alavria entre os de Gus) e fecha a simetria com a Mina (engenheiros de Renath implodem a Mina no Ponto Central e travam o Portão Sul no Clímax);
    - Elimina a sensação de "exército surgido do nada" no cap. 64;
@@ -842,15 +842,14 @@
 5. **Cena exemplo** (esboço de função, não de voz; o autor reescreve na própria):
    - *(Entre os caps. 61 e 63, POV Nolan)* Mathias entra no gabinete com a notícia que correu nas guaritas: vigias da ponte sul avistaram barcaças baixas encostando além dos juncais na neblina da manhã, e o sargento da Torre do Cran mandou recado dizendo que o torno de giro da balista travou na troca da guarda. Nolan congela sobre a mesa de autos — lembra o fragmento de espirais da Mina, o aceno curto de Koda e o rascunho de carvão que ele próprio traçou em Gus. Desce até o pátio do Portão Sul para barrar Valinor; o general o encara com o mesmo desprezo da Grande Câmara, manda-o sair da linha de guarda e não testa as travas a tempo.
 
-**Nota sobre a escala da tropa externa (250–300 vs. 600)**
+**Escala da tropa externa — DECIDIDA pelo autor em 2026-12-12: ~250–300 homens ao todo**
 
 - O texto atual crava números fixos pelos olhos de Mário no cap. 66 ("quinhentos lanceiros e besteiros", "todos os seiscentos soldados").
-- **Recomendação para avaliação:** ajustar para a casa de **250 a 300 homens ao todo** (~50 já dentro com Koda + ~200–250 na vanguarda blindada e besteiros com Varek) e, na prosa de Mário no cap. 66, usar **"centenas"** em vez de contagem exata (Mário está ajoelhado e ferido na madeira partida, sem como contar).
-- **Por quê:** 250–300 homens altamente equipados bastam para subjugar uma Metrópole faminta e de guarda civil subnutrida (caps. 57 L93 e 62 L25), são muito mais fáceis de ocultar antes do cap. 64 do que 600, e preservam espaço de escala para que a **segunda onda do L2** soe como invasão militar plena por contraste. (Alternativa: manter 600 se o eco com a escala do sonho do cap. 1 exigir volume maior.)
+- **Decisão registrada:** assumir **~250 a 300 homens ao todo** (~50 já dentro com Koda + ~200–250 na vanguarda blindada e besteiros com Varek) e, na prosa de Mário no cap. 66, usar **"centenas"** em vez de contagem exata. Registrado em `decisoes/2026-11-12-logistica-alavria.md`, `lugares/alavria.md` e `decisoes/2026-11-14-geografia-cran-clas-metropole.md` (aplicação no Livro pendente para a revisão dos caps. 64–66).
 
 **Perguntas ao autor**
 
-1. Escala da tropa de fora: prefere reduzir para **~250–300** (com "centenas" no cap. 66) ou manter **600**?
+1. ~~Escala da tropa de fora: ~250–300 ou 600?~~ **Decidido (2026-12-12): ~250–300 homens ao todo (usar "centenas" no cap. 66).**
 2. A cena de Nolan (avistamento + controles falhando + choque com Valinor) entra como **capítulo próprio** entre 61 e 63 ou fundida em abertura/corte de outro capítulo?
 3. Das duas ações complementares (abrir a passagem do Castelo para a morte de Genocydo e travar a Torre do Cran/comporta do rio), quer manter as duas junto da sabotagem do Portão Sul?
 4. Como conecta com a virada de Mathias (`2026-12-11` acima): é Mathias quem traz o relato a Nolan antes de romper com ele?

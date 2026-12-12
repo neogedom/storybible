@@ -1,6 +1,15 @@
+---
+type: Decision
+title: Logística de Alavria — travessia, renanthao e invasão final
+description: Logística da operação de Alavria no L1; tamanho da força fixado em ~250–300 homens ao todo (decisão do autor, 2026-12-12).
+tags: [decisao, alavria, logistica, renanthao, varek, L1]
+resource: https://github.com/neogedom/storybible/blob/main/decisoes/2026-11-12-logistica-alavria.md
+timestamp: 2026-12-12T11:40:00-03:00
+---
+
 # Logística de Alavria: travessia, renanthao e invasão final
 
-Status: em aplicação. Decidido: renanthao de Alavria (caps. 4 e 6 ajustados); Mathias entrega o fragmento no cap. 42. Ainda pendente: distância, tamanho da força e rota dos infiltrados.
+Status: em aplicação. Decidido: renanthao de Alavria (caps. 4 e 6 ajustados); Mathias entrega o fragmento no cap. 42; **tamanho da força do L1 fixado em ~250–300 homens ao todo (decisão do autor, 2026-12-12)**. Ainda pendente: distância/tempo de travessia, rota exata dos infiltrados e aplicação de `"centenas"` na revisão dos caps. 64–66.
 
 ## O que o texto já exige
 
@@ -9,11 +18,14 @@ Status: em aplicação. Decidido: renanthao de Alavria (caps. 4 e 6 ajustados); 
 3. **Invasão final (caps. 64 a 66).** Vanguarda blindada de Varek, infantaria pesada e besteiros (crossbowmen) de Alavria. O cap. 64 fala em "fundições marítimas do sul". Ou seja, a tropa veio pelo mar.
 4. **Koda, Mestre da Moeda.** O cargo dele controla o comércio e os registros de importação. Isso dá a ele um motivo concreto para liberar a carga e os homens sem chamar atenção.
 
+## Decisões tomadas
+
+- **Tamanho da força no L1 (decisão do autor, 2026-12-12):** **~250 a 300 homens ao todo** (~50 infiltrados já dentro com Koda no cap. 60 + ~200–250 da força de choque e besteiros liderados por Varek entrando pelo Portão Sul). Na revisão do cap. 66 (hoje o rascunho diz `"quinhentos"` e `"seiscentos"`), usar **"centenas"** pelos olhos de Mário. Mantém a escala plausível para ocultação antes do cap. 64 e preserva margem para a **segunda onda** frontal de Alavria no L2.
+
 ## Decisões pendentes
 
 - **Distância e tempo de travessia:** quantas semanas de mar entre Ornick e Alavria? (Hoje o cap. 48 diz "semanas".)
-- **Tamanho da força:** quantos navios e quantos homens? O texto não dá números, o que deixa espaço, mas a divisão precisa ser coerente. Sugestão de ordem de grandeza: uma vanguarda pequena e concentrada (Varek com a tropa blindada) e uma infantaria maior, dividida em duas levas, uma que chega antes para os infiltrados e outra no dia da invasão.
-- **Divisão da infantaria no final:** o texto menciona vanguarda blindada, infantaria pesada e besteiros. Decidir quantas unidades e onde desembarcam: a costa sul, o porto, ou o portão sul que Koda abre (cap. 65).
+- **Divisão da infantaria no final:** como distribuir as unidades entre os barcos/desembarque na costa sul e o Portão Sul que Koda abre (caps. 64–65), além da eventual célula de engenheiros infiltrada via Gus (em estudo no `insights/_inbox.md`, 2026-12-12).
 - **Renanthao como cobertura:** os infiltrados viajam como carga ou tripulação de navios de renanthao? Quem registrou a entrada? Koda?
 - **Quando a rota começou:** os infiltrados da Mina estão em Ornick há quanto tempo? Antes do L1 começar, ou chegaram com a primeira carga?
 - **Como Nolan percebe a pista:** o fragmento de condutor galvânico (cap. 42) é Renath, e o renanthao vem de Alavria (se A). A pista é coerente com a rota.
@@ -23,3 +35,4 @@ Status: em aplicação. Decidido: renanthao de Alavria (caps. 4 e 6 ajustados); 
 - Fim da fala de Koda no cap. 48: se Alavria é além-mar, "semanas pelo mar" fica como está.
 - Confissão parcial de Koda (cap. 60): fica mais forte se ele for o elo logístico da rota.
 - Cargas da Mina (cap. 37): precisam ter chegado com os infiltrados antes da rota ser estabelecida.
+- Caps. 64–66 (revisão futura): substituir `"quinhentos lanceiros e besteiros"` e `"seiscentos"` por `"centenas"` (ver `decisoes/2026-11-14-geografia-cran-clas-metropole.md`, item 8).
