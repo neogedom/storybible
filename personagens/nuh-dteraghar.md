@@ -3,7 +3,7 @@ type: Character
 title: Nuh d'Teraghar
 description: Sumo Sacerdote de Vonos, membro do Conselho. Sua fé sincera mas mal colocada o cega para a verdade; também omite de propósito o que a Ordem sabe do Estrangeiro (cap. 49).
 tags: [personagem, sacerdote, vonos, conselho, L1]
-timestamp: 2026-11-20T12:00:00-03:00
+timestamp: 2026-12-12T12:00:00-03:00
 ---
 
 # Nuh d'Teraghar
@@ -71,4 +71,8 @@ Arte conceitual dark fantasy cinematográfica, estilo pintura a óleo digital co
 
 - Recusa levar a verdade ao Conselho: "Vonos está no controle"; Terbs é "o machado nas mãos de Vonos".
 - Pergunta a Nolan quanto tempo o filho ficou no Rohdis. Nolan entende que a Ordem vigiava o Estrangeiro desde antes do nascimento de Saboc.
+
+## Cap. 59 (Mini-INGEST, 2026-12-12)
+
+- Na Assembleia, quando Mário chama Genocydo de "Mark Kraviam" e diz que veio de "outro mundo", Nuh congela sobre o bastão e sai da sala em silêncio sem responder a Nolan.
 

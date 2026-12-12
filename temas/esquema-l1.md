@@ -84,7 +84,7 @@ timestamp: 2026-09-10T12:00:00-03:00
 | 56       | Noite Escura da Alma (inferido)     | Mário        | —                      | a recalcular         | 1.262    |
 | 57       | Noite Escura da Alma (inferido)     | Kate         | —                      | a recalcular         | 1.578    |
 | 58       | Noite Escura da Alma (inferido)     | a confirmar  | —                      | a recalcular         | 1.127    |
-| 59       | Break Into 3 (inferido)             | Nolan        | —                      | a recalcular         | 949      |
+| 59       | Break Into 3 (inferido)             | Nolan        | —                      | a recalcular         | 2.460    |
 | 60       | Break Into 3 (inferido)             | Kate         | —                      | a recalcular         | 920      |
 | 61       | Break Into 3 (inferido)             | Mário        | —                      | a recalcular         | 876      |
 | 62       | Break Into 3 (inferido)             | a confirmar  | —                      | a recalcular         | 759      |
@@ -93,6 +93,8 @@ timestamp: 2026-09-10T12:00:00-03:00
 | 65       | Final (inferido)                    | Nolan        | —                      | a recalcular         | 1.098    |
 | 66       | Final (inferido)                    | Mário        | —                      | a recalcular         | 1.281    |
 | epílogo  | Imagem Final (inferido)             | a confirmar  | —                      | a recalcular         | 883      |
+
+> **Atualização 2026-12-12 — Mini-INGEST do cap. 59.** Contagem por tokens separados por espaço: cap. 59 (Nolan), **2.460 palavras** (acumulado caps. 0–59: **146.923 palavras**; percentual a recalcular após fechamento do cap. 58), fecha em desastre completo e corte **D** (Nolan sai da Assembleia só; o próximo capítulo é 60, Kate).
 
 > **Atualização 2026-12-09 — Mini-INGEST do cap. 57.** Contagem por tokens separados por espaço: cap. 57 (Kate), **1.578 palavras** (acumulado caps. 0–57: **140.866 palavras**; percentual a recalcular após fechamento dos caps. 56 e 57), fecha em decisão/movimento e corte **A** (Kate ordena subir o poço em silêncio).
 

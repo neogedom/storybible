@@ -19,3 +19,7 @@ timestamp: 2026-11-14T23:00:00-03:00
 ## Capítulo 49 — A Fatura (Mini-INGEST, 2026-11-20)
 
 - **Não aparece** (entra só entre os suspeitos de Nolan, no armazém).
+
+## Capítulo 59 — O Depoimento (Mini-INGEST, 2026-12-12)
+
+- **Postura e acessórios:** na bancada da tesouraria, fecha o rosto de golpe ao ouvir o nome de Juleen, recolhe os livros encapados em couro verde contra o peito e afasta a cadeira meio passo da mesa.

@@ -1,5 +1,9 @@
 # Log de Atualizações
 
+## 2026-12-12 (ingest — Mini-INGEST do cap. 59, O Depoimento)
+
+- **Cap. 59 (`Livro 1/capitulo59.md`, 2.460 palavras; acumulado caps. 0–59: 146.923 palavras):** criada ficha `capitulos/capitulo-59.md` (`type: Chapter`), atualizadas as timelines visuais de presentes (`nolan`, `mario`, `genocydo`, `benjamim`, `valinor`, `mathias`, `koda`, `ossan`) e ausentes (`kate`, `lakand`, `decian`, `layla`, `mira`, `saboc`), registrados fatos duros em `personagens/nuh-dteraghar.md` e `personagens/valinor.md`, atualizada a tabela em `temas/esquema-l1.md` e dada baixa na **Pendência `#19`** (`c58-45`) em `Livro/docs/handoff/pendencias-adiadas.md`.
+
 ## 2026-12-12 (rodada 59 — /fechar-rodada: reescrita do cap. 59, casa Tanässer e baixa da pendência #9)
 
 - **Fechamento da Rodada 59 (`ccr-ag-rodada59`):** aplicadas **36** decisões em `Livro/Livro 1/capitulo59.md` (incluindo `c59-24` defesa sobre Dagmar/prata raspada e `c59-25` cálculo sobre os rampillas), **1** adiada (`c59-37`, `Hícse` → `Hïcse` na pendência `#21`), **1** dúvida em aberto (`c59-38` desenho dos atos de Mathias nos caps. 60–62), **1** plantio antecipado (`c59-39`: `Genocydo Tanässer` em `capitulo4.md:171` e `capitulo7.md:233`), e resolvida a **Pendência `#9`** (`c54-48`, Opção A aplicada em `capitulo54.md:59–65`).

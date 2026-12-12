@@ -57,6 +57,10 @@ timestamp: 2026-07-24T12:00:00-03:00
 
 - _Não aparece._ Citado pelo artífice na cisterna (suspeita de acordo entre Nolan e o rei).
 
+## Capítulo 59 — O Depoimento (Mini-INGEST, 2026-12-12)
+
+- **Estado e sinais físicos:** debruçado no trono sob dossel carmesim com saliva ensanguentada pingando no peito; rosto lívido acima da gola manchada de sangue; anéis de safira nos dedos; crava as unhas e bate a palma nos braços de quartzo, apoia as mãos trêmulas para erguer o tronco e aponta o dedo para Mário com a voz rachada.
+
 ## Histórico por Capítulo
 
 <!-- Atualizado a cada INGEST de capítulo -->

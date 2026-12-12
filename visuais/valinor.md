@@ -20,3 +20,7 @@ timestamp: 2026-11-14T23:00:00-03:00
 ## Capítulo 49 — A Fatura (Mini-INGEST, 2026-11-20)
 
 - **Não aparece** (só citado: Nolan lhe dissera de manhã que o menino sobrevivera).
+
+## Capítulo 59 — O Depoimento (Mini-INGEST, 2026-12-12)
+
+- **Aparência e postura:** na bancada militar (sem elmo), dá dois passos à frente com o rosto marcado empalidecendo sob as sobrancelhas brancas; trava o maxilar ao ouvir sobre Dagmar; vira as costas para Nolan com desprezo silencioso e desembainha a espada para comandar o cortejo das Espadas da Lei.

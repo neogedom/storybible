@@ -27,3 +27,7 @@ timestamp: 2026-10-11
 
 - **Estado**: no colo de Mira, no alto da escada; Nolan o olha antes de dar a ordem a favor de Mário; não fala; o berço fica vazio no quarto dele.
 - **Fundo**: alto da escada e quarto do menino.
+
+## Capítulo 59 — O Depoimento (Mini-INGEST, 2026-12-12)
+
+- _Não aparece._ (Citado por Mário/Mathias no julgamento quanto à troca de bebês e à marca de vembra.)
