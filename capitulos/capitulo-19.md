@@ -115,6 +115,7 @@ Enquanto isso, Dagmar entra em trabalho de parto. O bebê está atravessado. Ela
 3. **Inquiridores do Sinal**: Já têm o selo de Vonos — autoridade superior à de Nolan
 4. **Nolan vulnerável**: Morte de Dagmar abala emocionalmente o conselheiro — brecha para Kate ou Devour explorarem
 5. **Mário na cela**: Nolan viu o Estrangeiro e não viu um monstro — isso pode afetar suas decisões futuras
+6. **Cinco homens quietos no Vau (`cap. 19:33`)**: Entre os mercenários da Recompensa Maior na estalagem, cinco ocupam uma mesa junto à escada sem brigar, com capas limpas e botas do mesmo feitio — Nolan os ignora junto aos outros "urubus". Semente da presença dispersa de Alavria pelo Reino.
 
 ## Avanço STC
 

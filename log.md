@@ -1,15 +1,13 @@
 # Log de Atualizações
 
-## 2026-12-12 (escala de Alavria decidida em ~250–300; célula nos 40 de Gus, disfarce de mercenários e alerta de Nolan no inbox)
+## 2026-12-12 (escala de Alavria decidida em ~250–300; sementes pré-60 aplicadas no Livro e sincronizadas na storybible)
 
-- **Decisão do autor (`ccr-alavria-celula-gus`, PR #32)**: fixada a escala da força de Alavria no clímax do L1 em **~250 a 300 homens ao todo**, substituindo `"quinhentos"` e `"seiscentos"` por **"centenas"** na revisão dos caps. 64–66. Atualizados `decisoes/2026-11-12-logistica-alavria.md` (adicionado frontmatter OKF), `lugares/alavria.md`, `decisoes/2026-11-14-geografia-cran-clas-metropole.md` (item 8) e as entradas de `2026-12-11` e `2026-12-12` em `insights/_inbox.md`.
-- **Registrado no inbox (`ccr-alavria-celula-gus`, PR #32)**: `insights/_inbox.md`, entrada "2026-12-12: Célula alavriana entre os 40 artífices de Gus, disfarce de mercenários, cadeia causal sem coincidência e alerta no POV de Nolan" (capturada, **sem decisão** no conjunto, salvo a escala acima; destino: checkpoint de bloco dos caps. 59 a 66 + congelamento L1).
-- **Pontos registrados no inbox**:
-  - Cadeia causal sem coincidência temporal: força já dispersa ao sul sob o disfarce de mercenários da Recompensa Maior (semear nos caps. 10, 19 — Estalagem do Vau — e 28 — rumor de Valoran/planície sul; nunca Koda no cap. 4), operadores urbanos clandestinos de Koda (~8–15 sem farda, os da prata raspada de Juleen, no lugar dos 50 fardados dos caps. 60 e 62) e 4–6 engenheiros egressos da Mina nos batelões de Kate (oportunismo + planta de Nolan no cap. 46);
-  - Varek descartado da célula de Gus (porte colossal, poço estreito do cap. 60, comando no cap. 64);
-  - Três ações técnicas no subsolo (travar contrapesos/grade levadiça do Portão Sul, abrir passagem do Castelo e sabotar Torre do Cran/comporta);
-  - Cena de alerta e controles falhando no POV de Nolan entre os caps. 59 e 64; restam 4 perguntas em aberto ao autor (itens 2 a 5).
-- **Nada aplicado no livro.**
+- **Decisão do autor (`ccr-alavria-celula-gus`, `storybible` PR #32 + `Livro`)**: fixada a escala da força de Alavria no clímax do L1 em **~250 a 300 homens ao todo**, substituindo `"quinhentos"` e `"seiscentos"` por **"centenas"** na revisão dos caps. 64–66. Atualizados `decisoes/2026-11-12-logistica-alavria.md` (adicionado frontmatter OKF), `lugares/alavria.md`, `decisoes/2026-11-14-geografia-cran-clas-metropole.md` (item 8) e as entradas de `2026-12-11` e `2026-12-12` em `insights/_inbox.md`.
+- **Aplicado em `neogedom/Livro` (`ccr-alavria-celula-gus`, escopo `59 para trás`) e sincronizado nesta wiki**:
+  - Sementes de presença longeva sob disfarce de mercenários / Porto Sul: `Livro 1/capitulo10.md:61-65` ([capitulos/capitulo-10.md](capitulos/capitulo-10.md)), `Livro 1/capitulo19.md:33` ([capitulos/capitulo-19.md](capitulos/capitulo-19.md)), `Livro 1/capitulo28.md:149-153` ([capitulos/capitulo-28.md](capitulos/capitulo-28.md)).
+  - Plantio da célula sapadora vinda da Mina via Gus: `Livro 1/capitulo46.md:131` ([capitulos/capitulo-46.md](capitulos/capitulo-46.md)), `Livro 1/capitulo51.md:7` ([capitulos/capitulo-51.md](capitulos/capitulo-51.md)), `Livro 1/capitulo57.md:101-105` ([capitulos/capitulo-57.md](capitulos/capitulo-57.md)).
+- **Pendente no `insights/_inbox.md` para o checkpoint de bloco dos caps. 59–66**:
+  - Remoção/ajuste dos ~50 fardados nas arcadas (caps. 60 e 62), cena de alerta e falhas de controle no POV de Nolan (entre caps. 59 e 64), sabotagens no Portão Sul/Castelo/Torre do Cran (caps. 64–65) e troca de `"quinhentos"`/`"seiscentos"` por `"centenas"` + reconhecimento dos rostos da célula (cap. 66); restam 3 perguntas em aberto ao autor (itens 2 a 4 do inbox).
 
 ## 2026-12-12 (rodada 59 — /fechar-rodada: reescrita do cap. 59, casa Tanässer e baixa da pendência #9)
 

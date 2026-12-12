@@ -39,6 +39,7 @@ Sob neblina cerrada de quarenta e quatro metros de alcance, três batelões de f
 - **Nolan e Mathias na sala de traçagem (cap. 46):** a rotação das sentinelas e o aviso sobre sentinelas de fogo batem com o que Mathias disse.
 - **Acampamento dos Clãs:** o segundo dardo ilumina as fogueiras do acampamento nos descampados do sul (ancorado no cap. 49/53).
 - **Continuidade para o cap. 55 / 57:** o grupo sobe pelas galerias de esgoto sob as tinturarias até o conduto do antigo aqueduto.
+- **Grupo da Mina na segunda barcaça (`cap. 51:7`):** quatro ou cinco sobreviventes da Mina vão agachados na popa da segunda barcaça, sobre caixas de ferramenta, quietos e acostumados a andar no escuro. Semente da célula sapadora de Alavria entrando com a incursão.
 
 ## Fronteira
 

@@ -55,6 +55,7 @@ não pode — se a acusar, se condena. Ela sabe demais.
 - 🌱 **Layla sabe demais**: Nolan hesita em matá-la. Semente para L2
   (Layla foge, junta-se ao Remanescente).
 - 🌱 **Diário de Genocydo**: Continua no Castelo. Prova de usurpação.
+- 🌱 **Disfarce alavriano por Porto Sul (`cap. 10:61-65`)**: Valinor alerta que mercadores que chegam ao porto de Koda estão trazendo estrangeiros demais nas tripulações sob salvo-conduto de comércio — bandos que desembarcam e sobem o interior; Nolan despista atribuindo aos hegralianos. Semente para a presença dispersa de Alavria sob disfarce da Recompensa Maior.
 
 ## Conexões
 

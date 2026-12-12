@@ -49,6 +49,7 @@ Na sala de traçagem da Academia de Gus, Edgard Lupe'i confronta Nolan: acusa-o 
 - **Payoff de Lupe'i:** o rumor de Saramant (cap. 14) é cobrado a Nolan na cara. Lupe'i não afirma que Nolan assinou o contrato (ver [sementes](/temas/sementes.md)).
 - **Tremor de Nolan:** dedos da mão direita tremem de leve, disfarçados no aro dos óculos. Só Kate percebe. Detalhe físico novo; sem explicação no capítulo.
 - **Brecha por dentro:** a escala alterada por Valinor é a quebra de vigilância da travessia. Pendente conferir como a janela é usada adiante; fora do escopo do Mini-INGEST.
+- **Artífices desconhecidos sobre o traçado do aqueduto (`cap. 46:131`):** antes de saírem com Orval, os dois artífices vindos da Mina que Kate não reconhece (`L1`) se demoram diante do desenho de carvão de Nolan, guardando o percurso dos condutos antigos. Semente da célula alavriana na expedição.
 - **Espadas da Lei:** Kate recorda lições de Gaviorn'l (leviantares com a marca da Chama; mais implacáveis que Inquiridores). Detalhes da Metrópole registrados em [Metrópole](/lugares/metropole.md).
 - **Coalizão heterogênea:** Kate e Nolan concordam no plano (barcaças por fora, porta da frente por dentro) sem Mário em cena; ver risco "2 dos 3 concordam" no esquema.
 - **Sem regra de mundo ou milagre novo.** Sem semente cross-livro nova.
