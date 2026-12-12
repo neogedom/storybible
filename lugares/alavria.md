@@ -22,10 +22,9 @@ o mundo conhecido para além de Ornick.
 - **Koda Deltëra** quer o trono de Ornick vazio para que Alavria invada.
   Sua motivação é vingança pessoal contra Genocydo (confisco das terras dos
   Deltëra na Guerra do Grifo).
-- **Operação do L1 (canon 2026-09-05; refino 2026-11-05)**: não há exército externo — Alavria
-  mantém um **destacamento oculto** (infiltrados entre os hegralianos de Gus +
-  força de choque liderada pelo comandante **Varek d'Alavr**) que entra via portão de Koda durante a incursão de Kate à
-  Metrópole. O destacamento mata Genocydo, sobrepuja a defesa de Lakand, Decian e Kate na praça, mas é **aniquilado pela ação divina** (ver `insights/nolan-sufoca-boatos-sinal.md`).
+- **Operação do L1 (canon 2026-09-05; refino 2026-11-05; escala 2026-12-12)**: não há exército externo — Alavria
+  mantém um **destacamento oculto / primeira onda** de **~250 a 300 homens ao todo** (agentes infiltrados na Mina/Gus e na Metrópole sob Koda + força de choque e besteiros liderada pelo comandante **Varek d'Alavr**) que entra via portão de Koda durante a incursão de Kate à
+  Metrópole (na revisão dos caps. 60–66, substituir `"quinhentos"` e `"seiscentos"` por `"centenas"` e alinhar a presença urbana com `insights/_inbox.md`). O destacamento mata Genocydo, sobrepuja a defesa de Lakand, Decian e Kate na praça, mas é **aniquilado pela ação divina** (ver `insights/nolan-sufoca-boatos-sinal.md` e `decisoes/2026-11-12-logistica-alavria.md`).
   **Valinor Addorbek** morre defendendo a Metrópole da incursão.
 
 ## Precedente da anexação (decisão do autor, 2026-11-14; cap. 48)

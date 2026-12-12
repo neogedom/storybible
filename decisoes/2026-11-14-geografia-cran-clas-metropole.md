@@ -20,7 +20,7 @@ Status: decidido pelo autor em 2026-11-14, ao revisar o cap. 48. Mapa: `lugares/
 5. **Por que Nolan chega antes.** Estrada real, parelha trocada em Tronk, sem cativo. Os Clãs vão a passo de coluna, com o cativo febril, e param no acampamento da planície sul. O rio fica entre os dois caminhos.
 6. **Elysia.** Terras do lado sul/sudeste, junto à serra; o comboio dela foi massacrado ao pé da serra (cap. 48).
 7. **Burgos de humanos.** Ficam fora da muralha, ao longo da margem. A muralha separa humanos de leviantares.
-8. **Números dos Clãs.** Mais de duzentos a cavalo (cap. 44) e centenas no total. Não usar "seiscentos", que é o número dos soldados de Alavria (cap. 66).
+8. **Números dos Clãs.** Mais de duzentos a cavalo (cap. 44) e centenas no total. *(Nota 2026-12-12: o rascunho atual do cap. 66 ainda diz "seiscentos" para Alavria, mas a escala canônica de Alavria no L1 foi ajustada para **~250–300 homens ao todo**, a aplicar como `"centenas"` na revisão dos caps. 64–66 — ver `decisoes/2026-11-12-logistica-alavria.md`.)*
 
 ## Texto alterado
 

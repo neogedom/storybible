@@ -1,5 +1,14 @@
 # Log de Atualizações
 
+## 2026-12-12 (escala de Alavria decidida em ~250–300; sementes pré-60 aplicadas no Livro e sincronizadas na storybible)
+
+- **Decisão do autor (`ccr-alavria-celula-gus`, `storybible` PR #32 + `Livro` PR #47)**: fixada a escala da força de Alavria no clímax do L1 em **~250 a 300 homens ao todo**, substituindo `"quinhentos"` e `"seiscentos"` por **"centenas"** na revisão dos caps. 64–66. Atualizados `decisoes/2026-11-12-logistica-alavria.md` (adicionado frontmatter OKF), `lugares/alavria.md`, `decisoes/2026-11-14-geografia-cran-clas-metropole.md` (item 8) e as entradas de `2026-12-11` e `2026-12-12` em `insights/_inbox.md`.
+- **Aplicado em `neogedom/Livro` (`ccr-alavria-celula-gus`, PR #47, escopo `59 para trás`) e sincronizado nesta wiki**:
+  - Sementes de presença longeva sob disfarce de mercenários / Porto Sul: `Livro 1/capitulo10.md:61-65` ([capitulos/capitulo-10.md](capitulos/capitulo-10.md)), `Livro 1/capitulo19.md:33` ([capitulos/capitulo-19.md](capitulos/capitulo-19.md)), `Livro 1/capitulo28.md:149-153` ([capitulos/capitulo-28.md](capitulos/capitulo-28.md)).
+  - Plantio da célula sapadora vinda da Mina via Gus: `Livro 1/capitulo46.md:131` ([capitulos/capitulo-46.md](capitulos/capitulo-46.md)), `Livro 1/capitulo51.md:7` ([capitulos/capitulo-51.md](capitulos/capitulo-51.md)), `Livro 1/capitulo57.md:101-109` ([capitulos/capitulo-57.md](capitulos/capitulo-57.md)).
+- **Pendente no `insights/_inbox.md` para o checkpoint de bloco dos caps. 59–66 (fechamento dos sinais aprovado em 2026-12-12)**:
+  - Remoção/ajuste dos ~50 fardados nas arcadas (caps. 60 e 62), cena de alerta e falhas de controle no POV de Nolan (entre caps. 59 e 64, onde Nolan liga tarde demais Porto Sul/Vau/Valoran/aqueduto), sabotagens no Portão Sul/Castelo/Torre do Cran (caps. 64–65) e troca de `"quinhentos"`/`"seiscentos"` por `"centenas"` + reconhecimento dos rostos dos 5 voluntários da Mina entre os mortos sem ferida (cap. 66); restam 3 perguntas em aberto ao autor (itens 2 a 4 do inbox).
+
 ## 2026-12-12 (ingest — Mini-INGEST do cap. 59, O Depoimento)
 
 - **Cap. 59 (`Livro 1/capitulo59.md`, 2.460 palavras; acumulado caps. 0–59: 146.923 palavras):** criada ficha `capitulos/capitulo-59.md` (`type: Chapter`), atualizadas as timelines visuais de presentes (`nolan`, `mario`, `genocydo`, `benjamim`, `valinor`, `mathias`, `koda`, `ossan`) e ausentes (`kate`, `lakand`, `decian`, `layla`, `mira`, `saboc`), registrados fatos duros em `personagens/nuh-dteraghar.md` e `personagens/valinor.md`, atualizada a tabela em `temas/esquema-l1.md` e dada baixa na **Pendência `#19`** (`c58-45`) em `Livro/docs/handoff/pendencias-adiadas.md`.
