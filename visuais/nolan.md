@@ -233,6 +233,12 @@ timestamp: 2026-11-25T13:34:00-03:00
 
 - _Não aparece._ (Na Torre dos Ventos com Mário, cap. 56; citado por Kate ao reconhecer os condutos do aqueduto marcados por ele na planta em Gus.)
 
+## Capítulo 59 — O Depoimento (Mini-INGEST, 2026-12-12)
+
+- **Roupas e acessórios:** casaco de magistrado, óculos de armação de ébano, pasta de autos diante de si.
+- **Sinais físicos:** queixo erguido no início; fecha os dedos sobre os óculos com pontada seca no nariz; garganta trava seca; leva os dedos à barra do casaco para sinalizar às portas e recolhe a mão.
+- **Postura e fundo:** de pé diante da mesa dos relatores na Grande Câmara do Trono, depois imóvel no centro do salão esvaziado entre autos espalhados pelo mármore.
+
 ## Histórico por Capítulo
 
 <!-- Atualizado a cada INGEST de capítulo -->

@@ -49,3 +49,7 @@ timestamp: 2026-08-26
 - Fala: "A senhora sua esposa era mesmo agitada..."; "Ela fedia a vembra, senhor... O senhor não sabia?"
 - **Postura**: no alto da escada com Saboc no colo; acompanha Nolan até o quarto; sorri e ajeita o menino no braço; hesita e segura a respiração ao se trair sobre a vembra, depois fala com calma sobre o menino.
 - **Fundo**: escada de mármore e quarto do menino, com o berço vazio e um chocalho de madeira pálida sobre a colcha.
+
+## Capítulo 59 — O Depoimento (Mini-INGEST, 2026-12-12)
+
+- _Não aparece._

@@ -74,6 +74,7 @@ Pergunta do autor: "Ele não muda de forma?" Na página, depois de Opium, não. 
 | 44 | humana | "com os ombros encolhidos" (L7; era "orelhas coladas ao crânio", trocado em 2026-12-07, opção B do autor) |
 | 46 | humana | bolsa de couro cru e mãos de resina (L119); Kate lembra que ele teve "de se esconder para ser aceito ali" (L39) |
 | 57 | humana, hesitando (Mini-INGEST, 2026-12-09) | entre os artífices; bolsa de couro cru apertada contra o quadril, evita olhar para Lakand (L31); pontas dos dedos verdes de resina, mãos fechadas com os polegares para dentro (L35); "Não com eles olhando", quase sem voz (L39); segue com Orval e os artífices rumo ao poço (L95); não muda de forma |
+| 59 | _não aparece_ (Mini-INGEST, 2026-12-12) | ausente da Assembleia (em campo com Kate e os artífices) |
 | 64 | humana, sob terror | alavanca de ferro entre Varek e Mário (L67); no PR de 2026-12-07: "As unhas dele, na barra, continuavam unhas" |
 | 66 | humana | mãos manchadas de resina (L7 e L45) |
 

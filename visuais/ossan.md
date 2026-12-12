@@ -70,3 +70,7 @@ timestamp: 2026-08-26
 
 - **Postura**: mantém-se nas sombras dos beirais, no burgo baixo, enquanto acompanha Nolan e Mathias até o armazém e os quatro rampillas entram.
 - **Fundo**: rampa do curtume e pátio de fardos de lã crua.
+
+## Capítulo 59 — O Depoimento (Mini-INGEST, 2026-12-12)
+
+- **Postura e ação:** vulto magro no patamar inferior da escadaria logo atrás dos quatro rampillas entre as colunas de mármore quando as portas da antecâmara se entreabrem; recua nas sombras e faz as criaturas descerem em silêncio ao gesto discreto de Nolan.

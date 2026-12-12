@@ -48,6 +48,10 @@ timestamp: 2026-12-01T12:00:00-03:00
 
 <!-- Atualizado a cada INGEST de capítulo -->
 
+## Capítulo 59 — O Depoimento (Mini-INGEST, 2026-12-12)
+
+- _Não aparece._
+
 ---
 
 ## Prompt de Imagem (modelo)
