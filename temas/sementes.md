@@ -103,7 +103,7 @@ timestamp: 2026-12-08T23:00:00-03:00
   (evolução, não réplica) — o eco conecta, a matéria-prima distingue.
 - **Reconhecimento (L2, Mário rei) — BIBLIOTECA + gravura (decisão
   2026-08-12)**: Mário acessa a biblioteca da casa real e encontra um livro
-  com uma **gravura da família real**: o pai Genocydo I, a irmã **Sylvana**
+  com uma **gravura da família real**: o pai Genocydo Tanässer, a irmã **Sylvana**
   (que NÃO estava no sonho) e os irmãos Gabbriel e Vicent. Mário reconhece
   na gravura os dois rostos que o sonho deixou nele (o moreno Gabbriel; o
   irmão que dormia, Vicent) — e a presença de Sylvana, que ele não conhece,

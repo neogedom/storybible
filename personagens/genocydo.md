@@ -4,12 +4,12 @@ title: Genocydo
 description: Rei de Ornick, humano que finge ser leviantar, antagonista central megalomaníaco.
 tags: [antagonista, rei, humano, L1]
 resource: https://github.com/neogedom/storybible/blob/main/personagens/genocydo.md
-timestamp: 2026-12-01T12:00:00-03:00
+timestamp: 2026-12-12T09:00:00-03:00
 ---
 
 ## Visão Geral
 
-**Nome (decisão do autor, 2026-11-29; revisto na rodada 54, `c54-38`, cap. 54, L43):** "Genocydo" é homônimo do Antigo Rei, que se chamava Genocydo I. Como os leviantares o tomaram pela reencarnação do Antigo Rei, lhe deram o mesmo nome. No cap. 54 (L43), o rei diz ser "a... como é a palavra mesmo? A reencarnação do Antigo Rei" (os termos "Primeiro Rei" e o aposto explicativo "um monarca homônimo morto há muito tempo" saíram na rodada 54).
+**Nome (decisão do autor, 2026-11-29; revisto na rodada 54, `c54-38`, cap. 54, L43; precisado na rodada 59, `c59-15`, 2026-12-12):** o **Antigo Rei** chama-se **Genocydo Tanässer**, pai de **Vicent Tanässer**, **Gabbriel Tanässer** e **Sylvana Tanässer** (Vicent e Gabbriel são os dois personagens do sonho de Mário no cap. 1, envolvidos na ação de Lunus para prender Hícse e vencer a Guerra Milenar; Sylvana Tanässer é citada no cap. 6:89). **Genocydo I** é o título real de **Mark Kraviam** (não do Antigo Rei): como os leviantares o tomaram pela reencarnação do Antigo Rei, deram-lhe o mesmo nome. No cap. 54 (L43), o rei diz ser "a... como é a palavra mesmo? A reencarnação do Antigo Rei", e no cap. 59 (L29) brada perante a Grande Assembleia ser "a reencarnação de Genocydo Tanässer, o Antigo Rei".
 
 Genocydo (nome real: Mark Kraviam) é o Rei de Ornick. Humano que finge ser a
 reencarnação do verdadeiro Rei leviantar, ele construiu seu poder sobre uma

@@ -3,7 +3,7 @@ type: Character
 title: Koda Deltëra
 description: Mestre da Moeda do Reino. Patriarca dos Deltëra. Espião de Alavria movido por vingança.
 tags: [personagem, conspirador, mestre-da-moeda, L1]
-timestamp: 2026-07-24T12:00:00-03:00
+timestamp: 2026-12-12T09:00:00-03:00
 ---
 
 # Koda Deltëra
@@ -11,7 +11,7 @@ timestamp: 2026-07-24T12:00:00-03:00
 ## Visão Geral
 
 Koda Deltëra é o Mestre da Moeda do Reino, patriarca da família Deltëra —
-construtores navais que foram os mais ricos do Reino desde Genocydo I. Sua
+construtores navais que foram os mais ricos do Reino desde Genocydo Tanässer. Sua
 família teve terras confiscadas na Guerra do Grifo, e ele nunca perdoou. Motivo (decisão do autor, 2026-11-29): os estaleiros dos Deltëra construíram a frota da regência gondoriana (a Casa do Grifo, ver `lugares/gondor.md`), e a família foi tratada como colaboradora na confiscação.
 
 ## Motivação Oculta

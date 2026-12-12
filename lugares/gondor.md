@@ -11,7 +11,7 @@ timestamp: 2026-08-12T12:00:00-03:00
 ## Visão Geral
 
 Gondor é um **império estrangeiro** que dominou o Reino de Genocydo durante
-**parte do Interregno** (~950 anos, entre Genocydo I e Kraviam). É o berço
+**parte do Interregno** (~950 anos, entre Genocydo Tanässer e Kraviam). É o berço
 da **era de ouro dos vampiros** (Lordes Defuntos) e o palco da **Guerra do
 Grifo**, que encerrou sua dominação sobre o Reino.
 
@@ -19,7 +19,7 @@ Grifo**, que encerrou sua dominação sobre o Reino.
 
 ### O Interregno e a Dominação de Gondor (correção 2026-08-12)
 
-O Interregno (~950 anos, entre Genocydo I e Kraviam) **não foi um único
+O Interregno (~950 anos, entre Genocydo Tanässer e Kraviam) **não foi um único
 domínio estrangeiro**. Foi um período longo de instabilidade no Reino:
 sucessões desastrosas, períodos em que o próprio Reino dominou outras
 nações (em tempos mais curtos), e **retomadas** do Reino sobre si.

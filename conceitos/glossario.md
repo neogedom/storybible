@@ -3,7 +3,7 @@ type: Concept
 title: Glossário de Ornick
 description: Termos, nomes e conceitos do universo. Referência para ortografia e consistência terminológica.
 tags: [conceito, glossario, termos, ortografia]
-timestamp: 2026-12-10T22:45:00-03:00
+timestamp: 2026-12-12T09:00:00-03:00
 ---
 
 # Glossário de Ornick
@@ -56,7 +56,8 @@ timestamp: 2026-12-10T22:45:00-03:00
 
 | Nome               | Erros comuns        |
 | ------------------ | ------------------- |
-| Genocydo           | Genocídio, Genocido |
+| Genocydo           | Genocídio, Genocido (`Genocydo Tanässer` = Antigo Rei; `Genocydo I` = título de Mark Kraviam, `c59-15`) |
+| Tanässer           | Tanasser, Tässer (casa real do Antigo Rei: Genocydo, Vicent, Gabbriel e Sylvana Tanässer) |
 | Nolan              | Nollan              |
 | Benjamim Cressadar | Benjamin, Cressader |
 | Gaviorn'l          | Gaviornl, Gaviornal |
