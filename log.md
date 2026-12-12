@@ -6,8 +6,8 @@
 - **Aplicado em `neogedom/Livro` (`ccr-alavria-celula-gus`, PR #47, escopo `59 para trás`) e sincronizado nesta wiki**:
   - Sementes de presença longeva sob disfarce de mercenários / Porto Sul: `Livro 1/capitulo10.md:61-65` ([capitulos/capitulo-10.md](capitulos/capitulo-10.md)), `Livro 1/capitulo19.md:33` ([capitulos/capitulo-19.md](capitulos/capitulo-19.md)), `Livro 1/capitulo28.md:149-153` ([capitulos/capitulo-28.md](capitulos/capitulo-28.md)).
   - Plantio da célula sapadora vinda da Mina via Gus: `Livro 1/capitulo46.md:131` ([capitulos/capitulo-46.md](capitulos/capitulo-46.md)), `Livro 1/capitulo51.md:7` ([capitulos/capitulo-51.md](capitulos/capitulo-51.md)), `Livro 1/capitulo57.md:101-109` ([capitulos/capitulo-57.md](capitulos/capitulo-57.md)).
-- **Pendente no `insights/_inbox.md` para o checkpoint de bloco dos caps. 59–66**:
-  - Remoção/ajuste dos ~50 fardados nas arcadas (caps. 60 e 62), cena de alerta e falhas de controle no POV de Nolan (entre caps. 59 e 64), sabotagens no Portão Sul/Castelo/Torre do Cran (caps. 64–65) e troca de `"quinhentos"`/`"seiscentos"` por `"centenas"` + reconhecimento dos rostos da célula (cap. 66); restam 3 perguntas em aberto ao autor (itens 2 a 4 do inbox).
+- **Pendente no `insights/_inbox.md` para o checkpoint de bloco dos caps. 59–66 (fechamento dos sinais aprovado em 2026-12-12)**:
+  - Remoção/ajuste dos ~50 fardados nas arcadas (caps. 60 e 62), cena de alerta e falhas de controle no POV de Nolan (entre caps. 59 e 64, onde Nolan liga tarde demais Porto Sul/Vau/Valoran/aqueduto), sabotagens no Portão Sul/Castelo/Torre do Cran (caps. 64–65) e troca de `"quinhentos"`/`"seiscentos"` por `"centenas"` + reconhecimento dos rostos dos 5 voluntários da Mina entre os mortos sem ferida (cap. 66); restam 3 perguntas em aberto ao autor (itens 2 a 4 do inbox).
 
 ## 2026-12-12 (ingest — Mini-INGEST do cap. 59, O Depoimento)
 

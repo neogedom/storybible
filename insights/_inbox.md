@@ -850,9 +850,12 @@
    - *(Cap. 28 — já aplicado em `capitulo28.md:149–153`, na voz do ferreiro de Tronk)*
    - *(Entre os caps. 61 e 63, POV Nolan — pendente)* Mathias entra no gabinete com a notícia das guaritas: batedores do sul avistaram barcaças baixas e colunas reunidas além dos juncais na neblina da manhã, e o sargento da Torre do Cran mandou recado dizendo que o torno de giro da balista travou na troca da guarda. Nolan congela sobre a mesa de autos — lembra o fragmento de espirais da Mina, a mesa quieta da Estalagem do Vau, o aceno curto de Koda e o rascunho de carvão que ele próprio traçou em Gus. Desce até o pátio do Portão Sul para barrar Valinor; o general o encara com o mesmo desprezo da Grande Câmara, manda-o sair da linha de guarda e não testa as travas a tempo.
 
-**Escala da tropa externa — DECIDIDA pelo autor em 2026-12-12: ~250–300 homens ao todo**
+**Escala da tropa externa e fechamento dos sinais — DECIDIDOS pelo autor em 2026-12-12**
 
-- **Decisão registrada:** assumir **~250 a 300 homens ao todo** (~8–15 operadores urbanos clandestinos de Koda na Metrópole + 4–6 engenheiros vindos de Gus + ~230–280 da força de choque e besteiros com Varek entrando pelo Portão Sul) e, na prosa de Mário no cap. 66, usar **"centenas"** em vez de `"quinhentos"` e `"seiscentos"`. Registrado em `decisoes/2026-11-12-logistica-alavria.md`, `lugares/alavria.md` e `decisoes/2026-11-14-geografia-cran-clas-metropole.md` (aplicação no Livro pendente para a revisão dos caps. 60–66).
+- **Escala (~250–300 homens ao todo):** assumir ~8–15 operadores urbanos clandestinos de Koda na Metrópole + 4–6 engenheiros vindos de Gus + ~230–280 da força de choque e besteiros com Varek entrando pelo Portão Sul; na prosa de Mário no cap. 66, usar **"centenas"** em vez de `"quinhentos"` e `"seiscentos"`. Registrado em `decisoes/2026-11-12-logistica-alavria.md`, `lugares/alavria.md` e `decisoes/2026-11-14-geografia-cran-clas-metropole.md` (aplicação no Livro pendente para a revisão dos caps. 60–66).
+- **Esclarecimento ao leitor no clímax (`de acordo` do autor em 2026-12-12):** aprovado aplicar no bloco `59–66` os dois pontos de colheita sem palestra expositiva:
+  1. **POV de Nolan (cena nova `61–63` + eco no `65`):** diante dos avisos do sul e das falhas de controle, Nolan liga tarde demais os alvarás de Porto Sul (`cap. 10`), a prata boa/bandos quietos de Valoran (`cap. 28`), a mesa do Vau (`cap. 19`), o *"semanas pelo mar"* de Koda (`cap. 48`) e o traçado do aqueduto entregue em Gus (`cap. 46`).
+  2. **POV de Kate / Orval no `cap. 66`:** entre os invasores caídos sem ferida no juízo, Kate e Orval reconhecem os rostos dos cinco homens da Mina que se voluntariaram no túnel (`cap. 57:105-107`), em contraste com os artífices reais abatidos por bestas na cisterna (`cap. 64:51`).
 
 **Perguntas ao autor**
 
