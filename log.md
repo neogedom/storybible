@@ -1,5 +1,15 @@
 # Log de Atualizações
 
+## 2026-12-12 (célula alavriana nos 40 de Gus, engenharia no clímax e alerta no POV de Nolan)
+
+- **Registrado no inbox (`ccr-alavria-celula-gus`)**: `insights/_inbox.md`, entrada "2026-12-12: Célula alavriana entre os 40 artífices de Gus, sabotagem de engenharia e alerta no POV de Nolan" (capturada, **sem decisão**; destino: checkpoint de bloco dos caps. 59 a 66).
+- **Pontos registrados**:
+  - Célula de 4 a 6 engenheiros alavrianos comuns entre os ~40 artífices de Gus (descartado Varek na célula por porte colossal, poço estreito do cap. 60, papel de comando e impacto do cap. 64);
+  - Três ações técnicas com as ferramentas silenciosas de Orval e a planta de Nolan (cap. 46 L69): travar contrapesos/grade levadiça do Portão Sul por baixo (principal), abrir acesso de aqueduto sob a rampa do Castelo (cap. 65) e sabotar giro da balista/comporta na Torre do Cran;
+  - Cena de alerta e controles falhando no POV de Nolan entre os caps. 59 e 64, cobrindo o vão de 24h dele e pagando a ruptura com Valinor no cap. 59;
+  - Análise comparativa da escala da tropa externa (**~250–300** com "centenas" no cap. 66 vs. **600** atuais) e quatro perguntas em aberto ao autor.
+- **Nada aplicado no livro.**
+
 ## 2026-12-11 (avaliação do projeto e ideia do vão do cap. 66)
 
 - **Pedido do autor**: avaliação técnica e mercadológica do projeto; depois, "salvo no último segundo" no clímax e a pergunta se a quebra do encadeamento prece e resposta pode ser "uma morte importante depois da oração de Mário". O autor mandou registrar no inbox.

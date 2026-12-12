@@ -807,3 +807,51 @@
 6. O que o cap. 60 já entrega do que Koda fez, para o reconhecimento do 65 não repetir?
 7. Lunus: fica com Vonos (canon) ou em aberto?
 8. Quem é o rosto de Alavria no L2 depois de Varek? Pode ficar para o L2, mas a lenda do cap. 4 já cria a pergunta.
+
+### 2026-12-12: Célula alavriana entre os 40 artífices de Gus, sabotagem de engenharia e alerta no POV de Nolan
+
+- **Data**: 2026-12-12
+- **Ideia (uma linha)**: Uma célula pequena de engenheiros alavrianos (4 a 6 homens de porte comum, vindos dos sobreviventes da Mina ou já infiltrados em Gus) entra na Metrópole nos batelões de Kate (cap. 51) sem armas e usando o mapa de Nolan (cap. 46) para executar ações técnicas no subsolo; antes da invasão, a aproximação da força externa e as falhas nos controles chegam ao POV de Nolan (entre os caps. 59 e 64), que liga as peças tarde demais e não é ouvido por Valinor.
+- **Capítulos afetados**: 46 e 51 (plantio sutil entre os recém-chegados/desconhecidos de Kate, sem armamento militar); 55 e 57 (separação nos ramais secos do aqueduto após a subida do poço vertical); 60 a 63 (nova cena/capítulo no POV de Nolan entre o 59 e o 64: avistamento ambíguo no sul + controles falhando + tentativa frustrada de avisar Valinor); 64 e 65 (efeito no Portão Sul e na antecâmara do Castelo); 66 (os infiltrados da célula também caem mortos sem ferida na ação divina, ao lado dos colegas mortos em combate).
+- **Status**: capturada, **sem decisão** (amarelo do semáforo). Complementa a entrada `2026-12-11: Alavria no clímax do L1` acima e operacionaliza o cânone de fundo de `insights/nolan-sufoca-boatos-sinal.md` e `lugares/cidadela-de-gus.md` (infiltrados de Alavria entre os hegralianos de Gus).
+- **Destino**: checkpoint de bloco dos caps. 59 a 66 (junto com as entradas de 2026-12-11), antes da revisão desses capítulos; toques mínimos nos caps. 46, 51, 55 e 57 na revisão do bloco correspondente ou no congelamento do L1.
+- **Relação com o cânone**: `insights/nolan-sufoca-boatos-sinal.md` (camada Koda/Alavria, 2026-09-05); `lugares/cidadela-de-gus.md` ("infiltrados entre os hegralianos" e "alavrianos entre os devedores" da Mina); `lugares/alavria.md`; `conceitos/renath.md` (engenharia pesada e precisão técnica); `personagens/varek.md` (estatura colossal — descartado como membro da célula); `capitulo46.md` (L1: "dois artífices que Kate não conhecia"; L69: planta do aqueduto sob a rampa do castelo, o mercado e a praça); `capitulo51.md` (L5-L7: cerca de 40 artífices); `capitulo55.md` (L41-L49: o artífice de avental chamuscado segue legítimo de Gus); `capitulo59.md` (L82: ruptura pública entre Valinor e Nolan).
+- **Alerta de guardrail**: Risco 2 (Nolan finalmente junta os fios tarde demais e perde a voz diante de Valinor por ter destruído a própria credibilidade no cap. 59); Risco 4 (plantio sutil sem anunciar traição antes da hora, e sem Nolan deduzir tudo cedo demais); Risco 5 (mantém o sacrifício genuíno da maioria dos artífices de Gus); Teologia (a engenharia explica o rompimento humano das defesas, nunca a resolução do clímax; todos os alavrianos, inclusive a célula infiltrada, morrem sem ferida no cap. 66).
+
+**Desenvolvimento (cinco perguntas)**
+
+1. **O que muda?**
+   - **Por que não Varek (decisão de consistência):** Varek (`estatura descomunal`) não entra disfarçado entre os 40 — denunciaria a farsa nos batelões rasos (cap. 51), não caberia no poço estreito onde Kate raspa os ombros e grampos quebram (cap. 60 L1-L3), e esvaziaria seu papel de comandante imperial externo no cap. 64. A célula tem 4 a 6 engenheiros comuns; Varek entra pelo Portão Sul com a força de choque.
+   - **Motivo tático da célula entrar com Kate:** (a) carona clandestina através do bloqueio fluvial do Cran e das sentinelas de fogo usando os batelões, o faro de Lakand e a planta de Nolan (cap. 46 L69); (b) acesso silencioso ao subsolo da Parte Alta sem passar pelos Espadas da Lei; (c) sincronia exata da distração do cadafalso com a abertura do Portão Sul e vigilância sobre Mário. Viajam sem armas militares (evita o faro de Lakand, cap. 57 L11) e recebem equipamento depois por Koda.
+   - **Três ações de engenharia (usando ferramentas de ofício de Orval/Renath — macacos de parafuso, calços de ferro temperado, serras e banha):**
+     1. *Principal:* nos poços de contrapeso sob as torres do Portão Sul, calçar/travar os contrapesos ou serrar os cabos da grade levadiça para que Valinor e os Espadas da Lei não consigam fechar a passagem na hora do alarme (explica a queda de Valinor "entre as duas torres dos portões", cap. 65 L7).
+     2. *Complementar 1 (Castelo):* abrir uma grade selada no ramal do aqueduto sob a rampa do castelo para colocar os três assassinos de Genocydo dentro do perímetro fechado (cap. 65 L13).
+     3. *Complementar 2 (Cran):* sabotar o mecanismo da corrente/comporta fluvial ou o giro da balista da Torre do Cran na madrugada/manhã para permitir a aproximação das barcaças da vanguarda sem serem incendiadas.
+   - **Alerta e controles falhando no POV de Nolan (entre caps. 59 e 64):** preenche o vazio de 24 horas de Nolan entre o fracasso na Assembleia (cap. 59) e a fuga nos corredores (cap. 65). Em dois tempos para não dar tempo de conserto: (i) cedo, aviso ambíguo de embarcações/coluna no braço sul (lido pela guarda como reforço atrasado de baronia ou Clãs); (ii) perto do meio-dia, relato (por exemplo, via Mathias ou oficial) de que o giro da balista na Torre do Cran travou e/ou há falha no contrapeso do Portão Sul / grade de esgoto aberta sem arrombamento. Nolan cruza o fragmento da Mina (caps. 42, 48 e 58), a planta que ele deu a Kate em Gus (cap. 46) e o silêncio de Koda, entende tarde demais e corre para avisar Valinor — que se recusa a ouvi-lo por causa do linchamento de Juleen exposto no cap. 59.
+2. **Em quais capítulos?**
+   - **Plantio leve:** cap. 46 (L1 já tem "dois artífices que Kate não conhecia"), cap. 51 (L5-L7), cap. 55 (sem incriminar o artífice de avental chamuscado), cap. 57 (separação no alto do poço para os ramais do aqueduto).
+   - **Cena nova / expansão:** entre o cap. 61 e o cap. 63 (POV de Nolan na manhã da Festa da Poda, antes do meio-dia; conecta também se a virada de Mathias da entrada de 2026-12-11 for usada).
+   - **Colheita:** caps. 64 e 65 (Portão Sul travado aberto, morte de Valinor, acesso ao Castelo); cap. 66 (Kate e Orval reconhecem rostos dos seus "artífices" caídos sem ferida no meio dos alavrianos, em contraste com os colegas reais abatidos por bestas na boca da cisterna no cap. 64 L51).
+3. **Qual o custo?**
+   - Cerca de 600 a 1.000 palavras para a cena de Nolan (preenchendo o vão de POV entre 59 e 65) + 150 a 250 palavras somadas nos toques de plantio (caps. 51, 57, 64 e 66). Exige escolher a escala final da tropa externa de Alavria (ver pergunta abaixo).
+4. **O que paga?**
+   - Executa o cânone de fundo de 2026-09-05 (infiltrados de Alavria entre os de Gus) e fecha a simetria com a Mina (engenheiros de Renath implodem a Mina no Ponto Central e travam o Portão Sul no Clímax);
+   - Elimina a sensação de "exército surgido do nada" no cap. 64;
+   - Cobra do próprio Nolan a planta das galerias que ele entregou a Kate no cap. 46 (Risco 2) e dá consequência brutal à ruptura com Valinor no cap. 59;
+   - Dá peso íntimo e rosto conhecido ao juízo divino do cap. 66.
+5. **Cena exemplo** (esboço de função, não de voz; o autor reescreve na própria):
+   - *(Entre os caps. 61 e 63, POV Nolan)* Mathias entra no gabinete com a notícia que correu nas guaritas: vigias da ponte sul avistaram barcaças baixas encostando além dos juncais na neblina da manhã, e o sargento da Torre do Cran mandou recado dizendo que o torno de giro da balista travou na troca da guarda. Nolan congela sobre a mesa de autos — lembra o fragmento de espirais da Mina, o aceno curto de Koda e o rascunho de carvão que ele próprio traçou em Gus. Desce até o pátio do Portão Sul para barrar Valinor; o general o encara com o mesmo desprezo da Grande Câmara, manda-o sair da linha de guarda e não testa as travas a tempo.
+
+**Nota sobre a escala da tropa externa (250–300 vs. 600)**
+
+- O texto atual crava números fixos pelos olhos de Mário no cap. 66 ("quinhentos lanceiros e besteiros", "todos os seiscentos soldados").
+- **Recomendação para avaliação:** ajustar para a casa de **250 a 300 homens ao todo** (~50 já dentro com Koda + ~200–250 na vanguarda blindada e besteiros com Varek) e, na prosa de Mário no cap. 66, usar **"centenas"** em vez de contagem exata (Mário está ajoelhado e ferido na madeira partida, sem como contar).
+- **Por quê:** 250–300 homens altamente equipados bastam para subjugar uma Metrópole faminta e de guarda civil subnutrida (caps. 57 L93 e 62 L25), são muito mais fáceis de ocultar antes do cap. 64 do que 600, e preservam espaço de escala para que a **segunda onda do L2** soe como invasão militar plena por contraste. (Alternativa: manter 600 se o eco com a escala do sonho do cap. 1 exigir volume maior.)
+
+**Perguntas ao autor**
+
+1. Escala da tropa de fora: prefere reduzir para **~250–300** (com "centenas" no cap. 66) ou manter **600**?
+2. A cena de Nolan (avistamento + controles falhando + choque com Valinor) entra como **capítulo próprio** entre 61 e 63 ou fundida em abertura/corte de outro capítulo?
+3. Das duas ações complementares (abrir a passagem do Castelo para a morte de Genocydo e travar a Torre do Cran/comporta do rio), quer manter as duas junto da sabotagem do Portão Sul?
+4. Como conecta com a virada de Mathias (`2026-12-11` acima): é Mathias quem traz o relato a Nolan antes de romper com ele?
+
