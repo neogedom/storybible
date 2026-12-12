@@ -1,10 +1,12 @@
 # Log de Atualizações
 
-## 2026-12-12 (rodada 59 — /fechar-rodada: reescrita do cap. 59 e casa Tanässer)
+## 2026-12-12 (rodada 59 — /fechar-rodada: reescrita do cap. 59, casa Tanässer e baixa da pendência #9)
 
-- **Fechamento da Rodada 59 (`ccr-ag-rodada59`):** aplicadas **34** decisões em `Livro/Livro 1/capitulo59.md` (Blocos 1, 2 e 3 reescritos com reações das bancadas, Nuh d'Teraghar, Elysia, Edgard Lupe'i, Koda, Karrk, Benjamim e recuo dos 4 rampillas/Ossan preservando sobrevida para o cap. 65), **1** adiada (`c59-37`, `Hícse` → `Hïcse` na pendência `#21`), **3** dúvidas mantidas em aberto (`c59-24` defesa sobre Dagmar/prata raspada, `c59-25` sinal de acionamento dos rampillas e `c59-38` suficiência da semente de Mathias) e **1** plantio antecipado aprovado pelo autor (`c59-39`: `Genocydo Tanässer` inserido em `Livro/Livro 1/capitulo4.md:171` e `capitulo7.md:233`, além de `Sylvana Tanässer` já em `capitulo6.md:89`; baixa da `#19` e Mini-INGEST do cap. 59 seguem para o pós-merge).
-- **Canon atualizado nesta branch (`storybible`, decisão `c59-15`):**
-  - [personagens/genocydo.md](personagens/genocydo.md), [temas/timeline.md](temas/timeline.md), [conceitos/glossario.md](conceitos/glossario.md), [personagens/nolan.md](personagens/nolan.md) e [personagens/koda.md](personagens/koda.md): precisado que o **Antigo Rei** chama-se **Genocydo Tanässer**, pai de **Vicent Tanässer**, **Gabbriel Tanässer** e **Sylvana Tanässer** (Vicent e Gabbriel são os irmãos do sonho de Mário no cap. 1, ligados à ação de Lunus para prender Hícse e vencer a Guerra Milenar), enquanto **Genocydo I** é o título real de **Mark Kraviam**.
+- **Fechamento da Rodada 59 (`ccr-ag-rodada59`):** aplicadas **36** decisões em `Livro/Livro 1/capitulo59.md` (incluindo `c59-24` defesa sobre Dagmar/prata raspada e `c59-25` cálculo sobre os rampillas), **1** adiada (`c59-37`, `Hícse` → `Hïcse` na pendência `#21`), **1** dúvida em aberto (`c59-38` desenho dos atos de Mathias nos caps. 60–62), **1** plantio antecipado (`c59-39`: `Genocydo Tanässer` em `capitulo4.md:171` e `capitulo7.md:233`), e resolvida a **Pendência `#9`** (`c54-48`, Opção A aplicada em `capitulo54.md:59–65`).
+- **Canon atualizado nesta branch (`storybible`, decisão `c59-15` + `c59-25` + `#9`):**
+  - [personagens/genocydo.md](personagens/genocydo.md), [temas/timeline.md](temas/timeline.md), [conceitos/glossario.md](conceitos/glossario.md), [personagens/nolan.md](personagens/nolan.md), [personagens/koda.md](personagens/koda.md), [lugares/mina-de-quartzo.md](lugares/mina-de-quartzo.md), [lugares/gondor.md](lugares/gondor.md), [conceitos/segregacao.md](conceitos/segregacao.md), [temas/esquema-l1.md](temas/esquema-l1.md) e [temas/sementes.md](temas/sementes.md): precisado que o **Antigo Rei** chama-se **Genocydo Tanässer**, pai de **Vicent Tanässer**, **Gabbriel Tanässer** e **Sylvana Tanässer**, enquanto **Genocydo I** é o título real de **Mark Kraviam**.
+  - [conceitos/grande-assembleia-e-guildas.md](conceitos/grande-assembleia-e-guildas.md): alinhado o sinal dos rampillas para `"ao primeiro sinal"` (`c59-25`).
+  - [insights/_inbox.md](insights/_inbox.md) e [capitulos/capitulo-54.md](capitulos/capitulo-54.md): marcada a entrada de 2026-11-21 (natureza dos deuses no cap. 54) como aceita e aplicada (`#9`).
 
 ## 2026-12-11 (avaliação do projeto e ideia do vão do cap. 66)
 

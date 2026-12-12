@@ -26,7 +26,7 @@ por Genocydo** como política de estado.
 
 ## Mina de Quartzo (canon 2026-08-15)
 
-- A Mina existe desde Genocydo I (antiga), mas só virou **reduto de
+- A Mina existe desde Genocydo Tanässer (antiga), mas só virou **reduto de
   escravidão de humanos** com a Segregação — antes, era mina com outras
   formas de trabalho (não especificado).
 - As **vítimas se tornaram especificamente humanos** após a Segregação.

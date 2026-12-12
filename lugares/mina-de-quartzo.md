@@ -15,7 +15,7 @@ timestamp: 2026-10-04T08:30:00-03:00
 
 ## O que é
 
-Fundada no reinado de **Genocydo I, o Antigo Rei** — é mais velha que o Reino
+Fundada no reinado de **Genocydo Tanässer, o Antigo Rei** — é mais velha que o Reino
 atual. Fica no **norte**, depois da faixa seca da Subida, na **pedra**: onde o
 mato acaba, começa o quartzo.
 

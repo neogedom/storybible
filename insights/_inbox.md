@@ -450,13 +450,13 @@
 - **Data**: 2026-11-21
 - **Ideia (uma linha)**: no cap. 54, Mário defende que só há um Deus. Kraviam responde com os deuses de Ornick ("O que dizer dos deuses daqui?"). Mário replica que deve haver outra explicação para eles, que não a de deuses. Kraviam não conhece a natureza exata dos elohins.
 - **Capítulos afetados**: 54 (conversa já existente, sobre pecado original e graça; entra na reescrita pendente do início do cap. 54, item 4 de `docs/handoff/pendencias-adiadas.md`).
-- **Status**: adiada (`c54-48`, rodada 54, em 2026-12-03 — pendente em `Livro/docs/handoff/pendencias-adiadas.md` #9)
-- **Destino**: revisão posterior / congelamento de arco (cap. 54 fechado sem este diálogo; ver `c54-48`).
+- **Status**: aceita e aplicada pelo autor em 2026-12-12 (Opção A no PR #45 do Livro; baixa da pendência `#9`).
+- **Destino**: concluída (`Livro/Livro 1/capitulo54.md:59–65`, entre `L57` e a oferta de graça em `L69`).
 - **Relação com o cânone**: `personagens/genocydo.md` (Mark Kraviam é o rei, linha 12; formação em química e bancos reformados, linha 30); `conceitos/milagre.md`, linhas 34-40 (poder dos elohim é delegado e criatural) e 101-108 (b'nei elohim: os filhos de Deus que receberam nações); `capitulos/capitulo-54` (conversa atual).
 - **Guardrails**: Mário não nega que os deuses existam, só que sejam deuses. Não pode virar argumento vencedor, e a conversa não confirma plano nenhum. Risco 4: o núcleo temático está na Noite Escura (caps. 52 a 58), e a tese não pode ficar clara cedo.
 - **Dúvidas para o autor**:
   1. **Resolvida (2026-11-21):** no Livro 1 só se fala em "deuses". "Elohins" só aparece no Livro 2.
-  2. A conversa substitui parte da conversa atual do cap. 54, ou entra como nova fala depois da oferta de Mário?
+  2. **Resolvida (2026-12-12, Opção A):** entra em 4 falas curtas entre `cap. 54:57` e a oferta de graça (`cap. 54:69`).
   3. **Resolvida (2026-11-21):** a cena só fica se couber no PoV de Mário. Mário não nega que as entidades existam; afirma que não são deuses. Kraviam não sabe o que elas são, e a cena não resolve isso.
 - **Cena exemplo (cap. 54, esboço)**:
   — Não é verdade — disse Kraviam. — O que dizer dos deuses daqui? Vonos fala com os homens. Terbs cumpre o que promete.
