@@ -3,7 +3,7 @@ type: Concept
 title: Glossário de Ornick
 description: Termos, nomes e conceitos do universo. Referência para ortografia e consistência terminológica.
 tags: [conceito, glossario, termos, ortografia]
-timestamp: 2026-12-13T15:00:00-03:00
+timestamp: 2026-12-13T18:00:00-03:00
 ---
 
 # Glossário de Ornick
@@ -16,7 +16,7 @@ timestamp: 2026-12-13T15:00:00-03:00
 | **Terráqueo**           | Humano trazido da Terra para Ornick (Mário, Genocydo/Kraviam) — redimido (Mário) ou não (Kraviam, Nachash) |
 | **Souhma**              | Nome popular ("telefone sem fio") do Estrangeiro profetizado — a entidade mítica com que o povo identifica Mário (e antes, por engano, Kraviam). Correção 2026-08-11 |
 | **Elohins**             | Seres espirituais criadores de Ornick                                                                                                                                                                           |
-| **Leviantares**         | Raça moldada pelos elohins a partir de material humano de Babel para estabilidade; longevos, racionais, dotados das **Sete Marcas** (Chama, Luz, Ar, Pedra, Flora, Água e Tensão/Raio [a batizar]); preservam a *Imago Dei* e são alcançados pelo Evangelho em pé de igualdade com humanos. **Sem orelhas pontudas e sem traço visível que os separe dos humanos: a única diferença perceptível é que os humanos são mais quentes ao toque** (decisões 2026-11-27 e 2026-12-13; ver `cosmologia.md` e `segregacao.md`) |
+| **Leviantares**         | Raça moldada pelos elohins a partir de material humano de Babel para estabilidade; racionais, dotados das **Sete Marcas** (Chama, Luz, Ar, Pedra, Flora, Água e **Relâmpago**); infância humana normal com platô adulto estendido (longevidade maior concentrada nos Dardëglers); preservam a *Imago Dei* e são alcançados pelo Evangelho em pé de igualdade com humanos. **Sem orelhas pontudas e sem traço visível que os separe dos humanos: a única diferença perceptível é sutil (~1,5–2 °C mais frios que humanos ao toque)** (decisões 2026-11-27 e 2026-12-13; ver `cosmologia.md` e `segregacao.md`) |
 | **Gnock**               | Atrofia recessiva rara em que o indivíduo tem fisiologia leviantar (pele fria), mas **zero magia no sangue** — podendo nascer tanto de dois pais leviantares (como Kate) quanto de hibridização; é o **oposto dos Dardëglers** (decisões 2026-08-12 e 2026-12-13). Em cena, Kate é o único gnock confirmado; Nolan chama Genocydo de gnock por engano (cap. 7: é humano, sem a marca do Ar) e não rotula como gnock os humanos dos burgos (decisão do autor, 2026-11-20) |
 | **Guarda civil**        | A guarda ordinária da cidade ("guarda civil da cidade", caps. 49 e 60; "guarda civil", caps. 50, 53 e 63): uma divisão **inferior**, comandada pelo Rei (decisão do autor, 2026-11-20). Os **Espadas da Lei** são a divisão de **elite** (leviantares da Chama, treinados pela linhagem Addorbek; o general é Valinor; Mathias é um). Os guardas da chancelaria são a guarda pessoal de Nolan, e os guardas de Genocydo, a guarda do rei. Nolan, Juiz da Metrópole, requisita a guarda civil (cap. 49). |
 | **Chancelaria**         | O gabinete e a guarda pessoal do magistrado (Nolan, Juiz da Metrópole): emite editais, sinetes e intimações, e custodia presos por instrução processual ("chancelaria da magistratura", cap. 49; "guardas da chancelaria", caps. 50 e 58). |
@@ -32,8 +32,9 @@ timestamp: 2026-12-13T15:00:00-03:00
 | **Khainekravira**       | Vampiro (termo técnico). "Filhos de Khaine": Khaine, o primeiro vampiro, transformado por Terbs ao amaldiçoar uma comunidade que o desafiou publicamente (canon 2026-08-12 — ver `terbs.md`)                      |
 | **Whëdy**               | Curandeiras/profetas de Lunus                                                                                                                                                                                   |
 | **Gornads**             | Guerreiros/treinadores                                                                                                                                                                                          |
-| **Clãs de Sangue**       | Povos tribais antigos, dispersos por Ornick; vários clãs vivem nas Montanhas Esquecidas e veneram Hícse (ver `clas-de-sangue.md`)                                                                                |
+| **Clãs de Sangue**       | Povos tribais **humanos antigos** (sem enxerto elemental), anteriores à colonização de Genësia e dispersos por Ornick; vários clãs vivem nas Montanhas Esquecidas e veneram Hícse (ver `clas-de-sangue.md`)                                                                                |
 | **Dardëgler**           | Descendente direto ou de linhagem mais pura dos primeiros leviantares; potencial muito maior sobre as **Sete Marcas** e onde se concentra a **longevidade maior** — é o **oposto dos gnocks** (decisões 2026-08-12 e 2026-12-13 — ver `cosmologia.md`) |
+| **Bimarcado**           | Leviantar raríssimo nascido com codominância genética expressando duas das Sete Marcas ao mesmo tempo (decisão 2026-12-13 — ver `cosmologia.md`)                                                                                                                                      |
 | **Hegralismo**          | Filosofia política de Ornick — o "humanismo" — fundada por **Garun-thor Hegral** (fonte: Geografia de Ornick). Igualdade das raças conscientes e união delas em civilizações fortíssimas, para sobreviver num mundo dominado pelos deuses e habitado por criaturas monstruosas; a sobrevivência vem da **sabedoria** — o recurso que diferencia as raças conscientes das monstruosas |
 | **Hegralianos**         | Seguidores do hegralismo/humanismo — "os da ilha de Vitysh" na fonte: prezavam o cuidado pela vida e também o lucro. No Reino de Genocydo a filosofia chega via Lupe'i (estudou em Vitysh) e é abraçada por intelectuais anti-Segregação — em grande parte leviantares (ver Humanistas) |
 | **Humanistas**          | Leviantares que repudiam a Segregação; termo usado na Cidadela de Gus — na prática, os hegralianos do Reino |
@@ -72,7 +73,7 @@ timestamp: 2026-12-13T15:00:00-03:00
 | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
 | **cairn**            | "monte de pedras" / "marco de pedras" — nunca a palavra inglesa no texto do livro (é POV ornickenho; ex.: o marco de Dagmar, cap. 22) |
 
-> Este arquivo reúne 43 entradas em tabela.
+> Este arquivo reúne 44 entradas em tabela.
 > Este arquivo é a referência atual do glossário. O ponteiro antigo para `.github/storybible/GLOSSARIO.md` (repo `livro`) nunca existiu no histórico daquele repositório.
 
 ## Regras de escrita (decisão do autor, 2026-11-21)

@@ -3,7 +3,7 @@ type: Concept
 title: Vonos
 description: Elohim da Verdade, servo-chefe enviado por Marduk para colonizar Ornick. Rebelou-se contra o mestre.
 tags: [conceito, elohim, vonos, verdade]
-timestamp: 2026-07-24T12:00:00-03:00
+timestamp: 2026-12-13T18:00:00-03:00
 ---
 
 # Vonos
@@ -14,8 +14,12 @@ timestamp: 2026-07-24T12:00:00-03:00
 
 ## História
 
-Vonos foi enviado por Marduk para colonizar Ornick. Levou consigo Terbs,
-Mesmia, Hícse e matéria orgânica de Babel para moldar os primeiros ornickenhos.
+Vonos foi um dos servos comissionados envolvidos no plano de Marduk para
+colonizar Ornick: **todos os deuses (servos comissionados) participaram juntos
+do transplante original** no **Velho Continente**, à época de acordo entre si,
+antes da cisão e da rebelião. Vonos assumiu a liderança do grupo inicial (com
+Terbs, Mesmia, Hícse e outros) levando matéria orgânica de Babel para moldar os
+primeiros ornickenhos.
 
 **A rebelião:** Ao testemunhar o sofrimento dos colonos moldados da linhagem
 de Nachash, Vonos se convenceu de que o experimento de Marduk era cruel.

@@ -3,7 +3,7 @@ type: Concept
 title: Segregação
 description: Política de separação entre humanos e leviantares, idealizada por Nolan e implementada por Genocydo.
 tags: [conceito, segregacao, politica, nolan]
-timestamp: 2026-12-13T15:00:00-03:00
+timestamp: 2026-12-13T18:00:00-03:00
 ---
 
 # Segregação
@@ -44,11 +44,11 @@ por Genocydo** como política de estado.
 - **Gerdialias (decisão do autor, 2026-11-20):** os "moradores humanos" dos caps. 53 e 58 ficam como estão. Há humanos lá, vazando pelos muros, e Nolan não precisa saber: no cap. 53 ele ouve a palavra de Layla e só registra a perda dos pátios (L37). A proposta de humanos de serviço licenciados foi **descartada**.
 - **Nolan não descobre** o marido humano nem os filhos mestiços de Juleen (decisão do autor, 2026-11-20).
 
-## Como se distingue quem é quem (lore do autor, 2026-11-27)
+## Como se distingue quem é quem (lore do autor, 2026-11-27; calibragem em 2026-12-13)
 
-- **Não há traço físico visível.** Leviantares não têm orelhas pontudas; a única diferença perceptível é que os humanos são **mais quentes** ao toque (`conceitos/cosmologia.md`).
+- **Não há traço físico visível.** Leviantares não têm orelhas pontudas; a única diferença perceptível é que os humanos são **mais quentes** ao toque — uma diferença **sutil (~1,5 °C a 2 °C)**, perceptível em comparação direta, mas mascarável no cotidiano por febre, ferimento ou doença crônica (`conceitos/cosmologia.md`).
 - **Depois da Segregação, as roupas** passaram a distinguir os dois grupos. Antes, não: nos primeiros anos de Kraviam em Ornick (o diário do cap. 52) não havia marca nenhuma, só o toque mais frio.
-- **Para ter mais certeza, pede-se um truque elemental** ao avaliado. A métrica é falha: os gnocks não têm poder, e há leviantares que ainda não aprenderam truques.
+- **Para ter mais certeza, pede-se um truque de Marca** ao avaliado. A métrica é falha: os gnocks não têm poder, e há leviantares que ainda não aprenderam truques.
 - Ver também a mistura por baixo, acima: nos burgos de baixo, a roupa e o teste importam pouco.
 
 ## Estratificação Histórica e Padrão Continental (decisão 2026-12-13)

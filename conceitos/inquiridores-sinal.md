@@ -2,6 +2,7 @@
 type: Concept
 name: Inquiridores do Sinal
 ultimo_capitulo: 28
+timestamp: 2026-12-13T18:00:00-03:00
 ---
 
 # Inquiridores do Sinal
@@ -14,7 +15,9 @@ ultimo_capitulo: 28
 
 ## Descrição
 
-Facção ou ordem que opera sob o selo de Vonos. Têm autoridade superior à do Conselho da Metrópole (representado por Nolan).
+Facção ou ordem que opera sob o selo de Vonos. Não são outra raça: são
+**humanos ou leviantares condicionados em Rifte** pela disciplina do Templo.
+Têm autoridade superior à do Conselho da Metrópole (representado por Nolan).
 
 ## Seletividade (canon 2026-09-06)
 

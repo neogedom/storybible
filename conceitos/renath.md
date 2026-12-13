@@ -3,7 +3,7 @@ type: Concept
 title: Renath
 description: Elohim patrono de Alavria, servo comissionado de Marduk (Nível 3). Busca anexar o Reino de Genocydo como território alavriano.
 tags: [conceito, elohim, renath, alavria, nivel-3]
-timestamp: 2026-12-13T15:00:00-03:00
+timestamp: 2026-12-13T18:00:00-03:00
 ---
 
 # Renath
@@ -27,7 +27,7 @@ balística naval e demolição química.
 ## A Ciência da Guerra e o Galvanismo (canon L1; corrigido em 2026-12-13)
 
 A manifestação militar de Renath combina **a afinidade elétrica do sangue
-leviantar (7ª Marca)** com **engenharia aplicada e condução galvânica**:
+leviantar (marca do Relâmpago)** com **engenharia aplicada e condução galvânica**:
 
 - **Metalurgia e Demolição:** Os agentes de Renath dominam a ciência dos
   materiais — foi essa engenharia que permitiu a sabotagem milimétrica da Mina

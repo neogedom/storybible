@@ -1,5 +1,18 @@
 # Log de Atualizações
 
+## 2026-12-13 (2ª rodada — Relâmpago, Bimarcado, Clãs humanos, Inquiridores, dispersão e insight Celsius Geroglou)
+
+- **Decisão atualizada ([decisoes/2026-12-13-leviantares-sete-marcas-ontologia-e-racas.md](decisoes/2026-12-13-leviantares-sete-marcas-ontologia-e-racas.md)):**
+  - **7ª Marca batizada:** **Relâmpago** (fechando: Chama, Luz, Ar, Pedra, Flora, Água e Relâmpago).
+  - **Genética:** formalizado modelo de dois alelos (expresso + latente), homozigose pura (Dardëgler), duplo recessivo nulo (gnock) e **Bimarcado** (codominância raríssima).
+  - **Maturação e longevidade:** infância/adolescência em ritmo humano normal; a longevidade estica o platô adulto e se concentra nos Dardëglers (~200–350 anos ornickenhos; comuns ~100–130). Saboc, Bernardo e Stella (híbridos humano × gnock) crescem em ritmo infantil humano.
+  - **Temperatura de Kraviam e Layla:** diferença térmica sutil (~1,5–2 °C), mascarada por ferimento/febre na chegada aos Guenayer e por câncer/febre crônica diante das meretrizes; Layla notou ou desconfiou mas calou por sobrevivência.
+  - **Clãs de Sangue:** confirmados como **humanos antigos** (o traço Wendigo fica como estigma/corrupção ritual do culto extremo de Hícse, não espécie biológica).
+  - **Origem e dispersão:** berço no Velho Continente onde **todos os deuses participaram juntos do transplante de Babel** em acordo entre si sob Marduk; nem todos os Dardëglers vivem no Arquipélago do Fogo (apenas Neo Gedom mora lá).
+  - **Inquiridores do Sinal:** humanos ou leviantares condicionados em Rifte; o **Inquiridor da cicatriz do lábio** é um **leviantar competente e muito bem treinado pela Ordem**.
+- **Novo Insight (em desenvolvimento):** [insights/celsius-geroglou-contato-vonos-e-neo-gedom.md](insights/celsius-geroglou-contato-vonos-e-neo-gedom.md).
+- **Documentos atualizados:** `conceitos/cosmologia.md`, `conceitos/glossario.md`, `conceitos/renath.md`, `conceitos/vonos.md`, `conceitos/clas-de-sangue.md`, `conceitos/inquiridores-sinal.md`, `conceitos/segregacao.md`, `personagens/varek.md`, `personagens/inquiridor.md`, `personagens/layla.md`, `personagens/genocydo.md`, `index.md` e `log.md`.
+
 ## 2026-12-13 (decisão — leviantares: Sete Marcas, Imago Dei, Dardëglers, gnocks, técnicas e raças)
 
 - **Decisão formal registrada (`ccr-ag-leviantares-sete-marcas`):** criado [decisoes/2026-12-13-leviantares-sete-marcas-ontologia-e-racas.md](decisoes/2026-12-13-leviantares-sete-marcas-ontologia-e-racas.md) consolidando os pontos fechados pelo autor na auditoria da raça leviantar:

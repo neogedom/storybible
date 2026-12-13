@@ -3,7 +3,7 @@ type: Concept
 title: Cosmologia de Ornick
 description: Os três planos da existência (Limbo, Miakhed, Rohdis) e a hierarquia divina que governa Ornick.
 tags: [conceito, cosmologia, planos, elohins]
-timestamp: 2026-12-13T15:00:00-03:00
+timestamp: 2026-12-13T18:00:00-03:00
 ---
 
 # Cosmologia de Ornick
@@ -52,8 +52,11 @@ Baseada na teologia do Conselho Divino (Heiser, Deuteronômio 32:8-9).
 ## A Colonização de Ornick
 
 Após a dispersão de Babel (Gn 11), **Marduk** decidiu transplantar material
-genético e linguístico do seu povo para um novo planeta: Ornick. Enviou seu
-servo-chefe **Vonos** para executar o plano.
+genético e linguístico do seu povo para um novo planeta: Ornick. **Todos os
+deuses (servos comissionados) participaram juntos do transplante**, à época em
+acordo entre si sob Marduk, com berço no **Velho Continente** (e diáspora
+posterior, após a cisão, rumo ao Sucontinente/Alavria, Arquipélago do Fogo,
+ilhas do norte e Genësia).
 
 A colonização incluiu **flora e fauna de origem terráquea** — por isso
 carvalhos, mognos e animais reconhecíveis em Ornick: a semelhança não é
@@ -76,30 +79,37 @@ faculdades operacionais enxertadas pelos elohins para administrar Ornick, cada
 uma ligada a um fenômeno físico ou biológico: **Chama** (calor/combustão),
 **Luz** (claridade/orientação), **Ar** (vento/ressonância), **Pedra**
 (terra/rocha), **Flora** (plantas/madeira), **Água** (fluxo/marés) e
-**Tensão/Raio** (afinidade elétrica/galvânica; nome popular da 7ª Marca a
-definir). Além das Sete Guildas, essas sete marcas distribuem-se entre os
-demais leviantares dos livros.
+**Relâmpago** (afinidade elétrica/galvânica). Além das Sete Guildas, essas sete
+marcas distribuem-se entre os demais leviantares dos livros.
 
-**Como distinguir um leviantar de um humano (lore do autor, 2026-11-27):**
-leviantares **não têm orelhas pontudas**, e a única diferença perceptível em
-relação aos humanos é que os humanos são **mais quentes** ao toque. Depois que a
+**Como distinguir um leviantar de um humano (lore do autor, 2026-11-27;
+calibragem em 2026-12-13):** leviantares **não têm orelhas pontudas**, e a
+única diferença física perceptível em relação aos humanos é que os humanos são
+**mais quentes** ao toque — uma diferença **sutil (~1,5 °C a 2 °C)**, notável
+em comparação direta em repouso (como no diário de Kraviam, `cap. 52`), mas
+mascarável no cotidiano por febre, ferimento ou doença crônica. Depois que a
 Segregação foi instituída, as **roupas** passaram a distinguir os dois grupos
 também (antes disso, e nos primeiros anos de Kraviam em Ornick, não havia essa
 marca). A prova mais segura é pedir ao avaliado um **truque de sua Marca**, mas
 é uma métrica **falha**: os **gnocks** (leviantares sem poder) falham no teste,
 e há leviantares que ainda **não aprenderam** truques.
 
-**Poder das Marcas e Dardëglers (canon 2026-08-12; atualizado em 2026-12-13):**
-todo leviantar com Marca manifesta alguma aptidão dela, mas ser realmente bom
-exige **treino árduo ou capacidade genética privilegiada** — modelo análogo ao
-humano (predisposição de atleta ≠ atleta de verdade sem treino). As habilidades
-vêm de **ancestrais comuns por Marca**: todo leviantar da Chama rastreia a
-origem genética ao **primeiro leviantar da Chama** (o mesmo para Água, Luz,
-etc.). Os descendentes DIRETOS ou de linhagem mais pura são os **Dardëglers**
-(potencial muito maior sobre as Sete Marcas e onde se concentra a **longevidade
-maior** — oposto dos gnocks; ex. de registro futuro: **Neo Gedom**, Dardëgler
-que mora junto a um vulcão no Arquipélago do Fogo, entre outros). Os demais
-carregam a predisposição em grau comum.
+**Poder das Marcas, Longevidade e Dardëglers (canon 2026-08-12; atualizado em
+2026-12-13):** todo leviantar com Marca manifesta alguma aptidão dela, mas ser
+realmente bom exige **treino árduo ou capacidade genética privilegiada** —
+modelo análogo ao humano (predisposição de atleta ≠ atleta de verdade sem
+treino). As habilidades vêm de **ancestrais comuns por Marca**: todo leviantar
+da Chama rastreia a origem genética ao **primeiro leviantar da Chama** (o mesmo
+para Água, Luz, etc.). Os descendentes DIRETOS ou de linhagem mais pura são os
+**Dardëglers** (potencial muito maior sobre as Sete Marcas e onde se concentra a
+**longevidade maior**, ex. ~200–350 anos ornickenhos, ainda mortais sob Sl 82
+— oposto dos gnocks). **Nem todos os Dardëglers vivem no Arquipélago do Fogo**:
+apenas **Neo Gedom** mora lá (junto a um vulcão); outros Dardëglers vivem
+espalhados por outros lugares de Ornick. Os leviantares comuns carregam a
+predisposição e uma longevidade moderada (~100–130 anos ornickenhos). **Curva
+de maturação:** a infância e a adolescência seguem ritmo humano normal (~0–20
+anos); a longevidade estica apenas o platô adulto (por isso Saboc e os gêmeos
+Bernardo e Stella — híbridos humano × gnock — amadurecem no mesmo compasso).
 
 **Marca (sangue) ≠ Técnica (disciplina cultural) (decisão 2026-12-13):**
 
@@ -108,19 +118,21 @@ carregam a predisposição em grau comum.
 - **Incendiar armas / contra-fogo:** técnica militar dos **Addorbek** (Espadas
   da Lei) sobre a marca da **Chama**.
 - **Condução galvânica (cobre/bronze):** técnica militar dos **alavrianos**
-  (sob Renath) combinando afinidade elétrica no sangue com engenharia
-  metalúrgica (ex.: Varek d'Alavr).
+  (sob Renath) combinando afinidade elétrica no sangue (**Relâmpago**) com
+  engenharia metalúrgica (ex.: Varek d'Alavr).
 
 **Hibridizações e cruzamento genético (canon 2026-08-12; atualizado em
 2026-12-13):** leviantar de marcas diferentes, leviantar × humano, leviantar ×
 gnock, leviantar × outra criatura (a definir). O cruzamento entre marcas segue
-um modelo análogo ao **cruzamento genético e transmissão de fenótipos** (ex.:
-Koda Deltëra tem a marca da Flora; seu filho Gunad manifestou a do
-Ar/Ressonância): o normal é nascer com potencial em **uma** Marca. Manifestar
-duas Marcas ao mesmo tempo é extremamente raro. Os **gnocks** (fisiologia
-leviantar fria, zero magia no sangue — seja de dois pais leviantares de
-linhagens diluídas/cruzadas, como os pais de Kate, seja por hibridização) são
-produto RARO, oposto aos Dardëglers.
+um modelo genético de **dois alelos (um expresso no fenótipo + um latente no
+sangue)**: o normal é nascer com potencial expresso em **uma** Marca, podendo
+transmitir o alelo latente aos filhos (ex.: Koda Deltëra expressa **Flora**,
+mas seu filho Gunad manifestou **Ar/Ressonância**). A homozigose pura de
+linhagem concentrada produz **Dardëglers**; o duplo recessivo nulo ($\emptyset /
+\emptyset$) com fisiologia leviantar fria produz **gnocks** (raros, tanto de
+dois pais leviantares como os de Kate quanto por hibridização); e a
+codominância raríssima produz um **Bimarcado** (duas Marcas expressas
+simultaneamente no mesmo indivíduo).
 
 **Espadas da Lei (canon 2026-08-12; complementado em 2026-11-09):** todos
 são leviantares com a marca da Chama. São treinados para incendiar armas,

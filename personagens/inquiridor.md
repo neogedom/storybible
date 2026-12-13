@@ -3,7 +3,7 @@ type: Entity
 title: Inquiridores do Sinal
 description: Ordem a serviço do Templo de Vonos (Rifte) que caça o Estrangeiro. Não respondem ao Rei — apenas ao Templo.
 tags: [faccao, inquiridores, vonos, antagonista, L1, L2]
-timestamp: 2026-11-27T20:00:00-03:00
+timestamp: 2026-12-13T18:00:00-03:00
 ---
 
 # Inquiridores do Sinal
@@ -11,8 +11,9 @@ timestamp: 2026-11-27T20:00:00-03:00
 ## Visão Geral
 
 A **Ordem dos Inquiridores do Sinal** é o corpo de agentes a serviço do
-**Templo de Vonos**, em **Rifte** (enclave do Templo, dentro do Reino). Não respondem ao Rei
-Genocydo — apenas ao Templo — e têm autoridade para reivindicar custódia
+**Templo de Vonos**, em **Rifte** (enclave do Templo, dentro do Reino). Não são
+outra raça: são **humanos ou leviantares condicionados em Rifte**. Não respondem
+ao Rei Genocydo — apenas ao Templo — e têm autoridade para reivindicar custódia
 sobre qualquer caso relacionado ao Souhma.
 
 > **Nomenclatura (canon 2026-09-10):** o **Sinal** é a frequência de
@@ -47,21 +48,21 @@ Não há nomes individuais conhecidos. Os Inquiridores são identificados por
 sua função e seus equipamentos. Podem ser múltiplos agentes diferentes ao
 longo da narrativa.
 
-**O Inquiridor da cicatriz do lábio** é o único com traços fixos: casaco escuro,
-imóvel como uma seta, cicatriz esbranquiçada que repuxa o canto esquerdo da
-boca, talismã de quartzo azul, revólver sem cano, e a frase "Eu não sou um
-sequestrador, sou um vetor burocrático". Vigia Mário na Terra (cap. 2), atira
-nele três vezes (cap. 3) e morre no cap. 30, morto por Gaviorn'l. **Canon de
-2026-11-27 (ideia do autor, cap. 52):** foi ele também quem buscou Kraviam, na
-Terra, no início do século XXI, com o mesmo método (vigília de dias, a frase, a
-arma sem cano), muitos anos antes de buscar Mário. O diário de Kraviam o
-descreve, e Mário, que o viu em vida, o reconhece (o autor confirmou em
+**O Inquiridor da cicatriz do lábio** é o único com traços fixos: um **leviantar
+competente e muito bem treinado pela Ordem** (decisão do autor, 2026-12-13), de
+casaco escuro, imóvel como uma seta, cicatriz esbranquiçada que repuxa o canto
+esquerdo da boca, talismã de quartzo azul, revólver sem cano, e a frase "Eu não
+sou um sequestrador, sou um vetor burocrático". Vigia Mário na Terra (cap. 2),
+atira nele três vezes (cap. 3) e morre no cap. 30, morto por Gaviorn'l. **Canon
+de 2026-11-27 (ideia do autor, cap. 52):** foi ele também quem buscou Kraviam,
+na Terra, no início do século XXI, com o mesmo método (vigília de dias, a
+frase, a arma sem cano), muitos anos antes de buscar Mário. O diário de Kraviam
+o descreve, e Mário, que o viu em vida, o reconhece (o autor confirmou em
 2026-11-27 que a morte dele não atrapalha o reconhecimento). **A capacidade de
 atravessar entre os mundos é só dele** (lore do autor, fechada em 2026-11-27: a
 primeira formulação era "pode ser", e o autor confirmou "Vonos não traz mais
 ninguém"): o "vetor" da frase dele é literal, a morte dele no cap. 30 encerra as
-chegadas, e Vonos não traz mais ninguém da Terra (`conceitos/vonos.md`). Não se
-diz de que espécie ele é nem se é longevo: fica em aberto.
+chegadas, e Vonos não traz mais ninguém da Terra (`conceitos/vonos.md`).
 
 ## Função na História
 

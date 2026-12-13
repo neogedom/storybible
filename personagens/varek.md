@@ -3,7 +3,7 @@ type: Character
 title: Varek d'Alavr
 description: Leviantar colossal, comandante da vanguarda de choque de Alavria. Usa armadura articulada com filamentos de cobre e machado galvânico de condução elétrica em nome de Renath.
 tags: [personagem, alavria, leviantar, renath, galvanismo, L1]
-timestamp: 2026-12-13T15:00:00-03:00
+timestamp: 2026-12-13T18:00:00-03:00
 ---
 
 # Varek d'Alavr
@@ -32,7 +32,7 @@ qualquer pretensão de vitória humana, justificando a intervenção divina sobe
 
 ## Mecânica de Combate — Tensão Galvânica (corrigido em 2026-12-13)
 
-Canaliza sua **afinidade elétrica de sangue leviantar (7ª Marca)** — descrita
+Canaliza sua **afinidade elétrica de sangue leviantar (marca do Relâmpago)** — descrita
 em `cap. 64:63` como *"a têmpera elétrica do sangue de Varek"* — amplificada e
 dirigida pela técnica militar alavriana de **condução galvânica através do
 metal** (cobre e bronze, sob a doutrina de Renath):
