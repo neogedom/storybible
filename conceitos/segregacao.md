@@ -3,7 +3,7 @@ type: Concept
 title: Segregação
 description: Política de separação entre humanos e leviantares, idealizada por Nolan e implementada por Genocydo.
 tags: [conceito, segregacao, politica, nolan]
-timestamp: 2026-07-24T12:00:00-03:00
+timestamp: 2026-12-13T15:00:00-03:00
 ---
 
 # Segregação
@@ -50,6 +50,11 @@ por Genocydo** como política de estado.
 - **Depois da Segregação, as roupas** passaram a distinguir os dois grupos. Antes, não: nos primeiros anos de Kraviam em Ornick (o diário do cap. 52) não havia marca nenhuma, só o toque mais frio.
 - **Para ter mais certeza, pede-se um truque elemental** ao avaliado. A métrica é falha: os gnocks não têm poder, e há leviantares que ainda não aprenderam truques.
 - Ver também a mistura por baixo, acima: nos burgos de baixo, a roupa e o teste importam pouco.
+
+## Estratificação Histórica e Padrão Continental (decisão 2026-12-13)
+
+- **Aristocracia antiga vs. Segregação recente:** sempre houve estratificação social leviantar em Genësia (o poder das Marcas e a longevidade acumulando terras e instituições). A Segregação de Nolan transformou essa desigualdade feudal em *apartheid* legal e escravidão sistemática por dívida (que alimenta a Mina de Quartzo).
+- **Padrão em Ornick:** esse padrão de **"racismo estruturante"** se repete em outros povos de Ornick, com raras exceções como a ilha de **Vitysh** (berço do hegralismo).
 
 ## Papel na História
 

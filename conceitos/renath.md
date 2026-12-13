@@ -3,7 +3,7 @@ type: Concept
 title: Renath
 description: Elohim patrono de Alavria, servo comissionado de Marduk (Nível 3). Busca anexar o Reino de Genocydo como território alavriano.
 tags: [conceito, elohim, renath, alavria, nivel-3]
-timestamp: 2026-07-26T12:00:00-03:00
+timestamp: 2026-12-13T15:00:00-03:00
 ---
 
 # Renath
@@ -24,19 +24,22 @@ oráculos arcaicos, sacrifícios de sangue e pactos místicos, a civilização d
 Renath desenvolveu metalurgia de precisão, ligas avançadas de aço e cobre,
 balística naval e demolição química.
 
-## A Ciência da Guerra e o Galvanismo (canon L1)
+## A Ciência da Guerra e o Galvanismo (canon L1; corrigido em 2026-12-13)
 
-A manifestação militar de Renath não é misticismo abstrato nem feitiçaria
-elemental vulgar; é **engenharia aplicada e condução galvânica**:
+A manifestação militar de Renath combina **a afinidade elétrica do sangue
+leviantar (7ª Marca)** com **engenharia aplicada e condução galvânica**:
 
 - **Metalurgia e Demolição:** Os agentes de Renath dominam a ciência dos
   materiais — foi essa engenharia que permitiu a sabotagem milimétrica da Mina
   de Quartzo no Cap. 37 (perfurações em ângulo de 45 graus e salitre refinado).
-- **Condução Galvânica (Eletricidade de Choque):** Através de couraças
-  articuladas com serpentinas de cobre e armas forjadas como condutores
-  cinéticos, os comandantes de elite de Renath — como **Varek d'Alavr** —
-  conduzem alta voltagem elétrica em combate. O choque não queima como fogo
-  comum; provoca tétano muscular imediato, colapso nervoso e arritmia fatal.
+- **Técnica Galvânica dos Alavrianos (Eletricidade de Choque):** Assim como a
+  xilomagia é técnica dos d'Tirath sobre a Flora e o fogo em armas é técnica dos
+  Addorbek sobre a Chama, os comandantes de elite de Renath — como **Varek
+  d'Alavr** — usam couraças articuladas com serpentinas de cobre e armas
+  forjadas em bronze como condutores cinéticos para amplificar e dirigir a
+  têmpera elétrica do próprio sangue leviantar (`cap. 64:63`). O choque não
+  queima como fogo comum; provoca tétano muscular imediato, colapso nervoso e
+  arritmia fatal.
 
 ## Posição na Hierarquia
 

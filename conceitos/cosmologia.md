@@ -3,7 +3,7 @@ type: Concept
 title: Cosmologia de Ornick
 description: Os três planos da existência (Limbo, Miakhed, Rohdis) e a hierarquia divina que governa Ornick.
 tags: [conceito, cosmologia, planos, elohins]
-timestamp: 2026-11-28T01:00:00-03:00
+timestamp: 2026-12-13T15:00:00-03:00
 ---
 
 # Cosmologia de Ornick
@@ -60,38 +60,67 @@ carvalhos, mognos e animais reconhecíveis em Ornick: a semelhança não é
 coincidência, é derivação. O mundo é um **jardim-replicado**, o contrafato
 dos elohins tentando copiar a Terra — e o "Eu Sou" vem reclamar a cópia.
 
-**Os leviantares (canon 2026-08-06):** a partir dos humanos moldados do
-material genético, os elohins criaram os **primeiros leviantares** — a raça
-desenhada para dar ordem a Ornick: longevos, racionais, com **poderes de
-linha elemental** embutidos no projeto (daí as linhagens elementais, ex:
-Addorbek = fogo). O **gnock** é a atrofia dessa herança: leviantar nascido
-sem o poder.
+**Os leviantares (canon 2026-08-06; atualizado em 2026-12-13):** a partir dos
+humanos moldados do material genético de Babel, os elohins criaram os
+**primeiros leviantares** — a raça desenhada para dar ordem a Ornick: longevos,
+racionais, com **Sete Marcas** operacionais embutidas no projeto. **Ontologia e
+*Imago Dei* (decisão 2026-12-13):** o "enxerto" dos elohins os alterou
+funcionalmente, sem arrancá-los da espécie moral de Adão — os leviantares
+preservam a *Imago Dei* e são alcançados pelo Evangelho em pé de igualdade com
+os humanos. O **gnock** é a atrofia recessiva rara dessa herança: fisiologia
+leviantar (pele fria), mas **zero magia no sangue** (oposto dos Dardëglers).
+
+**As Sete Marcas (decisão 2026-12-13 — substitui "Dez Elementos"):** os poderes
+leviantares não são elementos químicos ou primordiais da matéria, mas sete
+faculdades operacionais enxertadas pelos elohins para administrar Ornick, cada
+uma ligada a um fenômeno físico ou biológico: **Chama** (calor/combustão),
+**Luz** (claridade/orientação), **Ar** (vento/ressonância), **Pedra**
+(terra/rocha), **Flora** (plantas/madeira), **Água** (fluxo/marés) e
+**Tensão/Raio** (afinidade elétrica/galvânica; nome popular da 7ª Marca a
+definir). Além das Sete Guildas, essas sete marcas distribuem-se entre os
+demais leviantares dos livros.
 
 **Como distinguir um leviantar de um humano (lore do autor, 2026-11-27):**
 leviantares **não têm orelhas pontudas**, e a única diferença perceptível em
 relação aos humanos é que os humanos são **mais quentes** ao toque. Depois que a
 Segregação foi instituída, as **roupas** passaram a distinguir os dois grupos
 também (antes disso, e nos primeiros anos de Kraviam em Ornick, não havia essa
-marca). A prova mais segura é pedir ao avaliado um **truque elemental**, mas é
-uma métrica **falha**: os **gnocks** (leviantares sem poder) falham no teste, e
-há leviantares que ainda **não aprenderam** truques.
-**Poder elemental (canon 2026-08-12):** todo leviantar consegue alguma
-manifestação do seu elemento, mas ser realmente bom exige **treino árduo ou
-capacidade genética privilegiada** — modelo análogo ao humano (predisposição
-de atleta ≠ atleta de verdade sem treino). As habilidades elementares vêm de
-**ancestrais comuns por elemento**: todo leviantar do fogo rastreia a origem
-genética ao **primeiro leviantar do fogo** (o mesmo para água, luz, etc.) —
-os descendentes DIRETOS são os **Dardëgler** (capacidade privilegiada; ver
-`conceitos/glossario.md`); os demais carregam a predisposição.
+marca). A prova mais segura é pedir ao avaliado um **truque de sua Marca**, mas
+é uma métrica **falha**: os **gnocks** (leviantares sem poder) falham no teste,
+e há leviantares que ainda **não aprenderam** truques.
 
-**Hibridizações (canon 2026-08-12):** leviantar de dois elementos, leviantar
-× humano, leviantar × gnock, leviantar × outra criatura (a definir). O
-resultado NÃO manifesta necessariamente os dois lados — modelo de herança
-como cor de olhos (pai azul + mãe negra → filho nasce com UMA das cores na
-maioria das vezes): o normal é nascer com potencial em UM elemento.
-Manifestar os DOIS elementos é extremamente raro. Os **gnocks** (leviantar
-nascido sem poder) são produto RARO dessas hibridizações — o normal é nascer
-com potencial em um elemento.
+**Poder das Marcas e Dardëglers (canon 2026-08-12; atualizado em 2026-12-13):**
+todo leviantar com Marca manifesta alguma aptidão dela, mas ser realmente bom
+exige **treino árduo ou capacidade genética privilegiada** — modelo análogo ao
+humano (predisposição de atleta ≠ atleta de verdade sem treino). As habilidades
+vêm de **ancestrais comuns por Marca**: todo leviantar da Chama rastreia a
+origem genética ao **primeiro leviantar da Chama** (o mesmo para Água, Luz,
+etc.). Os descendentes DIRETOS ou de linhagem mais pura são os **Dardëglers**
+(potencial muito maior sobre as Sete Marcas e onde se concentra a **longevidade
+maior** — oposto dos gnocks; ex. de registro futuro: **Neo Gedom**, Dardëgler
+que mora junto a um vulcão no Arquipélago do Fogo, entre outros). Os demais
+carregam a predisposição em grau comum.
+
+**Marca (sangue) ≠ Técnica (disciplina cultural) (decisão 2026-12-13):**
+
+- **Xilomagia:** técnica tradicional dos **d'Tirath** sobre a marca da **Flora**
+  (nem todo leviantar de Flora é xilomago — ex.: Koda Deltëra em `cap. 7:189`).
+- **Incendiar armas / contra-fogo:** técnica militar dos **Addorbek** (Espadas
+  da Lei) sobre a marca da **Chama**.
+- **Condução galvânica (cobre/bronze):** técnica militar dos **alavrianos**
+  (sob Renath) combinando afinidade elétrica no sangue com engenharia
+  metalúrgica (ex.: Varek d'Alavr).
+
+**Hibridizações e cruzamento genético (canon 2026-08-12; atualizado em
+2026-12-13):** leviantar de marcas diferentes, leviantar × humano, leviantar ×
+gnock, leviantar × outra criatura (a definir). O cruzamento entre marcas segue
+um modelo análogo ao **cruzamento genético e transmissão de fenótipos** (ex.:
+Koda Deltëra tem a marca da Flora; seu filho Gunad manifestou a do
+Ar/Ressonância): o normal é nascer com potencial em **uma** Marca. Manifestar
+duas Marcas ao mesmo tempo é extremamente raro. Os **gnocks** (fisiologia
+leviantar fria, zero magia no sangue — seja de dois pais leviantares de
+linhagens diluídas/cruzadas, como os pais de Kate, seja por hibridização) são
+produto RARO, oposto aos Dardëglers.
 
 **Espadas da Lei (canon 2026-08-12; complementado em 2026-11-09):** todos
 são leviantares com a marca da Chama. São treinados para incendiar armas,
@@ -99,13 +128,16 @@ uma técnica transmitida pela linhagem militar Addorbek; ela não é exclusiva
 dessa linhagem. A intensidade do poder varia: mesmo um Espada que manifesta
 fogo ou calor de forma modesta (como Dagmar ao esquentar o chá) precisa de
 treino para usá-lo em combate.
+
 Vonos trouxe **dois tipos de humanos**:
 
-1. **Herança de Nachash** — experimento original de Marduk, humanos sem
-   redenção. Genocydo (Kraviam) é o exemplo. **Nota (canon 2026-08-11):**
-   Kraviam era um "cristão nominal" — parecia redimido (por isso Vonos o
-   escolheu como cobaia do experimento), mas nunca fora eleito; era semente
-   de Nachash.
+1. **Herança de Nachash** — experimento original de Marduk, humanos fora da
+   aliança / sem redenção herdada (precisão de 2026-12-13: não significa
+   incapacidade ontológica de salvação diante do Evangelho, mas estado caído
+   sem a imagem redimida que Mário carrega). Genocydo (Kraviam) é o exemplo.
+   **Nota (canon 2026-08-11):** Kraviam era um "cristão nominal" — parecia
+   redimido (por isso Vonos o escolheu como cobaia do experimento), mas nunca
+   fora eleito; era semente de Nachash.
 2. **Herança de Javé Verdadeira** — humanos com a imagem redimida.
    Mário é o primeiro a ser trazido.
 

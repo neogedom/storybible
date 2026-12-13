@@ -1,5 +1,15 @@
 # Log de Atualizações
 
+## 2026-12-13 (decisão — leviantares: Sete Marcas, Imago Dei, Dardëglers, gnocks, técnicas e raças)
+
+- **Decisão formal registrada (`ccr-ag-leviantares-sete-marcas`):** criado [decisoes/2026-12-13-leviantares-sete-marcas-ontologia-e-racas.md](decisoes/2026-12-13-leviantares-sete-marcas-ontologia-e-racas.md) consolidando os pontos fechados pelo autor na auditoria da raça leviantar:
+  - Aposentados os "Dez Elementos" em favor das **Sete Marcas** (Chama, Luz, Ar, Pedra, Flora, Água e Tensão/Raio [nome popular da 7ª Marca a definir]).
+  - Explicitada a preservação da *Imago Dei* nos leviantares (derivados da linhagem humana de Babel; alcance igual pelo Evangelho) e precisada a leitura de "Herança de Nachash".
+  - Formalizada a distinção **Marca (sangue) ≠ Técnica (disciplina cultural)**: xilomagia (d'Tirath sobre Flora), fogo em armas (Addorbek sobre Chama) e condução galvânica (alavrianos/Renath combinando afinidade elétrica no sangue com cobre/bronze — corrigindo `conceitos/renath.md` e `personagens/varek.md`).
+  - Fechada a definição de **gnock** (atrofia recessiva rara: fisiologia leviantar fria e zero magia no sangue) e **Dardëgler** (linhagem direta/mais pura, maior potencial e maior longevidade; registrado Neo Gedom no Arquipélago do Fogo para universo/L2+).
+  - Registrada a direção de herança genética/fenotípica entre marcas, a distinção entre aristocracia histórica e Segregação legal recente, o padrão continental de racismo estruturante (exceção: Vitysh), a diretriz de distribuir mais as Sete Marcas além das Sete Guildas, e as raças/marcas confirmadas de **Edgard Lupe'i** (leviantar), **Nuh d'Teraghar** (leviantar), **Layla** (leviantar) e **Koda Deltëra** (leviantar, **marca da Flora**, `cap. 7:189`; Benjamim segue em aberto).
+- **Documentos atualizados:** `conceitos/cosmologia.md`, `conceitos/glossario.md`, `conceitos/renath.md`, `conceitos/segregacao.md`, `personagens/varek.md`, `personagens/ossan.md`, `personagens/koda.md`, `personagens/lupei.md`, `personagens/nuh-dteraghar.md`, `personagens/layla.md`, `index.md` e `log.md`.
+
 ## 2026-12-12 (rodada 60 — /fechar-rodada: reescrita completa do cap. 60, ponto de encontro no cap. 46 e Benjamim na rampa)
 
 - **Fechamento da Rodada 60 (`ccr-ag-rodada60`):** aplicadas **32** decisões em `Livro/Livro 1/capitulo60.md` e `Livro/Livro 1/capitulo46.md:69` (incluindo `c60-07` `marreta`, `c60-20` e `c60-27` Opção A + lote completo de review do PR `#48`), **0** rejeitadas, **3** adiadas (`c60-33`, `c60-34`, `c60-35` registradas como `#22`, `#23` e `#24` em `Livro/docs/handoff/pendencias-adiadas.md`) e **0** dúvidas em aberto.
