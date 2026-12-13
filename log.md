@@ -1,11 +1,12 @@
 # Log de Atualizações
 
-## 2026-12-12 (rodada 60 — /fechar-rodada: reescrita parcial do cap. 60 e ponto de encontro no cap. 46)
+## 2026-12-12 (rodada 60 — /fechar-rodada: reescrita completa do cap. 60, ponto de encontro no cap. 46 e Benjamim na rampa)
 
-- **Fechamento da Rodada 60 (`ccr-ag-rodada60`):** aplicadas **30** decisões em `Livro/Livro 1/capitulo60.md` e `Livro/Livro 1/capitulo46.md:69`, **0** rejeitadas, **3** adiadas (`c60-33`, `c60-34`, `c60-35` registradas como `#22`, `#23` e `#24` em `Livro/docs/handoff/pendencias-adiadas.md`) e **2** dúvidas devolvidas ao autor (`c60-20` sobre reconhecimento do Garfo do Herege em `60:21` e `c60-27` sobre o vislumbre de Benjamim e descrição visual em `60:45–47`).
+- **Fechamento da Rodada 60 (`ccr-ag-rodada60`):** aplicadas **32** decisões em `Livro/Livro 1/capitulo60.md` e `Livro/Livro 1/capitulo46.md:69` (incluindo `c60-07` `marreta`, `c60-20` e `c60-27` Opção A + lote completo de review do PR `#48`), **0** rejeitadas, **3** adiadas (`c60-33`, `c60-34`, `c60-35` registradas como `#22`, `#23` e `#24` em `Livro/docs/handoff/pendencias-adiadas.md`) e **0** dúvidas em aberto.
 - **Atualizado nesta branch (`storybible`):**
-  - [capitulos/capitulo-46.md](capitulos/capitulo-46.md): registrado o combinado verbalizado por Nolan na sala de traçagem (`Livro 1/capitulo46.md:69`, decisões `c60-17` e `c60-21`), fixando a grande grelha da cisterna central sob a praça diante do castelo como ponto de encontro e sinal na manhã seguinte.
-  - Sincronização de `conceitos/lexico-por-pov.md`, baixa parcial da Pendência `#17` e Mini-INGEST do cap. 60 seguem adiados para o fechamento final da rodada após resolução de `c60-20` e `c60-27` (`c60-35` / Pendência `#24`).
+  - [capitulos/capitulo-46.md](capitulos/capitulo-46.md): registrado o combinado verbalizado por Nolan na sala de traçagem (`Livro 1/capitulo46.md:69`, decisões `c60-17` e `c60-21`), fixando a grande grelha da cisterna central sob a praça diante do castelo como ponto de encontro e sinal na manhã seguinte (com escalas mudadas por Valinor antes da partida de Nolan).
+  - [personagens/kate.md](personagens/kate.md): atualizada a regra de escrita (`L111`) movendo a memória sensorial da entrega no quintal em Saramant (diante de Benjamim Cressadar) para `cap. 60` (`c60-27`, Opção A; `cap. 62:33` passa a eco curto na revisão do 62, Pendência `#23`).
+  - Sincronização de `conceitos/lexico-por-pov.md`, baixa parcial da Pendência `#17` e Mini-INGEST completo do cap. 60 seguem adiados para `/finalizar-capitulo 60` após o merge (`c60-35` / Pendência `#24`).
 
 ## 2026-12-12 (escala de Alavria decidida em ~250–300; sementes pré-60 aplicadas no Livro e sincronizadas na storybible)
 
