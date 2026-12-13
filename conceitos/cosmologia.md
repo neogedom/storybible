@@ -3,7 +3,7 @@ type: Concept
 title: Cosmologia de Ornick
 description: Os três planos da existência (Limbo, Miakhed, Rohdis) e a hierarquia divina que governa Ornick.
 tags: [conceito, cosmologia, planos, elohins]
-timestamp: 2026-12-13T18:00:00-03:00
+timestamp: 2026-12-13T19:00:00-03:00
 ---
 
 # Cosmologia de Ornick
@@ -56,7 +56,7 @@ genético e linguístico do seu povo para um novo planeta: Ornick. **Todos os
 deuses (servos comissionados) participaram juntos do transplante**, à época em
 acordo entre si sob Marduk, com berço no **Velho Continente** (e diáspora
 posterior, após a cisão, rumo ao Sucontinente/Alavria, Arquipélago do Fogo,
-ilhas do norte e Genësia).
+ilhas do norte e Genësia (primeiro com a travessia direta do Estreito Ocidental que originou Gondor no oeste, depois com Tristan e Nevëilla avançando para o leste e o alto Cran)).
 
 A colonização incluiu **flora e fauna de origem terráquea** — por isso
 carvalhos, mognos e animais reconhecíveis em Ornick: a semelhança não é

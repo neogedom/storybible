@@ -3,7 +3,7 @@ type: Location
 title: Gondor
 description: Império estrangeiro que dominou o Reino durante parte do Interregno; palco da era de ouro dos vampiros (Lordes Defuntos) e da Guerra do Grifo.
 tags: [lugar, nacao, gondor, interregno, vampiros, guerra-do-grifo, L2]
-timestamp: 2026-08-12T12:00:00-03:00
+timestamp: 2026-12-13T19:00:00-03:00
 ---
 
 # Gondor
@@ -16,6 +16,10 @@ da **era de ouro dos vampiros** (Lordes Defuntos) e o palco da **Guerra do
 Grifo**, que encerrou sua dominação sobre o Reino.
 
 ## História
+
+### Origem (decisão do autor, 2026-12-13)
+
+Gondor originou-se de uma travessia direta do **Velho Continente** pelo **Estreito Ocidental**, compondo a primeira grande onda organizada sobre a porção oeste de Genësia — posterior à presença antiga dos [Clãs de Sangue](/conceitos/clas-de-sangue.md) (humanos antigos), mas **anterior** à chegada de Tristan e Nevëilla (que avançaram mais para leste / alto Cran e fundaram Ulna). Essa antiguidade explica tanto a fronteira imediata de Gondor a oeste do Reino quanto a existência do monte ermo com ruínas antigas dos deuses de Ornick em território gondoriano (ver [Cosmologia](/conceitos/cosmologia.md) e [Timeline](/temas/timeline.md)).
 
 ### O Interregno e a Dominação de Gondor (correção 2026-08-12)
 
@@ -95,6 +99,7 @@ A divisa com o Reino (cap. 17: "fronteira do oeste") atravessa a grande mata de 
 
 ## Conexões
 
+- [Cosmologia](/conceitos/cosmologia.md) — Travessia do Velho Continente pelo Estreito Ocidental
 - [Lordes Defuntos](/conceitos/lordes-defuntos.md) — Era de ouro vampírica sob Gondor
 - [Metrópole](metropole.md) — Reino dominado por Gondor no Interregno
 - [Timeline](/temas/timeline.md) — Interregno e Guerra do Grifo

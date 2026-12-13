@@ -1,5 +1,13 @@
 # Log de Atualizações
 
+## 2026-12-13 (3ª rodada — Origem de Gondor, Celsius de Nicomédia e hipótese do inibidor entomológico)
+
+- **Decisão atualizada ([decisoes/2026-12-13-leviantares-sete-marcas-ontologia-e-racas.md](decisoes/2026-12-13-leviantares-sete-marcas-ontologia-e-racas.md)):**
+  - **Origem de Gondor (fechado):** veio direto do **Velho Continente**, cruzando o **Estreito Ocidental**, na primeira grande onda organizada sobre o oeste de Genësia (anterior a Tristan e Nevëilla, que avançaram para leste / alto Cran). Propagado para `lugares/gondor.md`, `temas/timeline.md` e `conceitos/cosmologia.md`.
+- **Insight atualizado (em desenvolvimento — [insights/celsius-geroglou-contato-vonos-e-neo-gedom.md](insights/celsius-geroglou-contato-vonos-e-neo-gedom.md)):**
+  - Preferência do autor por **Celsius de Nicomédia** (eliminando `-oglou`), registro das **duas causas confirmadas** para o intervalo até Kraviam (**Guerra Milenar** + criação do **vetor burocrático**) e captura da **hipótese em avaliação** de uma substância extraída de inseto que anula temporariamente a magia leviantar para manejo seguro de renanthao (sem canon fechado até validação final pelo autor).
+- **Documentos atualizados:** `decisoes/2026-12-13-leviantares-sete-marcas-ontologia-e-racas.md`, `lugares/gondor.md`, `temas/timeline.md`, `conceitos/cosmologia.md`, `insights/celsius-geroglou-contato-vonos-e-neo-gedom.md`, `index.md` e `log.md`.
+
 ## 2026-12-13 (2ª rodada — Relâmpago, Bimarcado, Clãs humanos, Inquiridores, dispersão e insight Celsius Geroglou)
 
 - **Decisão atualizada ([decisoes/2026-12-13-leviantares-sete-marcas-ontologia-e-racas.md](decisoes/2026-12-13-leviantares-sete-marcas-ontologia-e-racas.md)):**
