@@ -5,7 +5,7 @@ pov: Kate
 beat_stc: Vilões se Aproximam (inferido)
 percentual_l1: ~84,7%
 resource: https://github.com/neogedom/livro/blob/main/Livro%201/capitulo46.md
-timestamp: 2026-11-13T12:00:00-03:00
+timestamp: 2026-12-12T21:00:00-03:00
 ---
 
 # Capítulo 46 — A Sala de Traçagem (POV Kate)
@@ -14,12 +14,12 @@ timestamp: 2026-11-13T12:00:00-03:00
 
 ## Resumo
 
-Na sala de traçagem da Academia de Gus, Edgard Lupe'i confronta Nolan: acusa-o de perseguir o Souhma desde Saramant, de arrastar o rastro de sangue até a Cidadela e de ter queimado hegralianos em Gerikhad sem julgamento. Nolan responde que precisa do rapaz vivo, que o Trono tem contrato com os Clãs e que a dignidade deve esperar. Kate cede ao argumento de Lakand (no território dos Clãs seriam presas) e propõe descer o Cran, que não tem vau perto da Metrópole. Orval, Mathias e Nolan montam o plano de travessia: três batelões, entrada pelos canais de deságue das tinturarias, na quebra de vigilância entre a terceira e a quarta vigília. Nolan não embarca: segue por terra de carruagem com Mathias, Mira, Saboc e Ossan, para estar no Castelo de Quartzo antes dos Clãs. Kate o ameaça; Lakand duvida dele; Kate resume o pacto: Nolan só precisa abrir a porta da frente.
+Na sala de traçagem da Academia de Gus, Edgard Lupe'i confronta Nolan: acusa-o de perseguir o Souhma desde Saramant, de arrastar o rastro de sangue até a Cidadela e de ter queimado hegralianos em Gerikhad sem julgamento. Nolan responde que precisa do rapaz vivo, que o Trono tem contrato com os Clãs e que a dignidade deve esperar. Kate cede ao argumento de Lakand (no território dos Clãs seriam presas) e propõe descer o Cran, que não tem vau perto da Metrópole. Orval, Mathias e Nolan montam o plano de travessia: três batelões, entrada pelos canais de deságue das tinturarias, na quebra de vigilância entre a terceira e a quarta vigília, seguindo até a grelha da cisterna central sob a praça diante do castelo para receber o sinal de Nolan na manhã seguinte. Nolan não embarca: segue por terra de carruagem com Mathias, Mira, Saboc e Ossan, para estar no Castelo de Quartzo antes dos Clãs. Kate o ameaça; Lakand duvida dele; Kate resume o pacto: Nolan só precisa abrir a porta da frente.
 
 ## Personagens
 
 - **Kate** — POV; lê o tremor dos dedos de Nolan; desconfia da oferta "limpa demais" do metropolitano; cede a Lakand e propõe o rio; ameaça cobrar de Nolan cada ferida de Mário.
-- **Nolan** — vem atrás do Souhma que Lupe'i mencionou; enfrenta a hostilidade da sala; traça a rota de entrada pelos canais de deságue; fica fora das barcaças e vai por terra.
+- **Nolan** — vem atrás do Souhma que Lupe'i mencionou; enfrenta a hostilidade da sala; traça a rota de entrada pelos canais de deságue e marca o encontro na cisterna central sob a praça diante do castelo; fica fora das barcaças e vai por terra.
 - **Edgard Lupe'i** — conselheiro da Metrópole, em Gus; defende uma relação diferente entre leviantares e humanos; confronta Nolan e só se contém por respeito a Orval.
 - **Lakand** — volta à forma híbrida depois do ataque dos Clãs; recusa seguir os Clãs ao norte; depois fica com Kate e duvida de que Nolan mude de lado.
 - **Mathias** — informa que o risco maior é a Torre do Cran e que dois Espadas da Lei vigiam o parapeito; recebe a ordem de atrelar a carruagem.
@@ -36,7 +36,7 @@ Na sala de traçagem da Academia de Gus, Edgard Lupe'i confronta Nolan: acusa-o 
 - Kate propõe descer o rio Cran, que não tem vau perto da Metrópole, depois que Lakand rejeita perseguir os Clãs em território deles.
 - Orval: três batelões de fundo chato em quatro horas; muralha voltada ao Cran com vinte e seis metros; sentinelas com projéteis incendiários.
 - Mathias: dois Espadas da Lei no parapeito da Torre do Cran, um na balista leve, outro vigiando a planície sul (decisão do autor, 2026-11-15, opção A: a fala deixou de citar o acampamento dos Clãs, que Mathias não teria como conhecer).
-- Nolan traça a rota: quebra de vigilância entre a terceira e a quarta vigília, depois da troca da guarda da muralha oeste (escalas mudadas há dois meses por Valinor, sogro de Nolan, para economizar óleo); canais de deságue das tinturarias, no lado sudeste, guardados por milicianos sem marca da Chama; barcaças sem mastro, rente aos juncais da margem esquerda.
+- Nolan traça a rota: quebra de vigilância entre a terceira e a quarta vigília, depois da troca da guarda da muralha oeste (escalas mudadas por Valinor, sogro de Nolan, antes de ele partir da Metrópole, para economizar óleo); canais de deságue das tinturarias, no lado sudeste, guardados por milicianos sem marca da Chama; barcaças sem mastro, rente aos juncais da margem esquerda. Marca o ponto de encontro na cisterna central, sob a praça diante do castelo, onde há uma grande grelha: na manhã seguinte à chegada, ele próprio descerá ou enviará alguém de confiança com três batidas na grade para indicar em que parte do castelo Mário está preso e qual saída está livre (`c60-17` e `c60-21`, aplicado em 2026-12-12).
 - Kate pergunta pelos burgos humanos; Nolan circula os burgos na planta e diz que o ponto de desembarque depende da distância entre as casas e os canais. Não há resposta fechada.
 - Nolan recusa embarcar: os vigias o veriam com rebeldes. Diz que o Rei tem informantes na guarnição e que precisa estar no Castelo de Quartzo antes dos Clãs cruzarem o fosso.
 - Ossan oferece os quatro rampillas; Nolan quer só o medo que causam no palácio.
