@@ -3,7 +3,7 @@ type: Entity
 title: Inquiridores do Sinal
 description: Ordem a serviço do Templo de Vonos (Rifte) que caça o Estrangeiro. Não respondem ao Rei — apenas ao Templo.
 tags: [faccao, inquiridores, vonos, antagonista, L1, L2]
-timestamp: 2026-12-13T18:00:00-03:00
+timestamp: 2026-12-13T20:00:00-03:00
 ---
 
 # Inquiridores do Sinal
@@ -62,7 +62,13 @@ o descreve, e Mário, que o viu em vida, o reconhece (o autor confirmou em
 atravessar entre os mundos é só dele** (lore do autor, fechada em 2026-11-27: a
 primeira formulação era "pode ser", e o autor confirmou "Vonos não traz mais
 ninguém"): o "vetor" da frase dele é literal, a morte dele no cap. 30 encerra as
-chegadas, e Vonos não traz mais ninguém da Terra (`conceitos/vonos.md`).
+chegadas, e Vonos não traz mais ninguém da Terra (`conceitos/vonos.md`). Como
+vetor escolhido por Vonos, ele reunia a **Marca e o potencial leviantar**
+exigidos para operar a travessia pelo circuito de **quartzo**, enquanto no
+treino e serviço com **renanthao** operava sob o **inibidor entomológico de
+Rifte** (custo fisiológico ligado à sua imobilidade clínica *"como uma seta"* e
+ao fascínio diante da imunidade natural e sem custo de Kate no cap. 30; ver
+`conceitos/inquiridores-sinal.md`).
 
 ## Função na História
 

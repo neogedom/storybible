@@ -3,7 +3,7 @@ type: Theme
 title: Esquema do Livro 2
 description: Outline completo do Livro 2 (A Queda da Coroa) — arco império/controle/queda.
 tags: [tema, esquema, L2, outline]
-timestamp: 2026-07-24T12:00:00-03:00
+timestamp: 2026-12-13T20:00:00-03:00
 ---
 
 # Livro 2 — A Queda da Coroa
@@ -43,7 +43,7 @@ disfarçado de responsabilidade.
 - Casamento Mário + Kate. Ela nota: sussurros não falam mais do "Deus
   Desconhecido", mas do medo do "Imperador"
 - **Gravidez de Kate — os gêmeos Bernardo e Stella (canon 2026-08-10; ver semente #11).** A lâmina desacelera: ela escolhe a vida.
-- **Saboc na corte (canon 2026-10-17):** Saboc cresce no palácio da Metrópole junto aos gêmeos Bernardo e Stella. Sendo alguns anos mais velho (11-13 anos ao longo do L2), torna-se o amigo leal e protetor fraternal dos filhos de Mário e Kate.
+- **Saboc na corte (canon 2026-10-17):** Saboc cresce no palácio da Metrópole junto aos gêmeos Bernardo e Stella. Sendo alguns anos mais velho (11-13 **anos ornickenhos** ao longo do L2 — salto temporal do L2 contado em anos ornickenhos, decisão 2026-12-13), torna-se o amigo leal e protetor fraternal dos filhos de Mário e Kate.
 - **Primeira semente do Remanescente**: Lupe'i observa a virada. Piet minimiza.
 
 ## STC: Catalisador (O Sussurro Burocrático)

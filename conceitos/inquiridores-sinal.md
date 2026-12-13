@@ -2,7 +2,7 @@
 type: Concept
 name: Inquiridores do Sinal
 ultimo_capitulo: 28
-timestamp: 2026-12-13T18:00:00-03:00
+timestamp: 2026-12-13T20:00:00-03:00
 ---
 
 # Inquiridores do Sinal
@@ -157,6 +157,8 @@ a armadura de renanthao é segura para o portador).
 Ordem entre os magos do Reino. **Kate:** o renanthao a corta (a ameaça é
 real), mas a sentença não a alcança; sua vantagem no corpo a corpo é o treino
 gornad (esquivar, desviar, aguentar) e o corpo que não apodrece.
+
+**Inibidor entomológico de Rifte (canon 2026-12-13):** para que Inquiridores leviantares treinem, calibrem instrumentos e operem com segurança usando a Vara de Ofício de renanthao (sem morrer em minutos por um corte acidental ou ricochete — mantida a regra de que contato superficial não apodrece), Vonos desenvolveu uma substância extraída de um **inseto raro e endêmico** das fendas de **Rifte** (monopólio do Templo). Ingerida voluntariamente sob protocolo (sabor inconfundível, janela temporária), ela **anula temporariamente o poder leviantar no sangue**. Para o **vetor burocrático** (Inquiridor da cicatriz do lábio), os regimes ficam separados: o inibidor opera no serviço/treino com **renanthao**, enquanto a travessia Terra↔Ornick pelo Revólver usa **quartzo** (com a Marca e o potencial do vetor desbloqueados). A substância cobra **custo fisiológico** (embotamento térmico, emocional e motor), explicando a frieza clínica *"imóvel como uma seta"* dos agentes em campo — e acentuando o fascínio do Inquiridor no cap. 30 diante da imunidade natural e sem custo de Kate (gnock).
 
 **Separação dos ofícios:** o Revólver (quartzo) **remove** — captura de
 registrados; a Vara (renanthao) **executa e controla** — autoridade portátil.

@@ -1,10 +1,10 @@
 ---
 type: Decision
 title: "Leviantares: Sete Marcas, ontologia, Dardëglers, gnocks e raças (2026-12-13)"
-description: Decisão do autor (2026-12-13) substituindo "Dez Elementos" pelas Sete Marcas, fechando ontologia (Imago Dei), distinção Marca vs. Técnica (incluindo correção sobre Varek/Renath e xilomagia dos d'Tirath), definição de gnock e Dardëgler, origem de Gondor pelo Estreito Ocidental, estratificação social continental, e raças/marcas de personagens do elenco.
-tags: [decisao, leviantares, cosmologia, sete-marcas, dardegler, gnock, segregacao, racas]
+description: Decisão do autor (2026-12-13) substituindo "Dez Elementos" pelas Sete Marcas, fechando ontologia (Imago Dei), distinção Marca vs. Técnica (incluindo correção sobre Varek/Renath e xilomagia dos d'Tirath), definição de gnock e Dardëgler, origem de Gondor pelo Estreito Ocidental, Celsius de Nicomédia e inibidor entomológico de Rifte, escala do L2 em anos ornickenhos, estratificação social continental, e raças/marcas do elenco (incluindo Benjamim leviantar).
+tags: [decisao, leviantares, cosmologia, sete-marcas, dardegler, gnock, segregacao, racas, nicomedia, rifte]
 resource: https://github.com/neogedom/storybible/blob/main/decisoes/2026-12-13-leviantares-sete-marcas-ontologia-e-racas.md
-timestamp: 2026-12-13T19:00:00-03:00
+timestamp: 2026-12-13T20:00:00-03:00
 ---
 
 # Leviantares: Sete Marcas, ontologia, Dardëglers, gnocks e raças (2026-12-13)
@@ -68,17 +68,31 @@ A herança no sangue é a **Marca**; o modo sofisticado de empregá-la é **Téc
 
 - **[Clãs de Sangue](../conceitos/clas-de-sangue.md):** confirmados como **humanos antigos** (povos tribais sem enxerto elemental, anteriores à colonização de Genësia por Tristan e Nevëilla). O traço inspirado em "Wendigo" permanece restrito a estigma metropolitano e corrupção cultural/ritual do culto extremo de Hícse, não sendo espécie biológica (em coerência com `cap. 47:5, 19` e o arco de Decian no L2).
 - **[Inquiridores do Sinal](../conceitos/inquiridores-sinal.md):** não são outra raça; são **humanos ou leviantares condicionados em Rifte**. O **[Inquiridor da cicatriz do lábio](../personagens/inquiridor.md)** (que buscou Kraviam e Mário) é um **leviantar competente e muito bem treinado pela Ordem** (capacidade exclusiva de travessia Terra↔Ornick encerrada com sua morte no cap. 30).
-- **Elenco confirmado:** **[Edgard Lupe'i](../personagens/lupei.md)** (leviantar), **[Nuh d'Teraghar](../personagens/nuh-dteraghar.md)** (leviantar), **[Layla](../personagens/layla.md)** (leviantar — descartada a hipótese humana), **[Koda Deltëra](../personagens/koda.md)** (leviantar, **marca da Flora** em `cap. 7:189`, sem técnica da xilomagia) e **[Benjamim Cressadar](../personagens/benjamim.md)** (raça ainda em aberto).
+- **Elenco confirmado:** **[Edgard Lupe'i](../personagens/lupei.md)** (leviantar), **[Nuh d'Teraghar](../personagens/nuh-dteraghar.md)** (leviantar), **[Layla](../personagens/layla.md)** (leviantar — descartada a hipótese humana), **[Koda Deltëra](../personagens/koda.md)** (leviantar, **marca da Flora** em `cap. 7:189`, sem técnica da xilomagia) e **[Benjamim Cressadar](../personagens/benjamim.md)** (leviantar — fechado na 4ª rodada).
+
+### 9. Celsius de Nicomédia, o vetor burocrático e o inibidor entomológico (4ª rodada)
+
+- **Celsius de Nicomédia (~séc. IV):** erudito grego da Bitínia (Ásia Menor — capital oriental de Diocleciano na Grande Perseguição de 303 d.C., vizinha de Niceia e residência/local do batismo de Constantino em 337 d.C.) que contatou **Vonos** pelo plano espiritual e lhe revelou a vitória na Cruz e a história pós-Babel. Explica o experimento de Vonos com a semente de Javé, a apropriação do título de *"deus da Verdade"* (*Alétheia*) e o prefixo grego **"Neo"** em *Neo Gedom* (em harmonia com o rastro astronômico de ~2.000 anos-luz do Epílogo de Piet Brö em [vonos.md](../conceitos/vonos.md) e [celsius-geroglou-contato-vonos-e-neo-gedom.md](../insights/celsius-geroglou-contato-vonos-e-neo-gedom.md)).
+- **Intervalo até Mark Kraviam:** explicado pela combinação da **Guerra Milenar** (aprisionamento de Hícse) com a construção do **vetor burocrático** (encontrar um leviantar com a Marca e o potencial necessários + desenvolver o manejo seguro de renanthao).
+- **Inibidor entomológico de Rifte:** substância extraída de um inseto raro e endêmico sob monopólio do Templo de Vonos (garganta de [Rifte](../lugares/rifte.md)), preparada e ingerida voluntariamente (sabor inconfundível, janela temporária), que **anula temporariamente o poder leviantar** no sangue ([inquiridores-sinal.md](../conceitos/inquiridores-sinal.md), [inquiridor.md](../personagens/inquiridor.md)). Três travas canônicas:
+  1. *Renanthao (ferida vs. contato superficial):* mantém-se que só ferida aberta apodrece; o inibidor protege Inquiridores leviantares contra morte por corte acidental em treino, calibração ou combate com a Vara de Ofício.
+  2. *Separação quartzo vs. renanthao:* o inibidor é usado em serviço/treino com **renanthao**; na travessia Terra↔Ornick pelo Revólver de **quartzo**, a Marca/potencial do vetor atua desbloqueada (explicando também o fascínio clínico do Inquiridor da cicatriz pela imunidade natural e sem custo de Kate no `cap. 30`).
+  3. *Custo fisiológico e anti-abuso:* escassez em Rifte + ingestão voluntária impedem uso vulgar como "veneno anti-mago", e o custo fisiológico (embotamento térmico/emocional/motor) explica a frieza *"imóvel como uma seta"* dos Inquiridores em serviço.
+
+### 10. Escala temporal do salto do L2 (4ª rodada)
+
+- O salto de 10 a 12 anos do reinado de Mário no L2 — bem como as idades de [Saboc](../personagens/saboc.md) (11–13 anos ao longo do L2) e dos gêmeos Bernardo e Stella — corre em **anos ornickenhos** (ano de Ornick mais curto que o terrestre, 8 a 10 meses de 32 dias = 256 a 320 dias; ver [decisoes/2026-11-12-l2-escala-tempo.md](2026-11-12-l2-escala-tempo.md), [temas/esquema-l2.md](../temas/esquema-l2.md) e [conceitos/cosmologia.md](../conceitos/cosmologia.md)).
 
 ## Em aberto (sem decisão)
 
-1. **Anos ornickenhos vs. terrestres no salto do L2 e fixação do ano:** confirmar se os "12 anos" do intervalo entre L1 e L2 correm em anos ornickenhos ou terrestres e fixar o número exato de meses de Ornick (8 a 10 meses de 32 dias).
-2. **Celsius de Nicomédia, etimologia de Neo Gedom e inibidor entomológico:** confirmar como canon a hipótese evoluída em [insights/celsius-geroglou-contato-vonos-e-neo-gedom.md](../insights/celsius-geroglou-contato-vonos-e-neo-gedom.md) (nome *Celsius de Nicomédia*, causas da janela até Kraviam e a substância extraída de inseto que neutraliza temporariamente a magia leviantar para manejo seguro de renanthao).
-3. **Raça de Benjamim Cressadar:** definir a espécie/marca do clérigo de Plyshar ([personagens/benjamim.md](../personagens/benjamim.md)).
+Bateria dos leviantares encerrada (2026-12-13, 4ª rodada) — todas as pendências desta rodada foram decididas.
+
+*(Nota cosmográfica já mapeada para o L2 em [conceitos/cosmologia.md](../conceitos/cosmologia.md): resta apenas escolher, quando convier ao L2, o número exato de meses do ano ornickenho dentro da faixa já definida de 8 a 10 meses de 32 dias — sugestão: 10 meses = 320 dias.)*
 
 ## Arquivos afetados
 
 - `insights/celsius-geroglou-contato-vonos-e-neo-gedom.md`
+- `decisoes/2026-11-12-l2-escala-tempo.md`
 - `conceitos/cosmologia.md`
 - `conceitos/glossario.md`
 - `conceitos/renath.md`
@@ -87,7 +101,9 @@ A herança no sangue é a **Marca**; o modo sofisticado de empregá-la é **Téc
 - `conceitos/inquiridores-sinal.md`
 - `conceitos/segregacao.md`
 - `lugares/gondor.md`
+- `lugares/rifte.md`
 - `temas/timeline.md`
+- `temas/esquema-l2.md`
 - `personagens/varek.md`
 - `personagens/ossan.md`
 - `personagens/koda.md`
@@ -96,5 +112,7 @@ A herança no sangue é a **Marca**; o modo sofisticado de empregá-la é **Téc
 - `personagens/layla.md`
 - `personagens/genocydo.md`
 - `personagens/inquiridor.md`
+- `personagens/benjamim.md`
+- `personagens/saboc.md`
 - `index.md`
 - `log.md`
