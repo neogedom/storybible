@@ -1,5 +1,12 @@
 # Log de Atualizações
 
+## 2026-12-12 (rodada 60 — /fechar-rodada: reescrita parcial do cap. 60 e ponto de encontro no cap. 46)
+
+- **Fechamento da Rodada 60 (`ccr-ag-rodada60`):** aplicadas **30** decisões em `Livro/Livro 1/capitulo60.md` e `Livro/Livro 1/capitulo46.md:69`, **0** rejeitadas, **3** adiadas (`c60-33`, `c60-34`, `c60-35` registradas como `#22`, `#23` e `#24` em `Livro/docs/handoff/pendencias-adiadas.md`) e **2** dúvidas devolvidas ao autor (`c60-20` sobre reconhecimento do Garfo do Herege em `60:21` e `c60-27` sobre o vislumbre de Benjamim e descrição visual em `60:45–47`).
+- **Atualizado nesta branch (`storybible`):**
+  - [capitulos/capitulo-46.md](capitulos/capitulo-46.md): registrado o combinado verbalizado por Nolan na sala de traçagem (`Livro 1/capitulo46.md:69`, decisões `c60-17` e `c60-21`), fixando a grande grelha da cisterna central sob a praça diante do castelo como ponto de encontro e sinal na manhã seguinte.
+  - Sincronização de `conceitos/lexico-por-pov.md`, baixa parcial da Pendência `#17` e Mini-INGEST do cap. 60 seguem adiados para o fechamento final da rodada após resolução de `c60-20` e `c60-27` (`c60-35` / Pendência `#24`).
+
 ## 2026-12-12 (escala de Alavria decidida em ~250–300; sementes pré-60 aplicadas no Livro e sincronizadas na storybible)
 
 - **Decisão do autor (`ccr-alavria-celula-gus`, `storybible` PR #32 + `Livro` PR #47)**: fixada a escala da força de Alavria no clímax do L1 em **~250 a 300 homens ao todo**, substituindo `"quinhentos"` e `"seiscentos"` por **"centenas"** na revisão dos caps. 64–66. Atualizados `decisoes/2026-11-12-logistica-alavria.md` (adicionado frontmatter OKF), `lugares/alavria.md`, `decisoes/2026-11-14-geografia-cran-clas-metropole.md` (item 8) e as entradas de `2026-12-11` e `2026-12-12` em `insights/_inbox.md`.
