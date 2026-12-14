@@ -1,5 +1,14 @@
 # Log de Atualizações
 
+## 2026-12-13 (rodada 61 — /fechar-rodada: reescrita do cap. 61, Ato 1 de Mathias, Providência e trava apostólica)
+
+- **Fechamento da Rodada 61 (`ccr-ag-rodada61`):** aplicadas **32** decisões em `Livro/Livro 1/capitulo61.md` (`c61-01` a `c61-20`, `c61-22` a `c61-33`, incluindo dor inicial nas feridas da forquilha, praça dividida de Gerikhad, presença de [Layla](personagens/layla.md), Valinor, [Mathias](personagens/mathias.md) e Karrk, reflexão sobre a oferta de Nolan, oferta dupla do pregoeiro, Lamento curto do Castelo ancorado em `54:21`, Ato 1 de Mathias com cantil e `"Pelo que fez por Saboc. Beba."`, delírio sem rosto/voz da mãe pelo preço do cap. 31, reconhecimento da Providência e entrega da culpa de Lucas, e Salmo 22 com trava cristológica), **0** rejeitadas, **3** adiadas (`c61-34`, `c61-35`, `c61-36` registradas como `#25`, `#26` e `#27` em `Livro/docs/handoff/pendencias-adiadas.md`) e **1** dúvida em aberto (`c61-21` sobre Gan Orthov e personagens que somem).
+- **Atualizado nesta branch (`storybible`):**
+  - [insights/l1-ato3-mario-reconhece-a-providencia-e-a-culpa-de-lucas.md](insights/l1-ato3-mario-reconhece-a-providencia-e-a-culpa-de-lucas.md): atualizado `status` e `Decisões abertas` (#1 e #4) registrando a integração do reconhecimento no cap. 61 ampliado (`c61-27`) e a correção da memória do cap. 31 em `61:57` (`c61-08`).
+  - [insights/_inbox.md](insights/_inbox.md): atualizadas as entradas de `2026-11-17` (Ato 3), `2026-11-18` (Lamento do Castelo em `cap. 61`) e `2026-12-11` (Ato 1 de Mathias aprovado e aplicado em `cap. 61`); captura de Gan Orthov/personagens sumidos aguarda fora da rodada (`c61-35` / Pendência `#26` e dúvida `c61-21`).
+  - [personagens/mario.md](personagens/mario.md): registrada sob `### Regra de Escrita` a trava apostólica (Mário não é figura de Cristo; parada explícita do Salmo 22 antes de `"por que me desamparaste?"`, `c61-17`/`c61-31`) e resumido o marco do cap. 61 no `## Arco Narrativo`.
+- **Adiado (`c61-36` / Pendência `#27`):** atualização de `conceitos/lexico-por-pov.md`, baixas parciais das Pendências `#22` e `#23`, `capitulos/capitulo-61.md`, `visuais/`, `temas/esquema-l1.md` e Mini-INGEST completo do cap. 61 seguem para `/finalizar-capitulo 61` após o merge dos PRs.
+
 ## 2026-12-13 (4ª rodada — Fechamento da bateria: Celsius de Nicomédia, inibidor entomológico, L2 em anos ornickenhos e Benjamim leviantar)
 
 - **Bateria dos leviantares encerrada ([decisoes/2026-12-13-leviantares-sete-marcas-ontologia-e-racas.md](decisoes/2026-12-13-leviantares-sete-marcas-ontologia-e-racas.md)):**
