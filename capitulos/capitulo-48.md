@@ -5,7 +5,7 @@ pov: Nolan
 beat_stc: Tudo Está Perdido (inferido)
 percentual_l1: a recalcular (era ~87,0% quando o capítulo era o 47)
 resource: https://github.com/neogedom/livro/blob/main/Livro%201/capitulo48.md
-timestamp: 2026-11-16T12:00:00-03:00
+timestamp: 2026-12-14T02:30:00-03:00
 ---
 
 # Capítulo 48 — O Retorno à Metrópole (POV Nolan)
@@ -16,7 +16,7 @@ timestamp: 2026-11-16T12:00:00-03:00
 
 ## Resumo
 
-Ao amanhecer, Nolan cruza a ponte de pedra e entra na Metrópole pelo portão oeste, na frente dos Clãs, com Mathias, Ossan, os quatro rampillas, Mira e Saboc. Recoloca a insígnia do Conselho e o anel dos Guenayer, escondidos desde Gus, e o peso do cargo abre o portão. A cidade está faminta e o Monólito, apagado. No Castelo de Quartzo, Valinor descobre a morte de Dagmar e conhece o neto vivo; avisa que o Conselho não tem farinha e que Genocydo desautorizou qualquer ação contra os Clãs. Na tesouraria, Koda desengana Nolan: a carta dele não foi a causa, e a cessão do Reino inteiro aos Clãs veio como "mais uma condição da apoteose". Nolan mostra o fragmento da Mina e alude a uma nação estrangeira de técnica avançada; quem diz "Alavria" é Koda, que leva a mão ao colete. Na galeria, Benjamim circula à luz do dia, sem sussurro.
+Ao amanhecer, Nolan cruza a ponte de pedra e entra na Metrópole pelo portão oeste, na frente dos Clãs, com Mathias, Ossan, os quatro rampillas, Mira e Saboc. Recoloca a insígnia do Conselho e o anel dos Guenayer, escondidos desde Gus, e o peso do cargo abre o portão. A cidade está faminta e o Monólito, apagado. No Castelo de Quartzo, Valinor descobre a morte de Dagmar e conhece o neto vivo; avisa que o Conselho não tem farinha e que Genocydo desautorizou qualquer ação contra os Clãs. Na tesouraria, Koda desengana Nolan: a carta dele não foi a causa, e a cessão do Reino inteiro aos Clãs veio como "mais uma condição da apoteose". Nolan mostra o fragmento da Mina e alude a uma nação estrangeira de técnica avançada; quem diz "Alavria" é Koda, que leva a mão ao colete. Na galeria, Benjamim circula à luz do dia, sem sussurro, acompanhado por acólitos locais de túnica púrpura — entre eles Gan Orthov, ex-escudeiro relapso de Nolan.
 
 ## Personagens
 
@@ -27,6 +27,7 @@ Ao amanhecer, Nolan cruza a ponte de pedra e entra na Metrópole pelo portão oe
 - **Valinor Addorbek**: sogro de Nolan; recebe a notícia da morte de Dagmar; conhece o neto; relata fome, loucura do rei e o veto de Genocydo contra intervenção nos Clãs.
 - **Koda Deltëra**: Mestre da Moeda; insolvência; só viu a cessão (exigiu selo); nomeia Alavria antes de Nolan e leva a mão ao colete.
 - **Benjamim Cressadar**: circula em público com turíbulo e quatro acólitos; zomba da lei.
+- **Gan Orthov**: ex-escudeiro relapso de Nolan (`cap. 7`), reaparece convertido a Terbs entre os quatro acólitos de túnica púrpura que seguem Benjamim e desvia os olhos do juiz.
 - Sargento do portão oeste (cena curta).
 
 ## Eventos
@@ -41,7 +42,7 @@ Ao amanhecer, Nolan cruza a ponte de pedra e entra na Metrópole pelo portão oe
 - Nolan avisa que os Clãs trazem Mário ao Rei e chegam antes do cair da noite; manda voltar as sentinelas de fogo para a planície sul, deixar a guarda do rio como está e convocar assembleia extraordinária do Conselho antes da Festa da Poda (L89).
 - Tesouraria: Koda diz que a carta de Nolan não moveu nada; Benjamim trouxe a cessão como mais uma condição da apoteose, e o Rei assinou sem o Conselho; não foi Saramant, foi o Reino inteiro. Koda não viu as outras condições.
 - Nolan mostra o fragmento da Mina: "É o tipo de metal que só uma nação com conhecimento avançado sobre metalurgia saberia fundir." Alude a "uma nação [...] que já demonstrou no passado interesse sobre nossas terras" sem nomeá-la: a oferta antiga de Alavria na ocupação, recusada pelos Guenayer (a narração a explica em uma frase, em ponto de vista de Nolan). Quem diz "Alavria" é Koda ("Alavria fica a semanas pelo mar"), e a mão vai ao colete. Nolan guarda para si as conclusões sobre a reação dele.
-- Grande Galeria: Benjamim passa com acólitos e turíbulo; diálogo com Nolan; a lei como "convenção de homens mortais".
+- Grande Galeria: Benjamim passa com acólitos e turíbulo — entre eles Gan Orthov, ex-escudeiro de Nolan, agora de túnica púrpura; diálogo com Nolan; a lei como "convenção de homens mortais".
 
 ## Sementes e Conexões
 

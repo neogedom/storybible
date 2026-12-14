@@ -865,4 +865,20 @@
 4. Como conecta com a virada de Mathias (`2026-12-11` acima): é Mathias quem traz o relato a Nolan antes de romper com ele?
 5. ~~O toque inicial de fronteira/navios no sul vai melhor no jantar de **Valinor no cap. 10** (além da mesa da Estalagem do Vau no cap. 19 e do carroceiro no cap. 28)?~~ **Decidido e aplicado (2026-12-12):** queixa de Valinor em `capitulo10.md:61–65`, cinco homens quietos no Vau em `capitulo19.md:33` e fala do ferreiro em Tronk em `capitulo28.md:149–153`.
 
+### 2026-12-14: Personagens secundários que somem no L1 — Gan Orthov (aplicado) e mapa para o bloco 59–66 / congelamento
+
+- **Data**: 2026-12-14
+- **Ideia (uma linha)**: Dar continuidade coerente aos personagens nomeados no L1 que desaparecem antes do clímax, mantendo o foco do POV e sem forçar coincidências nem inflar cenas.
+- **Capítulos afetados**: `48:135` e `58:73` (**Gan Orthov** — já aplicados na Rodada 61, PR `#49`); `61:17` (**Layla** — já aplicada na Rodada 61) + `65` (relance opcional pré-L2); `61–65` ou `epílogo` (destino pós-Assembleia de **Edgard Lupe'i** e **Baroa Elysia**); `63:35` (**curado de Tronk** entre o povo no hino); menção breve de paradeiro para **Estruzzo** (guarda da fronteira/serra enquanto Karrk atua na Metrópole).
+- **Status**: **parcialmente aplicada (Rodada 61)** — **Gan Orthov** decidido em `c61-21` e aplicado como convertido local de Terbs no POV de Nolan (`capitulo48.md:135` e `capitulo58.md:73`, mantendo o pregoeiro anônimo em `capitulo61.md:21`) e **Layla** inserida anônima na tribuna em `capitulo61.md:17`. Demais itens aprovados pelo autor (`ok para todos`, 2026-12-14) para encaixe no checkpoint `59–66` e congelamento.
+- **Destino**: checkpoint de bloco `59–66` e congelamento do L1 (Pendência `#26`).
+- **Relação com o cânone**: `conceitos/terbs.md:71` (clérigos/acólitos de túnica púrpura ao redor de Benjamim são convertidos locais do Reino); `capitulos/capitulo-07.md` (Gan Orthov como escudeiro relapso de Nolan); `personagens/layla.md`; `personagens/estruzzo.md`; `temas/sementes.md` (#18 Estruzzo, #4 Layla).
+- **Mapa aprovado para rastreamento:**
+  1. **Gan Orthov (`cap. 7:3,15` → `caps. 48:135` e `58:73`):** decidido em `c61-21` e **aplicado** na Rodada 61 (PR `#49`) como um dos acólitos/clérigos locais de Terbs junto a Benjamim no POV de Nolan, preservando o pregoeiro anônimo em `61:21`.
+  2. **Layla (`caps. 10–53` → `cap. 61:17` e eventual `cap. 65`):** já trazida anônima atrás do rei em `61:17`; avaliar um último relance na retirada/desordem do `cap. 65` antes da entrada no Remanescente do L2.
+  3. **Edgard Lupe'i e Baroa Elysia (`caps. 14, 42, 46, 48:81, 53:37, 58–59`):** Lupe'i retornou em `58–59`; a **Baroa Elysia** foi convocada em `48:81` e `53:37` (grão de Cerdän) e atuou em `58`, mas falta fechar o destino dela e de Lupe'i após a sessão da Grande Câmara (`61–65` ou `epílogo`).
+  4. **Estruzzo (`caps. 6–47`, citado em `55:15`):** não precisa entrar na Metrópole onde Karrk lidera os Clãs; inserir menção breve situando-o na guarda da fronteira/serra durante a descida, preparando sua liderança gornad no L2.
+  5. **Curado de Tronk (`cap. 24` → candidato em `cap. 63:35`):** primeiro convertido genuíno, candidato entre o povo do burgo baixo que se junta ao hino de Gunad (sem substituir Mathias como perda central do vão do `cap. 66`).
+  6. *(Já encaminhados no cânone: **Piet Brö** volta no `epílogo`, **Mira** segue com Saboc, **Charles** fica para o L2 e o **rapaz curado dos Clãs** do `cap. 47` já tem retorno aprovado em `cap. 63`.)*
+- **Alerta de guardrail:** manter a disciplina estrita de POV (Mário não conhece Gan Orthov; em `61:17` só reconhece Layla visualmente sem nome); não transformar reaparições em coincidência arrumada (Risco 5).
 
