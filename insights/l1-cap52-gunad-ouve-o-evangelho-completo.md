@@ -4,8 +4,8 @@ title: Gunad procura Mário, é o convertido da conversa e aprende o hino antes 
 description: No cap. 52, Gunad deixa de visitar a cela por curiosidade política e passa a perguntar pelo Deus de Mário. Mário, que acaba de reconhecer que nunca falou de pecado, anuncia pela primeira vez o evangelho explícito a quem pergunta, e Gunad é o convertido. Ele também aprende o hino na cela, e por isso o canta no cap. 63 como gesto de quem o recebeu na véspera.
 tags: [insight, L1, cap-52, cap-63, gunad, mario, evangelho, conversao, hino, pecado, traducao, L2]
 destino: checkpoint de bloco (caps. 52 e 63 ainda não revisados); L2 (amizade e evangelismo de Gunad)
-status: aplicado no manuscrito em 2026-11-24 (cap. 52 e cap. 63, L33), em commit próprio; semáforo amarelo mantido para o checkpoint de bloco; decididos pelo autor (Gunad convertido; hino aprendido antes de cantar; mecanismo do hino confirmado; Cristo, Cruz e Ressurreição ditos nesta cena)
-timestamp: 2026-11-27T23:30:00-03:00
+status: aplicado no manuscrito em 2026-11-24 (cap. 52 e cap. 63, L33), em commit próprio; ajustado em 2026-12-14 (PR #49, Thread 28: removida a fala "Amanhã você não vai poder cantar. Eu canto." em 52:167 para manter surpresa no cap. 63); semáforo amarelo mantido para o checkpoint de bloco; decididos pelo autor (Gunad convertido; hino aprendido antes de cantar; mecanismo do hino confirmado; Cristo, Cruz e Ressurreição ditos nesta cena)
+timestamp: 2026-12-14T03:00:00-03:00
 ---
 
 # Gunad procura Mário, converte-se e aprende o hino (cap. 52)

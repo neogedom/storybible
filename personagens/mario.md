@@ -4,7 +4,7 @@ title: Mário
 description: Protagonista, Souhma (estrangeiro) trazido à força para Ornick. Estudante e profeta involuntário.
 tags: [protagonista, souhma, humano, L1]
 resource: https://github.com/neogedom/storybible/blob/main/personagens/mario.md
-timestamp: 2026-12-08T23:00:00-03:00
+timestamp: 2026-12-13T23:00:00-03:00
 ---
 
 ## Visão Geral
@@ -164,6 +164,8 @@ argumento capaz de garantir a resposta. Não exigir silêncio nem concluir que
 teologia e apologética são inúteis: Mário ainda testemunha, mas não controla a
 conversão.
 
+**Trava apostólica — Mário NÃO é figura de Cristo (diretriz do autor, Rodada 61, 2026-12-13, `c61-17` e `c61-31`):** o arco de Mário segue a chave apostólica (testemunha fraca e pecadora sob perseguição, como em Atos), nunca tipificação messiânica ou vicária. No suplício do Garfo (`caps. 61–63`), evitar ecos que o colem a Cristo na cruz (`"desça e faça descer fogo"` cortado em `61:13`; alerta aberto em `63:21` na Pendência `#25`). Ao recitar o Salmo 22 no escuro (`cap. 61:73-77`), Mário trava explicitamente antes de `"por que me desamparaste?"` por reconhecer que esse abandono absoluto pertenceu apenas a Cristo na cruz, seguindo direto para a súplica humana de aflição (Sl 22:15 e 19).
+
 ## Teologia de Mário — idioma reformado (canon 2026-08-10)
 
 > **Distinção crítica:** Heiser (Conselho Divino, b'nei elohim, Marduk, os
@@ -312,6 +314,7 @@ o torna inescapável.
 - **Cap. 50 — Portão Leste**: entra descalço na Metrópole sob gritos de cura da multidão; reconhece na Praça Central o Monólito da Verdade e sua inscrição do sonho da Terra; na sala de colunas do palácio, vê [Genocydo](/personagens/genocydo.md) pela primeira vez, de longe, sobre o estrado (com [Nolan](/personagens/nolan.md), [Benjamim](/personagens/benjamim.md) e [Layla](/personagens/layla.md) presentes), antes de dois homens com mandado da magistratura de Nolan desviarem sua escolta do Poço das Correntes para a cela seca da torre, onde o aguardam a Bíblia em português e o diário de Kraviam.
 - **Cap. 52 e Cap. 54 — Torre dos Ventos e Quarto do Rei:** lê o diário em inglês/ornickenho, descobre que Genocydo é o químico Mark Kraviam (trazido pelo mesmo Inquiridor da cicatriz) e reconhece na Bíblia dos pais dele a Providência divina; para de se defender como justo, recorda Kate na caverna de Saramant, anuncia o Evangelho completo e ensina o hino a [Gunad Deltëra](/personagens/gunad.md) (que lhe traz dos becos a notícia do enforcamento de [Juleen](/personagens/juleen.md) sem tribunal). Levado no fim da noite ao quarto privado do rei (cap. 54), vê de perto a ruína física de Kraviam, confronta-o em **inglês** (sem citar Nolan), reage à suspeita tardia de "substituto" e ataca primeiro a lógica do pacto com Terbs e os Clãs de Hícse — trazendo já à mesa a Bíblia dos pais de Kraviam — antes de lhe oferecer arrependimento e graça em Cristo; diante da recusa arrogante de Kraviam, lembra que o convencimento é obra do Espírito Santo e não está na força da sua lógica, e fecha com um apelo pessoal antes de ser reconduzido à custódia.
 - **A jornada do Evangelho de Mário (rodada do Consultor Teológico, 2026-11-22; aplicada em 2026-11-24)**: o erro das duas dívidas é dele e o texto o marca em três tempos. Cap. 36, L13: o jurista vê o buraco ("Comprados de quem?") e o deixa passar por pressa. (A troca de "pecado" por "dívida" saiu do texto em 2026-11-25.) Cap. 37, L41: o eco devolve a palavra "credor" sem dono. Cap. 52, L63: ele reconhece que o credor de quem falava não era o barão. No cap. 52 diz pela primeira vez, a Gunad, "Pecado. O meu, primeiro. Depois o de todos", nomeia o Filho (Jesus: "Significa Javé Salva"; o título "o Cristo" saiu na edição do autor de 2026-11-28), a cruz (uma "estaca de madeira") e a cova vazia, e ensina o hino. No cap. 63 responde à oferta do pregoeiro com "Eu não tenho o que vender: a minha dívida já foi paga, e não foi por mim". Ver [a decisão](/decisoes/2026-11-22-evangelho-em-ornick-rodada-do-consultor-teologico.md) e [a cena de Gunad](/insights/l1-cap52-gunad-ouve-o-evangelho-completo.md).
+- **Cap. 61 — O Garfo (Rodada 61, PR aberto; Mini-INGEST completo adiado em `c61-36`):** preso ao Garfo do Herege em Gerikhad com os pulsos atados atrás das costas, sob o olhar de [Genocydo](/personagens/genocydo.md), [Layla](/personagens/layla.md) e [Benjamim Cressadar](/personagens/benjamim.md) (sem Nolan, Nuh ou conselheiros); rejeita retrospectivamente a proposta de Nolan e recusa duas vezes o livramento do enviado do rei; recebe à noite água do cantil de [Mathias](/personagens/mathias.md) (`"— Pelo que fez por Saboc. Beba."`, Ato 1); ouve o Lamento curto do Castelo ao entardecer; no delírio da febre confirma a perda de voz/rosto maternos do cap. 31, reconhece a Providência (incluindo os milagres apesar de si) e entrega a culpa falsa por Lucas (`"Eu nunca fui necessário"` sem raiva), mantendo o pecado real com o rapaz da calçada e a Mina; na escuridão inicia o Salmo 22, mas trava antes de `"por que me desamparaste?"` por reconhecer que esse desamparo pertence só a Cristo na cruz.
 
 _Atualizado a cada INGEST de capítulo._
 

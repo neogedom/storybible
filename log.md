@@ -1,5 +1,16 @@
 # Log de Atualizações
 
+## 2026-12-13 (rodada 61 — /fechar-rodada: reescrita do cap. 61, Ato 1 de Mathias, Providência, trava apostólica e Gan Orthov)
+
+- **Fechamento da Rodada 61 (`ccr-ag-rodada61`, atualizada em 2026-12-14 após lote do PR `#49`):** aplicadas **33** decisões (`c61-01` a `c61-33`) em `Livro/Livro 1/capitulo61.md` (incluindo o lote de review de 31 threads do PR `#49`: rigor de POV na praça, Festa da Poda em cena, chegada posterior de [Layla](personagens/layla.md) com vinho, tentação deslocada para depois da reflexão sobre Nolan antes da noite, `Valinor` ligado à fala de Nolan sem `"Addorbek"`, corte de `"deus invisível"`/`"pregoeiro"`/slop e trava apostólica do Salmo 22 com `"colar"`), além de **Gan Orthov** em `48:135` e `58:73` (`c61-21`) e remoção do anúncio prévio de [Gunad](personagens/gunad.md) em `52:167` (Thread 28, preservando a surpresa do hino no cap. 63); **0** rejeitadas, **4** pendências registradas (`#25`–`#28`, incluindo varredura em lote de ponto e vírgula) e **0** dúvidas em aberto.
+- **Atualizado nesta branch (`storybible`):**
+  - [insights/l1-ato3-mario-reconhece-a-providencia-e-a-culpa-de-lucas.md](insights/l1-ato3-mario-reconhece-a-providencia-e-a-culpa-de-lucas.md): atualizado `status` e `Decisões abertas` (#1 e #4) registrando a integração do reconhecimento no cap. 61 ampliado (`c61-27`) e a correção da memória do cap. 31 em `61:57` (`c61-08`).
+  - [insights/l1-cap52-gunad-ouve-o-evangelho-completo.md](insights/l1-cap52-gunad-ouve-o-evangelho-completo.md) e [temas/sementes.md](temas/sementes.md): atualizada a Semente `#1` registrando a remoção de `"Amanhã você não vai poder cantar. Eu canto."` em `52:167` (mantendo apenas o assobio na saída em `52:169`).
+  - [insights/_inbox.md](insights/_inbox.md): atualizadas as entradas de `2026-11-17` (Ato 3), `2026-11-18` (Lamento do Castelo em `cap. 61`) e `2026-12-11` (Ato 1 de Mathias aprovado e aplicado em `cap. 61`); adicionada entrada `2026-12-14` (`ok para todos` do autor) com **Gan Orthov** aplicado (`48:135` e `58:73`) e o mapa de personagens que somem no L1 (**Layla**, **Lupe'i/Baroa Elysia**, **Estruzzo**, **curado de Tronk**).
+  - [capitulos/capitulo-48.md](capitulos/capitulo-48.md): registrado **Gan Orthov** entre os quatro acólitos de túnica púrpura que acompanham [Benjamim Cressadar](personagens/benjamim.md) (`48:135`).
+  - [personagens/mario.md](personagens/mario.md): registrada sob `### Regra de Escrita` a trava apostólica (Mário não é figura de Cristo; parada explícita do Salmo 22 antes de `"por que me desamparaste?"`, `c61-17`/`c61-31`) e resumido o marco do cap. 61 no `## Arco Narrativo`.
+- **Adiado (`c61-36` / Pendência `#27`):** atualização de `conceitos/lexico-por-pov.md`, baixas parciais das Pendências `#22` e `#23`, `capitulos/capitulo-61.md`, `visuais/`, `temas/esquema-l1.md` e Mini-INGEST completo do cap. 61 seguem para `/finalizar-capitulo 61` após o merge dos PRs (`58:73` também entrará no Mini-INGEST do cap. 58 na Pendência `#20`).
+
 ## 2026-12-13 (4ª rodada — Fechamento da bateria: Celsius de Nicomédia, inibidor entomológico, L2 em anos ornickenhos e Benjamim leviantar)
 
 - **Bateria dos leviantares encerrada ([decisoes/2026-12-13-leviantares-sete-marcas-ontologia-e-racas.md](decisoes/2026-12-13-leviantares-sete-marcas-ontologia-e-racas.md)):**
