@@ -39,7 +39,12 @@ da **vitória na Cruz** e de tudo o que aconteceu na Terra depois de Babel — o
 motivou Vonos a planejar o experimento com a semente de Javé, inspirou a
 apropriação do título de *"deus da Verdade"* (*Alétheia* reduzida a aferição de
 sistema) e explica o prefixo grego **"Neo"** em **Neo Gedom** (em harmonia com o
-rastro físico de ~2.000 anos-luz que atinge Miakhed no Epílogo de Piet Brö). A
+rastro físico de ~2.000 anos-luz que atinge Miakhed no Epílogo de Piet Brö).
+Foi também por causa desse contato que Vonos pôde redigir o **Llyfr** (ou sua
+camada escatológica sobre o Estrangeiro e *"julgar os deuses e coroar os
+homens"*) em tom profético — reembalando o passado consumado na Terra como
+oráculo próprio para preparar o experimento, sem precisar de onividência
+profética e com ~1.700 anos até o L1 para soar antiquíssimo em Ornick. A
 demora de séculos entre Celsius e Mark Kraviam decorreu de dois fatores: **(1)**
 resolver a Guerra Milenar e aprisionar Hícse e **(2)** construir o **vetor
 burocrático** capaz de cruzar mundos — encontrar um leviantar com a Marca e o

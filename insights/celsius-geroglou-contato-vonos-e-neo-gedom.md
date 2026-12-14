@@ -18,6 +18,7 @@ timestamp: 2026-12-13T20:00:00-03:00
 - Foi por intermédio desse contato que **Vonos e os demais deuses de Ornick** souberam da **vitória na Cruz** e de tudo o que aconteceu na Terra depois da dispersão de Babel.
 - Foi a partir desse contato que **Vonos começou a planejar o experimento** com um humano da **semente de Javé** (a herança da imagem redimida — ver [cosmologia.md](../conceitos/cosmologia.md) e [vonos.md](../conceitos/vonos.md)).
 - É também uma explicação orgânica para Vonos ter assumido o papel/título de **"deus da Verdade"** (*Alétheia* apropriada e reduzida a controle/aferição de sistema).
+- **Redação profética do Llyfr:** o **Llyfr** (ou sua camada escatológica sobre o Estrangeiro, os olhos azuis e *"julgar os deuses e coroar os homens"*) só pôde ser escrito por Vonos em tom profético por causa desse contato com Celsius — reembalando a história já consumada na Terra como oráculo próprio para preparar o experimento (dispensando onividência profética a um elohim de Nível 3, com ~1.700 anos até o L1 para soar antiquíssimo a Nolan e Orval).
 - Esse contato grego explica a presença da palavra grega **"Neo"** no nome/título do Dardëgler **Neo Gedom** (junto ao eco de *Harmagedon*, raiz semítica *g-d-d* / *Megiddo*).
 - **Causas confirmadas para a demora de séculos até Mark Kraviam:** atuaram **ambos** os fatores:
   1. A **Guerra Milenar** e a necessidade de aprisionar Hícse (~950+ anos antes de Kraviam);
