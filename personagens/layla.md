@@ -4,7 +4,7 @@ title: Layla
 description: Prostituta pessoal do Rei Genocydo, informante de Nolan. Beleza suja em contraste com a frieza da Metrópole.
 tags: [personagem, informante, L1]
 resource: https://github.com/neogedom/storybible/blob/main/personagens/layla.md
-timestamp: 2026-11-29T15:50:00-03:00
+timestamp: 2026-12-13T18:00:00-03:00
 ---
 
 ## Visão Geral
@@ -12,6 +12,8 @@ timestamp: 2026-11-29T15:50:00-03:00
 Layla é a prostituta pessoal do Rei Genocydo — e informante de Nolan.
 Ela transita entre os dois mundos (o luxo podre do palácio e as sombras da
 conspiração) com uma desenvoltura que os poderosos subestimam.
+
+**Raça (decisão 2026-12-13):** Leviantar (descartada a hipótese de Layla ser humana). A diferença térmica entre humanos e leviantares é sutil (~1,5–2 °C) e mascarada pela febre crônica do câncer de Kraviam; ainda assim, Layla notou ou desconfiou que o rei queimava diferente na cama, mas calou por sobrevivência (sem prova diante da doença e sob pena de morte caso uma meretriz acusasse o "Antigo Rei" — gancho para o L2).
 
 Sua função narrativa: ser **os olhos e ouvidos** onde Nolan não pode estar.
 Ela vê o que Genocydo faz na intimidade, ouve o que ele diz quando acha que

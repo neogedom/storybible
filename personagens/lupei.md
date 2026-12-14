@@ -3,7 +3,7 @@ type: Character
 title: Edgard Lupe'i
 description: Conselheiro do Reino, líder hegraliano, fundador da Cidadela de Gus. Consciência moral não-cristã.
 tags: [personagem, hegralista, conselheiro, L1, L2]
-timestamp: 2026-07-24T12:00:00-03:00
+timestamp: 2026-12-13T15:00:00-03:00
 ---
 
 # Edgard Lupe'i
@@ -15,6 +15,8 @@ lavouras). O pai o enviou para estudar na ilha de **Vitysh**; de lá voltou
 "com a mente doutrinada" pelos ensinamentos do filósofo **Garun-thor Hegral**
 (hegralismo/humanismo) e tornou-se professor da **Academia dos Artífices da
 Metrópole** e conselheiro do Reino (fonte: Geografia de Ornick).
+
+**Raça:** Leviantar (confirmado em 2026-12-13).
 
 A Academia da Metrópole continua funcionando. Sob a pressão política e a
 perseguição aos hegralianos, parte dos professores deixa a capital

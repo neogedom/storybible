@@ -2,17 +2,19 @@
 type: Character
 title: Benjamim Cressadar
 description: Feiticeiro de Plyshar, clérigo de Terbs, manipulador infiltrado no círculo íntimo de Genocydo.
-tags: [antagonista, feiticeiro, clerigo, terbs, L1]
+tags: [antagonista, leviantar, feiticeiro, clerigo, terbs, L1]
 resource: https://github.com/neogedom/storybible/blob/main/personagens/benjamim.md
-timestamp: 2026-12-10T22:55:00-03:00
+timestamp: 2026-12-13T20:00:00-03:00
 ---
 
 ## Visão Geral
 
-Benjamim Cressadar (nome real: Phegatvagrorn Lyshaazorruul) é um feiticeiro de
-Plyshar que mudou seu nome para ser pronunciável em Genësia. Servo e agente
-direto de **Terbs** (deus da corrupção), ele se infiltrou no círculo íntimo
-do Rei Genocydo como "conselheiro espiritual".
+Benjamim Cressadar (nome real: Phegatvagrorn Lyshaazorruul) é um **leviantar**
+e feiticeiro de Plyshar (raça confirmada pelo autor em 2026-12-13; coerente com
+sua longevidade e vitalidade ágil de ancião; Marca específica não exposta no L1)
+que mudou seu nome para ser pronunciável em Genësia. Servo e agente direto de
+**Terbs** (deus da corrupção), ele se infiltrou no círculo íntimo do Rei Genocydo
+como "conselheiro espiritual".
 
 Sua função narrativa é ser a **cobra no jardim**: enquanto Genocydo acredita
 estar buscando a apoteose, Benjamim está plantando as distorções que servirão

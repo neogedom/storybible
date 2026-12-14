@@ -4,7 +4,7 @@ title: Genocydo
 description: Rei de Ornick, humano que finge ser leviantar, antagonista central megalomaníaco.
 tags: [antagonista, rei, humano, L1]
 resource: https://github.com/neogedom/storybible/blob/main/personagens/genocydo.md
-timestamp: 2026-12-12T09:00:00-03:00
+timestamp: 2026-12-13T18:00:00-03:00
 ---
 
 ## Visão Geral
@@ -48,7 +48,7 @@ aprendizado, o verdadeiro por dom.
 - **Estrutura**: Imponente, postura de quem se acredita um deus
 - **Rosto**: Belos traços, mas marcados por ansiedade latente sob os olhos
 - **Cabelo**: Estilizado, digno de realeza
-- **Traço marcante**: Ausência de aura leviantar (é humano, embora finja); ao toque, é mais quente que um leviantar, a única diferença física perceptível (regra do autor, 2026-11-27, `conceitos/cosmologia.md`)
+- **Traço marcante**: Ausência de aura leviantar (é humano, embora finja); ao toque, é mais quente que um leviantar (~1,5 °C a 2 °C — diferença sutil, mascarada na chegada aos Guenayer pelo ferimento e febre da Auditoria, e depois pela febre crônica do câncer diante de Layla e das meretrizes; regras de 2026-11-27 e 2026-12-13, `conceitos/cosmologia.md`)
 - **Olhar**: Frequentemente focado no vazio, massageando as têmporas (ansiedade)
 
 Ver timeline visual completa em [visuais/genocydo.md](/visuais/genocydo.md).

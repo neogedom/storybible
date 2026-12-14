@@ -4,7 +4,7 @@ title: Rifte
 description: Enclave sacro do Templo de Vonos dentro do Reino de Genocydo, numa garganta do baixo Cran. Sede da Ordem dos Inquiridores do Sinal, com jurisdição e alfândega próprias.
 tags: [lugar, enclave, templo, vonos, inquiridores, cran]
 resource: https://github.com/neogedom/storybible/blob/main/lugares/rifte.md
-timestamp: 2026-11-14T22:00:00-03:00
+timestamp: 2026-12-13T20:00:00-03:00
 ---
 
 # Rifte
@@ -17,7 +17,7 @@ O **Templo de Vonos**, casa do culto de Vonos e sede da **Ordem dos Inquiridores
 
 ## Posição
 
-Garganta do baixo Cran, a oeste da Metrópole, a cerca de dois dias de barca. O templo de cúpulas brancas fica no penhasco; o quartzo da Mina desce de barcaça pelo rio. O nome é literal: uma fenda no leito do rio.
+Garganta do baixo Cran, a oeste da Metrópole, a cerca de dois dias de barca. O templo de cúpulas brancas fica no penhasco; o quartzo da Mina desce de barcaça pelo rio. O nome é literal: uma fenda no leito do rio. As fendas úmidas da garganta também abrigam o micro-habitat endêmico do **inseto raro** sob monopólio do Templo usado no preparo do **inibidor entomológico** dos Inquiridores leviantares (canon 2026-12-13; ver `conceitos/inquiridores-sinal.md`).
 
 ## Como encaixa no texto
 

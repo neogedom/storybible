@@ -1,5 +1,44 @@
 # Log de Atualizações
 
+## 2026-12-13 (4ª rodada — Fechamento da bateria: Celsius de Nicomédia, inibidor entomológico, L2 em anos ornickenhos e Benjamim leviantar)
+
+- **Bateria dos leviantares encerrada ([decisoes/2026-12-13-leviantares-sete-marcas-ontologia-e-racas.md](decisoes/2026-12-13-leviantares-sete-marcas-ontologia-e-racas.md)):**
+  - **Celsius de Nicomédia + inibidor entomológico de Rifte (canonizado):** o bloco evoluído em [insights/celsius-geroglou-contato-vonos-e-neo-gedom.md](insights/celsius-geroglou-contato-vonos-e-neo-gedom.md) passa a canon fechado — contato espiritual do erudito grego (~séc. IV) com Vonos sobre a Cruz/pós-Babel, origem de *"Neo"* em Neo Gedom, janela até Kraviam (Guerra Milenar + vetor burocrático) e substância rara extraída de inseto endêmico das fendas de **Rifte** (monopólio do Templo, ingestão voluntária temporária, separação funcional **renanthao** sob inibidor vs. **quartzo** nas travessias com a Marca desbloqueada, e custo fisiológico por embotamento).
+  - **Escala do salto do L2 (fechado):** os 10 a 12 anos do reinado de Mário e as idades de Saboc e dos gêmeos correm em **anos ornickenhos** (ano mais curto, 8 a 10 meses de 32 dias; ver [decisoes/2026-11-12-l2-escala-tempo.md](decisoes/2026-11-12-l2-escala-tempo.md)).
+  - **Elenco fechado:** **[Benjamim Cressadar](personagens/benjamim.md)** confirmado como **leviantar**.
+- **Documentos atualizados:** `decisoes/2026-12-13-leviantares-sete-marcas-ontologia-e-racas.md`, `decisoes/2026-11-12-l2-escala-tempo.md`, `insights/celsius-geroglou-contato-vonos-e-neo-gedom.md`, `conceitos/vonos.md`, `conceitos/inquiridores-sinal.md`, `conceitos/cosmologia.md`, `personagens/inquiridor.md`, `personagens/benjamim.md`, `personagens/saboc.md`, `lugares/rifte.md`, `temas/esquema-l2.md`, `index.md` e `log.md`.
+
+## 2026-12-13 (3ª rodada — Origem de Gondor, Celsius de Nicomédia e hipótese do inibidor entomológico)
+
+- **Decisão atualizada ([decisoes/2026-12-13-leviantares-sete-marcas-ontologia-e-racas.md](decisoes/2026-12-13-leviantares-sete-marcas-ontologia-e-racas.md)):**
+  - **Origem de Gondor (fechado):** veio direto do **Velho Continente**, cruzando o **Estreito Ocidental**, na primeira grande onda organizada sobre o oeste de Genësia (anterior a Tristan e Nevëilla, que avançaram para leste / alto Cran). Propagado para `lugares/gondor.md`, `temas/timeline.md` e `conceitos/cosmologia.md`.
+- **Insight atualizado (em desenvolvimento — [insights/celsius-geroglou-contato-vonos-e-neo-gedom.md](insights/celsius-geroglou-contato-vonos-e-neo-gedom.md)):**
+  - Preferência do autor por **Celsius de Nicomédia** (eliminando `-oglou`), registro das **duas causas confirmadas** para o intervalo até Kraviam (**Guerra Milenar** + criação do **vetor burocrático**) e captura da **hipótese em avaliação** de uma substância extraída de inseto que anula temporariamente a magia leviantar para manejo seguro de renanthao (sem canon fechado até validação final pelo autor).
+- **Documentos atualizados:** `decisoes/2026-12-13-leviantares-sete-marcas-ontologia-e-racas.md`, `lugares/gondor.md`, `temas/timeline.md`, `conceitos/cosmologia.md`, `insights/celsius-geroglou-contato-vonos-e-neo-gedom.md`, `index.md` e `log.md`.
+
+## 2026-12-13 (2ª rodada — Relâmpago, Bimarcado, Clãs humanos, Inquiridores, dispersão e insight Celsius Geroglou)
+
+- **Decisão atualizada ([decisoes/2026-12-13-leviantares-sete-marcas-ontologia-e-racas.md](decisoes/2026-12-13-leviantares-sete-marcas-ontologia-e-racas.md)):**
+  - **7ª Marca batizada:** **Relâmpago** (fechando: Chama, Luz, Ar, Pedra, Flora, Água e Relâmpago).
+  - **Genética:** formalizado modelo de dois alelos (expresso + latente), homozigose pura (Dardëgler), duplo recessivo nulo (gnock) e **Bimarcado** (codominância raríssima).
+  - **Maturação e longevidade:** infância/adolescência em ritmo humano normal; a longevidade estica o platô adulto e se concentra nos Dardëglers (~200–350 anos ornickenhos; comuns ~100–130). Saboc, Bernardo e Stella (híbridos humano × gnock) crescem em ritmo infantil humano.
+  - **Temperatura de Kraviam e Layla:** diferença térmica sutil (~1,5–2 °C), mascarada por ferimento/febre na chegada aos Guenayer e por câncer/febre crônica diante das meretrizes; Layla notou ou desconfiou mas calou por sobrevivência.
+  - **Clãs de Sangue:** confirmados como **humanos antigos** (o traço Wendigo fica como estigma/corrupção ritual do culto extremo de Hícse, não espécie biológica).
+  - **Origem e dispersão:** berço no Velho Continente onde **todos os deuses participaram juntos do transplante de Babel** em acordo entre si sob Marduk; nem todos os Dardëglers vivem no Arquipélago do Fogo (apenas Neo Gedom mora lá).
+  - **Inquiridores do Sinal:** humanos ou leviantares condicionados em Rifte; o **Inquiridor da cicatriz do lábio** é um **leviantar competente e muito bem treinado pela Ordem**.
+- **Novo Insight (em desenvolvimento):** [insights/celsius-geroglou-contato-vonos-e-neo-gedom.md](insights/celsius-geroglou-contato-vonos-e-neo-gedom.md).
+- **Documentos atualizados:** `conceitos/cosmologia.md`, `conceitos/glossario.md`, `conceitos/renath.md`, `conceitos/vonos.md`, `conceitos/clas-de-sangue.md`, `conceitos/inquiridores-sinal.md`, `conceitos/segregacao.md`, `personagens/varek.md`, `personagens/inquiridor.md`, `personagens/layla.md`, `personagens/genocydo.md`, `index.md` e `log.md`.
+
+## 2026-12-13 (decisão — leviantares: Sete Marcas, Imago Dei, Dardëglers, gnocks, técnicas e raças)
+
+- **Decisão formal registrada (`ccr-ag-leviantares-sete-marcas`):** criado [decisoes/2026-12-13-leviantares-sete-marcas-ontologia-e-racas.md](decisoes/2026-12-13-leviantares-sete-marcas-ontologia-e-racas.md) consolidando os pontos fechados pelo autor na auditoria da raça leviantar:
+  - Aposentados os "Dez Elementos" em favor das **Sete Marcas** (Chama, Luz, Ar, Pedra, Flora, Água e Tensão/Raio [nome popular da 7ª Marca a definir]).
+  - Explicitada a preservação da *Imago Dei* nos leviantares (derivados da linhagem humana de Babel; alcance igual pelo Evangelho) e precisada a leitura de "Herança de Nachash".
+  - Formalizada a distinção **Marca (sangue) ≠ Técnica (disciplina cultural)**: xilomagia (d'Tirath sobre Flora), fogo em armas (Addorbek sobre Chama) e condução galvânica (alavrianos/Renath combinando afinidade elétrica no sangue com cobre/bronze — corrigindo `conceitos/renath.md` e `personagens/varek.md`).
+  - Fechada a definição de **gnock** (atrofia recessiva rara: fisiologia leviantar fria e zero magia no sangue) e **Dardëgler** (linhagem direta/mais pura, maior potencial e maior longevidade; registrado Neo Gedom no Arquipélago do Fogo para universo/L2+).
+  - Registrada a direção de herança genética/fenotípica entre marcas, a distinção entre aristocracia histórica e Segregação legal recente, o padrão continental de racismo estruturante (exceção: Vitysh), a diretriz de distribuir mais as Sete Marcas além das Sete Guildas, e as raças/marcas confirmadas de **Edgard Lupe'i** (leviantar), **Nuh d'Teraghar** (leviantar), **Layla** (leviantar) e **Koda Deltëra** (leviantar, **marca da Flora**, `cap. 7:189`; Benjamim segue em aberto).
+- **Documentos atualizados:** `conceitos/cosmologia.md`, `conceitos/glossario.md`, `conceitos/renath.md`, `conceitos/segregacao.md`, `personagens/varek.md`, `personagens/ossan.md`, `personagens/koda.md`, `personagens/lupei.md`, `personagens/nuh-dteraghar.md`, `personagens/layla.md`, `index.md` e `log.md`.
+
 ## 2026-12-12 (rodada 60 — /fechar-rodada: reescrita completa do cap. 60, ponto de encontro no cap. 46 e Benjamim na rampa)
 
 - **Fechamento da Rodada 60 (`ccr-ag-rodada60`):** aplicadas **32** decisões em `Livro/Livro 1/capitulo60.md` e `Livro/Livro 1/capitulo46.md:69` (incluindo `c60-07` `marreta`, `c60-20` e `c60-27` Opção A + lote completo de review do PR `#48`), **0** rejeitadas, **3** adiadas (`c60-33`, `c60-34`, `c60-35` registradas como `#22`, `#23` e `#24` em `Livro/docs/handoff/pendencias-adiadas.md`) e **0** dúvidas em aberto.

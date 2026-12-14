@@ -3,7 +3,7 @@ type: Character
 title: Ossan
 description: Último xamã da corte de Devour, filho do lorde (Ossan d'Tirath), asset de Nolan. Conhece os processos mágicos da casa (semente, jardim, itens encantados).
 tags: [personagem, xama, xilomago, devour, nolan, L1]
-timestamp: 2026-08-06T00:00:00-03:00
+timestamp: 2026-12-13T15:00:00-03:00
 ---
 
 # Ossan
@@ -11,10 +11,11 @@ timestamp: 2026-08-06T00:00:00-03:00
 ## Visão Geral
 
 Último xamã vivo da corte de Devour e **filho do lorde** (Ossan d'Tirath) —
-não é rampilla, é **xilomago** (leviantar de afinidade com as plantas).
-Conhece os processos mágicos da casa: o **ritual da semente** (que zumbifica
-os rampillas), o cultivo do jardim e a criação de itens encantados (tipo o
-manto de Tharin).
+não é rampilla, é leviantar com **marca da Flora** e versado em **xilomagia**
+(a técnica tradicional da casa **d'Tirath** sobre a Flora; nem todo leviantar de
+Flora é xilomago). Conhece os processos mágicos da casa: o **ritual da semente**
+(que zumbifica os rampillas), o cultivo do jardim e a criação de itens
+encantados (tipo o manto de Tharin).
 
 Sobrevive ao incêndio do castelo (cap. 20) e, deslocado, vira **asset de
 Nolan** na consolidação de Devour (cap. 22): ajuda a entender a raiz-mestra e
@@ -40,9 +41,9 @@ o controle dos rampillas.
 - **Cap. 28 e a subida (canon 2026-10-03)**: viaja com Nolan para o norte com
   o caixote da raiz. **Opera o canal** — ele põe a palma da mão na terra e
   Nolan olha (`decisoes/jornada-nolan-acre-2026-10-03.md`). Ossan NÃO ensina
-  o mecanismo a Nolan (Nolan é leviantar, não xilomago; e a dependência mantém
-  a tensão). **Ossan pode filtrar ou sabotar o que Nolan vê** — a bomba-relógio
-  do L2. ⚠️ Na formatura do cap. 35, Kate mata cinco dos seis rampillas
+  o mecanismo a Nolan (Nolan tem a marca da Luz, não a marca da Flora nem a
+  técnica da xilomagia; e a dependência mantém a tensão). **Ossan pode filtrar
+  ou sabotar o que Nolan vê** — a bomba-relógio do L2. ⚠️ Na formatura do cap. 35, Kate mata cinco dos seis rampillas
   avançados e o pupilo mata o último. Nolan **perde os olhos sobre o grupo**:
   as quatro criaturas que seguem com ele não estão na trilha de Mário, e o
   resto da jornada passa a depender do que se compra.

@@ -3,7 +3,7 @@ type: Concept
 title: Vonos
 description: Elohim da Verdade, servo-chefe enviado por Marduk para colonizar Ornick. Rebelou-se contra o mestre.
 tags: [conceito, elohim, vonos, verdade]
-timestamp: 2026-07-24T12:00:00-03:00
+timestamp: 2026-12-13T20:00:00-03:00
 ---
 
 # Vonos
@@ -14,8 +14,12 @@ timestamp: 2026-07-24T12:00:00-03:00
 
 ## História
 
-Vonos foi enviado por Marduk para colonizar Ornick. Levou consigo Terbs,
-Mesmia, Hícse e matéria orgânica de Babel para moldar os primeiros ornickenhos.
+Vonos foi um dos servos comissionados envolvidos no plano de Marduk para
+colonizar Ornick: **todos os deuses (servos comissionados) participaram juntos
+do transplante original** no **Velho Continente**, à época de acordo entre si,
+antes da cisão e da rebelião. Vonos assumiu a liderança do grupo inicial (com
+Terbs, Mesmia, Hícse e outros) levando matéria orgânica de Babel para moldar os
+primeiros ornickenhos.
 
 **A rebelião:** Ao testemunhar o sofrimento dos colonos moldados da linhagem
 de Nachash, Vonos se convenceu de que o experimento de Marduk era cruel.
@@ -24,6 +28,24 @@ redimida — para consertar Ornick.
 
 **A Guerra Milenar:** Vonos enganou Hícse (a serva mais poderosa da facção
 leal a Marduk) e a aprisionou dentro de Gaviorn'l, com ajuda de Lunus e Terbs.
+
+**Contato com Celsius de Nicomédia (canon 2026-12-13):** séculos após o
+nascimento de Cristo (~séc. IV), um erudito grego chamado **Celsius de
+Nicomédia** (Bitínia, Ásia Menor — capital oriental de Diocleciano na Grande
+Perseguição de 303 d.C., vizinha de Niceia e última residência/local do batismo
+de Constantino em 337 d.C.) conseguiu contato com Vonos pelo plano espiritual.
+Foi por intermédio desse contato que Vonos e os demais deuses de Ornick souberam
+da **vitória na Cruz** e de tudo o que aconteceu na Terra depois de Babel — o que
+motivou Vonos a planejar o experimento com a semente de Javé, inspirou a
+apropriação do título de *"deus da Verdade"* (*Alétheia* reduzida a aferição de
+sistema) e explica o prefixo grego **"Neo"** em **Neo Gedom** (em harmonia com o
+rastro físico de ~2.000 anos-luz que atinge Miakhed no Epílogo de Piet Brö). A
+demora de séculos entre Celsius e Mark Kraviam decorreu de dois fatores: **(1)**
+resolver a Guerra Milenar e aprisionar Hícse e **(2)** construir o **vetor
+burocrático** capaz de cruzar mundos — encontrar um leviantar com a Marca e o
+potencial certos e desenvolver o **inibidor entomológico de Rifte** para que
+Inquiridores leviantares operem com segurança usando renanthao (ver
+`conceitos/inquiridores-sinal.md`).
 
 ## Patronato do Reino
 

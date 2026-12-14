@@ -3,7 +3,7 @@ type: Character
 title: Saboc
 description: Filho de Nolan e Dagmar, herdeiro Guenayer-Addorbek. Ressuscitado por Mário na cela de Devour. No L2, cresce com os gêmeos Bernardo e Stella e assume o trono civil na abdicação de Mário.
 tags: [personagem, saboc, nolan, dagmar, ressurreicao, guenayer, addorbek, L1, L2]
-timestamp: 2026-10-17T02:00:00-03:00
+timestamp: 2026-12-13T20:00:00-03:00
 ---
 
 # Saboc
@@ -32,7 +32,7 @@ Une em seu sangue duas das mais nobres e antigas linhagens da Metrópole: a ment
 - **Noite Escura da Alma (~75-80%):** A presença física de Saboc e a lembrança de sua vida operam como a última fresta moral em Nolan, movendo-o a levar água e alimento a Mário no calabouço da Metrópole.
 
 ### Livro 2 — O Herdeiro e o Trono Civil
-- **Crescimento na corte:** Um salto de 10 a 12 anos se desenrola ao longo do reinado de Mário. Saboc torna-se um garoto de 11 a 13 anos nos corredores do palácio da Metrópole.
+- **Crescimento na corte:** Um salto de 10 a 12 **anos ornickenhos** se desenrola ao longo do reinado de Mário. Saboc torna-se um garoto de 11 a 13 **anos ornickenhos** nos corredores do palácio da Metrópole (infância em ritmo humano normal; decisão 2026-12-13).
 - **Irmandade com Bernardo e Stella:** Saboc é criado ao lado dos filhos gêmeos de Mário e Kate. Sendo alguns anos mais velho, torna-se o amigo leal e protetor fraternal dos gêmeos.
 - **A Ironia Temática da Abdicação:**
   - Mário fracassa em tentar implantar o Reino de Deus pela coerção do Estado (o desvio constantiniano) e decide abdicar da coroa para seguir como peregrino.

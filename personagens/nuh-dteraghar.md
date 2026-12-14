@@ -3,7 +3,7 @@ type: Character
 title: Nuh d'Teraghar
 description: Sumo Sacerdote de Vonos, membro do Conselho. Sua fé sincera mas mal colocada o cega para a verdade; também omite de propósito o que a Ordem sabe do Estrangeiro (cap. 49).
 tags: [personagem, sacerdote, vonos, conselho, L1]
-timestamp: 2026-12-12T12:00:00-03:00
+timestamp: 2026-12-13T15:00:00-03:00
 ---
 
 # Nuh d'Teraghar
@@ -12,6 +12,8 @@ timestamp: 2026-12-12T12:00:00-03:00
 
 Nuh d'Teraghar é o Sumo Sacerdote de Vonos e membro do Conselho do Reino.
 Representa o culto institucionalizado — um obstáculo político para Nolan.
+
+**Raça:** Leviantar (confirmado em 2026-12-13).
 
 ## O Erro de Nuh (Teológico)
 

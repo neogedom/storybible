@@ -3,15 +3,16 @@ type: Concept
 title: Clãs de Sangue
 description: Povos tribais antigos de Ornick, dispersos e isolados; vários clãs habitam as Montanhas Esquecidas e veneram Hícse.
 tags: [conceito, povo, hicse, clans, L1, L2]
-timestamp: 2026-12-08T23:00:00-03:00
+timestamp: 2026-12-13T18:00:00-03:00
 ---
 
 # Clãs de Sangue
 
 ## Origem e dispersão
 
-- São anteriores à colonização de Genësia por Tristan e Nevëilla; a data
-  exata de sua origem permanece indefinida.
+- São **humanos antigos** (povos tribais humanos sem enxerto elemental,
+  anteriores à colonização de Genësia por Tristan e Nevëilla); a data exata de
+  sua origem permanece indefinida.
 - Nunca foram exterminados. Foram afastados e espalhados por diferentes
   regiões do continente, isolados de outros povos. Seus modos de vida eram
   considerados bárbaros por quem os cercava.
@@ -73,7 +74,10 @@ timestamp: 2026-12-08T23:00:00-03:00
 Há lendas sobre monstros inomináveis, rituais sangrentos e profanos e magia
 extremamente sombria entre os Clãs. A verdade desses relatos permanece em
 aberto. Na prosa, tratá-los como boatos atribuídos, nunca como fatos
-confirmados.
+confirmados. A aparência ou estigma monstruoso ("tipo Wendigo") fica restrita
+à visão preconceituosa da Metrópole e à corrupção cultural/ritual do culto
+extremo de Hícse, não a uma espécie biológica distinta (em coerência com
+`cap. 47:5, 19` e o arco de Decian no L2).
 
 O canibalismo não entra nesses rumores: é fato do texto do L1, na narração e nas falas (cap. 44 L31, L69 e L105; cap. 45 L7, L15, L19, L37 e L46, entre outras linhas).
 
