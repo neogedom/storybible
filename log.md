@@ -7,6 +7,7 @@
   - [insights/_inbox.md](insights/_inbox.md): registrado **Ato 2 de Mathias** aplicado no `cap. 62` e alinhamento de encapuzados discretos em `caps. 60 e 62`.
   - [personagens/mathias.md](personagens/mathias.md): registrados os Atos 1 e 2 da virada (`caps. 61 e 62`) no `## Arco`.
   - [decisoes/2026-12-14-capitulo-nolan-sabotagem-alavria.md](decisoes/2026-12-14-capitulo-nolan-sabotagem-alavria.md) (e atualização em [insights/_inbox.md](insights/_inbox.md) e [index.md](index.md)): formalizada a decisão do autor para o novo capítulo próprio de Nolan entre os atuais `caps. 62 e 63` (novo `cap. 63`, mensageiro no lugar de Mathias, três sabotagens, fecho na 1ª badalada do meio-dia).
+  - [decisoes/2026-12-14-morte-genocydo-em-cena-pov-nolan.md](decisoes/2026-12-14-morte-genocydo-em-cena-pov-nolan.md) (e atualização em [personagens/genocydo.md](personagens/genocydo.md), [temas/cronologia-l1.md](temas/cronologia-l1.md), [insights/_inbox.md](insights/_inbox.md) e [index.md](index.md)): formalizada a **Opção 1** para a morte de Genocydo em cena no POV de Nolan (novo `cap. 66` / `ex-65`, reconhecendo o infiltrado da sala de traçagem de Gus, `46:131`), junto à renumeração `63–66 → 64–67` e à criação do rascunho de `Livro 1/capitulo63.md` (`guardiao-coerencia` **CONSISTENTE**, 2.154 palavras).
 
 ## 2026-12-13 (rodada 61 — /fechar-rodada: reescrita do cap. 61, Ato 1 de Mathias, Providência, trava apostólica e Gan Orthov)
 

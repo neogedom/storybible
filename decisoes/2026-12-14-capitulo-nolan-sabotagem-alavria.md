@@ -31,5 +31,6 @@ Decisão confirmada pelo autor em **2026-12-14**, fechando as perguntas 2, 3 e 4
    - **Estalo tardio (Risco Estrutural #2):** Nolan conecta tarde demais os alvarás de Porto Sul (`cap. 10`), a mesa quieta da Estalagem do Vau (`cap. 19`), o ferreiro de Tronk (`cap. 28`), o traçado de carvão dos aquedutos que ele mesmo desenhou em Gus (`cap. 46`), o *"semanas pelo mar"* de Koda (`cap. 48`) e o fragmento da Mina (`cap. 42`).
    - **Choque seco com Valinor:** no pátio do Portão Sul, Valinor corta Nolan com o desprezo herdado do enforcamento de Juleen (`cap. 59:75`) e o manda sair da linha de guarda sem testar as travas.
 
-## Pendência relacionada (em discussão)
-- A execução em cena de [Genocydo](../personagens/genocydo.md) (se no POV de Nolan no atual `cap. 65` em tempo real ou no POV de Kate na tribuna no atual `cap. 64`, e confirmação dos cinco homens da Mina como autores) segue em discussão com o autor.
+## Desdobramentos aplicados e decisão relacionada (2026-12-14)
+- O rascunho do novo `Livro 1/capitulo63.md` já foi escrito e os rascunhos seguintes foram renumerados (`63–66 → 64–67`) em `neogedom/Livro` (`ccr-ag-rodada62`, PR `#50`).
+- A morte em cena e em tempo real de [Genocydo](../personagens/genocydo.md) no POV de Nolan (novo `cap. 66` / `ex-65`, com reconhecimento do assassino da sala de traçagem da Cidadela de Gus, `cap. 46:131`) foi decidida em [2026-12-14-morte-genocydo-em-cena-pov-nolan.md](2026-12-14-morte-genocydo-em-cena-pov-nolan.md).

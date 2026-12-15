@@ -261,11 +261,12 @@ O autor validou as sugestões da lista de alertas, e elas foram aplicadas ao tex
 | 59 | Nolan | Conselho | Dia 108 |
 | 60 | Kate | Poço | Dia 108 |
 | 61 | Mário | O Garfo | Dia 108 |
-| 62 | a confirmar | Tablado | Dia 109 |
-| 63 | Mário | 24 horas | Dia 109 |
-| 64 | a confirmar | O estrado | Dia 109 |
-| 65 | Nolan | Invasão | Dia 109 |
-| 66 | Mário | Campeão | Dia 109 |
+| 62 | Kate | Tablado | Dia 109 |
+| 63 | Nolan | Sabotagens e Portão Sul | Dia 109 |
+| 64 | Mário | 24 horas | Dia 109 |
+| 65 | Kate | O estrado | Dia 109 |
+| 66 | Nolan | Invasão | Dia 109 |
+| 67 | Mário | Campeão | Dia 109 |
 | Epílogo | Nolan e Kate | Epílogo | depois do Dia 110 |
 
 ## Conexões
