@@ -4,7 +4,7 @@ title: Genocydo
 description: Rei de Ornick, humano que finge ser leviantar, antagonista central megalomaníaco.
 tags: [antagonista, rei, humano, L1]
 resource: https://github.com/neogedom/storybible/blob/main/personagens/genocydo.md
-timestamp: 2026-12-13T18:00:00-03:00
+timestamp: 2026-12-14T22:28:00-03:00
 ---
 
 ## Visão Geral
@@ -87,7 +87,7 @@ Ver timeline visual completa em [visuais/genocydo.md](/visuais/genocydo.md).
    em praça pública durante a Festa da Poda para forçar a blasfêmia
    pública. Na conversa do cap. 54, compreende a oferta de redenção de Mário
    e a recusa: não refuta a doutrina, prefere a apoteose.
-4. É assassinado no final do L1 por um infiltrado do destacamento alavriano durante a invasão do portão sul
+4. É assassinado em cena e em tempo real no novo `cap. 66` (`ex-65`, POV Nolan), na galeria/antecâmara logo atrás da tribuna da praça para onde recua após a fuga de Benjamim e a abertura do Portão Sul: um grupo de infiltrados da Mina vindos com Kate de Gus (`cap. 51:7` → `cap. 57:103–107`) sobe pelo ramal do aqueduto sob a rampa do castelo (`cap. 63`), e Nolan reconhece o homem que mata Genocydo da sala de traçagem da Cidadela de Gus (`cap. 46:131`). Ver [decisoes/2026-12-14-morte-genocydo-em-cena-pov-nolan.md](../decisoes/2026-12-14-morte-genocydo-em-cena-pov-nolan.md).
 
 **Primeiro contato com Mário (Mini-INGEST cap. 50, 2026-11-21; articulado e revisto na rodada 54 em 2026-12-03/04):** Mário vê o rei pela primeira vez no fim da tarde, na sala de colunas do cap. 50, de longe, sobre o estrado, onde Genocydo pronuncia apenas duas observações breves em ornickenho antes de os homens de Nolan desviarem o prisioneiro da escolta real. No fim daquela noite, no quarto privado (cap. 54), após Mário ter dormido, lido o diário de Mark Kraviam e a Bíblia e recebido Gunad na torre (cap. 52), ocorre a primeira conversa a sós: Genocydo inicia em ornickenho, e Mário o confronta em **inglês** (já que Kraviam não saberia que Mário é brasileiro), sem revelar o nome de Nolan.
 

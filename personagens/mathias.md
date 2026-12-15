@@ -3,7 +3,7 @@ type: Character
 title: Mathias
 description: Leviantar, Espada da Lei, mão-direita de Nolan. Poder de fogo (fogo nas armas; contra-fogo na fuga do incêndio). Portador de Saboc.
 tags: [personagem, levantar, espada-da-lei, nolan, fogo, L1]
-timestamp: 2026-08-03T00:00:00-03:00
+timestamp: 2026-12-14T20:25:00-03:00
 ---
 
 # Mathias
@@ -91,6 +91,11 @@ Devour.
 ### Capítulo 49 (2026-11-20) (aceito pelo autor no chat)
 
 - Acompanhou Dagmar à casa de Juleen (cap. 4, revisão do PR #20) e, com ar de quem espreme a memória, diz a Nolan: "Acho que... no depósito de salitre do curtume, no burgo baixo, senhor." No armazém de salitre fica junto à porta e atinge o marido com o cabo da espada. Recebe as ordens de custódia de Mário (guarda civil da cidade no portão leste; cela seca da Torre dos Ventos, dos presos nobres) e entrega os dois livros a um soldado do portal.
+
+### Capítulos 61 e 62 — Os Dois Atos da Virada (aplicados nas Rodadas 61 e 62)
+
+- **Ato 1 (`cap. 61:53–57`, PR `#49` mesclado):** no turno noturno do Garfo, sem ordem de Valinor e contra o decreto real, sobe ao estrado e dá três goles do cantil a Mário (*"Pelo que fez por Saboc. Beba."*), levando duas ordens ásperas de Valinor ao pé dos degraus.
+- **Ato 2 (`cap. 62:41–53`, Rodada 62, PR aberto):** no cordão interno junto à grelha lateral no fim da manhã do Dia 109, quando um soldado ouve uma lasca de pedra estalar e se abaixa para espiar a fresta, Mathias enxerga Kate no escuro da cisterna e, sem dar o alarme, despacha o companheiro para o lado oposto (junto às arcadas dos Clãs) e recua meio passo deixando a saída livre, fixando sua permanência no cordão da praça até o cap. 66.
 
 ## Relações
 
