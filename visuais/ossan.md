@@ -74,3 +74,7 @@ timestamp: 2026-08-26
 ## Capítulo 59 — O Depoimento (Mini-INGEST, 2026-12-12)
 
 - **Postura e ação:** vulto magro no patamar inferior da escadaria logo atrás dos quatro rampillas entre as colunas de mármore quando as portas da antecâmara se entreabrem; recua nas sombras e faz as criaturas descerem em silêncio ao gesto discreto de Nolan.
+
+## Capítulo 63 — Sabotagens e Portão Sul (Mini-INGEST, 2026-12-18)
+
+- **Postura e fundo:** visto apenas da janela alta do gabinete de Nolan no pátio leste, mantendo os quatro rampillas recolhidos na sombra das colunas.

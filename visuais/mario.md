@@ -297,3 +297,4 @@ timestamp: 2026-07-24T12:00:00-03:00
 - **Capítulo 55 — A Cisterna (Mini-INGEST, 2026-12-05):** _não aparece._ (Em custódia no Castelo após o cap. 54; recordado por Kate da forquilha dos canibais e da praça de Gus.)
 - **Capítulo 57 — A Galeria (Mini-INGEST, 2026-12-09):** _não aparece._ (Na Torre dos Ventos, em paralelo à conversa com Nolan no cap. 56.)
 - **Capítulo 59 — O Depoimento (Mini-INGEST, 2026-12-12):** descalço sobre o mármore polido, camisa de estopa suja/rasgada, pulsos atados à frente, rosto machucado; dá dois passos à frente, aponta para Genocydo e depois para Nolan, ergue os pulsos atados acima do peito ao pedir silêncio; é agarrado pelos guardas da casa real e arrastado para a galeria da rampa de Gerikhad.
+- **Capítulo 63 — Sabotagens e Portão Sul (Mini-INGEST, 2026-12-18):** _não aparece._ (No Garfo do Herege na Praça de Gerikhad; citado por Nolan apenas como `"o forasteiro"` em `L91`.)

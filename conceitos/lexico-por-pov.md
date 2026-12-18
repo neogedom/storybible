@@ -96,6 +96,13 @@ Dono do vocabulário de corte, direito e cartório. Pode usar `cantaria`
 inversa: Nolan **não** fala como Mário. Nada de gíria nem de humor seco da
 Terra.
 
+**Trocados / evitados no cap. 63 (Mini-INGEST, 2026-12-18):**
+- `"chapéu"` removido (Nolan não usa chapéu).
+- `"grade selada"` → `"grade de manutenção presa por pinos"` (`L19`).
+- `"trincos secundários"` / `"poços dos contrapesos"` / `"casa do guincho"` / `"gonzo"` → `"trancas do portão"`, `"correntes da grade"` e `"roldanas nas torres"` (`L77`, `L87`, `L95`).
+- `"lanças"` removido da guarda dos Espadas da Lei no Portão Sul (usam escudos e espadas, `L101`).
+- `"luz cinzenta"` → `"luz pálida"` (`L37`, coerência térmica do inverno de sol forte em `metropole.md:76`).
+
 ## Marcadores de voz (palavras que o POV deveria usar)
 
 O inverso das listas acima: vocabulário que marca o dono do POV e que a

@@ -239,6 +239,12 @@ timestamp: 2026-11-25T13:34:00-03:00
 - **Sinais físicos:** queixo erguido no início; fecha os dedos sobre os óculos com pontada seca no nariz; garganta trava seca; leva os dedos à barra do casaco para sinalizar às portas e recolhe a mão.
 - **Postura e fundo:** de pé diante da mesa dos relatores na Grande Câmara do Trono, depois imóvel no centro do salão esvaziado entre autos espalhados pelo mármore.
 
+## Capítulo 63 — Sabotagens e Portão Sul (Mini-INGEST, 2026-12-18)
+
+- **Roupas e acessórios:** casaco preto de magistrado com a insígnia de bronze na lapela (sai do gabinete sem abotoar o casaco), óculos de armação de ébano (ajustados com dois dedos e limpos depois com o lenço), lenço de seda no bolso interno, embrulho de estopa com o fragmento metálico da Mina.
+- **Sinais físicos:** pontada seca no nariz e garganta arranhada pelo ar seco da janela; rosto enrijece sem baixar o queixo diante de Valinor; mão direita treme visivelmente sob o arco de pedra da rampa sem que ele tente disfarçar.
+- **Postura e fundo:** sentado à mesa de carvalho escuro no gabinete (autos amarrados com barbante cinzento à esquerda, tinteiro de bronze e estopa à direita, relógio de água pingando no canto) → desce a escadaria e a ladeira do flanco sul sob vento gelado → pátio de pedra entre as duas torres do Portão Sul → recua sob o arco de pedra da rampa enquanto bate a primeira badalada do meio-dia.
+
 ## Histórico por Capítulo
 
 <!-- Atualizado a cada INGEST de capítulo -->

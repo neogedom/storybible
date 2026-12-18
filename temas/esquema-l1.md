@@ -87,12 +87,15 @@ timestamp: 2026-09-10T12:00:00-03:00
 | 59       | Break Into 3 (inferido)             | Nolan        | —                      | a recalcular         | 2.460    |
 | 60       | Break Into 3 (inferido)             | Kate         | —                      | a recalcular         | 920      |
 | 61       | Break Into 3 (inferido)             | Mário        | —                      | a recalcular         | 876      |
-| 62       | Break Into 3 (inferido)             | a confirmar  | —                      | a recalcular         | 759      |
-| 63       | Break Into 3 (inferido)             | Mário        | —                      | a recalcular         | 940      |
-| 64       | Final (inferido)                    | a confirmar  | —                      | a recalcular         | 1.504    |
-| 65       | Final (inferido)                    | Nolan        | —                      | a recalcular         | 1.098    |
-| 66       | Final (inferido)                    | Mário        | —                      | a recalcular         | 1.281    |
-| epílogo  | Imagem Final (inferido)             | a confirmar  | —                      | a recalcular         | 883      |
+| 62       | Break Into 3 (inferido)             | Kate         | —                      | a recalcular         | 759      |
+| 63       | Break Into 3 (inferido)             | Nolan        | —                      | ~111,9% (direto)     | 2.677    |
+| 64       | Final (inferido)                    | Mário        | —                      | a recalcular         | 940      |
+| 65       | Final (inferido)                    | Kate         | —                      | a recalcular         | 1.504    |
+| 66       | Final (inferido)                    | Nolan        | —                      | a recalcular         | 1.098    |
+| 67       | Final (inferido)                    | Mário        | —                      | a recalcular         | 1.281    |
+| epílogo  | Imagem Final (inferido)             | Nolan e Kate | —                      | a recalcular         | 883      |
+
+> **Atualização 2026-12-18 — Mini-INGEST do cap. 63.** Contagem por tokens separados por espaço: cap. 63 (Nolan), **2.677 palavras** (acumulado direto dos arquivos `0–63`: **153.852 palavras / ~111,9%** na régua de 137.500; caps. 56, 58, 60, 61 e 62 ainda aguardam Mini-INGEST próprio e renumeração `64–67` aplicada na tabela de progresso conforme `decisoes/2026-12-14-capitulo-nolan-sabotagem-alavria.md`), fecha em **desastre/isolamento consumado** e corte **D** (Nolan sob o arco da rampa ouvindo a primeira badalada do meio-dia sobre as costas rígidas de Valinor; próximo capítulo: 64, Mário no Garfo).
 
 > **Atualização 2026-12-12 — Mini-INGEST do cap. 59.** Contagem por tokens separados por espaço: cap. 59 (Nolan), **2.460 palavras** (acumulado caps. 0–59: **146.923 palavras**; percentual a recalcular após fechamento do cap. 58), fecha em desastre completo e corte **D** (Nolan sai da Assembleia só; o próximo capítulo é 60, Kate).
 

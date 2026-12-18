@@ -22,6 +22,7 @@ Sob a rigidez militar e institucional em serviço (`caps. 14, 48, 58, 59, 65`), 
   Tensão familiar: Nolan é genro, Valinor não escolhe entre juramento e família.
 - **Cap. 48**: recebe Nolan no Castelo de Quartzo. Descobre ali a morte de Dagmar (as cartas de Nolan não a mencionavam) e conhece o neto Saboc, trazido por Mira. Conta a Nolan que o rei está louco, que o Conselho não tem farinha para os regimentos por mais três semanas e que Genocydo desautorizou qualquer ação militar contra os Clãs. Aparência fixada no texto: cabelo grisalho rente às têmporas, sulcos fundos, sobrancelhas brancas, capa vermelha com duas dragonas de ouro fosco, mão esquerda no punho de prata da espada de ordenança.
 - **Cap. 59 (Mini-INGEST, 2026-12-12)**: na Assembleia, ouve Mário acusar Nolan de ter enforcado Juleen sem julgamento e descobre por Mathias que Juleen envenenara Dagmar por "prata raspada"; depois da votação, vira as costas a Nolan.
+- **Cap. 63 (Mini-INGEST, 2026-12-18)**: no Portão Sul, descarta o alerta de Nolan com base no registro da guarita (`"mercenários ou retardatários dos Clãs"`), recusa revistar as correntes das torres, joga na cara do genro o linchamento de Juleen e a planta traçada para invasores, ignora o fragmento da Mina e manda os Espadas da Lei retirarem Nolan sob ameaça de prisão.
 - **Pós-caps. 26 - 29**: Descobre que Nolan quer o trono.
 - **Queda da Metrópole (final L1)**: defende a cidade da incursão de Kate —
   que carrega o destacamento alavriano. Morre em combate.
