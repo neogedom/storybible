@@ -369,3 +369,8 @@ Arte conceitual dark fantasy cinematográfica, estilo pintura a óleo digital co
 
 - Enforca Juleen no armazém de salitre do burgo baixo (Dia 107, tarde), sem julgamento. Sua leitura de Dagmar (morte pelos humanos na estrada) cai com a revelação da vembra.
 
+## Cap. 63 (Mini-INGEST, 2026-12-18)
+
+- Isolado no gabinete após perder a Assembleia (`cap. 59`), recebe o relatório da Torre do Cran e conecta tarde demais Koda (Porto Sul, livros verdes, `"semanas pelo mar"`), Varek (`4:147`), a Estalagem do Vau, Tronk e os engenheiros da Mina que copiaram seu traçado de carvão em Gus (`46:131`).
+- Ao tentar alertar o Portão Sul, é rejeitado e expulso por Valinor sob ameaça de prisão sem conseguir mandar testar as correntes das torres (`L99–L109`).
+

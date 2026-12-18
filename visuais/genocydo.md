@@ -61,6 +61,10 @@ timestamp: 2026-07-24T12:00:00-03:00
 
 - **Estado e sinais físicos:** debruçado no trono sob dossel carmesim com saliva ensanguentada pingando no peito; rosto lívido acima da gola manchada de sangue; anéis de safira nos dedos; crava as unhas e bate a palma nos braços de quartzo, apoia as mãos trêmulas para erguer o tronco e aponta o dedo para Mário com a voz rachada.
 
+## Capítulo 63 — Sabotagens e Portão Sul (Mini-INGEST, 2026-12-18)
+
+- _Não aparece._ (Na tribuna da Praça de Gerikhad em paralelo ao final do capítulo; citado na fala de Nolan sobre tirar o forasteiro de suas mãos.)
+
 ## Histórico por Capítulo
 
 <!-- Atualizado a cada INGEST de capítulo -->

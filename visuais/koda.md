@@ -23,3 +23,7 @@ timestamp: 2026-11-14T23:00:00-03:00
 ## Capítulo 59 — O Depoimento (Mini-INGEST, 2026-12-12)
 
 - **Postura e acessórios:** na bancada da tesouraria, fecha o rosto de golpe ao ouvir o nome de Juleen, recolhe os livros encapados em couro verde contra o peito e afasta a cadeira meio passo da mesa.
+
+## Capítulo 63 — Sabotagens e Portão Sul (Mini-INGEST, 2026-12-18)
+
+- _Não aparece._ Sumido dos corredores do castelo desde que recolheu os livros encapados em couro verde na sessão da véspera (`L5`); só citado e ligado por Nolan às licenças do Porto Sul.

@@ -24,3 +24,8 @@ timestamp: 2026-11-14T23:00:00-03:00
 ## Capítulo 59 — O Depoimento (Mini-INGEST, 2026-12-12)
 
 - **Aparência e postura:** na bancada militar (sem elmo), dá dois passos à frente com o rosto marcado empalidecendo sob as sobrancelhas brancas; trava o maxilar ao ouvir sobre Dagmar; vira as costas para Nolan com desprezo silencioso e desembainha a espada para comandar o cortejo das Espadas da Lei.
+
+## Capítulo 63 — Sabotagens e Portão Sul (Mini-INGEST, 2026-12-18)
+
+- **Aparência e acessórios:** sem elmo; rosto marcado sob as sobrancelhas brancas; farda militar dos Espadas da Lei com a mão esquerda sobre o punho da espada; segura na mão direita as duas tiras dobradas do relatório da Torre do Cran e ergue um dedo sobre os papéis sem reabri-los.
+- **Postura e fundo:** no centro do pátio de pedra entre as duas torres do Portão Sul, diante da linha de uma dúzia de Espadas da Lei de manto vermelho ao vento; dá um passo curto à frente falando baixo e seco com Nolan; ergue o queixo para dois soldados o retirarem e volta para o centro do pátio junto à grade fechada, mantendo as costas rígidas à badalada do meio-dia.
