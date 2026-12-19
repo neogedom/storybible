@@ -1,5 +1,9 @@
 # Log de Atualizações
 
+## 2026-12-19 (decisão — prioridade de distribuição)
+
+- **Criado [decisoes/2026-12-19-prioridade-alcance-publico-evangelico.md](decisoes/2026-12-19-prioridade-alcance-publico-evangelico.md):** alcance primeiro, receita depois; público dos dois lados, com tendência ao evangélico. Em aberto: divisão do L1 em dois volumes (ponto sugerido: fim do cap. 37), KDP Select ou venda em várias lojas, impresso e marketing. [index.md](index.md) atualizado.
+
 ## 2026-12-18 (ingest — Mini-INGEST do cap. 63, Sabotagens e Portão Sul)
 
 - **Criado [capitulos/capitulo-63.md](capitulos/capitulo-63.md):** Dia 109, fim da manhã até a 1ª badalada do meio-dia (POV Nolan; **2.677 palavras**; acumulado direto `0–63`: **153.852 / ~111,9%** na régua de 137.500). Fronteira: fecha em **desastre / isolamento consumado**, corte **D** (sob o arco da rampa, ouvindo a 1ª badalada do sino do meio-dia sobre as costas rígidas de Valinor; próximo: `cap. 64`, Mário no Garfo).
