@@ -4,7 +4,7 @@ title: Prioridade de distribuição — alcance primeiro, receita depois; públi
 description: O autor fixa a régua para escolher o canal de distribuição do L1 (KDP, Kindle Unlimited, impresso): alcance agora, receita depois; público dos dois lados (leitor geral de dark fantasy e evangélico), com tendência ao evangélico.
 tags: [decisao, distribuicao, kdp, publico, estrategia]
 resource: https://github.com/neogedom/storybible/blob/main/decisoes/2026-12-19-prioridade-alcance-publico-evangelico.md
-timestamp: 2026-12-19T05:45:00-08:00
+timestamp: 2026-12-19T06:00:00-08:00
 ---
 
 # Decisão: alcance primeiro, receita depois; público dos dois lados
@@ -22,6 +22,8 @@ timestamp: 2026-12-19T05:45:00-08:00
 ## Em aberto (a decidir com o autor)
 
 - Confirmar a divisão em dois volumes (recomendada; falta o autor aprovar). Teste sugerido no beta: perguntar se o leitor continuaria a leitura se o livro acabasse no cap. 38.
+- L2 provavelmente também precisará ser dividido (mais PoVs, com Lakand, Gunad e talvez Decian, e mais terras, como Alavria e Gondor). Ponto natural sugerido: o Midpoint (Mário executa os líderes pagãos na praça). Não fixar o número de volumes antes do beta e dos primeiros dados de mercado do L1.
+- Impresso fora da Amazon: o KDP Select restringe só o digital, então o brochura pode sair pelo Clube de Autores. O ebook não pode sair fora da Amazon durante o Select.
 - Nome e numeração da série com o L1 em duas partes (e o L2 depois).
 - Áudio dos capítulos no feed do Spotify: decidir antes da inscrição no Select.
 - Atualizar `docs/handoff/estado-estrategico.md` (repo `Livro`), que ainda diz que os 19 capítulos ficam públicos como arquivo.
