@@ -2,7 +2,7 @@
 
 ## 2026-12-19 (decisão — prioridade de distribuição)
 
-- **Criado [decisoes/2026-12-19-prioridade-alcance-publico-evangelico.md](decisoes/2026-12-19-prioridade-alcance-publico-evangelico.md):** alcance primeiro, receita depois; público dos dois lados, com tendência ao evangélico. Em aberto: divisão do L1 em dois volumes (ponto sugerido: fim do cap. 37), KDP Select ou venda em várias lojas, impresso e marketing. [index.md](index.md) atualizado.
+- **Criado [decisoes/2026-12-19-prioridade-alcance-publico-evangelico.md](decisoes/2026-12-19-prioridade-alcance-publico-evangelico.md):** alcance primeiro, receita depois; público dos dois lados, com tendência ao evangélico. Atualizado no mesmo dia: KU para a Parte I aceito (Substack despublica os caps. 5 a 19 antes da inscrição); corte corrigido para o fim do cap. 38; em aberto: confirmar a divisão, numeração da série, áudio, impresso, marketing e o handoff do `Livro`. [index.md](index.md) atualizado.
 
 ## 2026-12-18 (ingest — Mini-INGEST do cap. 63, Sabotagens e Portão Sul)
 
