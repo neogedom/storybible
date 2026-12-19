@@ -1,5 +1,9 @@
 # Log de Atualizações
 
+## 2026-12-19 (insight — escopo do L2)
+
+- **Criado [insights/l2-escopo-e-divisao-em-volumes.md](insights/l2-escopo-e-divisao-em-volumes.md):** reúne o escopo já decidido do L2 (12 anos em resumo, POVs de Gunad e Lakand, Alavria, Gondor, segunda onda) e propõe dividir o L2 no Midpoint. Nota de desatualização acrescentada em [temas/esquema-l2.md](temas/esquema-l2.md); [index.md](index.md) atualizado.
+
 ## 2026-12-19 (decisão — prioridade de distribuição)
 
 - **Criado [decisoes/2026-12-19-prioridade-alcance-publico-evangelico.md](decisoes/2026-12-19-prioridade-alcance-publico-evangelico.md):** alcance primeiro, receita depois; público dos dois lados, com tendência ao evangélico. Atualizado no mesmo dia: KU para a Parte I aceito (Substack despublica os caps. 5 a 19 antes da inscrição); corte corrigido para o fim do cap. 38; em aberto: confirmar a divisão, numeração da série, áudio, impresso, marketing e o handoff do `Livro`. [index.md](index.md) atualizado.

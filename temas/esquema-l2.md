@@ -8,6 +8,8 @@ timestamp: 2026-12-13T20:00:00-03:00
 
 # Livro 2 — A Queda da Coroa
 
+> **Nota 2026-12-19:** este esquema ainda não incorpora o escopo decidido em outros arquivos (12 anos em resumo, POVs de Gunad e Lakand, viagem de Gunad a Alavria, monte do Lorde Defunto em Gondor, segunda onda). Ver [L2: escopo real e divisão em volumes](../insights/l2-escopo-e-divisao-em-volumes.md).
+
 **Premissa Central:** O maior antagonista de Mário não são os Deuses — é a
 Instituição e ele mesmo. Mário tenta usar métodos do mundo caído (poder de
 Estado, exércitos, coerção) para implementar os fins de Deus. Torna-se o
