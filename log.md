@@ -1,5 +1,18 @@
 # Log de Atualizações
 
+## 2026-12-19 (decisão e rascunho — Interlúdio duplo, beta PT-BR e nomes)
+
+- **Criado `Livro/Livro 1/interludio.md` (1.889 palavras, rascunho a revisar):** Interlúdio duplo após o cap. 38 (**Parte 1:** coda de Mário na boca da ravina; **Parte 2:** Layla na sala de colunas — falso *Souhma*, descarte da carta de Nolan e assinatura da cessão aos Clãs sob condução de Benjamim). Preserva 1 POV por capítulo numerado e a simetria Prólogo ↔ Epílogo.
+- **Atualizados [decisoes/2026-12-19-prioridade-alcance-publico-evangelico.md](decisoes/2026-12-19-prioridade-alcance-publico-evangelico.md), [temas/esquema-l1.md](temas/esquema-l1.md), [personagens/layla.md](personagens/layla.md) e [index.md](index.md):** registradas estratégia de beta reading (canais PT-BR, modelo híbrido, Parte I primeiro após passe cirúrgico anti-slop), posicionamento do título *Evangelho às Estrelas* e recomendação de trocar `Gondor`.
+
+## 2026-12-19 (insight — escopo do L2)
+
+- **Criado [insights/l2-escopo-e-divisao-em-volumes.md](insights/l2-escopo-e-divisao-em-volumes.md):** reúne o escopo já decidido do L2 (12 anos em resumo, POVs de Gunad e Lakand, Alavria, Gondor, segunda onda) e propõe dividir o L2 no Midpoint. Nota de desatualização acrescentada em [temas/esquema-l2.md](temas/esquema-l2.md); [index.md](index.md) atualizado.
+
+## 2026-12-19 (decisão — prioridade de distribuição)
+
+- **Criado [decisoes/2026-12-19-prioridade-alcance-publico-evangelico.md](decisoes/2026-12-19-prioridade-alcance-publico-evangelico.md):** alcance primeiro, receita depois; público dos dois lados, com tendência ao evangélico. Atualizado no mesmo dia: KU para a Parte I aceito (Substack despublica os caps. 5 a 19 antes da inscrição); corte corrigido para o fim do cap. 38; em aberto: confirmar a divisão, numeração da série, áudio, impresso, marketing e o handoff do `Livro`. [index.md](index.md) atualizado.
+
 ## 2026-12-18 (ingest — Mini-INGEST do cap. 63, Sabotagens e Portão Sul)
 
 - **Criado [capitulos/capitulo-63.md](capitulos/capitulo-63.md):** Dia 109, fim da manhã até a 1ª badalada do meio-dia (POV Nolan; **2.677 palavras**; acumulado direto `0–63`: **153.852 / ~111,9%** na régua de 137.500). Fronteira: fecha em **desastre / isolamento consumado**, corte **D** (sob o arco da rampa, ouvindo a 1ª badalada do sino do meio-dia sobre as costas rígidas de Valinor; próximo: `cap. 64`, Mário no Garfo).

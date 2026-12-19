@@ -64,6 +64,7 @@ timestamp: 2026-09-10T12:00:00-03:00
 | 36       | Jogos e Diversão                    | Mário        | —                      | a recalcular         | 1.655    |
 | 37       | Ponto Central                       | Mário        | —                      | a recalcular         | 2.304    |
 | 38       | Ponto Central (sem entrada própria) | Kate         | —                      | a recalcular         | 1.581    |
+| interlúdio | Ponte Parte I → II (rascunho)     | Mário + Layla | —                      | a recalcular         | 1.889    |
 | 39       | Vilões se Aproximam                 | Mário        | —                      | a recalcular         | 2.731    |
 | 40       | Vilões se Aproximam                 | Nolan        | —                      | a recalcular         | 1.769    |
 | 41       | Vilões se Aproximam                 | Mário        | —                      | a recalcular         | 3.498    |
