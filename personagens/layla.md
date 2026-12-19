@@ -58,6 +58,11 @@ Ver timeline visual completa em [visuais/layla.md](/visuais/layla.md).
 - Enfrenta Nolan com deboche — sabe que ele não pode matá-la
   _Atualizado a cada INGEST de capítulo._
 
+### Interlúdio — Sala de Colunas (rascunho, 2026-12-19)
+
+- **POV na segunda metade do Interlúdio:** serve vinho fervido ao rei na sala de colunas durante o Lamento da Fortaleza; presencia Genocydo e Benjamim descartarem o quarto falso *Souhma* (tanoeiro de Ilton trazido por mercenários da Sociedade dos Lâminas) para o Poço das Correntes.
+- **Pistas e cânone:** ao entregar a taça, nota o calor seco anormal na pele do rei (*"Doença nenhuma queima desse jeito"*, cala por sobrevivência); reconhece o brasão dos Guenayer na carta de Nolan vinda de Tronk amassada e jogada no piso; testemunha Benjamim apresentar o pergaminho da cessão aos Clãs (*"Mais uma condição para a sua apoteose"*) e Genocydo assiná-lo sem passar pelo Conselho, mandando levar a Koda Deltëra só para o selo.
+
 ### Capítulo 49 (cena no jardim do palacete, 2026-11-20) (reescrita pelo autor no PR #20)
 
 - **Layla traz o diário por conta própria** ao chafariz seco do jardim do palacete (o mesmo do cap. 10): "Vim trazer o diário que tanto queria." Nolan a recebe com deboche ("volte para seu prostíbulo") e a recusa: "Chegou tarde. Não preciso mais dele. E não ache que isso vá compensar sua falha." Ela responde "Falhei, mas passei três meses aprendendo onde o rei guarda o que importa" e que não era na biblioteca (Nolan supunha o diário na biblioteca real, cap. 10, L1 e L11), e sim na mesa de cabeceira, ao lado da bacia de prata (cap. 54).
