@@ -287,6 +287,7 @@ timestamp: 2026-07-24T12:00:00-03:00
 - Cap. 34: camisa limpa de estopa crua e botas de couro duro, dadas pelos convertidos; crosta de poeira lavada.
 - Caps. 36 e 37: suor e fuligem no rosto, para disfarçar a pele limpa; corda e placa de chumbo no pescoço.
 - Cap. 38: vomita bile e poeira; olhos dilatados de pó.
+- **Interlúdio — A Fenda e a Sala de Colunas (Mini-INGEST, 2026-12-19):** na boca da ravina norte após o desabamento; camisa de estopa suja de pó/cinza (limpa a testa com a manga espalhando mais pó sobre os olhos), mãos nos joelhos, cuspindo cinza, garganta queimando de pó seco; vira-se para a fenda desabada antes de seguir descendo pelo cascalho atrás dos outros e dos gemidos.
 
 ## Capítulos 51 a 53 (Mini-INGEST, 2026-12-03)
 

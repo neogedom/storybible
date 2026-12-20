@@ -271,6 +271,7 @@ timestamp: 2026-07-24T12:00:00-03:00
 - Cap. 35: lâmina pesada de Saramant guardada na bota; luta com faca de caça na mão.
 - Cap. 37: capuz de estopa sobre o rosto, com fuligem.
 - Cap. 38: manga de couro; faca de caça na cintura, sem sacar.
+- **Interlúdio — A Fenda e a Sala de Colunas (Mini-INGEST, 2026-12-19):** desce o cascalho com pressa rumo à curva da trilha, poucos passos abaixo de Mário, à frente de Lakand.
 
 ## Capítulos 51 a 53 (Mini-INGEST, 2026-12-03)
 

@@ -238,6 +238,7 @@ O autor validou as sugestões da lista de alertas, e elas foram aplicadas ao tex
 | 36 | Mário | O ensaio | Dia 61 |
 | 37 | Mário | A Mina | Dia 61 |
 | 38 | Kate | Galeria de serviço | Dia 61 |
+| Interlúdio | Mário + Layla | Boca da ravina e sala de colunas (falso *souhma*, carta de Tronk, cessão aos Clãs) | Dia 61 |
 | 39 | Mário | A Fenda | Dia 61 a 62 |
 | 40 | Nolan | A Ruína | Dia 61 a 62 |
 | 41 | Mário | Cátedra dos Proscritos | Dia 63 |

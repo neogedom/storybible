@@ -26,6 +26,11 @@ timestamp: 2026-07-24T12:00:00-03:00
 - Mãos: ossudas, sempre escondidas nas mangas
 - Expressão: impassível, não surpreso
 
+## Interlúdio — A Fenda e a Sala de Colunas (Mini-INGEST, 2026-12-19)
+
+- **Vestimenta e postura:** permanece atrás do trono de túnica púrpura com mangas largas e mãos escondidas; cheiro doce e úmido de resina escura vencendo o suor dos mercenários; desce um único degrau sem pressa, sem sinal de reconhecimento ao falso curandeiro.
+- **Ação e acessórios:** rosto enrugado inclinado ao ouvido do rei; tira da manga larga um rolo grosso de pergaminho sem selo algum (cessão aos Clãs) e o pousa na mesa baixa. *(Gan Orthov já anda de púrpura atrás dele, mencionado em `L73`, mas sem procissão pública ainda.)*
+
 ## Capítulo 48 — O Retorno à Metrópole (Mini-INGEST, 2026-11-14)
 
 - **Vestimenta**: túnicas púrpuras pesadas; seda que farfalha e cheira a terra de sepultura; quatro acólitos de túnica púrpura atrás.

@@ -64,7 +64,7 @@ timestamp: 2026-09-10T12:00:00-03:00
 | 36       | Jogos e Diversão                    | Mário        | —                      | a recalcular         | 1.655    |
 | 37       | Ponto Central                       | Mário        | —                      | a recalcular         | 2.304    |
 | 38       | Ponto Central (sem entrada própria) | Kate         | —                      | a recalcular         | 1.581    |
-| interlúdio | Ponte Parte I → II (rascunho)     | Mário + Layla | —                      | a recalcular         | 1.889    |
+| interlúdio | Ponto Central (ponte Parte I → II) | Mário + Layla | —                      | ~71,8% (direto)      | 2.059    |
 | 39       | Vilões se Aproximam                 | Mário        | —                      | a recalcular         | 2.731    |
 | 40       | Vilões se Aproximam                 | Nolan        | —                      | a recalcular         | 1.769    |
 | 41       | Vilões se Aproximam                 | Mário        | —                      | a recalcular         | 3.498    |
@@ -95,6 +95,8 @@ timestamp: 2026-09-10T12:00:00-03:00
 | 66       | Final (inferido)                    | Nolan        | —                      | a recalcular         | 1.098    |
 | 67       | Final (inferido)                    | Mário        | —                      | a recalcular         | 1.281    |
 | epílogo  | Imagem Final (inferido)             | Nolan e Kate | —                      | a recalcular         | 883      |
+
+> **Atualização 2026-12-19 — Mini-INGEST do Interlúdio.** Contagem por tokens separados por espaço: Interlúdio (Mário + Layla), **2.059 palavras** (acumulado direto `prólogo–38 + interlúdio`: **98.696 palavras / ~71,8%** na régua de 137.500), fecha em **decisão** nas duas metades e cortes **A / C** (Mário segue descendo pelo cascalho atrás dos outros e dos gemidos; Layla decide encontrar o diário antes que Nolan volte; próximo capítulo: `39`, Mário na descida da ravina).
 
 > **Atualização 2026-12-18 — Mini-INGEST do cap. 63.** Contagem por tokens separados por espaço: cap. 63 (Nolan), **2.677 palavras** (acumulado direto dos arquivos `0–63`: **153.852 palavras / ~111,9%** na régua de 137.500; caps. 56, 58, 60, 61 e 62 ainda aguardam Mini-INGEST próprio e renumeração `64–67` aplicada na tabela de progresso conforme `decisoes/2026-12-14-capitulo-nolan-sabotagem-alavria.md`), fecha em **desastre/isolamento consumado** e corte **D** (Nolan sob o arco da rampa ouvindo a primeira badalada do meio-dia sobre as costas rígidas de Valinor; próximo capítulo: 64, Mário no Garfo).
 
