@@ -1,5 +1,10 @@
 # Log de Atualizações
 
+## 2026-12-20 (decisão e insight — mercado internacional)
+
+- **Criado [decisoes/2026-12-20-analises-incluem-mercado-internacional.md](decisoes/2026-12-20-analises-incluem-mercado-internacional.md):** toda análise mercadológica passa a incluir avaliação de penetração internacional.
+- **Criado [insights/penetracao-internacional-avaliacao-inicial.md](insights/penetracao-internacional-avaliacao-inicial.md):** horizontes PT-BR, espanhol e inglês, tradução, riscos de nome (Gondor) e critérios; baixa confiança.
+
 ## 2026-12-19 (decisão e rascunho — Interlúdio duplo, beta PT-BR e nomes)
 
 - **Criado `Livro/Livro 1/interludio.md` (1.889 palavras, rascunho a revisar):** Interlúdio duplo após o cap. 38 (**Parte 1:** coda de Mário na boca da ravina; **Parte 2:** Layla na sala de colunas — falso *Souhma*, descarte da carta de Nolan e assinatura da cessão aos Clãs sob condução de Benjamim). Preserva 1 POV por capítulo numerado e a simetria Prólogo ↔ Epílogo.
