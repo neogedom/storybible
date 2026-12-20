@@ -16,6 +16,10 @@ timestamp: 2026-11-14T23:00:00-03:00
 - **Postura**: sentado atrás de uma montanha de livros; recua contra o estofamento; respostas com pressa.
 - **Fundo**: sala da tesouraria real.
 
+## Interlúdio — A Fenda e a Sala de Colunas (Mini-INGEST, 2026-12-19)
+
+- _Não aparece._ Citado por Genocydo (`"o velho Deltëra"`, `L101`) apenas para apor o selo da tesouraria no pergaminho da cessão aos Clãs.
+
 ## Capítulo 49 — A Fatura (Mini-INGEST, 2026-11-20)
 
 - **Não aparece** (entra só entre os suspeitos de Nolan, no armazém).

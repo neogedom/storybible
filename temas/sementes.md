@@ -697,7 +697,7 @@ _Atualizar a cada INGEST de capítulo._
 ## 29. O Desengano de Nolan e o Pânico de Koda (canon 2026-10-25; aplicado ao cap. 48 em 2026-11-14)
 
 - **Plantio no L1:** Cap. 42 (Nolan supõe na taverna de Gus que Genocydo, ao som de Benjamim, abriu os desfiladeiros aos Clãs de Sangue, "prometendo terras da capitania", precipitado pela carta que ele despachara na estrada).
-- **Payoff no L1 (cap. 48, tesouraria real):** Nolan tenta se justificar: o Rei teria agido em pânico depois do aviso dele. Koda o desengana com aspereza: a carta não moveu nada. Benjamim trouxe a cessão aos Clãs como **"mais uma condição da apoteose"**, e o Rei assinou sem passar pelo Conselho (o signatário é Genocydo, não Nolan: `decisoes/2026-11-13-signatario-contrato-claos.md`).
+- **Payoff no L1 (Interlúdio + cap. 48):** no **Interlúdio** (`L73–L103`, Dia 61, POV Layla), Genocydo lê e amassa a carta de Tronk, recebe de Benjamim o pergaminho sem selo da cessão (*"Mais uma condição para a sua apoteose"*) e o assina sem passar pelo Conselho, mandando a `"o velho Deltëra"` só para o selo (sem revelar a escala). No **cap. 48** (tesouraria real), Nolan tenta se justificar: o Rei teria agido em pânico depois do aviso dele. Koda o desengana com aspereza: a carta não moveu nada. Benjamim trouxe a cessão aos Clãs como **"mais uma condição da apoteose"**, e o Rei assinou sem passar pelo Conselho (o signatário é Genocydo, não Nolan: `decisoes/2026-11-13-signatario-contrato-claos.md`).
 - **A surpresa é de escala.** Nolan sabia de um acordo com os Clãs, mas pensava numa porção de terra selvagem, Saramant, que nenhum metropolitano reclamaria. Koda corrige: foi o Reino inteiro.
 - **"Mais uma condição."** Koda só viu a cessão, porque ela exigiu selo e passou pela mesa dele; as outras ele não viu e sabe apenas que existem. Nolan também não sabe quais. A condição da blasfêmia pública de Mário **não é nomeada** no cap. 48; fica para o confronto de Nolan com Genocydo (próximo capítulo de Nolan) e com Benjamim.
 - **Ordem no tempo.** O contrato com os Clãs é posterior à soltura de Hícse (cap. 30) e à cobrança dela a Terbs (`decisoes/gaviornl-morte-antecipada-hicse.md`). **Decisão do autor (2026-11-14):** o texto não precisa afirmar que a promessa antecedeu a carta de Nolan (cap. 28); basta dizer que a carta não foi a causa. A formulação de 2026-11-09 ("a promessa antecedeu a carta") fica superada por essa leitura.
@@ -720,10 +720,10 @@ _Atualizar a cada INGEST de capítulo._
 
 ## 33. "Mais uma condição": as condições da apoteose (canon 2026-11-14)
 
-- **Plantio no L1 (cap. 48, POV Nolan):** Koda diz que Benjamim trouxe a cessão do Reino aos Clãs como "mais uma condição da apoteose" e que o Rei assinou sem o Conselho. Koda só viu essa condição, porque exigiu selo e passou pela mesa dele; sabe que as outras existem. Nolan registra que "mais uma condição" quer dizer que há outras.
+- **Plantio no L1 (Interlúdio, L91, e cap. 48, POV Nolan):** no Interlúdio (Dia 61, POV Layla), Benjamim apresenta o pergaminho sem selo da cessão como `"Mais uma condição para a sua apoteose"` e Genocydo reage (`"Mais uma? Quantas..."`) antes de assinar sem o Conselho. No cap. 48, Koda repete a frase a Nolan. Koda só viu essa condição, porque exigiu selo e passou pela mesa dele; sabe que as outras existem. Nolan registra que "mais uma condição" quer dizer que há outras.
 - **Surpresa de escala:** Nolan sabia de um acordo com os Clãs, mas imaginava só Saramant, "um pedaço de mato"; foi o Reino inteiro.
 - **Payoff no L1:** Nolan descobre os termos do pacto ao confrontar Benjamim (esquema, Tudo Está Perdido) e cobra satisfação de Genocydo em um próximo capítulo dele. A condição da blasfêmia pública de Mário vem à tona nessa sequência.
-- **Limite:** a blasfêmia não é nomeada no cap. 48, e Nolan não sabe que é ela.
+- **Limite:** a blasfêmia não é nomeada no Interlúdio nem no cap. 48, e Nolan não sabe que é ela.
 
 ## 34. O fragmento galvânico e a lavra de Alavria (canon 2026-11-12; aplicado ao cap. 48 em 2026-11-14)
 

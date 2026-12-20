@@ -26,6 +26,12 @@ timestamp: 2026-07-24T12:00:00-03:00
 - Expressão: choque, raiva, desespero, fragilidade
 - Acessórios: se apoia no ombro de Nolan
 
+## Interlúdio — A Fenda e a Sala de Colunas (Mini-INGEST, 2026-12-19)
+
+- **Roupas e acessórios:** vestes brancas e douradas já sobrando nos ombros, corpo pequeno demais para o trono; dedos cheios de anéis de safira; lenço de seda branca manchado de sangue escuro; taça de vinho fervido; pena tirada do tinteiro de bronze.
+- **Estado físico e sinais:** crosta escura no lábio inferior (escorre fio escuro ao beber, limpo com o dorso da mão); garganta raspando; crise de tosse dobrando o tronco sobre os joelhos, veias saltando nas têmporas sob pele cinzenta; sem fôlego ao cair de volta nas almofadas; mão tremendo ao assinar; calor corporal firme e constante percebido por Layla mesmo sem pico de febre.
+- **Fundo:** estrado e trono de quartzo da sala de colunas ao entardecer; mesa baixa de mármore ao lado com a carta de Nolan e o pergaminho sem selo.
+
 ## Capítulo 48 — O Retorno à Metrópole (Mini-INGEST, 2026-11-14)
 
 - **Não aparece** (citado por Valinor e Koda; não aparece).

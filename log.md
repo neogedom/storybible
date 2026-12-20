@@ -2,8 +2,16 @@
 
 ## 2026-12-19 (decisão e insight — renanthao no clímax L1 e contato Alavria + Rifte no L2)
 
-- **Decisão do autor (bloco `59–66`, Opção A):** na revisão dos novos `caps. 65–66` (`ex-64–65`), as tropas de Alavria mantêm aço/cobre galvânico no geral, usando renanthao apenas de forma **passiva/defensiva** (chapas ou cravos em paveses/escudos contra o fogo dos Espadas da Lei) e/ou **cirúrgica** pela equipe humana de Koda contra alvos mágicos que já morrem em cena (`Valinor`, `Ossan`), preservando `Lakand`, `Decian` e `Kate`. Registrado em [lugares/alavria.md](lugares/alavria.md), [decisoes/2026-11-12-logistica-alavria.md](decisoes/2026-11-12-logistica-alavria.md) e [insights/_inbox.md](insights/_inbox.md).
+- **Decisão do autor (bloco do clímax `65–68`, Opção A — alinhada ao PR `#54` / `#43`):** na revisão dos `caps. 66–67`, as tropas de Alavria mantêm aço/cobre galvânico no geral, usando renanthao apenas de forma **passiva/defensiva** (chapas ou cravos em paveses/escudos contra o fogo dos Espadas da Lei) e/ou **cirúrgica** pela equipe humana de Koda contra alvos que já morrem ali (como **Valinor** ou os Espadas da Lei no Portão Sul, `cap. 66`), preservando **Ossan** (sobrevive ferido no `66` para o L2), **Mathias** (sobrevive ferido no `67` até o vão do `68`), **Lakand**, **Decian** e **Kate**. Registrado em [lugares/alavria.md](lugares/alavria.md), [decisoes/2026-11-12-logistica-alavria.md](decisoes/2026-11-12-logistica-alavria.md) e [insights/_inbox.md](insights/_inbox.md).
 - **Insight L2 registrado:** criado [insights/l2-alavria-rifte-controle-renanthao.md](insights/l2-alavria-rifte-controle-renanthao.md) (com entrada em [insights/_inbox.md](insights/_inbox.md), gancho em [lugares/rifte.md](lugares/rifte.md) e índice em [index.md](index.md)) — contato entre Alavria e os Inquiridores de Rifte (órfãos do Sinal) para controle preventivo/manuseio seguro do renanthao junto a leviantares aliados, **sem criar cura para ferida aberta**.
+
+## 2026-12-19 (Interlúdio, Mini-INGEST pós-PR #53)
+
+- **Mini-INGEST do Interlúdio — A Fenda e a Sala de Colunas** (Mário + Layla, Dia 61, **2.059 palavras**, `~71,8%` direto prólogo–38 + interlúdio, fecha em decisão / cortes **A / C**): criados [capitulos/interludio.md](capitulos/interludio.md) e [conceitos/sociedade-dos-laminas.md](conceitos/sociedade-dos-laminas.md) (grafia masculina de `7:87`, pendência `#41`); atualizados `visuais/{mario,kate,lakand,layla,genocydo,benjamim,nolan,koda}.md`, [personagens/layla.md](personagens/layla.md), [conceitos/lexico-por-pov.md](conceitos/lexico-por-pov.md), [temas/esquema-l1.md](temas/esquema-l1.md), [temas/cronologia-l1.md](temas/cronologia-l1.md), [temas/sementes.md](temas/sementes.md) (`#29`, `#33`) e [index.md](index.md). *(Gatilho de checkpoint já aberto desde o cap. 46.)*
+
+## 2026-12-19 (decisão — retorno das luas azuis em Gerikhad)
+
+- **Criado [decisoes/2026-12-19-luas-azuis-retornam-na-intervencao-divina.md](decisoes/2026-12-19-luas-azuis-retornam-na-intervencao-divina.md):** Tristan e Nevëilla seguem azuis até o Dia 109 (mantendo `interludio.md:89` no PR `#53` e `cap. 43:3`) e voltam ao prata na noite seguinte à intervenção divina contra Alavria (`cap. 67`), e não na Coroação Feia. Atualizados [conceitos/cosmologia.md](conceitos/cosmologia.md), [insights/l1-epilogo-orval-e-piet-sinal-e-esta-consumado.md](insights/l1-epilogo-orval-e-piet-sinal-e-esta-consumado.md) e [index.md](index.md).
 
 ## 2026-12-19 (decisão e rascunho — Interlúdio duplo, beta PT-BR e nomes)
 

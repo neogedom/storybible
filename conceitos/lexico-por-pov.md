@@ -60,6 +60,16 @@ Detalhes da voz em [personagens/mario.md](../personagens/mario.md).
 | virote | flecha | cap. 26, L43 |
 | turíbulo | incensário | cap. 50, L63 |
 
+**Trocados em 2026-12-19 (Interlúdio e harmonizações do PR #53):**
+
+| Evitar | Usado | Onde |
+| --- | --- | --- |
+| viga (em Mário) | andaime | interlúdio, L5 *(demais em `1:5`, `44:5`, `67:7` na pendência `#42`)* |
+| dobra (em Mário) | curva / dentro do casaco | interlúdio L3; caps. `3:53`, `5:91`, `39:5`, `50:1` |
+| pó da estrada / pó do assentamento | chão do assentamento | interlúdio L7; caps. `37:89`, `39:51` |
+| peça de defesa (em narração de Mário) | discurso bem ensaiado | interlúdio L7 |
+| tanoeiro (em Layla) | homem de Ilton | interlúdio L67 |
+
 **Mantido:** `elmo` (cap. 29). Mário conhece o termo de jogos e filmes, e a
 cena é de guerreiros mortos de elmo com chifres.
 

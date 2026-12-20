@@ -856,7 +856,7 @@
 - **Esclarecimento ao leitor no clímax (`de acordo` do autor em 2026-12-12):** aprovado aplicar no bloco `59–66` os dois pontos de colheita sem palestra expositiva:
   1. **POV de Nolan (cena nova `61–63` + eco no `65`):** diante dos avisos do sul e das falhas de controle, Nolan liga tarde demais os alvarás de Porto Sul (`cap. 10`), a prata boa/bandos quietos de Valoran (`cap. 28`), a mesa do Vau (`cap. 19`), o *"semanas pelo mar"* de Koda (`cap. 48`) e o traçado do aqueduto entregue em Gus (`cap. 46`).
   2. **POV de Kate / Orval no `cap. 66`:** entre os invasores caídos sem ferida no juízo, Kate e Orval reconhecem os rostos dos cinco homens da Mina que se voluntariaram no túnel (`cap. 57:105-107`), em contraste com os artífices reais abatidos por bestas na cisterna (`cap. 64:51`).
-- **Uso de renanthao na invasão L1 (`decisão do autor em 2026-12-19 — Opção A`, para revisão dos novos `caps. 65–66` / `ex-64–65`):** manter tropas regulares em aço/cobre galvânico, aplicando apenas uso **passivo/defensivo** (chapas ou cravos de renanthao em paveses/escudos contra os Espadas da Lei) e/ou **cirúrgico** na mão da equipe humana de Koda contra alvos mágicos específicos que já morrem em cena (`Valinor`, `Ossan`), sem tocar em `Lakand`, `Decian` nem `Kate`.
+- **Uso de renanthao na invasão L1 (`decisão do autor em 2026-12-19 — Opção A`, para revisão dos `caps. 66–67` na expansão `65–68`):** manter tropas regulares em aço/cobre galvânico, aplicando apenas uso **passivo/defensivo** (chapas ou cravos de renanthao em paveses/escudos contra os Espadas da Lei) e/ou **cirúrgico** na mão da equipe humana de Koda contra alvos que já morrem no ato (`Valinor` ou Espadas da Lei no Portão Sul, `cap. 66`), **sem tocar em `Ossan`** (sobrevive ferido no `66` para o L2), **`Mathias`** (sobrevive até o vão do `68`), `Lakand`, `Decian` nem `Kate`.
 
 **Perguntas ao autor**
 
@@ -887,7 +887,7 @@
 
 - **Data**: 2026-12-19
 - **Ideia (uma linha)**: No L2, Alavria entra em contato com os Inquiridores de Rifte (órfãos do Sinal após o fim do L1) para descobrir como evitar os efeitos destrutivos do renanthao sobre leviantares aliados (manuseio, forja e ativação controlada, **sem criar cura pós-ferida**).
-- **Capítulos/Livros afetados**: **L2** (segunda onda de Alavria, enclave de Rifte, aliança instável com a Hoste de Hícse); prepara continuidade direta para a **Opção A** decidida nos novos `caps. 65–66` (`ex-64–65`) do L1.
+- **Capítulos/Livros afetados**: **L2** (segunda onda de Alavria, enclave de Rifte, aliança instável com a Hoste de Hícse); prepara continuidade direta para a **Opção A** decidida para os `caps. 66–67` na expansão `65–68` do L1.
 - **Status**: **registrada para desenvolvimento no L2** (autorizada pelo autor em 2026-12-19; arquivo dedicado em [l2-alavria-rifte-controle-renanthao.md](l2-alavria-rifte-controle-renanthao.md)).
 - **Relação com o cânone**: `lugares/rifte.md` (enclave pós-Sinal), `lugares/alavria.md`, `conceitos/inquiridores-sinal.md`, `decisoes/2026-11-12-l2-coalizao-hicse.md`, `ideias-rejeitadas/lakand-renanthao-decian.md` e `temas/sementes.md` (`#19`).
 - **Alerta de guardrail**: não criar cura nem antídoto para ferida já aberta (preserva o terror da Vara de Ofício e a singularidade de Kate `#19`); o controle deve operar preventivamente na liga, na forja ou no manejo acústico/galvânico.
