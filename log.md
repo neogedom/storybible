@@ -1,5 +1,10 @@
 # Log de Atualizações
 
+## 2026-12-19 (decisão e insight — renanthao no clímax L1 e contato Alavria + Rifte no L2)
+
+- **Decisão do autor (bloco `59–66`, Opção A):** na revisão dos novos `caps. 65–66` (`ex-64–65`), as tropas de Alavria mantêm aço/cobre galvânico no geral, usando renanthao apenas de forma **passiva/defensiva** (chapas ou cravos em paveses/escudos contra o fogo dos Espadas da Lei) e/ou **cirúrgica** pela equipe humana de Koda contra alvos mágicos que já morrem em cena (`Valinor`, `Ossan`), preservando `Lakand`, `Decian` e `Kate`. Registrado em [lugares/alavria.md](lugares/alavria.md), [decisoes/2026-11-12-logistica-alavria.md](decisoes/2026-11-12-logistica-alavria.md) e [insights/_inbox.md](insights/_inbox.md).
+- **Insight L2 registrado:** criado [insights/l2-alavria-rifte-controle-renanthao.md](insights/l2-alavria-rifte-controle-renanthao.md) (com entrada em [insights/_inbox.md](insights/_inbox.md), gancho em [lugares/rifte.md](lugares/rifte.md) e índice em [index.md](index.md)) — contato entre Alavria e os Inquiridores de Rifte (órfãos do Sinal) para controle preventivo/manuseio seguro do renanthao junto a leviantares aliados, **sem criar cura para ferida aberta**.
+
 ## 2026-12-19 (decisão e rascunho — Interlúdio duplo, beta PT-BR e nomes)
 
 - **Criado `Livro/Livro 1/interludio.md` (1.889 palavras, rascunho a revisar):** Interlúdio duplo após o cap. 38 (**Parte 1:** coda de Mário na boca da ravina; **Parte 2:** Layla na sala de colunas — falso *Souhma*, descarte da carta de Nolan e assinatura da cessão aos Clãs sob condução de Benjamim). Preserva 1 POV por capítulo numerado e a simetria Prólogo ↔ Epílogo.
