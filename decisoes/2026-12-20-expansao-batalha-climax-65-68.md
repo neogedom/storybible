@@ -1,0 +1,43 @@
+---
+type: Decision
+title: Expansão da batalha do clímax do L1 (caps. 65–68), Ossan no L2, Gunad/rapaz dos Clãs e Baronias sem Barão (2026-12-20)
+description: Decisão formal que expande o clímax do Livro 1 para quatro capítulos de batalha (65 Kate, 66 Nolan, 67 Kate novo, 68 Mário ex-67), define o destino de Elysia, do artífice de avental chamuscado, de Ossan (sobrevive escondido por Nolan no L2 para recriar rampillas), a vitória tática custosa de Mathias antes do vão, o resgate de Gunad pelo rapaz curado dos Clãs e a crise das Baronias sem Barão no L2.
+tags: [decisao, climax, batalha, renumeracao, alavria, ossan, rampillas, mathias, elysia, gunad, baronias, L1, L2]
+resource: https://github.com/neogedom/storybible/blob/main/decisoes/2026-12-20-expansao-batalha-climax-65-68.md
+timestamp: 2026-12-20T17:34:00-03:00
+---
+
+# Expansão da batalha do clímax do L1 (`caps. 65–68`) e consequências para o L2
+
+Decisão confirmada pelo autor em **2026-12-20**, após avaliação dos comentários de rascunho em `Livro 1/capitulo65.md`.
+
+## 1. Arquitetura dos quatro capítulos de batalha e renumeração
+
+Os capítulos `63` (Nolan) e `64` (Mário) permanecem intactos. A partir do `65`, o clímax passa a quatro capítulos alternados (**`65 Kate → 66 Nolan → 67 Kate → 68 Mário`**), renumerando o antigo `67` para `68`:
+
+| Antigo | Novo | POV | Escopo principal |
+|---|---|---|---|
+| `65` | `65` | Kate | **Resgate e Metrópole → Estranhamento:** Kate na grelha lateral segura o sinal ao ouvir o hino até a tenaz avançar; colapso do estrado (2 carrascos mortos); Decian tira Mário do combate e presta primeiros socorros; confronto real contra Guarda Civil e Espadas da Lei (insuficiência dos leviantares comuns vs. Espadas da Lei treinados); hesitação/brecha de Mathias; ausência dos 5 da Mina; Alavria assumindo o combate por dentro; estouro do Portão Sul. |
+| `66` | `66` | Nolan | **Portão Sul, Pátio Leste e Castelo:** retoma a 1ª badalada do meio-dia sob o arco da rampa (`63:109`). Queda do Portão Sul e morte em cena de **Valinor Addorbek**; combate no **pátio leste** (`63:7`) com os 4 rampillas queimando de pé em silêncio e **Ossan d'Tirath** tombando ferido sob virotes/fumaça (Nolan o dá por morto à distância, sem conferir o corpo); corredores do castelo com **morte de Elysia** no fogo cruzado enquanto **Edgard Lupe'i** tenta salvá-la com Marca pequena, falha e escapa; relances de **Layla** e **Nuh d'Teraghar**; galeria atrás da tribuna com fuga de **Benjamim** (abandonando Genocydo e acólitos locais, incluindo **Gan Orthov**) e **morte em cena e em tempo real de Genocydo** pelos infiltrados da Mina reconhecidos da sala de traçagem de Gus (`46:131`). |
+| — | `67` | Kate | **NOVO — Batalha da Praça contra Alavria:** choque e recuo dos Clãs sob as arcadas; cidadãos/guildas leviantares comuns tentando usar pequenas Marcas (Pedra, Água, Luz, Ar) e sendo esmagados (zombaria seca de Kate gnock); resistência dos Espadas da Lei treinados com Chama, incluindo **vitória tática curta e custosa de Mathias** (sai ferido e de mãos queimadas, sobrevivendo para o `cap. 68`); bloqueio da boca da cisterna com **morte do artífice de avental chamuscado** (`caps. 55, 60`) segurando a saída de Orval; avanço do colosso galvânico (sem nome em Kate) derrubando Lakand, Decian (*"as unhas dele, na barra, continuavam unhas"*) e Kate; fecho com o machado erguido sobre Mário. |
+| `67` | `68` | Mário | **Gunad, Prece, Vão, Juízo e Coroação:** abertura na praça em colapso com Mário vendo **Gunad** tentar usar a Marca do Ar, falhar, e ser salvo pelo **rapaz curado dos Clãs (`cap. 47`)**, que abate o invasor, empurra Gunad para um beco e recua com Karrk sem olhar para Mário nem mudar a postura dos Clãs; prece de 2 Cr 20:12; **o vão** (`"Mário terminou, e nada respondeu"`) com avanço e **morte de Mathias** sem atrasar o machado; Juízo Divino silencioso derrubando *"centenas"* de alavrianos sem ferida; reconhecimento dos **5 da Mina** entre os cadáveres sem ferida por Kate e Orval; recuo dos Clãs sem se ajoelhar; Coroação Feia. |
+| — | `69` *(futuro)* | Nolan | Pós-batalha (proposta pendente de execução): Nuh + pacto com Benjamim/Terbs. |
+| `epílogo` | `epílogo` | Orval e Piet (+ Kate) | Retorno das luas ao prata na noite seguinte à intervenção divina + gancho cosmológico (e cena de Kate mantida). |
+
+## 2. Decisões fechadas nesta rodada
+
+1. **Insuficiência dos leviantares comuns da Metrópole (Marca sem Técnica):** em contraste com a arrogância da Segregação, cidadãos e guardas comuns usam Marcas curtas e insuficientes que falham diante de aço disciplinado. O PoV de Kate (gnock) pode ironizar isso com secura. Já **os Espadas da Lei treinados** (Técnica Addorbek sobre a Chama) mostram eficiência real em combate.
+2. **Missão de Decian no `cap. 65`:** durante o confronto contra os metropolitanos, Decian tem como função tirar Mário da linha de frente, protegê-lo atrás de destroços e aplicar os primeiros socorros (linho e pasta de raiz negra nos dois furos do pescoço), resolvendo a verossimilhança física de Mário recém-saído de 24h no Garfo.
+3. **Ossan d'Tirath sobrevive ferido e é escondido por Nolan no L2:** no `cap. 66`, os 4 rampillas queimam de pé em silêncio no pátio leste (`63:7`, eliminando *"jardins da raiz-mestra"*). Ossan tomba ferido em meio à fumaça e Nolan **o vê cair de longe sem checar o pulso**, dando-o por morto (*fair play* narrativo). No **Livro 2**, revela-se que Ossan sobreviveu e **Nolan o mantém escondido** para tentar **recriar rampillas em segredo** e erguer um exército — preservando as Sementes `#7`, `#13` e `#16` e expondo o horror moral de exigir hospedeiros humanos vivos.
+4. **Vitória tática custosa de Mathias no `cap. 67`:** antes de morrer no vão da prece no `cap. 68`, Mathias conquista uma vitória curta e sangrenta contra alavrianos com a Técnica da Chama, saindo ferido e de mãos queimadas. Valoriza o peso dos Espadas da Lei treinados e amplia a queda diante do colosso no `cap. 68`.
+5. **Resgate de Gunad pelo rapaz curado dos Clãs (`cap. 68`, PoV Mário):** Gunad tenta se defender com a Marca do Ar, que falha; o **rapaz da carroça (`cap. 47`)** intercepta o soldado alavriano (inimigo dos Clãs), empurra Gunad para a boca de um beco e segue recuando com Karrk sem olhar para o cadafalso nem para Mário. Visto por **Mário** (único PoV que conhece os dois rostos), preservando integralmente o veto da Semente `#32`: o rapaz não ajuda Mário, não se ajoelha, não se converte e não muda a reação dos Clãs.
+6. **Morte de Elysia (`cap. 66`) e do artífice de avental chamuscado (`cap. 67`):** ambos morrem em cena como custo humano real da invasão.
+7. **Crise das Baronias sem Barão no L2 (nova Semente `#37`):** com as mortes de **Devour d'Tirath** (Saramant), **Gwill Uorier** (Mina de Quartzo) e **Elysia** (Cerdän), além do assento cassado de Gus e do sumiço de Koda, Mário assume a coroa com múltiplas baronias vagas e sem comando — obrigando-o no L2 a resolver a sucessão e o abastecimento de todas elas (brecha que favorece a centralização estatal conduzida por Nolan).
+8. **Continuidade das decisões anteriores:** preservam-se integralmente a morte em cena de Genocydo reconhecendo o infiltrado da sala de traçagem de Gus ([2026-12-14-morte-genocydo-em-cena-pov-nolan.md](2026-12-14-morte-genocydo-em-cena-pov-nolan.md)), a escala alavriana de ~250–300 / *"centenas"* ([2026-12-12](2026-11-12-logistica-alavria.md)), o vão da prece em 2 Cr 20:12 ([conceitos/milagre.md](../conceitos/milagre.md)) e o retorno das luas azuis ao prata apenas na noite seguinte à intervenção divina ([2026-12-19-luas-azuis-retornam-na-intervencao-divina.md](2026-12-19-luas-azuis-retornam-na-intervencao-divina.md)).
+
+## 3. Pontos de alinhamento herdados dos rascunhos anteriores
+
+- Na `L1` do `cap. 65`, Kate está na **grelha lateral** da cisterna (a quinze passos do cadafalso), não embaixo do tablado; quem espera sob a madeira é Orval, e **Kate** dá o sinal (alinhando `62:7, 67, 71` e `64:48`).
+- Dois carrascos confirmados no cadafalso (`60:23`, `61:3`, `62:59`; alinhar o singular de `64:17` na revisão da Rodada 64).
+- **Travas de PoV:** em `65` e `67` (Kate), não usar `Koda`, `Mestre da Moeda`, `Karrk`, `Gerdialias`, `Varek`, `Renath` ou `Gunad`, nem vocabulário científico moderno; em `68` (Mário), não usar `Varek`, `Renath`, `ornickenho`, `viga`, `virote` ou `turíbulo`.
+- Em todos os capítulos: medidas em metros/passos (sem `palmos`, `braças`, `léguas`), **os Espadas da Lei** no masculino (espadas e escudos, sem `alabardas`), `besteiros` (sem `Crossbowmen`), `marreta` (sem `maço`), Portão Sul com trancas dobráveis/grade/correntes/roldanas (sem `gonzos`).

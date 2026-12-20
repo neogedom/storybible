@@ -95,7 +95,13 @@ Devour.
 ### Capítulos 61 e 62 — Os Dois Atos da Virada (aplicados nas Rodadas 61 e 62)
 
 - **Ato 1 (`cap. 61:53–57`, PR `#49` mesclado):** no turno noturno do Garfo, sem ordem de Valinor e contra o decreto real, sobe ao estrado e dá três goles do cantil a Mário (*"Pelo que fez por Saboc. Beba."*), levando duas ordens ásperas de Valinor ao pé dos degraus.
-- **Ato 2 (`cap. 62:41–53`, Rodada 62, PR aberto):** no cordão interno junto à grelha lateral no fim da manhã do Dia 109, quando um soldado ouve uma lasca de pedra estalar e se abaixa para espiar a fresta, Mathias enxerga Kate no escuro da cisterna e, sem dar o alarme, despacha o companheiro para o lado oposto (junto às arcadas dos Clãs) e recua meio passo deixando a saída livre, fixando sua permanência no cordão da praça até o cap. 66.
+- **Ato 2 (`cap. 62:41–53`, Rodada 62, PR aberto):** no cordão interno junto à grelha lateral no fim da manhã do Dia 109, quando um soldado ouve uma lasca de pedra estalar e se abaixa para espiar a fresta, Mathias enxerga Kate no escuro da cisterna e, sem dar o alarme, despacha o companheiro para o lado oposto (junto às arcadas dos Clãs) e recua meio passo deixando a saída livre, fixando sua permanência no cordão da praça até o clímax.
+
+### Capítulos 65, 67 e 68 — Brecha, vitória custosa e morte no vão (decisão de 2026-12-20)
+
+- **`cap. 65` (Kate):** hesita no próprio setor do cordão durante o resgate de Mário, abrindo brecha curta para Kate e os artífices ganharem terreno.
+- **`cap. 67` (Kate, novo):** diante da invasão alavriana na praça, lidera resistência real com a Técnica da Chama e conquista uma **vitória tática curta e custosa** (derruba um oficial e lanceiros inimigos junto à frente da cisterna), saindo ferido e de mãos queimadas.
+- **`cap. 68` (Mário, ex-67):** rompe o cerco no **vão** logo após a prece de 2 Cr 20:12 (`"Mário terminou, e nada respondeu"`), tenta acender a espada enfraquecida (*"o fogo responde, mas não obedece"*) e **morre sem atrasar o machado do gigante**. Só depois disso o zumbido para ([decisão 2026-12-20](../decisoes/2026-12-20-expansao-batalha-climax-65-68.md)).
 
 ## Relações
 

@@ -79,6 +79,10 @@ Ver timeline visual completa em [visuais/layla.md](/visuais/layla.md).
 - **Ponte com o cap. 50 e trajeto noturno:** entra pela porta secreta do gabinete com capa de lã escura e cheiro de perfume doce misturado à fumaça fria da rua (L7 e L19). Confirma a Nolan que serviu uma das três taças de vinho com dormideira na sala de colunas e relata que o rei delira chamando Terbs e gritando sobre o trono eterno diante da praça inteira (L17 e L21), não perguntou pelo caderno enquanto está trancado com Benjamim no quarto de orações (L25 e L29) e não assinou a convocação da assembleia por só ligar para a Festa da Poda (L33). Trata Nolan exclusivamente por "você" (L41, L51, L65). Depois que o rei se recolheu, desceu ao burgo baixo (L41) — de onde traz as notícias da travessia do Portão Sul pelos Clãs por licença real, da ocupação de dois pátios do Gerdialias (L47) e do corpo de Juleen no armazém de salitre (L51).
 - **Observação de Mário:** adverte Nolan pelo que observou de perto aos pés do estrado no cap. 50, enquanto Nolan ficava imóvel (L65): Mário descalço, ferido no pescoço, sem pedir nada ao ouvir o sargento perguntar pelo Poço das Correntes.
 
+### Capítulo 66 (decisão de 2026-12-20)
+
+- **Relance na fuga:** numa passagem de serviço do castelo durante o ataque alavriano, Nolan cruza por um instante o olhar de Layla escapando de capa escura, sem troca de palavras (fechando o rastreio pré-L2 da Pendência `#26`).
+
 ---
 
 ## Paleta Canônica

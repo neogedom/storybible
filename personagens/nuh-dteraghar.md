@@ -78,3 +78,8 @@ Arte conceitual dark fantasy cinematográfica, estilo pintura a óleo digital co
 
 - Na Assembleia, quando Mário chama Genocydo de "Mark Kraviam" e diz que veio de "outro mundo", Nuh congela sobre o bastão e sai da sala em silêncio sem responder a Nolan.
 
+## Cap. 66 (decisão de 2026-12-20)
+
+- Durante a queda do castelo, Nolan vislumbra Nuh imóvel junto ao Monólito apagado, com o diapasão de renanthao mudo nas mãos em meio aos acólitos em fuga — preparando a cena pós-batalha do diapasão partido no claustro.
+
+

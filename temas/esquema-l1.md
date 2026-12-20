@@ -91,10 +91,13 @@ timestamp: 2026-09-10T12:00:00-03:00
 | 62       | Break Into 3 (inferido)             | Kate         | —                      | a recalcular         | 759      |
 | 63       | Break Into 3 (inferido)             | Nolan        | —                      | ~111,9% (direto)     | 2.677    |
 | 64       | Final (inferido)                    | Mário        | —                      | a recalcular         | 940      |
-| 65       | Final (inferido)                    | Kate         | —                      | a recalcular         | 1.504    |
-| 66       | Final (inferido)                    | Nolan        | —                      | a recalcular         | 1.098    |
-| 67       | Final (inferido)                    | Mário        | —                      | a recalcular         | 1.281    |
-| epílogo  | Imagem Final (inferido)             | Nolan e Kate | —                      | a recalcular         | 883      |
+| 65       | Final (rascunho 2026-12-20)         | Kate         | —                      | a recalcular         | 2.955    |
+| 66       | Final (rascunho 2026-12-20)         | Nolan        | —                      | a recalcular         | 3.059    |
+| 67       | Final (novo rascunho 2026-12-20)    | Kate         | —                      | a recalcular         | 2.395    |
+| 68       | Final (ex-67, rascunho 2026-12-20)  | Mário        | —                      | a recalcular         | 2.067    |
+| epílogo  | Imagem Final (inferido)             | Nolan e Kate | —                      | a recalcular         | 894      |
+
+> **Atualização 2026-12-20 — expansão da batalha do clímax (`caps. 65–68`).** O clímax passa a quatro capítulos alternados (`65 Kate → 66 Nolan → 67 Kate [novo] → 68 Mário [ex-67]`), totalizando **10.476 palavras** nos quatro rascunhos (`65`: 2.955; `66`: 3.059; `67`: 2.395; `68`: 2.067). Ver `decisoes/2026-12-20-expansao-batalha-climax-65-68.md`.
 
 > **Atualização 2026-12-19 — Mini-INGEST do Interlúdio.** Contagem por tokens separados por espaço: Interlúdio (Mário + Layla), **2.059 palavras** (acumulado direto `prólogo–38 + interlúdio`: **98.696 palavras / ~71,8%** na régua de 137.500), fecha em **decisão** nas duas metades e cortes **A / C** (Mário segue descendo pelo cascalho atrás dos outros e dos gemidos; Layla decide encontrar o diário antes que Nolan volte; próximo capítulo: `39`, Mário na descida da ravina).
 
