@@ -58,10 +58,10 @@ Ver timeline visual completa em [visuais/layla.md](/visuais/layla.md).
 - Enfrenta Nolan com deboche — sabe que ele não pode matá-la
   _Atualizado a cada INGEST de capítulo._
 
-### Interlúdio — Sala de Colunas (rascunho, 2026-12-19)
+### Interlúdio — A Fenda e a Sala de Colunas (Mini-INGEST, 2026-12-19)
 
-- **POV na segunda metade do Interlúdio:** serve vinho fervido ao rei na sala de colunas durante o Lamento da Fortaleza; presencia Genocydo e Benjamim descartarem o quarto falso *Souhma* (tanoeiro de Ilton trazido por mercenários da Sociedade dos Lâminas) para o Poço das Correntes.
-- **Pistas e cânone:** ao entregar a taça, nota o calor seco anormal na pele do rei (*"Doença nenhuma queima desse jeito"*, cala por sobrevivência); reconhece o brasão dos Guenayer na carta de Nolan vinda de Tronk amassada e jogada no piso; testemunha Benjamim apresentar o pergaminho da cessão aos Clãs (*"Mais uma condição para a sua apoteose"*) e Genocydo assiná-lo sem passar pelo Conselho, mandando levar a Koda Deltëra só para o selo.
+- **POV na segunda metade do Interlúdio (`L17–L105`):** serve vinho fervido ao rei na sala de colunas durante o Lamento da Fortaleza; presencia Genocydo e Benjamim descartarem o quarto falso *Souhma* (consertador de barris de Ilton trazido por mercenários da Sociedade dos Lâminas) para queimar em Gerikhad.
+- **Pistas e cânone:** ao entregar a taça, nota o calor firme e constante nos dedos do rei mesmo quando a febre baixa (`"Febre nenhuma fica acesa o tempo todo"`, cala por sobrevivência); reconhece Gan Orthov (antigo escudeiro do Juiz, agora de púrpura junto a Cressadar) e o brasão dos Guenayer na carta de Nolan vinda de Tronk amassada e jogada no piso; testemunha Benjamim apresentar o pergaminho da cessão aos Clãs (`"Mais uma condição para a sua apoteose"`) e Genocydo assiná-lo sem passar pelo Conselho, mandando levar a `"o velho Deltëra"` só para o selo. Fecha decidindo encontrar o diário antes que Nolan volte para cobrar a dívida do palacete (`cap. 10`).
 
 ### Capítulo 49 (cena no jardim do palacete, 2026-11-20) (reescrita pelo autor no PR #20)
 

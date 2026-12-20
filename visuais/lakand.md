@@ -209,6 +209,7 @@ timestamp: 2026-12-07T12:00:00-03:00
 - Cap. 35: orelhas curtas voltadas para o abrigo; caninos à mostra na irritação; silêncio ao fim.
 - Cap. 36: a menina toca o antebraço cabeludo; orelhas curtas; olhos amarelos; cicatrizes na testa.
 - Cap. 38: chega pelo norte, abre caminho a unhadas e empurrões.
+- **Interlúdio — A Fenda e a Sala de Colunas (Mini-INGEST, 2026-12-19):** visto como `"vulto escuro"` descendo o cascalho logo atrás de Kate rumo à curva da trilha (forma não especificada na linha).
 
 ## Capítulos 51 a 53 (Mini-INGEST, 2026-12-03)
 

@@ -139,6 +139,10 @@ timestamp: 2026-11-25T13:34:00-03:00
 - **Iluminação**: subida e observação da Mina durante o dia; o texto não fixa
   a iluminação da refeição.
 
+## Interlúdio — A Fenda e a Sala de Colunas (Mini-INGEST, 2026-12-19)
+
+- _Não aparece._ Presente apenas pela carta vinda de Tronk com o brasão dos Guenayer e sinete de cera vermelha partido ao meio (`L73–L81`), amassada e jogada no mármore pelo rei.
+
 ## Capítulo 40 — A Ruína e o Rumo
 
 - **Vestimenta**: casaco preto coberto de poeira, gola salpicada de sangue alheio, corte fino na têmpora; insígnia do Conselho e anel de sinete dos Guenayer escondidos no forro ao chegar aos arredores de Gus (cap. 40).
