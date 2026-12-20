@@ -23,6 +23,11 @@ timestamp: 2026-12-01T12:00:00-03:00
 
 - _Não aparece_
 
+## Interlúdio — A Fenda e a Sala de Colunas (Mini-INGEST, 2026-12-19)
+
+- **Postura e acessórios:** aos pés do estrado na sala de colunas segurando um jarro de prata contra o quadril; sobe dois degraus sem barulho e serve a taça de vinho fervido ao rei com as duas mãos; mantém o rosto impassível, baixa os olhos cor de âmbar para a barra dourada das vestes de Genocydo e recua até a sombra da primeira coluna, apertando a alça fria do jarro.
+- **Fundo:** sala de colunas do Castelo de Quartzo ao entardecer, durante o Lamento da Fortaleza; sangue escurecendo no mármore e bola de papel da carta de Nolan ao piso.
+
 ## Capítulo 49 — Juleen (Mini-INGEST, 2026-11-21)
 
 - Roupas: não descritas; descalça, com as sandálias ao lado.

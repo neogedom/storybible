@@ -63,6 +63,7 @@ Todas as entradas abaixo são documentos OKF com frontmatter YAML.
 - [Capítulo 31 — Uma Noite](capitulos/capitulo-31.md) — Mário POV (planejado): o corte do podre, a destilação da água do lodo, a revelação ("De onde você veio") e o preço — a água cobra memória.
 - [Capítulo 32 — A Estrada e a Mentira](capitulos/capitulo-32.md) — Kate POV: a arregimentação na estrada, o treino andando, o encanamento (conta de dívida), a chegada **depois da conta paga**, e a mentira na cara do Mário ("São gente que ouviu falar de você").
 - [Capítulo 33 — A Mina como lugar](capitulos/capitulo-33.md) — Nolan POV: sobe pelo Espinhaço (sem água, sem raiz — o canal não abre); vê a Mina de longe; **compra informação**; conhece **Uorier**, o lorde que sente a pedra e tem medo. Fecho: a pergunta moral no ar.
+- [Interlúdio — A Fenda e a Sala de Colunas](capitulos/interludio.md) — Mário + Layla POV (Dia 61, ponte Parte I → II): Mário processa o desabamento da Mina antes de descer a ravina; Layla testemunha o quarto falso *souhma* (Sociedade dos Lâminas, Ilton), o descarte da carta de Tronk e a assinatura da cessão aos Clãs sob condução de Benjamim.
 - [Capítulo 63 — Sabotagens e Portão Sul](capitulos/capitulo-63.md) — Nolan POV: recebe relatório da Torre do Cran, liga Koda e os engenheiros da Mina a Alavria tarde demais e é expulso do Portão Sul por Valinor na primeira badalada do meio-dia. *(Fichas dos caps. 34–55, 57 e 59 em `capitulos/`; caps. 56, 58 e 60–62 aguardam Mini-INGEST.)*
 
 **Cortados (não entraram):**
@@ -115,6 +116,7 @@ Todas as entradas abaixo são documentos OKF com frontmatter YAML.
 - [Terbs](conceitos/terbs.md) — Elohim da Corrupção/Apoteose.
 - [Hícse](conceitos/hicse.md) — Serva aprisionada dentro de Gaviorn'l, cujo vazamento Kate sente.
 - [Clãs de Sangue](conceitos/clas-de-sangue.md) — Povos tribais antigos, dispersos por Ornick; vários clãs vivem nas Montanhas Esquecidas e veneram Hícse.
+- [Sociedade dos Lâminas](conceitos/sociedade-dos-laminas.md) — Irmandade cinzenta de mercenários de estrada, caçadores de recompensa e matadores de aluguel (`cap. 7:87`, Interlúdio `L23`).
 - [Lordes Defuntos](conceitos/lordes-defuntos.md) — Sociedade vampírica. Filhos de Khaine, era de ouro sob Gondor, Comunidade sobrevivente.
 - [Renath](conceitos/renath.md) — Elohim patrono de Alavria, servo comissionado de Marduk.
 - [O Sinal de Vonos](conceitos/sinal-de-vonos.md) — O oráculo que auditava a realidade de Ornick.
