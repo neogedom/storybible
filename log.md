@@ -4,6 +4,10 @@
 
 - **Mini-INGEST do Interlúdio — A Fenda e a Sala de Colunas** (Mário + Layla, Dia 61, **2.059 palavras**, `~71,8%` direto prólogo–38 + interlúdio, fecha em decisão / cortes **A / C**): criados [capitulos/interludio.md](capitulos/interludio.md) e [conceitos/sociedade-dos-laminas.md](conceitos/sociedade-dos-laminas.md) (grafia masculina de `7:87`, pendência `#41`); atualizados `visuais/{mario,kate,lakand,layla,genocydo,benjamim,nolan,koda}.md`, [personagens/layla.md](personagens/layla.md), [conceitos/lexico-por-pov.md](conceitos/lexico-por-pov.md), [temas/esquema-l1.md](temas/esquema-l1.md), [temas/cronologia-l1.md](temas/cronologia-l1.md), [temas/sementes.md](temas/sementes.md) (`#29`, `#33`) e [index.md](index.md). *(Gatilho de checkpoint já aberto desde o cap. 46.)*
 
+## 2026-12-19 (decisão — retorno das luas azuis em Gerikhad)
+
+- **Criado [decisoes/2026-12-19-luas-azuis-retornam-na-intervencao-divina.md](decisoes/2026-12-19-luas-azuis-retornam-na-intervencao-divina.md):** Tristan e Nevëilla seguem azuis até o Dia 109 (mantendo `interludio.md:89` no PR `#53` e `cap. 43:3`) e voltam ao prata na noite seguinte à intervenção divina contra Alavria (`cap. 67`), e não na Coroação Feia. Atualizados [conceitos/cosmologia.md](conceitos/cosmologia.md), [insights/l1-epilogo-orval-e-piet-sinal-e-esta-consumado.md](insights/l1-epilogo-orval-e-piet-sinal-e-esta-consumado.md) e [index.md](index.md).
+
 ## 2026-12-19 (decisão e rascunho — Interlúdio duplo, beta PT-BR e nomes)
 
 - **Criado `Livro/Livro 1/interludio.md` (1.889 palavras, rascunho a revisar):** Interlúdio duplo após o cap. 38 (**Parte 1:** coda de Mário na boca da ravina; **Parte 2:** Layla na sala de colunas — falso *Souhma*, descarte da carta de Nolan e assinatura da cessão aos Clãs sob condução de Benjamim). Preserva 1 POV por capítulo numerado e a simetria Prólogo ↔ Epílogo.
