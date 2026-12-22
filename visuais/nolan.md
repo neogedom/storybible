@@ -249,6 +249,10 @@ timestamp: 2026-11-25T13:34:00-03:00
 - **Sinais físicos:** pontada seca no nariz e garganta arranhada pelo ar seco da janela; rosto enrijece sem baixar o queixo diante de Valinor; mão direita treme visivelmente sob o arco de pedra da rampa sem que ele tente disfarçar.
 - **Postura e fundo:** sentado à mesa de carvalho escuro no gabinete (autos amarrados com barbante cinzento à esquerda, tinteiro de bronze e estopa à direita, relógio de água pingando no canto) → desce a escadaria e a ladeira do flanco sul sob vento gelado → pátio de pedra entre as duas torres do Portão Sul → recua sob o arco de pedra da rampa enquanto bate a primeira badalada do meio-dia.
 
+## Capítulo 64 — O Hino em Gerikhad (Mini-INGEST, 2026-12-21)
+
+- _Não aparece._ (Citado por Mário em `L19`: *"Não tinha as leis de Nolan para protegê-lo."*)
+
 ## Histórico por Capítulo
 
 <!-- Atualizado a cada INGEST de capítulo -->

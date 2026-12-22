@@ -1,5 +1,11 @@
 # Log de Atualizações
 
+## 2026-12-21 (ingest — Mini-INGEST do cap. 64, O Hino em Gerikhad)
+
+- **Criado [capitulos/capitulo-64.md](capitulos/capitulo-64.md):** Dia 109, meio-dia na Praça de Gerikhad (POV Mário; **1.442 palavras**; acumulado direto `0–64 + interlúdio`: **157.344 / ~114,4%**; sem interlúdio: **155.285 / ~112,9%** na régua de 137.500; pós-merge do `Livro#55`, commit `bf06ee3`). Fronteira: fecha em **decisão com desastre imediato**, corte **A / C** (Mário recusa a barganha e nomeia Kraviam; Genocydo ordena queimar os olhos dele; próximo: `cap. 65`, Kate).
+- **Visuais atualizados:** estado de [visuais/mario.md](visuais/mario.md) (queimadura no ombro esquerdo), [visuais/genocydo.md](visuais/genocydo.md), [visuais/benjamim.md](visuais/benjamim.md) e [visuais/mathias.md](visuais/mathias.md); ausência registrada (`_não aparece_`) em [visuais/valinor.md](visuais/valinor.md), [visuais/kate.md](visuais/kate.md), [visuais/lakand.md](visuais/lakand.md) e [visuais/nolan.md](visuais/nolan.md).
+- **Esquema e índice:** atualizados [temas/esquema-l1.md](temas/esquema-l1.md) (linha `64` + nota de atualização) e [index.md](index.md). *(Gatilho de checkpoint já aberto desde o cap. 46.)*
+
 ## 2026-12-19 (Interlúdio, Mini-INGEST pós-PR #53)
 
 - **Mini-INGEST do Interlúdio — A Fenda e a Sala de Colunas** (Mário + Layla, Dia 61, **2.059 palavras**, `~71,8%` direto prólogo–38 + interlúdio, fecha em decisão / cortes **A / C**): criados [capitulos/interludio.md](capitulos/interludio.md) e [conceitos/sociedade-dos-laminas.md](conceitos/sociedade-dos-laminas.md) (grafia masculina de `7:87`, pendência `#41`); atualizados `visuais/{mario,kate,lakand,layla,genocydo,benjamim,nolan,koda}.md`, [personagens/layla.md](personagens/layla.md), [conceitos/lexico-por-pov.md](conceitos/lexico-por-pov.md), [temas/esquema-l1.md](temas/esquema-l1.md), [temas/cronologia-l1.md](temas/cronologia-l1.md), [temas/sementes.md](temas/sementes.md) (`#29`, `#33`) e [index.md](index.md). *(Gatilho de checkpoint já aberto desde o cap. 46.)*

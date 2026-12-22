@@ -29,3 +29,7 @@ timestamp: 2026-11-14T23:00:00-03:00
 
 - **Aparência e acessórios:** sem elmo; rosto marcado sob as sobrancelhas brancas; farda militar dos Espadas da Lei com a mão esquerda sobre o punho da espada; segura na mão direita as duas tiras dobradas do relatório da Torre do Cran e ergue um dedo sobre os papéis sem reabri-los.
 - **Postura e fundo:** no centro do pátio de pedra entre as duas torres do Portão Sul, diante da linha de uma dúzia de Espadas da Lei de manto vermelho ao vento; dá um passo curto à frente falando baixo e seco com Nolan; ergue o queixo para dois soldados o retirarem e volta para o centro do pátio junto à grade fechada, mantendo as costas rígidas à badalada do meio-dia.
+
+## Capítulo 64 — O Hino em Gerikhad (Mini-INGEST, 2026-12-21)
+
+- _Não aparece._ (Está no Portão Sul conforme o `cap. 63`; mencionado apenas indiretamente em `L47`, sobre o homem que comandava os Espadas da Lei no lugar dele.)

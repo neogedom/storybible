@@ -283,3 +283,4 @@ timestamp: 2026-07-24T12:00:00-03:00
 - **Capítulo 57 — A Galeria (Mini-INGEST, 2026-12-09):** botas de caça e casaco molhados pela água fétida e pingos do teto na galeria das tinturarias; adaga na mão sob a guarita, depois limpa na calça do guarda morto e guardada na bainha; testa franzida ao ver o guarda desnutrido; leva o dedo aos lábios antes de sinalizar para os artífices.
 - **Capítulo 59 — O Depoimento (Mini-INGEST, 2026-12-12):** não aparece.
 - **Capítulo 63 — Sabotagens e Portão Sul (Mini-INGEST, 2026-12-18):** _não aparece._ Citada por Nolan ao deduzir que os artífices já atravessaram o rio (`L25`, `L59`); está sob a praça na mesma primeira badalada do meio-dia (`cap. 62:73`).
+- **Capítulo 64 — O Hino em Gerikhad (Mini-INGEST, 2026-12-21):** _não aparece._ Recordada por Mário em `L19` como quem o guardara na estrada até a Mina.
