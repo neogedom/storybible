@@ -61,6 +61,10 @@ timestamp: 2026-07-24T12:00:00-03:00
 
 - **Postura e acessórios:** atrás do trono, contém Genocydo pelo ombro e pela manga do manto com rosto impassível; depois toma o turíbulo de prata da mão de um dos dois clérigos de túnica púrpura e desce os degraus do estrado à frente deles e dos guardas reais para conduzir Mário ao Garfo.
 
+## Capítulo 64 — O Hino em Gerikhad (Mini-INGEST, 2026-12-21)
+
+- **Postura e acessórios:** ao lado de Genocydo no alto da tribuna real, segura o incensário imóvel com a mão magra apoiada na borda da pedra.
+
 ## Histórico por Capítulo
 
 <!-- Atualizado a cada INGEST de capítulo -->

@@ -65,6 +65,7 @@ Todas as entradas abaixo são documentos OKF com frontmatter YAML.
 - [Capítulo 33 — A Mina como lugar](capitulos/capitulo-33.md) — Nolan POV: sobe pelo Espinhaço (sem água, sem raiz — o canal não abre); vê a Mina de longe; **compra informação**; conhece **Uorier**, o lorde que sente a pedra e tem medo. Fecho: a pergunta moral no ar.
 - [Interlúdio — A Fenda e a Sala de Colunas](capitulos/interludio.md) — Mário + Layla POV (Dia 61, ponte Parte I → II): Mário processa o desabamento da Mina antes de descer a ravina; Layla testemunha o quarto falso *souhma* (Sociedade dos Lâminas, Ilton), o descarte da carta de Tronk e a assinatura da cessão aos Clãs sob condução de Benjamim.
 - [Capítulo 63 — Sabotagens e Portão Sul](capitulos/capitulo-63.md) — Nolan POV: recebe relatório da Torre do Cran, liga Koda e os engenheiros da Mina a Alavria tarde demais e é expulso do Portão Sul por Valinor na primeira badalada do meio-dia. *(Fichas dos caps. 34–55, 57 e 59 em `capitulos/`; caps. 56, 58 e 60–62 aguardam Mini-INGEST.)*
+- [Capítulo 64 — O Hino em Gerikhad](capitulos/capitulo-64.md) — Mário POV: quase 24 h no Garfo, entrega o controle a Deus diante da tenaz; Gunad entoa o hino em ornickenho, a Voz fala em meio à queimadura e Mário recusa a barganha nomeando Kraviam.
 
 **Cortados (não entraram):**
 

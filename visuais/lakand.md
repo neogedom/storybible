@@ -221,6 +221,7 @@ timestamp: 2026-12-07T12:00:00-03:00
 - **Capítulo 57 — A Galeria (Mini-INGEST, 2026-12-09):** inicia em forma híbrida (focinho erguido, garra esquerda, pelo cinzento nos braços e costas, palmas manchadas de ferrugem molhada, olhos amarelos, ventas, fala grave/rosnada); na fresta de meio metro da grade, agacha-se na lama e muda para forma plena de lobo (quatro patas, sem falas após a mudança), caindo sobre o segundo guarda e fechando a mandíbula na garganta.
 - **Capítulo 59 — O Depoimento (Mini-INGEST, 2026-12-12):** _não aparece._ (Em campo com Kate e os artífices.)
 - **Capítulo 63 — Sabotagens e Portão Sul (Mini-INGEST, 2026-12-18):** _não aparece._ (Na cisterna com Kate à primeira badalada do meio-dia.)
+- **Capítulo 64 — O Hino em Gerikhad (Mini-INGEST, 2026-12-21):** _não aparece._ Recordado por Mário em `L19` como quem o guardara na estrada até a Mina.
 
 ## Marcadores de forma e leitura do rascunho dos caps. 57 a 66 e epílogo (2026-12-07)
 

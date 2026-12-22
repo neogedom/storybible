@@ -71,6 +71,10 @@ timestamp: 2026-07-24T12:00:00-03:00
 
 - _Não aparece._ (Na tribuna da Praça de Gerikhad em paralelo ao final do capítulo; citado na fala de Nolan sobre tirar o forasteiro de suas mãos.)
 
+## Capítulo 64 — O Hino em Gerikhad (Mini-INGEST, 2026-12-21)
+
+- **Estado e sinais físicos:** no alto da tribuna real, debruçado quase todo sobre o parapeito de mármore; respiração ofegante, queixo manchado de sangue escuro, olhos arregalados de raiva, voz falhando na garganta; ao ouvir `"Kraviam"`, contrai o rosto como se levasse um golpe, recua dois passos batendo as costas no encosto da cadeira e avança de novo com cuspe escuro escorrendo pela boca rachada.
+
 ## Histórico por Capítulo
 
 <!-- Atualizado a cada INGEST de capítulo -->
