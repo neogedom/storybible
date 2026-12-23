@@ -882,3 +882,13 @@
   6. *(Já encaminhados no cânone: **Piet Brö** volta no `epílogo`, **Mira** segue com Saboc, **Charles** fica para o L2 e o **rapaz curado dos Clãs** do `cap. 47` resgata Gunad no `cap. 68`.)*
 - **Alerta de guardrail:** manter a disciplina estrita de POV (Mário não conhece Gan Orthov; em `61:17` só reconhece Layla visualmente sem nome); não transformar reaparições em coincidência arrumada (Risco 5).
 
+### 2026-12-22: Comportamento da brasa de Kate após a soltura de Hícse e no L2 (`c65-33`)
+
+- **Data**: 2026-12-22
+- **Ideia (uma linha)**: Definir de forma explícita a mecânica da brasa na nuca de Kate depois que Hícse foi solta (`cap. 30`) e apagada (`cap. 45:50`) — inclusive para o L2 e para `epilogo.md:41` (`"pressão antiga"`).
+- **Capítulos afetados**: `epilogo.md:41` (congelamento L1); L2 (arco de Kate e coalizão/confronto com Hícse).
+- **Status**: capturada (origem: nota do autor em `c65-33`, Rodada 65).
+- **Destino**: L2 e revisão do epílogo (no `cap. 65`, a adição de brasa foi rejeitada e a nota removida).
+- **Relação com o cânone**: `conceitos/hicse.md:79–81` (a brasa nasce na falha do Sinal, **não sobe quando Kate mata**, sobe quando ela vê alguém matar por causa dela); `capitulo6.md:217` (ao matar o xamã que criava rampillas, a brasa *diminuiu/amansou*, `"como se a violência tivesse sido um analgésico, não a cura"`); `capitulo35.md:101` (quando ordena o homem a matar o rampilla, a brasa arde com `"voracidade súbita"`); `capitulo45.md:50` (`"apagou-se de repente. No lugar dela sobrou um frio oco"`).
+- **Pergunta aberta:** no L2, a brasa segue apagada enquanto Kate não comanda mortes em nome da vingança/Hícse, ou reacende diante de gatilhos específicos da aliança de Hícse?
+

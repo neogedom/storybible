@@ -6,6 +6,11 @@
 - **Visuais atualizados:** estado de [visuais/kate.md](visuais/kate.md), [visuais/mario.md](visuais/mario.md), [visuais/lakand.md](visuais/lakand.md), [visuais/decian.md](visuais/decian.md), [visuais/mathias.md](visuais/mathias.md), [visuais/benjamim.md](visuais/benjamim.md) e [visuais/genocydo.md](visuais/genocydo.md); ausência registrada (`_não aparece_`) em [visuais/valinor.md](visuais/valinor.md) e [visuais/nolan.md](visuais/nolan.md).
 - **Canon/léxico, esquema e índice:** corrigido `"caverna de Saramant"` → `"caverna ao norte de Tronk"` em [personagens/mario.md](personagens/mario.md) (`L315`); atualizados [conceitos/lexico-por-pov.md](conceitos/lexico-por-pov.md) (trocas de Kate na Rodada 65), [temas/esquema-l1.md](temas/esquema-l1.md) (linha `65` + nota) e [index.md](index.md). *(Gatilho de checkpoint aberto desde o cap. 46.)*
 
+## 2026-12-22 (Rodada 65 — rejeição `c65-33` e dúvida de regra da brasa de Hícse)
+
+- **Rejeitado (`c65-33`, `Livro 1/capitulo65.md`):** não inserir subida da brasa de Hícse durante o combate de Kate em `L65–L70` — conforme [conceitos/hicse.md](conceitos/hicse.md) (`L79–L81`), a brasa não sobe quando Kate mata (`capitulo6.md:217` amansou ao matar o xamã; `capitulo35.md:101` subiu quando ela ordenou outro a matar) e apagou-se em `capitulo45.md:50`. Nota `(* ...)` removida no PR da Rodada 65.
+- **Capturado em [insights/_inbox.md](insights/_inbox.md):** pedido do autor (`c65-33`) para definir explicitamente como a brasa de Kate se comporta após a libertação de Hícse (`cap. 30`), inclusive para o L2 (e `epilogo.md:41`).
+
 ## 2026-12-21 (ingest — Mini-INGEST do cap. 64, O Hino em Gerikhad)
 
 - **Criado [capitulos/capitulo-64.md](capitulos/capitulo-64.md):** Dia 109, meio-dia na Praça de Gerikhad (POV Mário; **1.442 palavras**; acumulado direto `0–64 + interlúdio`: **157.344 / ~114,4%**; sem interlúdio: **155.285 / ~112,9%** na régua de 137.500; pós-merge do `Livro#55`, commit `bf06ee3`). Fronteira: fecha em **decisão com desastre imediato**, corte **A / C** (Mário recusa a barganha e nomeia Kraviam; Genocydo ordena queimar os olhos dele; próximo: `cap. 65`, Kate).
