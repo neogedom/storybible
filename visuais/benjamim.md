@@ -65,6 +65,10 @@ timestamp: 2026-07-24T12:00:00-03:00
 
 - **Postura e acessórios:** ao lado de Genocydo no alto da tribuna real, segura o incensário imóvel com a mão magra apoiada na borda da pedra.
 
+## Capítulo 65 — O Resgate em Gerikhad e a Invasão (Mini-INGEST, 2026-12-23)
+
+- **Postura e acessórios:** de seda púrpura ao lado de Genocydo na tribuna, inclinado para a frente com as mãos ossudas recolhidas nas mangas e o incensário de prata sem erguer; olhos miúdos fixos em Kate por duas respirações calmas antes de dar um passo para trás e sumir atrás da cortina carmesim da galeria (`L119`).
+
 ## Histórico por Capítulo
 
 <!-- Atualizado a cada INGEST de capítulo -->

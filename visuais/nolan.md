@@ -253,6 +253,10 @@ timestamp: 2026-11-25T13:34:00-03:00
 
 - _Não aparece._ (Citado por Mário em `L19`: *"Não tinha as leis de Nolan para protegê-lo."*)
 
+## Capítulo 65 — O Resgate em Gerikhad e a Invasão (Mini-INGEST, 2026-12-23)
+
+- _Não aparece._ (Sob o arco da rampa do Portão Sul conforme `cap. 63`; no `cap. 65`, Mathias é referido por Kate apenas como `"o homem do juiz"` em `L83`.)
+
 ## Histórico por Capítulo
 
 <!-- Atualizado a cada INGEST de capítulo -->
