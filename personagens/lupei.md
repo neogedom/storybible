@@ -46,6 +46,7 @@ Evangelho autêntico — e vê Mário traí-lo.
 - **L1**:
   - Cap. 14: participa do Conselho secreto. Traz a informação do Souhma real entre os daërunmeges.
   - Cap. 41 e 46: em Gus; confronta Nolan na sala de traçagem e precisa retornar à capital para a Grande Assembleia (`cap. 58`).
+  - Cap. 66 (decisão de 2026-12-20): na queda do castelo, tenta proteger [Elysia](elysia.md) usando uma Marca leviantar pequena, falha diante dos virotes alavrianos, vê a baroa morrer e escapa por uma porta lateral com olhar amargo na direção de Nolan.
 - **L2**: Percebe a contradição de Mário → funda o Remanescente
 - **Conflito com Piet**: Piet quer convencer; Lupe'i sabe que é inútil.
 

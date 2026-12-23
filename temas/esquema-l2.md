@@ -37,6 +37,17 @@ disfarçado de responsabilidade.
   Nolan e os burocratas do Estado acompanham o processo de perto. É a partir
   dessa cátedra de tradução que Nolan explorará as ambiguidades do vocabulário
   ornickenho para aparelhar as Escrituras a serviço da coerção imperial.
+- **As Baronias sem Barão (decisão 2026-12-20, Semente `#37`):**
+  Mário herda a coroa com múltiplas baronias vagas ou em colapso — **Devour**
+  (Saramant), **Gwill Uorier** (Mina de Quartzo) e **Elysia** (Cerdän, morta no
+  `cap. 66`), além do assento cassado de Gus e do sumiço de Koda. A urgência
+  de resolver sucessão e abastecimento dessas terras abre espaço para Nolan
+  centralizar poder no Estado.
+- **Nolan e Ossan em segredo (decisão 2026-12-20, Sementes `#7`, `#13`, `#16`):**
+  Dado como morto no pátio leste no `cap. 66` do L1, **Ossan d'Tirath**
+  sobreviveu ferido e é mantido escondido por Nolan. Os dois tentam **recriar
+  rampillas em segredo** para dar a Nolan um exército (o que exige hospedeiros
+  humanos vivos — a ironia sombria da Segregação).
 
 ## STC: Tema Declarado (O Veneno das Escrituras)
 

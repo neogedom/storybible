@@ -64,6 +64,7 @@ Ver timeline visual completa em [visuais/benjamim.md](/visuais/benjamim.md).
    2026-11-13: o pacto continua de pé e é distinto do contrato dos Clãs, que
    Genocydo assinou com Benjamim como intermediário
 8. **Caps. 49 e 53 (2026-11-20):** o Templo de Vonos prepara "óleo de unção para a Festa da Poda", que Nuh chama de "a tal apoteose" (cap. 49); Benjamim unta o peito do rei com bálsamos negros de Plyshar (cap. 53) e recebe óleos e resinas pagos pela Coroa (cap. 48). **Não é o mandante de Juleen** (decisão do autor, 2026-11-20: é Koda); Nolan o inclui entre os suspeitos no cap. 49.
+9. **Caps. 65–66 (decisão de 2026-12-20):** no `cap. 65`, encara Kate da tribuna e recua por trás da cortina carmesim antes do estouro do Portão Sul; no `cap. 66`, escapa pela porta estreita de serviço da galeria atrás da tribuna abandonando Genocydo e os próprios acólitos locais — incluindo **Gan Orthov** (`7:3`, `48:135`, `58:73`).
 
 ### Livro 2
 
