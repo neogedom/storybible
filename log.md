@@ -1,5 +1,17 @@
 # Log de Atualizações
 
+## 2026-12-23 (ingest — Mini-INGEST do cap. 65, O Resgate em Gerikhad e a Invasão)
+
+- **Criado [capitulos/capitulo-65.md](capitulos/capitulo-65.md):** Dia 109, meio-dia na Praça de Gerikhad (POV Kate; **2.933 palavras**; acumulado direto `0–65 + interlúdio`: **160.276 / ~116,6%**; sem interlúdio: **158.217 / ~115,1%** na régua de 137.500; pós-merge de `Livro#56` e `Livro#57`, commit `195aaf7`). Fronteira: fecha em **desastre com cerco consumado**, corte **A / C** (Portão Sul travado e parede de escudos verde-escura na boca da praça; cisterna na mira das sacadas; próximo: `cap. 66`, Nolan).
+- **Visuais atualizados:** estado de [visuais/kate.md](visuais/kate.md), [visuais/mario.md](visuais/mario.md), [visuais/lakand.md](visuais/lakand.md), [visuais/decian.md](visuais/decian.md), [visuais/mathias.md](visuais/mathias.md), [visuais/benjamim.md](visuais/benjamim.md) e [visuais/genocydo.md](visuais/genocydo.md); ausência registrada (`_não aparece_`) em [visuais/valinor.md](visuais/valinor.md) e [visuais/nolan.md](visuais/nolan.md).
+- **Canon/léxico, esquema e índice:** corrigido `"caverna de Saramant"` → `"caverna ao norte de Tronk"` em [personagens/mario.md](personagens/mario.md) (`L315`); atualizados [conceitos/lexico-por-pov.md](conceitos/lexico-por-pov.md) (trocas de Kate na Rodada 65), [temas/esquema-l1.md](temas/esquema-l1.md) (linha `65` + nota) e [index.md](index.md). *(Gatilho de checkpoint aberto desde o cap. 46.)*
+
+## 2026-12-21 (ingest — Mini-INGEST do cap. 64, O Hino em Gerikhad)
+
+- **Criado [capitulos/capitulo-64.md](capitulos/capitulo-64.md):** Dia 109, meio-dia na Praça de Gerikhad (POV Mário; **1.442 palavras**; acumulado direto `0–64 + interlúdio`: **157.344 / ~114,4%**; sem interlúdio: **155.285 / ~112,9%** na régua de 137.500; pós-merge do `Livro#55`, commit `bf06ee3`). Fronteira: fecha em **decisão com desastre imediato**, corte **A / C** (Mário recusa a barganha e nomeia Kraviam; Genocydo ordena queimar os olhos dele; próximo: `cap. 65`, Kate).
+- **Visuais atualizados:** estado de [visuais/mario.md](visuais/mario.md) (queimadura no ombro esquerdo), [visuais/genocydo.md](visuais/genocydo.md), [visuais/benjamim.md](visuais/benjamim.md) e [visuais/mathias.md](visuais/mathias.md); ausência registrada (`_não aparece_`) em [visuais/valinor.md](visuais/valinor.md), [visuais/kate.md](visuais/kate.md), [visuais/lakand.md](visuais/lakand.md) e [visuais/nolan.md](visuais/nolan.md).
+- **Esquema e índice:** atualizados [temas/esquema-l1.md](temas/esquema-l1.md) (linha `64` + nota de atualização) e [index.md](index.md). *(Gatilho de checkpoint já aberto desde o cap. 46.)*
+
 ## 2026-12-20 (decisão e rascunhos — expansão da batalha do clímax: caps. 65–68)
 
 - **Criado [decisoes/2026-12-20-expansao-batalha-climax-65-68.md](decisoes/2026-12-20-expansao-batalha-climax-65-68.md):** formaliza o clímax em quatro capítulos alternados (**`65 Kate → 66 Nolan → 67 Kate [novo] → 68 Mário [ex-67]`**), a insuficiência dos leviantares metropolitanos comuns vs. Espadas da Lei treinados, a missão de Decian no `65`, a falsa morte de Ossan no pátio leste (`66`, mantido escondido por Nolan no L2 para recriar rampillas), a vitória tática custosa de Mathias (`67`) antes do vão (`68`), o resgate de Gunad pelo rapaz curado dos Clãs (`cap. 47`, visto por Mário no `68`), as mortes de **Elysia** (`66`) e do **artífice de avental chamuscado** (`67`), e a crise das **Baronias sem Barão** no L2 (nova **Semente `#37`**).
