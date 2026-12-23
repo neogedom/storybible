@@ -732,11 +732,11 @@
 
 **Perguntas ao autor**
 
-1. Mathias é a perda principal (confirmar), ou fica uma das alternativas da tabela?
-2. Que ato custa a Mathias na virada (caps. 60 a 62), e onde ele está (o cordão das Espadas da Lei)?
+1. ~~Mathias é a perda principal (confirmar), ou fica uma das alternativas da tabela?~~ **Decidido (2026-12-20):** confirmado — Mathias conquista uma vitória tática custosa no novo `cap. 67` (Kate) e morre no vão do novo `cap. 68` (Mário, ex-67) sem atrasar o machado; ver `decisoes/2026-12-20-expansao-batalha-climax-65-68.md`.
+2. ~~Que ato custa a Mathias na virada (caps. 60 a 62), e onde ele está (o cordão das Espadas da Lei)?~~ **Decidido e aplicado:** Ato 1 (`61:53–57`), Ato 2 (`62:41–53`) e brecha no cordão (`65`).
 3. Nolan descobre como Mathias morreu (epílogo ou L2), ou nunca?
-4. ~~Genocydo morre na praça (e a morte sai do cap. 65), à parte da escolha acima?~~ **Decidido (2026-12-14):** Opção 1 — morre **em cena e em tempo real** no POV de Nolan no novo `cap. 66` (`ex-65`), na galeria/antecâmara logo atrás da tribuna, morto por infiltrados da Mina vindos com Kate que Nolan reconhece da sala de traçagem de Gus (`cap. 46:131`); ver `decisoes/2026-12-14-morte-genocydo-em-cena-pov-nolan.md`.
-5. Mário reage à morte antes da coroa, e quanto do cap. 66 vai para isso?
+4. ~~Genocydo morre na praça (e a morte sai do cap. 65), à parte da escolha acima?~~ **Decidido (2026-12-14):** Opção 1 — morre **em cena e em tempo real** no POV de Nolan no `cap. 66` (`ex-65`), na galeria/antecâmara logo atrás da tribuna, morto por infiltrados da Mina vindos com Kate que Nolan reconhece da sala de traçagem de Gus (`cap. 46:131`); ver `decisoes/2026-12-14-morte-genocydo-em-cena-pov-nolan.md`.
+5. Mário reage à morte antes da coroa, e quanto do cap. 68 vai para isso?
 6. Chamar o `consultor-teologico` para conferir as bases abaixo?
 
 **Bases bíblicas e confessionais citadas (de memória, a conferir fora da sessão):** Confissão de Westminster V.3 (Deus age por meios, mas é livre para agir sem eles, acima deles ou contra eles); Dn 3:17-18 ("se não"); Hb 11:35-38 (alguns foram livrados, outros não aceitaram o livramento); Mt 27:42 ("desça da cruz"); Jo 6:15 (Jesus se retira para não ser feito rei); Mt 4:8-9; 2 Rs 19:35 e 2 Cr 20 (Senaqueribe e Josafá). A palavra de Hb 11:35 na ARA é "livramento", e na conversa da avaliação saiu "resgate".
@@ -871,16 +871,16 @@
 - **Data**: 2026-12-14
 - **Ideia (uma linha)**: Dar continuidade coerente aos personagens nomeados no L1 que desaparecem antes do clímax, mantendo o foco do POV e sem forçar coincidências nem inflar cenas.
 - **Capítulos afetados**: `48:135` e `58:73` (**Gan Orthov** — já aplicados na Rodada 61, PR `#49`); `61:17` (**Layla** — já aplicada na Rodada 61) + `65` (relance opcional pré-L2); `61–65` ou `epílogo` (destino pós-Assembleia de **Edgard Lupe'i** e **Baroa Elysia**); `63:35` (**curado de Tronk** entre o povo no hino); menção breve de paradeiro para **Estruzzo** (guarda da fronteira/serra enquanto Karrk atua na Metrópole).
-- **Status**: **parcialmente aplicada (Rodada 61)** — **Gan Orthov** decidido em `c61-21` e aplicado como convertido local de Terbs no POV de Nolan (`capitulo48.md:135` e `capitulo58.md:73`, mantendo o pregoeiro anônimo em `capitulo61.md:21`) e **Layla** inserida anônima na tribuna em `capitulo61.md:17`. Demais itens aprovados pelo autor (`ok para todos`, 2026-12-14) para encaixe no checkpoint `59–66` e congelamento.
-- **Destino**: checkpoint de bloco `59–66` e congelamento do L1 (Pendência `#26`).
-- **Relação com o cânone**: `conceitos/terbs.md:71` (clérigos/acólitos de túnica púrpura ao redor de Benjamim são convertidos locais do Reino); `capitulos/capitulo-07.md` (Gan Orthov como escudeiro relapso de Nolan); `personagens/layla.md`; `personagens/estruzzo.md`; `temas/sementes.md` (#18 Estruzzo, #4 Layla).
+- **Status**: **aplicada nos rascunhos de 2026-12-20** — **Gan Orthov** (`48:135`, `58:73`, `66`), **Layla** (`61:17`, relance no `66`), **Edgard Lupe'i** (fuga no `66`) e **Baroa Elysia** (morte em cena no `66`, gerando a Semente `#37` — Baronias sem Barão) decididos em `decisoes/2026-12-20-expansao-batalha-climax-65-68.md`. Seguem em aberto apenas a menção breve de **Estruzzo** na fronteira e o **curado de Tronk** em `64:35`.
+- **Destino**: revisão dos caps. `64–68` e congelamento do L1 (Pendência `#26`).
+- **Relação com o cânone**: `conceitos/terbs.md:71` (clérigos/acólitos de túnica púrpura ao redor de Benjamim são convertidos locais do Reino); `capitulos/capitulo-07.md` (Gan Orthov como escudeiro relapso de Nolan); `personagens/layla.md`; `personagens/estruzzo.md`; `temas/sementes.md` (#18 Estruzzo, #4 Layla, #37 Baronias sem Barão).
 - **Mapa aprovado para rastreamento:**
-  1. **Gan Orthov (`cap. 7:3,15` → `caps. 48:135` e `58:73`):** decidido em `c61-21` e **aplicado** na Rodada 61 (PR `#49`) como um dos acólitos/clérigos locais de Terbs junto a Benjamim no POV de Nolan, preservando o pregoeiro anônimo em `61:21`.
-  2. **Layla (`caps. 10–53` → `cap. 61:17` e eventual `cap. 65`):** já trazida anônima atrás do rei em `61:17`; avaliar um último relance na retirada/desordem do `cap. 65` antes da entrada no Remanescente do L2.
-  3. **Edgard Lupe'i e Baroa Elysia (`caps. 14, 42, 46, 48:81, 53:37, 58–59`):** Lupe'i retornou em `58–59`; a **Baroa Elysia** foi convocada em `48:81` e `53:37` (grão de Cerdän) e atuou em `58`, mas falta fechar o destino dela e de Lupe'i após a sessão da Grande Câmara (`61–65` ou `epílogo`).
+  1. **Gan Orthov (`cap. 7:3,15` → `caps. 48:135`, `58:73` e `66`):** decidido em `c61-21` e **aplicado** na Rodada 61 (PR `#49`) como acólito local de Terbs junto a Benjamim; abandonado por Benjamim na galeria atrás da tribuna no `cap. 66`.
+  2. **Layla (`caps. 10–53` → `cap. 61:17` e `cap. 66`):** trazida anônima atrás do rei em `61:17` e relance rápido na fuga pelos corredores de serviço no `cap. 66`.
+  3. **Edgard Lupe'i e Baroa Elysia (`caps. 14, 42, 46, 48:81, 53:37, 58–59` → `cap. 66`):** decisão de `2026-12-20`: **Elysia morre** no fogo cruzado alavriano no `cap. 66`; **Lupe'i** tenta salvá-la com Marca pequena, falha e escapa (alimentando o desencanto dele no L2).
   4. **Estruzzo (`caps. 6–47`, citado em `55:15`):** não precisa entrar na Metrópole onde Karrk lidera os Clãs; inserir menção breve situando-o na guarda da fronteira/serra durante a descida, preparando sua liderança gornad no L2.
-  5. **Curado de Tronk (`cap. 24` → candidato em `cap. 63:35`):** primeiro convertido genuíno, candidato entre o povo do burgo baixo que se junta ao hino de Gunad (sem substituir Mathias como perda central do vão do `cap. 66`).
-  6. *(Já encaminhados no cânone: **Piet Brö** volta no `epílogo`, **Mira** segue com Saboc, **Charles** fica para o L2 e o **rapaz curado dos Clãs** do `cap. 47` já tem retorno aprovado em `cap. 63`.)*
+  5. **Curado de Tronk (`cap. 24` → candidato em `cap. 64:35`):** primeiro convertido genuíno, candidato entre o povo do burgo baixo que se junta ao hino de Gunad (sem substituir Mathias como perda central do vão do `cap. 68`).
+  6. *(Já encaminhados no cânone: **Piet Brö** volta no `epílogo`, **Mira** segue com Saboc, **Charles** fica para o L2 e o **rapaz curado dos Clãs** do `cap. 47` resgata Gunad no `cap. 68`.)*
 - **Alerta de guardrail:** manter a disciplina estrita de POV (Mário não conhece Gan Orthov; em `61:17` só reconhece Layla visualmente sem nome); não transformar reaparições em coincidência arrumada (Risco 5).
 
 ### 2026-12-19: Alavria + Inquiridores de Rifte (L2) — controle do renanthao contra leviantares
@@ -892,4 +892,13 @@
 - **Relação com o cânone**: `lugares/rifte.md` (enclave pós-Sinal), `lugares/alavria.md`, `conceitos/inquiridores-sinal.md`, `decisoes/2026-11-12-l2-coalizao-hicse.md`, `ideias-rejeitadas/lakand-renanthao-decian.md` e `temas/sementes.md` (`#19`).
 - **Alerta de guardrail**: não criar cura nem antídoto para ferida já aberta (preserva o terror da Vara de Ofício e a singularidade de Kate `#19`); o controle deve operar preventivamente na liga, na forja ou no manejo acústico/galvânico.
 
+### 2026-12-22: Comportamento da brasa de Kate após a soltura de Hícse e no L2 (`c65-33`)
+
+- **Data**: 2026-12-22
+- **Ideia (uma linha)**: Definir de forma explícita a mecânica da brasa na nuca de Kate depois que Hícse foi solta (`cap. 30`) e apagada (`cap. 45:50`) — inclusive para o L2 e para `epilogo.md:41` (`"pressão antiga"`).
+- **Capítulos afetados**: `epilogo.md:41` (congelamento L1); L2 (arco de Kate e coalizão/confronto com Hícse).
+- **Status**: capturada (origem: nota do autor em `c65-33`, Rodada 65).
+- **Destino**: L2 e revisão do epílogo (no `cap. 65`, a adição de brasa foi rejeitada e a nota removida).
+- **Relação com o cânone**: `conceitos/hicse.md:79–81` (a brasa nasce na falha do Sinal, **não sobe quando Kate mata**, sobe quando ela vê alguém matar por causa dela); `capitulo6.md:217` (ao matar o xamã que criava rampillas, a brasa *diminuiu/amansou*, `"como se a violência tivesse sido um analgésico, não a cura"`); `capitulo35.md:101` (quando ordena o homem a matar o rampilla, a brasa arde com `"voracidade súbita"`); `capitulo45.md:50` (`"apagou-se de repente. No lugar dela sobrou um frio oco"`).
+- **Pergunta aberta:** no L2, a brasa segue apagada enquanto Kate não comanda mortes em nome da vingança/Hícse, ou reacende diante de gatilhos específicos da aliança de Hícse?
 

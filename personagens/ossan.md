@@ -50,8 +50,8 @@ o controle dos rampillas.
 - **Semente #13 (a plantar)**: pode revelar o que os rampillas foram — gente
   zumbificada — ecoando o tema da Segregação. A verdade cai como
   reconhecimento frio, não sermão.
-- **L2 (potencial)**: herdeiro da casa d'Tirath — pode disputar o legado,
-  ressentir Nolan ou reaparecer como fio do domínio sobre os rampillas.
+- **Cap. 66 (pátio leste, decisão de 2026-12-20):** luta no **pátio leste** do castelo (`63:7`, sem *"jardins da raiz-mestra"*) usando raízes pelas frestas da pedra e os **quatro rampillas**, que queimam de pé em silêncio diante do óleo incendiário alavriano. Ossan tomba ferido sob virotes e fumaça; **Nolan o vê cair de longe sem conferir o corpo e o dá por morto** (*fair play* narrativo).
+- **L2 (clandestino sob Nolan, decisão de 2026-12-20):** Ossan sobreviveu ao ferimento e **Nolan o mantém escondido no L2**. Os dois tentam **recriar rampillas em segredo** para dar a Nolan um exército (preservando as Sementes `#7`, `#13` e `#16`, incluindo o horror moral de exigir hospedeiros humanos vivos; ver [decisão 2026-12-20](../decisoes/2026-12-20-expansao-batalha-climax-65-68.md)).
 
 ## Relações
 

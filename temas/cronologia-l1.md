@@ -265,9 +265,10 @@ O autor validou as sugestões da lista de alertas, e elas foram aplicadas ao tex
 | 62 | Kate | Tablado | Dia 109 |
 | 63 | Nolan | Sabotagens e Portão Sul | Dia 109 |
 | 64 | Mário | 24 horas | Dia 109 |
-| 65 | Kate | O estrado | Dia 109 |
-| 66 | Nolan | Invasão | Dia 109 |
-| 67 | Mário | Campeão | Dia 109 |
+| 65 | Kate | Resgate e Metrópole (estranhamento) | Dia 109 |
+| 66 | Nolan | Portão Sul, Pátio Leste e Castelo | Dia 109 |
+| 67 | Kate | Praça contra Alavria (novo) | Dia 109 |
+| 68 | Mário | Gunad, Prece, Vão, Juízo e Coroa (ex-67) | Dia 109 |
 | Epílogo | Nolan e Kate | Epílogo | depois do Dia 110 |
 
 ## Conexões

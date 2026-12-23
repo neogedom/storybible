@@ -37,3 +37,9 @@ Dá rosto à consequência política do contrato com os Clãs: quem produz o gr�
 - [Genocydo](genocydo.md): o Rei que assinou o contrato e licenciou os Clãs.
 - [Mário](mario.md): o Souhma que ela veio conhecer.
 - [Metrópole](../lugares/metropole.md): onde o grão chegava, pelo lado da planície sul.
+
+## Desfecho no Livro 1 (`cap. 66`, decisão de 2026-12-20)
+
+- **Morte em cena:** na queda do Castelo de Quartzo (`cap. 66`, PoV Nolan), Elysia é atingida mortalmente por uma salva alavriana nos corredores durante a debandada. [Edgard Lupe'i](lupei.md) tenta protegê-la com uma Marca pequena, falha diante dos virotes e escapa sem ela.
+- **Impacto no L2:** soma-se às vacâncias de Saramant (Devour) e da Mina de Quartzo (Uorier), agravando a crise das **baronias sem barão** que Mário terá de resolver ao assumir o trono ([decisão 2026-12-20](../decisoes/2026-12-20-expansao-batalha-climax-65-68.md), Semente `#37`).
+
