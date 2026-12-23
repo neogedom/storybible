@@ -221,6 +221,7 @@ timestamp: 2026-12-07T12:00:00-03:00
 - **Capítulo 57 — A Galeria (Mini-INGEST, 2026-12-09):** inicia em forma híbrida (focinho erguido, garra esquerda, pelo cinzento nos braços e costas, palmas manchadas de ferrugem molhada, olhos amarelos, ventas, fala grave/rosnada); na fresta de meio metro da grade, agacha-se na lama e muda para forma plena de lobo (quatro patas, sem falas após a mudança), caindo sobre o segundo guarda e fechando a mandíbula na garganta.
 - **Capítulo 59 — O Depoimento (Mini-INGEST, 2026-12-12):** _não aparece._ (Em campo com Kate e os artífices.)
 - **Capítulo 63 — Sabotagens e Portão Sul (Mini-INGEST, 2026-12-18):** _não aparece._ (Na cisterna com Kate à primeira badalada do meio-dia.)
+- **Capítulo 64 — O Hino em Gerikhad (Mini-INGEST, 2026-12-21):** _não aparece._ Recordado por Mário em `L19` como quem o guardara na estrada até a Mina.
 
 ## Marcadores de forma e leitura do rascunho dos caps. 57 a 66 e epílogo (2026-12-07)
 
@@ -234,6 +235,7 @@ timestamp: 2026-12-07T12:00:00-03:00
 | 60 | híbrida | garras (L7); orelhas pontudas coladas ao crânio e fala (L37 e L39) |
 | 62 | híbrida | pelos da nuca eriçados e fala (L15) |
 | 64 | lobo desde o L15, sem fala | "oitenta quilos de garras e dentes" (L15); rosnado (L37, e o grito do L39 é de Kate); patas travadas pelo choque (L63) |
+| 65 | lobo, sem fala (Mini-INGEST, 2026-12-23) | vulto cinzento sobre o ombro de Kate (L37); "quatro patas, já transformado na forma de lobo", mandíbula quebrando o pescoço do 1º carrasco (L39); derruba um Espada da Lei (L73) e abre espaço com mordidas nos calcanhares (L93) |
 | 66 | lobo, paralisado | patas (L7); presas tremendo e olhos amarelos (L45) |
 | Epílogo | híbrida ou lobo, a página não decide | focinho erguido e olhos amarelos (L35) |
 

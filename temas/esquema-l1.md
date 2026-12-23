@@ -90,11 +90,15 @@ timestamp: 2026-09-10T12:00:00-03:00
 | 61       | Break Into 3 (inferido)             | Mário        | —                      | a recalcular         | 876      |
 | 62       | Break Into 3 (inferido)             | Kate         | —                      | a recalcular         | 759      |
 | 63       | Break Into 3 (inferido)             | Nolan        | —                      | ~111,9% (direto)     | 2.677    |
-| 64       | Final (inferido)                    | Mário        | —                      | a recalcular         | 940      |
-| 65       | Final (inferido)                    | Kate         | —                      | a recalcular         | 1.504    |
+| 64       | Final (inferido)                    | Mário        | —                      | ~114,4% (c/ interl.) | 1.442    |
+| 65       | Final (inferido)                    | Kate         | —                      | ~116,6% (c/ interl.) | 2.933    |
 | 66       | Final (inferido)                    | Nolan        | —                      | a recalcular         | 1.098    |
 | 67       | Final (inferido)                    | Mário        | —                      | a recalcular         | 1.281    |
 | epílogo  | Imagem Final (inferido)             | Nolan e Kate | —                      | a recalcular         | 883      |
+
+> **Atualização 2026-12-23 — Mini-INGEST do cap. 65.** Contagem por tokens separados por espaço: cap. 65 (Kate), **2.933 palavras** (acumulado direto `prólogo–65 + interlúdio`: **160.276 palavras / ~116,6%**; sem interlúdio: **158.217 / ~115,1%** na régua de 137.500), fecha em **desastre com cerco consumado** e corte **A / C** (grade do Portão Sul travando, parede de escudos verde-escura despontando na boca da Praça de Gerikhad, cisterna na mira das sacadas; próximo capítulo na expansão `65–68`: `66`, Nolan no Portão Sul e Castelo — *PR `#43` aberto*). *(Gatilho de checkpoint aberto desde o cap. 46.)*
+
+> **Atualização 2026-12-21 — Mini-INGEST do cap. 64.** Contagem por tokens separados por espaço: cap. 64 (Mário), **1.442 palavras** (acumulado direto `prólogo–64 + interlúdio`: **157.344 palavras / ~114,4%**; sem interlúdio: **155.285 / ~112,9%** na régua de 137.500), fecha em **decisão com desastre imediato** e corte **A / C** (Mário recusa a barganha, afirma dívida paga e nomeia Kraviam; Genocydo ordena queimar os olhos dele e o carrasco avança com a tenaz; próximo capítulo: `65`, Kate no resgate/batalha).
 
 > **Atualização 2026-12-19 — Mini-INGEST do Interlúdio.** Contagem por tokens separados por espaço: Interlúdio (Mário + Layla), **2.059 palavras** (acumulado direto `prólogo–38 + interlúdio`: **98.696 palavras / ~71,8%** na régua de 137.500), fecha em **decisão** nas duas metades e cortes **A / C** (Mário segue descendo pelo cascalho atrás dos outros e dos gemidos; Layla decide encontrar o diário antes que Nolan volte; próximo capítulo: `39`, Mário na descida da ravina).
 
