@@ -856,6 +856,7 @@
 - **Esclarecimento ao leitor no clímax (`de acordo` do autor em 2026-12-12):** aprovado aplicar no bloco `59–66` os dois pontos de colheita sem palestra expositiva:
   1. **POV de Nolan (cena nova `61–63` + eco no `65`):** diante dos avisos do sul e das falhas de controle, Nolan liga tarde demais os alvarás de Porto Sul (`cap. 10`), a prata boa/bandos quietos de Valoran (`cap. 28`), a mesa do Vau (`cap. 19`), o *"semanas pelo mar"* de Koda (`cap. 48`) e o traçado do aqueduto entregue em Gus (`cap. 46`).
   2. **POV de Kate / Orval no `cap. 66`:** entre os invasores caídos sem ferida no juízo, Kate e Orval reconhecem os rostos dos cinco homens da Mina que se voluntariaram no túnel (`cap. 57:105-107`), em contraste com os artífices reais abatidos por bestas na cisterna (`cap. 64:51`).
+- **Uso de renanthao na invasão L1 (`decisão do autor em 2026-12-19 — Opção A`, aplicada nos rascunhos de `PR #54` em 2026-12-20):** tropas regulares seguem em aço/cobre galvânico, com uso **passivo/defensivo** (chapas e cravos de renanthao nos escudos contra os Espadas da Lei em `capitulo66.md:17,25` e `capitulo67.md:5,31`) e **cirúrgico** na mão de um operador de capa cinzenta de Koda (punhal curto contra `Valinor` em `capitulo66.md:33`), **sem tocar em `Ossan`** (sobrevive ferido no `66` para o L2), **`Mathias`** (sobrevive até o vão do `68`), `Lakand`, `Decian` nem `Kate`.
 
 **Perguntas ao autor**
 
@@ -881,6 +882,15 @@
   5. **Curado de Tronk (`cap. 24` → candidato em `cap. 64:35`):** primeiro convertido genuíno, candidato entre o povo do burgo baixo que se junta ao hino de Gunad (sem substituir Mathias como perda central do vão do `cap. 68`).
   6. *(Já encaminhados no cânone: **Piet Brö** volta no `epílogo`, **Mira** segue com Saboc, **Charles** fica para o L2 e o **rapaz curado dos Clãs** do `cap. 47` resgata Gunad no `cap. 68`.)*
 - **Alerta de guardrail:** manter a disciplina estrita de POV (Mário não conhece Gan Orthov; em `61:17` só reconhece Layla visualmente sem nome); não transformar reaparições em coincidência arrumada (Risco 5).
+
+### 2026-12-19: Alavria + Inquiridores de Rifte (L2) — controle do renanthao contra leviantares
+
+- **Data**: 2026-12-19
+- **Ideia (uma linha)**: No L2, Alavria entra em contato com os Inquiridores de Rifte (órfãos do Sinal após o fim do L1) para descobrir como evitar os efeitos destrutivos do renanthao sobre leviantares aliados (manuseio, forja e ativação controlada, **sem criar cura pós-ferida**).
+- **Capítulos/Livros afetados**: **L2** (segunda onda de Alavria, enclave de Rifte, aliança instável com a Hoste de Hícse); prepara continuidade direta para a **Opção A** aplicada nos rascunhos de `caps. 66–67` (`PR #54`) do L1.
+- **Status**: **registrada para desenvolvimento no L2** (autorizada pelo autor em 2026-12-19; arquivo dedicado em [l2-alavria-rifte-controle-renanthao.md](l2-alavria-rifte-controle-renanthao.md)).
+- **Relação com o cânone**: `lugares/rifte.md` (enclave pós-Sinal), `lugares/alavria.md`, `conceitos/inquiridores-sinal.md`, `decisoes/2026-11-12-l2-coalizao-hicse.md`, `ideias-rejeitadas/lakand-renanthao-decian.md` e `temas/sementes.md` (`#19`).
+- **Alerta de guardrail**: não criar cura nem antídoto para ferida já aberta (preserva o terror da Vara de Ofício e a singularidade de Kate `#19`); o controle deve operar preventivamente na liga, na forja ou no manejo acústico/galvânico.
 
 ### 2026-12-22: Comportamento da brasa de Kate após a soltura de Hícse e no L2 (`c65-33`)
 

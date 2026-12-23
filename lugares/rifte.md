@@ -34,6 +34,7 @@ Garganta do baixo Cran, a oeste da Metrópole, a cerca de dois dias de barca. O 
 - Hierarquia: o "clérigo-mor de Vonos" do Grande Templo (cap. 10) e Nuh.
 - Relação com a Coroa depois da falha do Sinal.
 - Defesa do enclave: os Inquiridores respondem só ao Templo.
+- **L2 (em estudo):** eventual contato/negociação com Alavria sobre controle e manuseio seguro do renanthao junto a leviantares ([insight L2](../insights/l2-alavria-rifte-controle-renanthao.md)).
 
 ## Conexões
 
@@ -41,4 +42,5 @@ Garganta do baixo Cran, a oeste da Metrópole, a cerca de dois dias de barca. O 
 - [Inquiridores do Sinal](../personagens/inquiridor.md): a Ordem a serviço do Templo.
 - [Sinal de Vonos](../conceitos/sinal-de-vonos.md): a frequência que Vonos manifesta em Ornick.
 - [Mina de Quartzo](mina-de-quartzo.md): a fornecedora do quartzo que desce o rio.
+- [Alavria](alavria.md): origem do renanthao importado pelo Templo.
 - [Mapa do Reino](mapa-do-reino.md): posição.
