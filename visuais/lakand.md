@@ -235,6 +235,7 @@ timestamp: 2026-12-07T12:00:00-03:00
 | 60 | híbrida | garras (L7); orelhas pontudas coladas ao crânio e fala (L37 e L39) |
 | 62 | híbrida | pelos da nuca eriçados e fala (L15) |
 | 64 | lobo desde o L15, sem fala | "oitenta quilos de garras e dentes" (L15); rosnado (L37, e o grito do L39 é de Kate); patas travadas pelo choque (L63) |
+| 65 | lobo, sem fala (Mini-INGEST, 2026-12-23) | vulto cinzento sobre o ombro de Kate (L37); "quatro patas, já transformado na forma de lobo", mandíbula quebrando o pescoço do 1º carrasco (L39); derruba um Espada da Lei (L73) e abre espaço com mordidas nos calcanhares (L93) |
 | 66 | lobo, paralisado | patas (L7); presas tremendo e olhos amarelos (L45) |
 | Epílogo | híbrida ou lobo, a página não decide | focinho erguido e olhos amarelos (L35) |
 
