@@ -91,6 +91,8 @@ erudito de arquitetura, de heráldica ou de leis.
 
 **Já trocados:** `cantaria` (caps. 51, 55, 57 e 60), `gonzos` por "dobradiças pesadas" (cap. 57), "braçada" por "puxada" (cap. 60), `alvenaria` por "quina da parede" (cap. 57; ocorrências em `51:53` e `62:43` a auditar), `trompa` por "corneta" (cap. 57).
 
+**Trocados / evitados no cap. 65 (Rodada 65, Mini-INGEST 2026-12-23):** `formão` (para metal) → `talhadeira`, `segura a veia` → `estanca o sangue`, `padre` → `clérigo`, `tenente`/`sargento`/`oficial` (dos Espadas/guarda) → `um dos que comandavam`/`chefes da guarda`, `balaustradas` → `parapeitos`, `pandemônio` → `gritaria`, `abdômen` → `barriga`, `vielas sulistas` → `vielas do sul`, `salva limpa` → `rajada de virotes`, `travessa` → `degrau` (incl. `62:71`), `grelha` → `grade`, `buzinas de guerra` → `cornetas de guerra`, `pega` → `empunhadura`, `pomo` → `cabo`, `trabalhador` → `homem`, `cunha` (para puxar escudo) → `gancho de ferro`, `madeiro`/`prancha` → `tábua`, `presença` (teológico) → `ficar perto do Deus desconhecido de Mário`.
+
 **Livres**, porque são coisas que ela usa, vigia ou vê no dia a dia: guarita
 (onde faz guarda), cilha (correia da sela), seleiro (arreios, o ofício
 de Theodore), adaga, bainha, soleira, beiral, cisterna, abóbada e

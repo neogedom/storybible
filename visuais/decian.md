@@ -76,6 +76,7 @@ Pergunta do autor: "Ele não muda de forma?" Na página, depois de Opium, não. 
 | 57 | humana, hesitando (Mini-INGEST, 2026-12-09) | entre os artífices; bolsa de couro cru apertada contra o quadril, evita olhar para Lakand (L31); pontas dos dedos verdes de resina, mãos fechadas com os polegares para dentro (L35); "Não com eles olhando", quase sem voz (L39); segue com Orval e os artífices rumo ao poço (L95); não muda de forma |
 | 59 | _não aparece_ (Mini-INGEST, 2026-12-12) | ausente da Assembleia (em campo com Kate e os artífices) |
 | 64 | humana, sob terror | alavanca de ferro entre Varek e Mário (L67); no PR de 2026-12-07: "As unhas dele, na barra, continuavam unhas" |
+| 65 | humana (Mini-INGEST, 2026-12-23) | bolsa de couro cru apertada ao quadril (L41); mãos magras escuras de sangue e resina verde-escura (L49, L75); pano limpo, compressa com pasta de raiz negra e pano úmido no ombro esquerdo queimado de Mário (L49, L59); apoia Mário pelo ombro direito/bom (L59, L75) |
 | 66 | humana | mãos manchadas de resina (L7 e L45) |
 
 Leitura, sem decisão: ele escolhe não mudar. Ver o insight `insights/lakand-forma-como-regua-do-sonho-e-espelho-de-decian.md`, seção "Decian muda de forma?".

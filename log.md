@@ -1,5 +1,11 @@
 # Log de Atualizações
 
+## 2026-12-23 (ingest — Mini-INGEST do cap. 65, O Resgate em Gerikhad e a Invasão)
+
+- **Criado [capitulos/capitulo-65.md](capitulos/capitulo-65.md):** Dia 109, meio-dia na Praça de Gerikhad (POV Kate; **2.933 palavras**; acumulado direto `0–65 + interlúdio`: **160.276 / ~116,6%**; sem interlúdio: **158.217 / ~115,1%** na régua de 137.500; pós-merge de `Livro#56` e `Livro#57`, commit `195aaf7`). Fronteira: fecha em **desastre com cerco consumado**, corte **A / C** (Portão Sul travado e parede de escudos verde-escura na boca da praça; cisterna na mira das sacadas; próximo: `cap. 66`, Nolan).
+- **Visuais atualizados:** estado de [visuais/kate.md](visuais/kate.md), [visuais/mario.md](visuais/mario.md), [visuais/lakand.md](visuais/lakand.md), [visuais/decian.md](visuais/decian.md), [visuais/mathias.md](visuais/mathias.md), [visuais/benjamim.md](visuais/benjamim.md) e [visuais/genocydo.md](visuais/genocydo.md); ausência registrada (`_não aparece_`) em [visuais/valinor.md](visuais/valinor.md) e [visuais/nolan.md](visuais/nolan.md).
+- **Canon/léxico, esquema e índice:** corrigido `"caverna de Saramant"` → `"caverna ao norte de Tronk"` em [personagens/mario.md](personagens/mario.md) (`L315`); atualizados [conceitos/lexico-por-pov.md](conceitos/lexico-por-pov.md) (trocas de Kate na Rodada 65), [temas/esquema-l1.md](temas/esquema-l1.md) (linha `65` + nota) e [index.md](index.md). *(Gatilho de checkpoint aberto desde o cap. 46.)*
+
 ## 2026-12-22 (Rodada 65 — rejeição `c65-33` e dúvida de regra da brasa de Hícse)
 
 - **Rejeitado (`c65-33`, `Livro 1/capitulo65.md`):** não inserir subida da brasa de Hícse durante o combate de Kate em `L65–L70` — conforme [conceitos/hicse.md](conceitos/hicse.md) (`L79–L81`), a brasa não sobe quando Kate mata (`capitulo6.md:217` amansou ao matar o xamã; `capitulo35.md:101` subiu quando ela ordenou outro a matar) e apagou-se em `capitulo45.md:50`. Nota `(* ...)` removida no PR da Rodada 65.

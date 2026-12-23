@@ -284,3 +284,4 @@ timestamp: 2026-07-24T12:00:00-03:00
 - **Capítulo 59 — O Depoimento (Mini-INGEST, 2026-12-12):** não aparece.
 - **Capítulo 63 — Sabotagens e Portão Sul (Mini-INGEST, 2026-12-18):** _não aparece._ Citada por Nolan ao deduzir que os artífices já atravessaram o rio (`L25`, `L59`); está sob a praça na mesma primeira badalada do meio-dia (`cap. 62:73`).
 - **Capítulo 64 — O Hino em Gerikhad (Mini-INGEST, 2026-12-21):** _não aparece._ Recordada por Mário em `L19` como quem o guardara na estrada até a Mina.
+- **Capítulo 65 — O Resgate em Gerikhad e a Invasão (Mini-INGEST, 2026-12-23):** agachada junto à grade lateral da cisterna, bota no primeiro degrau; adaga em punho (empunhadura ensanguentada ao fim); camisa/manga de couro rasgada no antebraço esquerdo com **risco quente/corte**; **queimadura leve na testa** (clarão branco de Luz); sem subida da brasa de Hícse; recua junto à cisterna empurrando Orval para perto de Decian e Mário.
