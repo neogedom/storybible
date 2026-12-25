@@ -4591,3 +4591,7 @@ devour}.md`, `lugares/saramant.md`, `conceitos/daerunmeges.md`, `index.md`.
 
 - Mini-INGEST do **Capítulo 57 — A Galeria** (POV Kate, 1.578 palavras, corte A): criado `capitulos/capitulo-57.md`, atualizados `visuais/{kate,lakand,decian,mario,nolan}.md` e `temas/esquema-l1.md`.
 - Sincronização da Pendência #18 (`c57-40`): removida a menção a `"fundições de Rifte"` em `lugares/rifte.md` (atribuída à Guilda dos Fundidores em `cap. 57:47`); atualizado `conceitos/lexico-por-pov.md` (`alvenaria` e `trompa` → `"corneta"` em Kate); dada baixa na pendência 8 de `insights/lakand-forma-como-regua-do-sonho-e-espelho-de-decian.md`.
+
+## 2026-12-24 (cap. 66, Mini-INGEST)
+
+- Mini-INGEST do **Capítulo 66 — A Queda do Portão Sul e do Rei** (POV Nolan, 2.900 palavras, corte D, acumulado `prólogo–66 + interlúdio`: **163.216 palavras / ~118,7%**): criado `capitulos/capitulo-66.md`; atualizados `visuais/{nolan,valinor,ossan,layla,benjamim,genocydo,mario,kate,mathias}.md`, `temas/sementes.md` (#34), `temas/esquema-l1.md` e `index.md`. Mortes em cena: Valinor Addorbek, 4 rampillas, Elysia de Cerdän, Genocydo/Mark Kraviam e Gan Orthov; Ossan cai ferido na fumaça (sobrevive no L2). Primeira nomeação explícita de **Renath** em cena (`L121`). *(Checkpoint de bloco/ato segue aberto desde o cap. 46.)*

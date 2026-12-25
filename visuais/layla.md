@@ -57,6 +57,11 @@ timestamp: 2026-12-01T12:00:00-03:00
 
 - _Não aparece._
 
+## Capítulo 66 — A Queda do Portão Sul e do Rei (Mini-INGEST, 2026-12-24)
+
+- **Aparência e roupa:** figura baixa de capa escura com capuz; cachos castanhos e olhos âmbar visíveis por um segundo sob o capuz.
+- **Postura e fundo:** cruza rapidamente a passagem de serviço das despensas; estaca ao encarar Nolan e desaparece pela escadaria inferior (`L81`).
+
 ---
 
 ## Prompt de Imagem (modelo)

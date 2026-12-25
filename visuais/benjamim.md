@@ -69,6 +69,10 @@ timestamp: 2026-07-24T12:00:00-03:00
 
 - **Postura e acessórios:** de seda púrpura ao lado de Genocydo na tribuna, inclinado para a frente com as mãos ossudas recolhidas nas mangas e o incensário de prata sem erguer; olhos miúdos fixos em Kate por duas respirações calmas antes de dar um passo para trás e sumir atrás da cortina carmesim da galeria (`L119`).
 
+## Capítulo 66 — A Queda do Portão Sul e do Rei (Mini-INGEST, 2026-12-24)
+
+- **Aparência e movimento:** visto de relance de costas — barra de seda roxa e vulto curvado deslizando sem pressa e sem olhar para trás pela porta estreita de serviço da escada secreta na antecâmara da tribuna, deixando para trás o incensário de prata tombado e Gan Orthov (`L89`).
+
 ## Histórico por Capítulo
 
 <!-- Atualizado a cada INGEST de capítulo -->

@@ -37,3 +37,8 @@ timestamp: 2026-11-14T23:00:00-03:00
 ## Capítulo 65 — O Resgate em Gerikhad e a Invasão (Mini-INGEST, 2026-12-23)
 
 - _Não aparece._ (Está no Portão Sul conforme `cap. 63`; o cordão em Gerikhad é comandado pelo oficial de barba curta em `L43` / `62:29`.)
+
+## Capítulo 66 — A Queda do Portão Sul e do Rei (Mini-INGEST, 2026-12-24)
+
+- **Aparência e equipamento:** rosto severo sob as sobrancelhas brancas (depois marcado de sangue), espada da linhagem Addorbek com chama mais alta e clara que a dos demais Espadas da Lei (apaga ao tocar o renanthao).
+- **Ferimentos e estado final:** lança na coxa esquerda (quebra a haste e luta apoiado num joelho só); punhal escuro de renanthao cravado na junta do ombro (borda escurecida, chama branca apagada num fio de fumaça). **Morto em cena (`L33`)**, tombado de lado sobre o cascalho manchado do Portão Sul com a espada caída nas pedras.

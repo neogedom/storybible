@@ -78,3 +78,8 @@ timestamp: 2026-08-26
 ## Capítulo 63 — Sabotagens e Portão Sul (Mini-INGEST, 2026-12-18)
 
 - **Postura e fundo:** visto apenas da janela alta do gabinete de Nolan no pátio leste, mantendo os quatro rampillas recolhidos na sombra das colunas.
+
+## Capítulo 66 — A Queda do Portão Sul e do Rei (Mini-INGEST, 2026-12-24)
+
+- **Postura e acessórios:** ajoelhado atrás da coluna central do pátio leste, palmas abertas mergulhadas numa fresta de terra escura; túnica escura, lábios cerrados, suor pelas têmporas; caixote de madeira escura trazido de Devour aberto junto ao joelho; raízes irrompendo pelas fendas da pedra.
+- **Ferimentos e estado:** atingido por virote na ombreira da túnica e outro no flanco esquerdo; cai de lado dentro da cortina espessa de fumaça preta dos rampillas queimados, imóvel entre raízes partidas e o caixote tombado (`L59`; canon L2: sobrevive).
