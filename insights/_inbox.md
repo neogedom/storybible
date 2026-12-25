@@ -902,3 +902,16 @@
 - **Relação com o cânone**: `conceitos/hicse.md:79–81` (a brasa nasce na falha do Sinal, **não sobe quando Kate mata**, sobe quando ela vê alguém matar por causa dela); `capitulo6.md:217` (ao matar o xamã que criava rampillas, a brasa *diminuiu/amansou*, `"como se a violência tivesse sido um analgésico, não a cura"`); `capitulo35.md:101` (quando ordena o homem a matar o rampilla, a brasa arde com `"voracidade súbita"`); `capitulo45.md:50` (`"apagou-se de repente. No lugar dela sobrou um frio oco"`).
 - **Pergunta aberta:** no L2, a brasa segue apagada enquanto Kate não comanda mortes em nome da vingança/Hícse, ou reacende diante de gatilhos específicos da aliança de Hícse?
 
+### 2026-12-25: Kate gnock usando renanthao contra Varek no clímax (`c67-39`)
+
+- **Data**: 2026-12-25
+- **Ideia (uma linha)**: No combate sobre o estrado no `cap. 67`, após apanhar bastante do colosso (Varek), Kate usa a condição de gnock (imune ao metal) para apanhar algo de renanthao e atacar Varek antes de cair.
+- **Capítulos afetados**: `capitulo67.md:109` (e potencial impacto em `capitulo68.md:25, 63` dependendo da mecânica escolhida).
+- **Status**: em esclarecimento (`duvida` na Rodada 67 — aguardando decisão do autor sobre a mecânica do contato).
+- **Destino**: Rodada 67 (`cap. 67`, se aprovada) ou descarte.
+- **Relação com o cânone**: `conceitos/inquiridores-sinal.md:145–161` (o **fio** de renanthao apodrece ferida de leviantar em minutos, sem cura conhecida; contato **superficial/contuso** ou em metal/armadura não apodrece, mas anula magia no ponto de contato); `insights/l2-alavria-rifte-controle-renanthao.md` (Alavria só busca controle/manejo seguro com Rifte no L2 — criar leviantares alavrianos resistentes no L1 quebraria esse arco e enfraqueceria a singularidade de Kate `#19` e a morte de Valinor em `66:29–33`); `capitulo68.md:63` (`"sem um único corte novo na pele"`).
+- **Opções devolvidas ao autor na Rodada 67:**
+  1. **Opção A (recomendada — golpe contuso/no metal, sem cortar a pele):** Kate usa chapa arrancada de escudo ou crava lâmina de renanthao nos fios de cobre/couraça/cabo do machado, abafando o Relâmpago por um instante sem iniciar apodrecimento; Varek ainda a derruba na força física bruta e segue íntegro para o Juízo em `68:63`.
+  2. **Opção B (corte na carne):** Varek começa a apodrecer como Valinor (`66:29`), perdendo o Relâmpago mas resistindo segundos suficientes para derrubar Kate e erguer o machado (exigiria alterar `68:63` e reduziria o peso do "Golias intocado").
+
+

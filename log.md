@@ -1,5 +1,12 @@
 # Log de Atualizações
 
+## 2026-12-25 (rodada 67 — /fechar-rodada: reescrita do cap. 67, raridade da Marca do Relâmpago e captura de `c67-39`)
+
+- **Fechamento parcial da Rodada 67 (`ccr-ag-rodada67`):** aplicadas **40** decisões (`c67-01`–`c67-03`, `c67-05`–`c67-20`, `c67-22`, `c67-23`, `c67-25`, `c67-26`, `c67-28`–`c67-35`, `c67-37`, `c67-38`, `c67-41`, `c67-42`, `c67-44`, `c67-46`, `c67-47`, `c67-49`, `c67-50`) em `Livro/Livro 1/capitulo67.md` (agência ativa de Kate/Lakand/Orval/Decian, reposicionamento de Mathias perto do tablado com ferimento na coxa alinhado a `68:45`, remoção da onisciência sobre Valinor e das bolhas de Mathias à distância, correção da morte do artífice de avental chamuscado, corte de `L31` anti-slop e limpeza léxica/decalques), **0** rejeitadas, **0** adiadas e **10** dúvidas mantidas intactas no texto (`c67-04`, `c67-21`, `c67-24`, `c67-27`, `c67-36`, `c67-39`, `c67-40`, `c67-43`, `c67-45`, `c67-48`).
+- **Atualizado nesta branch (`storybible`):**
+  - [conceitos/cosmologia.md](conceitos/cosmologia.md): registrada a raridade da **Marca do Relâmpago** em comparação às demais Marcas vistas em combate no Reino (`c67-34`).
+  - [insights/_inbox.md](insights/_inbox.md): capturada em esclarecimento a ideia estrutural `c67-39` (Kate gnock usando renanthao contra Varek no `cap. 67`, preservando o canon do fio que apodrece e o arco Alavria + Rifte no L2).
+
 ## 2026-12-23 (ingest — Mini-INGEST do cap. 65, O Resgate em Gerikhad e a Invasão)
 
 - **Criado [capitulos/capitulo-65.md](capitulos/capitulo-65.md):** Dia 109, meio-dia na Praça de Gerikhad (POV Kate; **2.933 palavras**; acumulado direto `0–65 + interlúdio`: **160.276 / ~116,6%**; sem interlúdio: **158.217 / ~115,1%** na régua de 137.500; pós-merge de `Livro#56` e `Livro#57`, commit `195aaf7`). Fronteira: fecha em **desastre com cerco consumado**, corte **A / C** (Portão Sul travado e parede de escudos verde-escura na boca da praça; cisterna na mira das sacadas; próximo: `cap. 66`, Nolan).
