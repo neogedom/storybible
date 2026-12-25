@@ -79,6 +79,11 @@ timestamp: 2026-07-24T12:00:00-03:00
 
 - **Estado e sinais físicos:** no parapeito da tribuna real, voz esganiçada dando o sinal para queimar o ombro e depois os olhos de Mário (`L19`); mais adiante, segue berrando e gesticulando de braço aberto no parapeito (`L119`).
 
+## Capítulo 66 — A Queda do Portão Sul e do Rei (Mini-INGEST, 2026-12-24)
+
+- **Roupa e sinais físicos:** manto largo da Festa da Poda, suor escorrendo no rosto, coroa de ouro torta sobre uma das orelhas, respiração num chiado áspero, tosse e olhos febris; dedos cheios de anéis.
+- **Estado final:** **morto em cena (`L123`)** com corte fundo e único atravessando a garganta inchada pelo tumor; sangue escuro sobre a seda carmesim da cortina e o ombro do manto; corpo magro despencado de lado nas tábuas da entrada da tribuna; coroa de ouro rola até a praça (`L125`).
+
 ## Histórico por Capítulo
 
 <!-- Atualizado a cada INGEST de capítulo -->

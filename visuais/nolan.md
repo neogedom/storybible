@@ -257,6 +257,12 @@ timestamp: 2026-11-25T13:34:00-03:00
 
 - _Não aparece._ (Sob o arco da rampa do Portão Sul conforme `cap. 63`; no `cap. 65`, Mathias é referido por Kate apenas como `"o homem do juiz"` em `L83`.)
 
+## Capítulo 66 — A Queda do Portão Sul e do Rei (Mini-INGEST, 2026-12-24)
+
+- **Roupa e acessórios:** casaco preto (desabotoado ao subir a ladeira), lenço de seda apertado nos dedos da mão direita, embrulho de estopa com o fragmento metálico da Mina pesando contra o peito.
+- **Estado e postura:** boca seca e pálido sob o arco da rampa; recua em silêncio para a sombra atrás da folha pesada da porta da antecâmara da tribuna durante a execução de Genocydo e Orthov; no fecho, afasta a cortina carmesim manchada de sangue e aperta o mármore frio do parapeito com a mão vazia.
+- **Fundo:** arco de pedra da rampa do Portão Sul, pátio leste com fumaça preta dos rampillas, corredores de mármore do Castelo de Quartzo, antecâmara e parapeito da tribuna real sobre Gerikhad.
+
 ## Histórico por Capítulo
 
 <!-- Atualizado a cada INGEST de capítulo -->

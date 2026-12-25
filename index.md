@@ -67,6 +67,7 @@ Todas as entradas abaixo são documentos OKF com frontmatter YAML.
 - [Capítulo 63 — Sabotagens e Portão Sul](capitulos/capitulo-63.md) — Nolan POV: recebe relatório da Torre do Cran, liga Koda e os engenheiros da Mina a Alavria tarde demais e é expulso do Portão Sul por Valinor na primeira badalada do meio-dia. *(Fichas dos caps. 34–55, 57 e 59 em `capitulos/`; caps. 56, 58 e 60–62 aguardam Mini-INGEST.)*
 - [Capítulo 64 — O Hino em Gerikhad](capitulos/capitulo-64.md) — Mário POV: quase 24 h no Garfo, entrega o controle a Deus diante da tenaz; Gunad entoa o hino em ornickenho, a Voz fala em meio à queimadura e Mário recusa a barganha nomeando Kraviam.
 - [Capítulo 65 — O Resgate em Gerikhad e a Invasão](capitulos/capitulo-65.md) — Kate POV: segura o sinal diante do hino e da queima do ombro de Mário; colapso do estrado em V, resgate com Lakand (lobo), Orval, Decian e brecha de Mathias; silêncio dos 5 da Mina, besteiros atacam os chefes da guarda, Benjamim recua e a parede de escudos verde-escura desponta na praça.
+- [Capítulo 66 — A Queda do Portão Sul e do Rei](capitulos/capitulo-66.md) — Nolan POV: Portão Sul aberto por dentro, queda de Valinor por renanthao; rampillas queimam e Ossan cai no pátio leste; Elysia morre com Lupe'i por perto, Layla e Nuh aparecem, Benjamim escapa; Nolan se esconde atrás da porta enquanto infiltrados executam Genocydo em nome de Renath e matam Orthov.
 
 **Cortados (não entraram):**
 

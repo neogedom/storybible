@@ -92,10 +92,12 @@ timestamp: 2026-09-10T12:00:00-03:00
 | 63       | Break Into 3 (inferido)             | Nolan        | —                      | ~111,9% (direto)     | 2.677    |
 | 64       | Final (inferido)                    | Mário        | —                      | ~114,4% (c/ interl.) | 1.442    |
 | 65       | Final (inferido)                    | Kate         | —                      | ~116,6% (c/ interl.) | 2.933    |
-| 66       | Final (rascunho 2026-12-20)         | Nolan        | —                      | a recalcular         | 3.059    |
+| 66       | Final (inferido)                    | Nolan        | —                      | ~118,7% (c/ interl.) | 2.900    |
 | 67       | Final (novo rascunho 2026-12-20)    | Kate         | —                      | a recalcular         | 2.395    |
 | 68       | Final (ex-67, rascunho 2026-12-20)  | Mário        | —                      | a recalcular         | 2.067    |
 | epílogo  | Imagem Final (inferido)             | Nolan e Kate | —                      | a recalcular         | 883      |
+
+> **Atualização 2026-12-24 — Mini-INGEST do cap. 66.** Contagem por tokens separados por espaço: cap. 66 (Nolan), **2.900 palavras** (acumulado direto `prólogo–66 + interlúdio`: **163.216 palavras / ~118,7%**; sem interlúdio: **161.157 / ~117,2%** na régua de 137.500), fecha em **desastre total / ruína da ordem de Nolan** e corte **D** (Nolan no parapeito da tribuna real, mão vazia no mármore frio diante do cerco em Gerikhad; mortes de Valinor, 4 rampillas, Elysia, Genocydo/Kraviam e Gan Orthov; primeira nomeação explícita de **Renath** em cena: *"Terbs não governa mais aqui. O Reino pertence a Renath."*). *(Gatilho de checkpoint aberto desde o cap. 46.)*
 
 > **Atualização 2026-12-23 — Mini-INGEST do cap. 65.** Contagem por tokens separados por espaço: cap. 65 (Kate), **2.933 palavras** (acumulado direto `prólogo–65 + interlúdio`: **160.276 palavras / ~116,6%**; sem interlúdio: **158.217 / ~115,1%** na régua de 137.500), fecha em **desastre com cerco consumado** e corte **A / C** (grade do Portão Sul travando, parede de escudos verde-escura despontando na boca da Praça de Gerikhad, cisterna na mira das sacadas; próximo capítulo na expansão `65–68`: `66`, Nolan no Portão Sul e Castelo — *PR `#43` aberto*). *(Gatilho de checkpoint aberto desde o cap. 46.)*
 
