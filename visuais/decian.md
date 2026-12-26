@@ -78,5 +78,6 @@ Pergunta do autor: "Ele não muda de forma?" Na página, depois de Opium, não. 
 | 64 | humana, sob terror | alavanca de ferro entre Varek e Mário (L67); no PR de 2026-12-07: "As unhas dele, na barra, continuavam unhas" |
 | 65 | humana (Mini-INGEST, 2026-12-23) | bolsa de couro cru apertada ao quadril (L41); mãos magras escuras de sangue e resina verde-escura (L49, L75); pano limpo, compressa com pasta de raiz negra e pano úmido no ombro esquerdo queimado de Mário (L49, L59); apoia Mário pelo ombro direito/bom (L59, L75) |
 | 66 | humana | mãos manchadas de resina (L7 e L45) |
+| 67 | humana, sob terror e ferido (Mini-INGEST, 2026-12-25) | agachado sobre Mário sob o bloco de tábuas (`L55`), solta os panos do pescoço e apanha alavanca curta de ferro (`L81–L83`); mãos sujas de pasta negra e do sangue de Mário, unhas ainda humanas (`L83`); olhos arregalados, tremendo; alavanca partida e costelas quebradas contra os pilares partidos do estrado, rolando sobre lascas tossindo sangue e sem ar (`L89, L115`) |
 
 Leitura, sem decisão: ele escolhe não mudar. Ver o insight `insights/lakand-forma-como-regua-do-sonho-e-espelho-de-decian.md`, seção "Decian muda de forma?".

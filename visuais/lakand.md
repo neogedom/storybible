@@ -237,6 +237,7 @@ timestamp: 2026-12-07T12:00:00-03:00
 | 64 | lobo desde o L15, sem fala | "oitenta quilos de garras e dentes" (L15); rosnado (L37, e o grito do L39 é de Kate); patas travadas pelo choque (L63) |
 | 65 | lobo, sem fala (Mini-INGEST, 2026-12-23) | vulto cinzento sobre o ombro de Kate (L37); "quatro patas, já transformado na forma de lobo", mandíbula quebrando o pescoço do 1º carrasco (L39); derruba um Espada da Lei (L73) e abre espaço com mordidas nos calcanhares (L93) |
 | 66 | lobo, paralisado | patas (L7); presas tremendo e olhos amarelos (L45) |
+| 67 | lobo, sem fala (Mini-INGEST, 2026-12-25) | vulto cinzento sobre soldado junto a Orval (`L21`); rosna baixo e salta contra o pescoço do colosso (`L71`); recebe base de bronze no peito com descarga elétrica (`L75–L77`), patas esticadas e duras, atirado alguns metros nas tábuas; estirado, flanco tremendo em puxões descompassados, sem ar e sem conseguir se erguer (`L77, L115`) |
 | Epílogo | híbrida ou lobo, a página não decide | focinho erguido e olhos amarelos (L35) |
 
 Em 2026-12-07 foram ajustados, só com palavras, os trechos dos caps. 57, 60, 62 e 64 em que Lakand falava em forma de lobo (commit `3520e1a` no livro).

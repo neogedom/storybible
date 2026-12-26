@@ -93,9 +93,11 @@ timestamp: 2026-09-10T12:00:00-03:00
 | 64       | Final (inferido)                    | Mário        | —                      | ~114,4% (c/ interl.) | 1.442    |
 | 65       | Final (inferido)                    | Kate         | —                      | ~116,6% (c/ interl.) | 2.933    |
 | 66       | Final (inferido)                    | Nolan        | —                      | ~118,7% (c/ interl.) | 2.900    |
-| 67       | Final (novo rascunho 2026-12-20)    | Kate         | —                      | a recalcular         | 2.395    |
+| 67       | Final (inferido)                    | Kate         | —                      | ~120,6% (c/ interl.) | 2.610    |
 | 68       | Final (ex-67, rascunho 2026-12-20)  | Mário        | —                      | a recalcular         | 2.067    |
 | epílogo  | Imagem Final (inferido)             | Nolan e Kate | —                      | a recalcular         | 883      |
+
+> **Atualização 2026-12-25 — Mini-INGEST do cap. 67.** Contagem por tokens separados por espaço: cap. 67 (Kate), **2.610 palavras** (acumulado direto `prólogo–67 + interlúdio`: **165.826 palavras / ~120,6%**; sem interlúdio: **163.767 / ~119,1%** na régua de 137.500), fecha em **desastre total sobre o estrado** e corte **D / C** (machado zumbindo com centelhas azuis acima da cabeça de Mário ajoelhado; mortes do artífice de avental chamuscado e de outro artífice na cisterna; Mathias sobrevive ferido no ombro e na coxa; pagamento de combate da Semente `#19` — Kate gnock agarra chapa lascada de `renanthao` sem escurecer nem apodrecer e apaga as centelhas do machado antes de cair na força bruta). *(Gatilho de checkpoint aberto desde o cap. 46.)*
 
 > **Atualização 2026-12-24 — Mini-INGEST do cap. 66.** Contagem por tokens separados por espaço: cap. 66 (Nolan), **2.900 palavras** (acumulado direto `prólogo–66 + interlúdio`: **163.216 palavras / ~118,7%**; sem interlúdio: **161.157 / ~117,2%** na régua de 137.500), fecha em **desastre total / ruína da ordem de Nolan** e corte **D** (Nolan no parapeito da tribuna real, mão vazia no mármore frio diante do cerco em Gerikhad; mortes de Valinor, 4 rampillas, Elysia, Genocydo/Kraviam e Gan Orthov; primeira nomeação explícita de **Renath** em cena: *"Terbs não governa mais aqui. O Reino pertence a Renath."*). *(Gatilho de checkpoint aberto desde o cap. 46.)*
 

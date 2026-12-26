@@ -45,15 +45,11 @@ metal** (cobre e bronze, sob a doutrina de Renath):
 
 ## Papel no Livro 1
 
-- **Capítulo 64**: Lidera a tomada da Praça de Gerikhad após Koda abrir o Portão Sul.
-  Sobe o cadafalso arruinado e sobrepuja toda a defesa:
-  - Parisa e joga **Lakand** longe com uma descarga na mandíbula que trava o sistema nervoso do lobo.
-  - Fratura as costelas de **Decian** e parte sua alavanca de ferro com um golpe de manopla.
-  - Desarma e nocauteia **Kate** quando a corrente galvânica viaja por sua adaga.
-- **Capítulo 66**: Ergue o machado eletrificado para abater Mário. No instante da
-  oração de Mário (2 Crônicas 20:12), é **fulminado pela ação soberana de Deus**:
-  a tensão apaga, e Varek tomba morto como carcaça de ferro inerte aos pés de Mário,
-  junto com todo o destacamento alavriano.
+- **Capítulo 67** *(antes da expansão, listado como `cap. 64`)*: Entra na Praça de Gerikhad após a queda do Portão Sul (`cap. 66`), cruza a poça da bacia quebrada da fonte paralisando dois guardas feridos e sobrepuja toda a defesa sobre o estrado (sem ser nomeado no POV de Kate):
+  - Derruba **Lakand** com a base de bronze do machado no peito e descarga elétrica (`L75–L77`), travando o lobo sobre as tábuas.
+  - Fratura as costelas de **Decian** e parte sua alavanca de ferro com um golpe de manopla (`L87–L89`).
+  - Desarma **Kate** quando o choque volta pela adaga (`L97`), surra-a até o lábio abrir e bloqueia com o machado o contra-ataque dela com uma chapa lascada de `renanthao` — apagando o zumbido e as centelhas sem ser cortado (`L105–L107`) — antes de arremessá-la ao lado de Mário na força bruta (`L109`).
+- **Capítulo 68** *(ex-67 / antes `cap. 66`)*: Ergue o machado eletrificado para abater Mário (`67:119`). No instante da oração de Mário (2 Crônicas 20:12), é **fulminado pela ação soberana de Deus**: o zumbido apaga e ele tomba morto sem corte novo na pele (`68:63`), junto com o destacamento alavriano.
 
 ## Relações
 

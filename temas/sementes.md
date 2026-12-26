@@ -504,6 +504,7 @@ timestamp: 2026-12-14T03:00:00-03:00
   Benjamim).
 - **Risco (resolvido)**: a cena deixou claro que ela FOI ferida — sangue e
   ardência na página antes do espanto do Inquiridor.
+- **Cap. 67 (Mini-INGEST, 2026-12-25):** pagamento em combate — Kate agarra com a mão esquerda uma chapa lascada e afiada de `renanthao` arrancada de um escudo partido; a quina corta-lhe a palma sem escurecer nem apodrecer (`67:103`), e ela tenta atingir o pescoço descoberto do colosso (bloqueado pelo machado, apagando zumbido e centelhas sem cortá-lo, `67:105–107`).
 
 ## 20. O Trono do Estrangeiro — a Ordem afirma
 
