@@ -70,6 +70,18 @@ Detalhes da voz em [personagens/mario.md](../personagens/mario.md).
 | peça de defesa (em narração de Mário) | discurso bem ensaiado | interlúdio L7 |
 | tanoeiro (em Layla) | homem de Ilton | interlúdio L67 |
 
+**Trocados em 2026-12-26 (Rodada 68 — POV Mário e alinhamentos):**
+
+| Evitar | Usado | Onde |
+| --- | --- | --- |
+| flanco (em Mário) | lado / lateral | caps. `44:41`, `47:24`, `54:41`, `68:11, 27` |
+| freixo (em Mário) | madeira / tábuas | cap. `68:17, 87` |
+| alavanca curta de ferro | alavanca pequena | caps. `67:83`, `68:3` |
+| balaustradas (em Mário) | parapeitos | cap. `68:43` |
+| jazia | estava caído | cap. `68:53` |
+| mancando fundo da perna | arrastando a perna ferida | cap. `68:25` |
+| batelões | barcaças | cap. `68` (removido com fuga de POV) |
+
 **Mantido:** `elmo` (cap. 29). Mário conhece o termo de jogos e filmes, e a
 cena é de guerreiros mortos de elmo com chifres.
 
