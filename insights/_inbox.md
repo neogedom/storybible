@@ -905,13 +905,10 @@
 ### 2026-12-25: Kate gnock usando renanthao contra Varek no clímax (`c67-39`)
 
 - **Data**: 2026-12-25
-- **Ideia (uma linha)**: No combate sobre o estrado no `cap. 67`, após apanhar bastante do colosso (Varek), Kate usa a condição de gnock (imune ao metal) para apanhar algo de renanthao e atacar Varek antes de cair.
-- **Capítulos afetados**: `capitulo67.md:109` (e potencial impacto em `capitulo68.md:25, 63` dependendo da mecânica escolhida).
-- **Status**: em esclarecimento (`duvida` na Rodada 67 — aguardando decisão do autor sobre a mecânica do contato).
-- **Destino**: Rodada 67 (`cap. 67`, se aprovada) ou descarte.
-- **Relação com o cânone**: `conceitos/inquiridores-sinal.md:145–161` (o **fio** de renanthao apodrece ferida de leviantar em minutos, sem cura conhecida; contato **superficial/contuso** ou em metal/armadura não apodrece, mas anula magia no ponto de contato); `insights/l2-alavria-rifte-controle-renanthao.md` (Alavria só busca controle/manejo seguro com Rifte no L2 — criar leviantares alavrianos resistentes no L1 quebraria esse arco e enfraqueceria a singularidade de Kate `#19` e a morte de Valinor em `66:29–33`); `capitulo68.md:63` (`"sem um único corte novo na pele"`).
-- **Opções devolvidas ao autor na Rodada 67:**
-  1. **Opção A (recomendada — golpe contuso/no metal, sem cortar a pele):** Kate usa chapa arrancada de escudo ou crava lâmina de renanthao nos fios de cobre/couraça/cabo do machado, abafando o Relâmpago por um instante sem iniciar apodrecimento; Varek ainda a derruba na força física bruta e segue íntegro para o Juízo em `68:63`.
-  2. **Opção B (corte na carne):** Varek começa a apodrecer como Valinor (`66:29`), perdendo o Relâmpago mas resistindo segundos suficientes para derrubar Kate e erguer o machado (exigiria alterar `68:63` e reduziria o peso do "Golias intocado").
+- **Ideia (uma linha)**: No combate sobre o estrado no `cap. 67`, após o choque da adaga e a surra do colosso (Varek), Kate usa a condição de gnock (imune ao apodrecimento por corte) para agarrar uma chapa lascada de renanthao de um escudo partido e avançar contra o pescoço descoberto de Varek; ele bloqueia com o machado, apagando as centelhas sem ser cortado, e a derruba na força física bruta.
+- **Capítulos afetados**: `capitulo67.md:99–111, 119` (aplicado no PR `#59`); alinhamento pendente em `capitulo68.md:25` e `visuais/kate.md` (corte na palma esquerda).
+- **Status**: **decidida pelo autor e aplicada no PR `#59` (2026-12-25)** — Opção A (tentativa na pele bloqueada pelo machado).
+- **Destino**: PR `#59` (`cap. 67`) + sincronização de `capitulo68.md:25` na Rodada 68.
+- **Relação com o cânone**: `conceitos/inquiridores-sinal.md:145–161` (o **fio** de renanthao corta Kate sem escurecer nem apodrecer, confirmando Semente `#19`; contato no metal do machado apaga as centelhas sem ferir Varek); `insights/l2-alavria-rifte-controle-renanthao.md` (preservado integralmente: Alavria não tem leviantares resistentes no L1); `capitulo68.md:63` (`"sem um único corte novo na pele"` preservado).
 
 

@@ -1,11 +1,11 @@
 # Log de Atualizações
 
-## 2026-12-25 (rodada 67 — /fechar-rodada: reescrita do cap. 67, raridade da Marca do Relâmpago e captura de `c67-39`)
+## 2026-12-25 (rodada 67 — /fechar-rodada: reescrita do cap. 67, raridade da Marca do Relâmpago e cena gnock/renanthao `c67-39`)
 
-- **Fechamento parcial da Rodada 67 (`ccr-ag-rodada67`):** aplicadas **40** decisões (`c67-01`–`c67-03`, `c67-05`–`c67-20`, `c67-22`, `c67-23`, `c67-25`, `c67-26`, `c67-28`–`c67-35`, `c67-37`, `c67-38`, `c67-41`, `c67-42`, `c67-44`, `c67-46`, `c67-47`, `c67-49`, `c67-50`) em `Livro/Livro 1/capitulo67.md` (agência ativa de Kate/Lakand/Orval/Decian, reposicionamento de Mathias perto do tablado com ferimento na coxa alinhado a `68:45`, remoção da onisciência sobre Valinor e das bolhas de Mathias à distância, correção da morte do artífice de avental chamuscado, corte de `L31` anti-slop e limpeza léxica/decalques), **0** rejeitadas, **0** adiadas e **10** dúvidas mantidas intactas no texto (`c67-04`, `c67-21`, `c67-24`, `c67-27`, `c67-36`, `c67-39`, `c67-40`, `c67-43`, `c67-45`, `c67-48`).
-- **Atualizado nesta branch (`storybible`):**
+- **Rodada 67 (`ccr-ag-rodada67`, `Livro#59`, lotes 1 e 2):** aplicadas **48** decisões em `Livro/Livro 1/capitulo67.md` (incluindo o lote 2: `c67-04`, `c67-21`, `c67-27`, `c67-36`, `c67-39`, `c67-40`, `c67-45`, `c67-48` — Clãs sem reflexão negativa nem `"mediu o estrago"`, vinhetas condensadas com água/lama da bacia quebrada da fonte e corte do desprezo repetido, zumbido no antebraço + cheiro forte de tempestade, e contra-ataque de Kate gnock com chapa lascada de `renanthao` bloqueado pelo machado de Varek sem cortar a pele dele), **0** rejeitadas, **0** adiadas e **2** dúvidas remanescentes (`c67-43` em `L83–L89` e `c67-24` em `L117`).
+- **Atualizado nesta branch (`storybible`, PR `#49`):**
   - [conceitos/cosmologia.md](conceitos/cosmologia.md): registrada a raridade da **Marca do Relâmpago** em comparação às demais Marcas vistas em combate no Reino (`c67-34`).
-  - [insights/_inbox.md](insights/_inbox.md): capturada em esclarecimento a ideia estrutural `c67-39` (Kate gnock usando renanthao contra Varek no `cap. 67`, preservando o canon do fio que apodrece e o arco Alavria + Rifte no L2).
+  - [insights/_inbox.md](insights/_inbox.md): registrada como decidida e aplicada no PR `#59` a cena `c67-39` (Kate gnock + chapa lascada de `renanthao` contra o machado de Varek, preservando o canon do fio que apodrece, `68:63` e o arco Alavria + Rifte no L2; anotado alinhamento futuro em `68:25` e `visuais/kate.md`).
 
 ## 2026-12-23 (ingest — Mini-INGEST do cap. 65, O Resgate em Gerikhad e a Invasão)
 
