@@ -263,6 +263,10 @@ timestamp: 2026-11-25T13:34:00-03:00
 - **Estado e postura:** boca seca e pálido sob o arco da rampa; recua em silêncio para a sombra atrás da folha pesada da porta da antecâmara da tribuna durante a execução de Genocydo e Orthov; no fecho, afasta a cortina carmesim manchada de sangue e aperta o mármore frio do parapeito com a mão vazia.
 - **Fundo:** arco de pedra da rampa do Portão Sul, pátio leste com fumaça preta dos rampillas, corredores de mármore do Castelo de Quartzo, antecâmara e parapeito da tribuna real sobre Gerikhad.
 
+## Capítulo 67 — A Batalha da Praça e o Colosso (Mini-INGEST, 2026-12-25)
+
+- _Não aparece._ (Na tribuna real sobre a Praça de Gerikhad conforme `cap. 66`; capítulo em POV Kate.)
+
 ## Histórico por Capítulo
 
 <!-- Atualizado a cada INGEST de capítulo -->

@@ -1,5 +1,11 @@
 # Log de Atualizações
 
+## 2026-12-25 (ingest — Mini-INGEST do cap. 67, A Batalha da Praça e o Colosso)
+
+- **Criado [capitulos/capitulo-67.md](capitulos/capitulo-67.md):** Dia 109, meio-dia na Praça de Gerikhad (POV Kate; **2.610 palavras**; acumulado direto `0–67 + interlúdio`: **165.826 / ~120,6%**; sem interlúdio: **163.767 / ~119,1%** na régua de 137.500; pós-merge de `Livro#59`, commit `cda01f8`). Fronteira: fecha em **desastre total sobre o estrado**, corte **D / C** (machado zumbindo acima da cabeça de Mário ajoelhado; próximo: `cap. 68`, Mário).
+- **Visuais atualizados:** estado de [visuais/kate.md](visuais/kate.md) (braço direito imóvel, palma esquerda cortada em `renanthao` sem escurecer nem apodrecer, clavícula estalada), [visuais/mario.md](visuais/mario.md), [visuais/lakand.md](visuais/lakand.md), [visuais/decian.md](visuais/decian.md) e [visuais/mathias.md](visuais/mathias.md) (ombro esquerdo + lateral da coxa alinhado a `68:45`); ausência registrada (`_não aparece_`) em [visuais/nolan.md](visuais/nolan.md).
+- **Canon/léxico, sementes, esquema e índice:** atualizados [personagens/varek.md](personagens/varek.md) (alinhado aos `caps. 67–68`, golpe no peito de Lakand e bloqueio do `renanthao`), [conceitos/lexico-por-pov.md](conceitos/lexico-por-pov.md) (trocas de Kate na Rodada 67), [temas/sementes.md](temas/sementes.md) (`#19`), [temas/esquema-l1.md](temas/esquema-l1.md) (linha `67` + nota) e [index.md](index.md). *(Nota: PR `storybible#49` segue aberto com `cosmologia.md`/`_inbox.md`/`log.md` da Rodada 67. Gatilho de checkpoint aberto desde o cap. 46.)*
+
 ## 2026-12-23 (ingest — Mini-INGEST do cap. 65, O Resgate em Gerikhad e a Invasão)
 
 - **Criado [capitulos/capitulo-65.md](capitulos/capitulo-65.md):** Dia 109, meio-dia na Praça de Gerikhad (POV Kate; **2.933 palavras**; acumulado direto `0–65 + interlúdio`: **160.276 / ~116,6%**; sem interlúdio: **158.217 / ~115,1%** na régua de 137.500; pós-merge de `Livro#56` e `Livro#57`, commit `195aaf7`). Fronteira: fecha em **desastre com cerco consumado**, corte **A / C** (Portão Sul travado e parede de escudos verde-escura na boca da praça; cisterna na mira das sacadas; próximo: `cap. 66`, Nolan).

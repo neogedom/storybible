@@ -68,6 +68,7 @@ Todas as entradas abaixo são documentos OKF com frontmatter YAML.
 - [Capítulo 64 — O Hino em Gerikhad](capitulos/capitulo-64.md) — Mário POV: quase 24 h no Garfo, entrega o controle a Deus diante da tenaz; Gunad entoa o hino em ornickenho, a Voz fala em meio à queimadura e Mário recusa a barganha nomeando Kraviam.
 - [Capítulo 65 — O Resgate em Gerikhad e a Invasão](capitulos/capitulo-65.md) — Kate POV: segura o sinal diante do hino e da queima do ombro de Mário; colapso do estrado em V, resgate com Lakand (lobo), Orval, Decian e brecha de Mathias; silêncio dos 5 da Mina, besteiros atacam os chefes da guarda, Benjamim recua e a parede de escudos verde-escura desponta na praça.
 - [Capítulo 66 — A Queda do Portão Sul e do Rei](capitulos/capitulo-66.md) — Nolan POV: Portão Sul aberto por dentro, queda de Valinor por renanthao; rampillas queimam e Ossan cai no pátio leste; Elysia morre com Lupe'i por perto, Layla e Nuh aparecem, Benjamim escapa; Nolan se esconde atrás da porta enquanto infiltrados executam Genocydo em nome de Renath e matam Orthov.
+- [Capítulo 67 — A Batalha da Praça e o Colosso](capitulos/capitulo-67.md) — Kate POV: ataque e recuo dos Clãs, fonte criando a poça, agência de Kate e Lakand, vitória custosa de Mathias (ombro e coxa), morte do artífice de avental chamuscado na cisterna, queda de Lakand/Decian e Kate gnock usando chapa de renanthao contra o machado do colosso (Marca do Relâmpago) antes de cair sob o golpe erguido sobre Mário.
 
 **Cortados (não entraram):**
 
