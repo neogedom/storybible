@@ -2,10 +2,10 @@
 
 ## 2026-12-25 (rodada 67 — /fechar-rodada: reescrita do cap. 67, raridade da Marca do Relâmpago e cena gnock/renanthao `c67-39`)
 
-- **Rodada 67 (`ccr-ag-rodada67`, `Livro#59`, lotes 1 e 2):** aplicadas **48** decisões em `Livro/Livro 1/capitulo67.md` (incluindo o lote 2: `c67-04`, `c67-21`, `c67-27`, `c67-36`, `c67-39`, `c67-40`, `c67-45`, `c67-48` — Clãs sem reflexão negativa nem `"mediu o estrago"`, vinhetas condensadas com água/lama da bacia quebrada da fonte e corte do desprezo repetido, zumbido no antebraço + cheiro forte de tempestade, e contra-ataque de Kate gnock com chapa lascada de `renanthao` bloqueado pelo machado de Varek sem cortar a pele dele), **0** rejeitadas, **0** adiadas e **2** dúvidas remanescentes (`c67-43` em `L83–L89` e `c67-24` em `L117`).
+- **Rodada 67 fechada (`ccr-ag-rodada67`, `Livro#59`, 50/50 itens):** aplicadas **50** decisões em `Livro/Livro 1/capitulo67.md` (incluindo o lote final com `c67-43` — Decian gritando `"— Ele está ferido!"` — e `c67-24` — remoção de `"sem raiva nem pressa"` e `"entre os espaços dos pés inimigos"` em `L117`), **0** rejeitadas, **0** adiadas e **0** dúvidas em aberto.
 - **Atualizado nesta branch (`storybible`, PR `#49`):**
   - [conceitos/cosmologia.md](conceitos/cosmologia.md): registrada a raridade da **Marca do Relâmpago** em comparação às demais Marcas vistas em combate no Reino (`c67-34`).
-  - [insights/_inbox.md](insights/_inbox.md): registrada como decidida e aplicada no PR `#59` a cena `c67-39` (Kate gnock + chapa lascada de `renanthao` contra o machado de Varek, preservando o canon do fio que apodrece, `68:63` e o arco Alavria + Rifte no L2; anotado alinhamento futuro em `68:25` e `visuais/kate.md`).
+  - [insights/_inbox.md](insights/_inbox.md): registrada como decidida e aplicada no PR `#59` a cena `c67-39` (Kate gnock + chapa lascada de `renanthao` contra o machado de Varek, preservando o canon do fio que apodrece, `68:63` e o arco Alavria + Rifte no L2; anotado alinhamento futuro em `68:25`, `68:31` e `visuais/kate.md`).
 
 ## 2026-12-23 (ingest — Mini-INGEST do cap. 65, O Resgate em Gerikhad e a Invasão)
 
