@@ -117,6 +117,12 @@ Terra.
 - `"lanças"` removido da guarda dos Espadas da Lei no Portão Sul (usam escudos e espadas, `L101`).
 - `"luz cinzenta"` → `"luz pálida"` (`L37`, coerência térmica do inverno de sol forte em `metropole.md:76`).
 
+**Trocados / evitados no epílogo (Rodada Epílogo, 2026-12-26):**
+- `"claustro"` → `"corredor inferior"` (`epilogo.md:5`, carga monástica inadequada à chancelaria civil).
+- `"métrica da razão humana"` → registro processual (`"registros da magistratura"`, `"Ordenanças"`, `epilogo.md:7`; Nolan é segregacionista).
+- `"na próxima respiração"` → `"antes do anoitecer"` (`epilogo.md:17`, decalque do inglês fora da voz de Nolan); `"duas flechas"` → `"dois virotes"` (`epilogo.md:7`, padrão de `cap. 66`).
+- `"a carne"` (na fala de Benjamim) → `"a própria pele"` (`epilogo.md:23`, Pendência `#13`).
+
 ## Marcadores de voz (palavras que o POV deveria usar)
 
 O inverso das listas acima: vocabulário que marca o dono do POV e que a
