@@ -902,3 +902,13 @@
 - **Relação com o cânone**: `conceitos/hicse.md:79–81` (a brasa nasce na falha do Sinal, **não sobe quando Kate mata**, sobe quando ela vê alguém matar por causa dela); `capitulo6.md:217` (ao matar o xamã que criava rampillas, a brasa *diminuiu/amansou*, `"como se a violência tivesse sido um analgésico, não a cura"`); `capitulo35.md:101` (quando ordena o homem a matar o rampilla, a brasa arde com `"voracidade súbita"`); `capitulo45.md:50` (`"apagou-se de repente. No lugar dela sobrou um frio oco"`).
 - **Pergunta aberta:** no L2, a brasa segue apagada enquanto Kate não comanda mortes em nome da vingança/Hícse, ou reacende diante de gatilhos específicos da aliança de Hícse?
 
+### 2026-12-25: Kate gnock usando renanthao contra Varek no clímax (`c67-39`)
+
+- **Data**: 2026-12-25
+- **Ideia (uma linha)**: No combate sobre o estrado no `cap. 67`, após o choque da adaga e a surra do colosso (Varek), Kate usa a condição de gnock (imune ao apodrecimento por corte) para agarrar uma chapa lascada de renanthao de um escudo partido e avançar contra o pescoço descoberto de Varek; ele bloqueia com o machado, apagando as centelhas sem ser cortado, e a derruba na força física bruta.
+- **Capítulos afetados**: `capitulo67.md:99–111, 119` (aplicado no PR `#59`); alinhamento pendente em `capitulo68.md:25` e `visuais/kate.md` (corte na palma esquerda).
+- **Status**: **decidida pelo autor e aplicada no PR `#59` (2026-12-25)** — Opção A (tentativa na pele bloqueada pelo machado).
+- **Destino**: PR `#59` (`cap. 67`) + sincronização de `capitulo68.md:25` na Rodada 68.
+- **Relação com o cânone**: `conceitos/inquiridores-sinal.md:145–161` (o **fio** de renanthao corta Kate sem escurecer nem apodrecer, confirmando Semente `#19`; contato no metal do machado apaga as centelhas sem ferir Varek); `insights/l2-alavria-rifte-controle-renanthao.md` (preservado integralmente: Alavria não tem leviantares resistentes no L1); `capitulo68.md:63` (`"sem um único corte novo na pele"` preservado).
+
+

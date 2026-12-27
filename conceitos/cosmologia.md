@@ -3,7 +3,7 @@ type: Concept
 title: Cosmologia de Ornick
 description: Os três planos da existência (Limbo, Miakhed, Rohdis) e a hierarquia divina que governa Ornick.
 tags: [conceito, cosmologia, planos, elohins]
-timestamp: 2026-12-13T20:00:00-03:00
+timestamp: 2026-12-25T19:30:00-03:00
 ---
 
 # Cosmologia de Ornick
@@ -79,7 +79,7 @@ faculdades operacionais enxertadas pelos elohins para administrar Ornick, cada
 uma ligada a um fenômeno físico ou biológico: **Chama** (calor/combustão),
 **Luz** (claridade/orientação), **Ar** (vento/ressonância), **Pedra**
 (terra/rocha), **Flora** (plantas/madeira), **Água** (fluxo/marés) e
-**Relâmpago** (afinidade elétrica/galvânica). Além das Sete Guildas, essas sete
+**Relâmpago** (afinidade elétrica/galvânica — **mais rara** que as demais Marcas vistas em combate no Reino, decisão do autor em `2026-12-25`, Rodada 67 / `c67-34`, `capitulo67.md:91`). Além das Sete Guildas, essas sete
 marcas distribuem-se entre os demais leviantares dos livros.
 
 **Como distinguir um leviantar de um humano (lore do autor, 2026-11-27;
