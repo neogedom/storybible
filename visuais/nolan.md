@@ -267,6 +267,10 @@ timestamp: 2026-11-25T13:34:00-03:00
 
 - _Não aparece._ (Na tribuna real sobre a Praça de Gerikhad conforme `cap. 66`; capítulo em POV Kate.)
 
+## Capítulo 68 — O Crepúsculo em Gerikhad e a Coroação (Mini-INGEST, 2026-12-26)
+
+- _Não aparece._ (Capítulo em POV Mário.)
+
 ## Histórico por Capítulo
 
 <!-- Atualizado a cada INGEST de capítulo -->

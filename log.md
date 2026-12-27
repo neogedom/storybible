@@ -1,5 +1,11 @@
 # Log de Atualizações
 
+## 2026-12-26 (ingest — Mini-INGEST do cap. 68, O Crepúsculo em Gerikhad e a Coroação)
+
+- **Criado [capitulos/capitulo-68.md](capitulos/capitulo-68.md):** Dia 109, meio-dia na Praça de Gerikhad (POV Mário; **2.247 palavras**; acumulado direto `0–68 + interlúdio`: **168.073 / ~122,2%**; sem interlúdio: **166.014 / ~120,7%** na régua de 137.500; pós-merge de `Livro#60`, commit `8996b07`). Fronteira: fecha em **desastre / inversão irônica**, corte **D** (`"Agora ele era o Rei. E a verdadeira prisão estava apenas começando."`; próximo: `epílogo`).
+- **Visuais atualizados:** estado de [visuais/mario.md](visuais/mario.md), [visuais/kate.md](visuais/kate.md), [visuais/lakand.md](visuais/lakand.md), [visuais/decian.md](visuais/decian.md) e [visuais/mathias.md](visuais/mathias.md) (morte em cena a dois passos de Mário); ausência registrada (`_não aparece_`) em [visuais/nolan.md](visuais/nolan.md).
+- **Canon residual, esquema, índice e nota de PRs abertos:** atualizados [lugares/metropole.md](lugares/metropole.md) (`L97`: `"Protegido pelo Deus Desconhecido"`, senhor anônimo da Assembleia), [personagens/decian.md](personagens/decian.md) (`L41–44`), [personagens/varek.md](personagens/varek.md) (`L52`), [personagens/karrk.md](personagens/karrk.md) (`L34, L39`), [temas/esquema-l1.md](temas/esquema-l1.md) (linha `68` + nota) e [index.md](index.md). *(PRs `storybible#49` e `storybible#51` seguem abertos com o canon/léxico das Rodadas 67 e 68. Gatilho de checkpoint aberto desde o cap. 46.)*
+
 ## 2026-12-25 (ingest — Mini-INGEST do cap. 67, A Batalha da Praça e o Colosso)
 
 - **Criado [capitulos/capitulo-67.md](capitulos/capitulo-67.md):** Dia 109, meio-dia na Praça de Gerikhad (POV Kate; **2.610 palavras**; acumulado direto `0–67 + interlúdio`: **165.826 / ~120,6%**; sem interlúdio: **163.767 / ~119,1%** na régua de 137.500; pós-merge de `Livro#59`, commit `cda01f8`). Fronteira: fecha em **desastre total sobre o estrado**, corte **D / C** (machado zumbindo acima da cabeça de Mário ajoelhado; próximo: `cap. 68`, Mário).

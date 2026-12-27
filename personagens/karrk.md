@@ -31,12 +31,12 @@ Chefe de um dos dezenas de Clãs de Sangue. Não é líder geral: os Clãs não 
 - **Cap. 47:** conduz a guarda de Mário; autoriza a cura do rapaz e manda amarrá-lo de novo, mais apertado, quando o grupo entra em pânico.
 - **Cap. 58:** acompanha Benjamim ao Conselho, sem assento nem voto, para garantir que a Coroa cumpra o pacto.
 - **Caps. 61 e 63:** mantém os guerreiros dos Clãs agrupados junto às arcadas, esperando a blasfêmia que lhes abre a posse do Reino.
-- **Caps. 64 e 66:** puxa os sobreviventes da luta com Alavria para os becos do Gerdialias, levando os feridos; eles não se ajoelham diante de Mário.
+- **Caps. 67 e 68:** puxa os sobreviventes da luta com Alavria para os becos, levando os feridos (`67:11`, `68:73`); eles não se ajoelham diante de Mário nem largam as lanças.
 
 ## Pendências
 
 - Por que o conselho o escolheu (a diplomacia é a razão decidida; falta um fato em cena que a mostre além do cap. 47).
-- O que as baixas do cap. 64, que atingem contingentes de todos os Clãs, fazem com a posição dele no conselho (L2).
+- O que as baixas dos caps. 67–68, que atingem contingentes de todos os Clãs, fazem com a posição dele no conselho (L2).
 
 ## Conexões
 
