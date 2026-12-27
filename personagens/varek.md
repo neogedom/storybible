@@ -49,7 +49,7 @@ metal** (cobre e bronze, sob a doutrina de Renath):
   - Derruba **Lakand** com a base de bronze do machado no peito e descarga elétrica (`L75–L77`), travando o lobo sobre as tábuas.
   - Fratura as costelas de **Decian** e parte sua alavanca de ferro com um golpe de manopla (`L87–L89`).
   - Desarma **Kate** quando o choque volta pela adaga (`L97`), surra-a até o lábio abrir e bloqueia com o machado o contra-ataque dela com uma chapa lascada de `renanthao` — apagando o zumbido e as centelhas sem ser cortado (`L105–L107`) — antes de arremessá-la ao lado de Mário na força bruta (`L109`).
-- **Capítulo 68** *(ex-67 / antes `cap. 66`)*: Ergue o machado eletrificado para abater Mário (`67:119`). No instante da oração de Mário (2 Crônicas 20:12), é **fulminado pela ação soberana de Deus**: o zumbido apaga e ele tomba morto sem corte novo na pele (`68:63`), junto com o destacamento alavriano.
+- **Capítulo 68** *(ex-67 / antes `cap. 66`)*: Ergue o machado eletrificado para abater Mário (`67:119`). Gira o corpo para travar brevemente a espada em brasa de Mathias (`68:23`), retoma o golpe após o sussurro final de despedida de Mário (`68:29–L33`) e, quando o machado desce, o zumbido apaga sob crepúsculo frio ao meio-dia: é **fulminado pela ação soberana de Deus** e tomba morto sem ferimento, olhos escancarados em pavor profundo (`68:35–L39`), junto com centenas do destacamento alavriano.
 
 ## Relações
 
