@@ -93,6 +93,8 @@ erudito de arquitetura, de heráldica ou de leis.
 
 **Trocados / evitados no cap. 65 (Rodada 65, Mini-INGEST 2026-12-23):** `formão` (para metal) → `talhadeira`, `segura a veia` → `estanca o sangue`, `padre` → `clérigo`, `tenente`/`sargento`/`oficial` (dos Espadas/guarda) → `um dos que comandavam`/`chefes da guarda`, `balaustradas` → `parapeitos`, `pandemônio` → `gritaria`, `abdômen` → `barriga`, `vielas sulistas` → `vielas do sul`, `salva limpa` → `rajada de virotes`, `travessa` → `degrau` (incl. `62:71`), `grelha` → `grade`, `buzinas de guerra` → `cornetas de guerra`, `pega` → `empunhadura`, `pomo` → `cabo`, `trabalhador` → `homem`, `cunha` (para puxar escudo) → `gancho de ferro`, `madeiro`/`prancha` → `tábua`, `presença` (teológico) → `ficar perto do Deus desconhecido de Mário`.
 
+**Trocados / evitados no cap. 67 (Rodada 67, Mini-INGEST 2026-12-25):** `buzinas` → `cornetas`, `sargento` → `chefe`, `pavês` → `escudo alto`, `coronha` (do machado) → `base de bronze`, `madeiro` → `tábuas`/`madeira partida`, `canteiro` → `cortador de pedra`, `túnica de guilda` → `túnica bordada de mercadora`, `gume` → `lâmina`, `registrou` → `disse a si mesma`, `cepo` → `pilar`, `salva` → `rajada`/`saraivada`.
+
 **Livres**, porque são coisas que ela usa, vigia ou vê no dia a dia: guarita
 (onde faz guarda), cilha (correia da sela), seleiro (arreios, o ofício
 de Theodore), adaga, bainha, soleira, beiral, cisterna, abóbada e
@@ -114,6 +116,12 @@ Terra.
 - `"trincos secundários"` / `"poços dos contrapesos"` / `"casa do guincho"` / `"gonzo"` → `"trancas do portão"`, `"correntes da grade"` e `"roldanas nas torres"` (`L77`, `L87`, `L95`).
 - `"lanças"` removido da guarda dos Espadas da Lei no Portão Sul (usam escudos e espadas, `L101`).
 - `"luz cinzenta"` → `"luz pálida"` (`L37`, coerência térmica do inverno de sol forte em `metropole.md:76`).
+
+**Trocados / evitados no epílogo (Rodada Epílogo, 2026-12-26):**
+- `"claustro"` → removido (cena de Nolan e Benjamim movida para a Praça Central após Nuh, `epilogo.md:5`; carga monástica inadequada).
+- `"métrica da razão humana"` → registro processual (`"registros da magistratura"`, `"Ordenanças"`, `epilogo.md:7`; Nolan é segregacionista).
+- `"na próxima respiração"` → `"antes do anoitecer"` (`epilogo.md:17`, decalque do inglês fora da voz de Nolan); `"duas flechas"` → `"dois virotes"` (`epilogo.md:7`, padrão de `cap. 66`).
+- `"a carne"` (na fala de Benjamim) → `"a própria pele"` (`epilogo.md:23`, Pendência `#13`).
 
 ## Marcadores de voz (palavras que o POV deveria usar)
 

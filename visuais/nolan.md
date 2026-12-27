@@ -263,6 +263,20 @@ timestamp: 2026-11-25T13:34:00-03:00
 - **Estado e postura:** boca seca e pálido sob o arco da rampa; recua em silêncio para a sombra atrás da folha pesada da porta da antecâmara da tribuna durante a execução de Genocydo e Orthov; no fecho, afasta a cortina carmesim manchada de sangue e aperta o mármore frio do parapeito com a mão vazia.
 - **Fundo:** arco de pedra da rampa do Portão Sul, pátio leste com fumaça preta dos rampillas, corredores de mármore do Castelo de Quartzo, antecâmara e parapeito da tribuna real sobre Gerikhad.
 
+## Capítulo 67 — A Batalha da Praça e o Colosso (Mini-INGEST, 2026-12-25)
+
+- _Não aparece._ (Na tribuna real sobre a Praça de Gerikhad conforme `cap. 66`; capítulo em POV Kate.)
+
+## Capítulo 68 — O Crepúsculo em Gerikhad e a Coroação (Mini-INGEST, 2026-12-26)
+
+- _Não aparece._ (Capítulo em POV Mário.)
+
+## Epílogo — O Sacrário Morto e o Terraço dos Astrônomos (Mini-INGEST, 2026-12-27)
+
+- **Roupa e acessórios:** casaco preto desabotoado com cheiro acre de resina queimada e mancha seca de sangue na manga esquerda; sem lenço de seda; **lente direita dos óculos de armação de ébano trincada** numa teia fina; três folhas dobradas de editais no bolso; guarda no bolso o **sinete de prata fosca de Terbs** (serpente entrelaçada, sem frasco).
+- **Estado e postura:** dedos finos tocando a trinca dos óculos; fica diante da bacia seca do Monólito apagado, depois senta-se num degrau baixo da praça por mais de duas horas até anoitecer; fecha os dedos sobre a prata ao aceitar o sinete do clérigo.
+- **Fundo:** Praça Central vazia ao entardecer e depois no escuro, Monólito opaco e cinzento, cálices e livros derrubados, bacia seca com o diapasão de renanthao descartado por Nuh.
+
 ## Histórico por Capítulo
 
 <!-- Atualizado a cada INGEST de capítulo -->

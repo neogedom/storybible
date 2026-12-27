@@ -34,13 +34,18 @@ Antes da mudança, o prólogo tinha a Praça (Nolan, cerca de 1.000 palavras) e 
 
 8. **Nolan, Benjamim e Nuh viram o cap. 67** (POV de Nolan), depois do 66 e antes do Epílogo. Não renumera nada: o epílogo já é um arquivo sem número. Essas cenas ficam no L1 porque fecham o arco de Nolan (o pacto com Terbs é a queda religiosa dele; [Nolan](../personagens/nolan.md)), e o cap. 65 o deixa vendo os regimentos alavrianos fecharem o cerco, com o 66 em POV de Mário. A cena de Nuh (aceita em 2026-11-13, [inbox](../insights/_inbox.md)) entra na revisão do 67. O parágrafo de abertura do epílogo (o Sacrário morto) fica com o Epílogo, para casar com a primeira frase do prólogo.
 
-## Em aberto
+## Atualização final (2026-12-26 — Rodada Epílogo, `epi-14` Opção B e `epi-16`)
 
-9. **A cena de Kate do epílogo.** Decidido pelo autor em 2026-11-24: **fica no epílogo**; a ordem com Orval e Piet fica para quando o texto for aplicado. Descrição (cerca de 260 palavras: "Duas semanas depois", a brasa de volta, "Guerra."). O autor a considera boa, mas pequena demais para um capítulo e, misturada ao POV de Nolan, fora do padrão dos outros capítulos (um POV por capítulo). Opções, sem decisão:
-   - **a)** levá-la ao L2 como cena de abertura (o L2 começa com capítulo(s) de resumo dos 12 anos) e guardar o texto em `cortes/` do livro. Sem texto novo; é a sugestão da sessão.
-   - **b)** reescrevê-la como capítulo próprio, depois do 67, com cerca de 900 palavras. Texto novo; serve ao Risco 3 (fissura humana de Kate), mas devolve ao L1 o gancho que o autor considera fraco.
-   - **c)** cortá-la.
-10. **O que falta executar:** criar o cap. 67 com Nolan, Benjamim e Nuh; escrever a cena de Orval e Piet (o insight só tem uma cena exemplo de função; texto do livro só quando o autor pedir). **Atualização (2026-11-24):** a cena foi rascunhada como proposta em `docs/revisoes/epilogo-orval-e-piet.md` do Livro (620 palavras, POV de Orval), sem tocar no `epilogo.md`, porque o item 8 segue em aberto (o item 9 foi decidido: a cena de Kate fica no epílogo). Ao aprovar, ela ocupa o `epilogo.md` depois do parágrafo do Monólito.
+Decidido pelo autor na revisão do epílogo (`ccr-ag-rodada-epilogo`):
+
+- **Epílogo duplo, sem criar `cap. 69`:** mantém-se o padrão do Livro 1 de capítulos não numerados com duas cenas e dois POVs (**Prólogo** Nolan + Kate ↔ **Interlúdio** Mário + Layla ↔ **Epílogo** Nolan + Orval), preservando 1 POV por capítulo numerado (`caps. 1–68`).
+- **Ordem fechada em `Livro 1/epilogo.md`:** Parte 1 abre com o Sacrário morto + Nolan e Benjamim nos arquivos da chancelaria (incluindo os Clãs sobreviventes recuados nos becos do Gerdialias; inserção da cena de Nuh em aberto na dúvida `epi-15`); Parte 2 fecha com Orval e Piet Brö na alta madrugada daquela mesma noite, com os dois fios finos das luas minguantes subindo prateadas (`decisoes/2026-12-19`, Pendência `#43`).
+- **Cena de Kate (`"Duas semanas depois"` / `"Guerra."`) descartada definitivamente** (supera o registro provisório de 2026-11-24 no item 9 acima), eliminando os conflitos de física, ferimentos do `cap. 67`, brasa apagada (`cap. 45:50`), fugas de POV e atrito com os 12 anos iniciais do L2.
+
+## Em aberto (histórico de 2026-11-20/24 — itens 8–10 encerrados em 2026-12-26, restando apenas a dúvida `epi-15` sobre Nuh)
+
+9. **A cena de Kate do epílogo.** ~~Decidido pelo autor em 2026-11-24: fica no epílogo.~~ **Descartada pelo autor em 2026-12-26 (`epi-14` Opção B)** e substituída pela cena de Orval e Piet. Descrição anterior (cerca de 260 palavras: "Duas semanas depois", a brasa de volta, "Guerra.").
+10. **O que falta executar:** ~~criar o cap. 67 com Nolan, Benjamim e Nuh; escrever a cena de Orval e Piet.~~ **Executado em 2026-12-26 (`ccr-ag-rodada-epilogo`)** dentro de `Livro 1/epilogo.md` sem criar capítulo numerado novo; segue em aberto apenas a dúvida `epi-15` sobre inserir a cena de Nuh antes de Benjamim e a validação teológica + Mini-INGEST adiados em `epi-26`.
 
 ## Aplicado no livro (2026-11-20, branch da sessão)
 

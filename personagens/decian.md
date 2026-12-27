@@ -38,10 +38,12 @@ penitência, não pureza.
   gente, mas não é gente de verdade"); cap. 44 L7: recolhe os fardos de ervas
   "com os ombros encolhidos" (era "com as orelhas coladas ao crânio"; trocado em
   2026-12-07, a pedido do autor).
-  → cap. 64: sobe pela fresta com a bolsa de curandeiro aberta (L17) e se põe
-  entre Varek e Mário com uma alavanca de ferro, "os olhos arregalados de
-  terror" (L67): "Ele é apenas um paciente!" (L69). Cap. 66 L45: chora, com
-  as mãos manchadas de resina, diante do Deus que mata sem tocar.
+  → cap. 67 (`L81–L89`): solta os panos de Mário e se põe entre o gigante e
+  Mário com uma alavanca pequena (`"Ele está ferido!"`), mantendo as unhas humanas
+  (`L83`), e cai com costelas quebradas tossindo sangue. Cap. 68 (`L55–L57`):
+  respira ofegante com as mãos trêmulas sujas de resina e do sangue de Mário,
+  em pavor diante do Deus que mata sem tocar (`"O que foi que eles viram?"`), e
+  encara Mário calado e distante na coroação (`L101`).
 - **L2 (Remanescente)**: Percebe a corrupção de Mário antes de todos
 - **L2, a luta contra os traços naturais (decisão do autor, 2026-12-07)**: o que ele
   esconde no L1 para passar por gente vira, no L2, a reflexão do livro sobre como
