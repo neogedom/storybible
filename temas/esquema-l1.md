@@ -94,8 +94,10 @@ timestamp: 2026-09-10T12:00:00-03:00
 | 65       | Final (inferido)                    | Kate         | —                      | ~116,6% (c/ interl.) | 2.933    |
 | 66       | Final (inferido)                    | Nolan        | —                      | ~118,7% (c/ interl.) | 2.900    |
 | 67       | Final (inferido)                    | Kate         | —                      | ~120,6% (c/ interl.) | 2.610    |
-| 68       | Final (ex-67, rascunho 2026-12-20)  | Mário        | —                      | a recalcular         | 2.067    |
+| 68       | Final (inferido)                    | Mário        | —                      | ~122,2% (c/ interl.) | 2.247    |
 | epílogo  | Imagem Final (inferido)             | Nolan e Kate | —                      | a recalcular         | 883      |
+
+> **Atualização 2026-12-26 — Mini-INGEST do cap. 68.** Contagem por tokens separados por espaço: cap. 68 (Mário), **2.247 palavras** (acumulado direto `prólogo–68 + interlúdio`: **168.073 palavras / ~122,2%**; sem interlúdio: **166.014 / ~120,7%** na régua de 137.500), fecha em **desastre / inversão irônica** e corte **D** (a coroa imposta por pavor da morte vira prisão; Mathias morto, 5 da Mina fechados `2+3`, Clãs recuando sem se ajoelhar e amigos distantes sob o crepúsculo frio; próximo capítulo: `epílogo`, retorno das luas ao prata `#43` e cena de Orval/Piet). *(Gatilho de checkpoint aberto desde o cap. 46.)*
 
 > **Atualização 2026-12-25 — Mini-INGEST do cap. 67.** Contagem por tokens separados por espaço: cap. 67 (Kate), **2.610 palavras** (acumulado direto `prólogo–67 + interlúdio`: **165.826 palavras / ~120,6%**; sem interlúdio: **163.767 / ~119,1%** na régua de 137.500), fecha em **desastre total sobre o estrado** e corte **D / C** (machado zumbindo com centelhas azuis acima da cabeça de Mário ajoelhado; mortes do artífice de avental chamuscado e de outro artífice na cisterna; Mathias sobrevive ferido no ombro e na coxa; pagamento de combate da Semente `#19` — Kate gnock agarra chapa lascada de `renanthao` sem escurecer nem apodrecer e apaga as centelhas do machado antes de cair na força bruta). *(Gatilho de checkpoint aberto desde o cap. 46.)*
 
