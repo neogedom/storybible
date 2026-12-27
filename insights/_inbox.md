@@ -26,8 +26,8 @@
 - **Data**: 2026-11-13
 - **Ideia (uma linha)**: nos capítulos finais, na Metrópole, Nuh d'Teraghar pergunta a Nolan se ele teve alguma parte no silêncio do Sinal, e Nolan dá a resposta mais adequada. Reforça que o Sinal está mudo e dá a Nuh o beat de arco que falta.
 - **Capítulos afetados**: epílogo (proposta); alternativa: cap. 53.
-- **Status**: aceito pelo autor em 2026-11-13: a ideia, o lugar (epílogo, cerca de 300 palavras) e a resposta de Nolan, já corrigida pela cronologia do autor (ver abaixo). **Atualização (2026-12-26, Rodada Epílogo):** mantida fora do texto na primeira entrega do PR por causa da dúvida `epi-15` (*"Me lembre que cena é essa"*); aguarda confirmação do autor para entrar antes da chegada de Benjamim em `Livro 1/epilogo.md`.
-- **Destino**: `Livro 1/epilogo.md` (entre Nolan e Benjamim), pendente de confirmação em `epi-15` (a opção antiga de `cap. 67/69` foi descartada em 2026-12-26 com o epílogo duplo).
+- **Status**: **aplicada na Rodada Epílogo (2026-12-27, PR `#61` / `epi-15`)** — reescrita na **Praça Central** diante do Monólito apagado (sem a pergunta sobre os hegralianos), pagando `cap. 27:141` (`"Vonos queria o Estrangeiro naquele trono"`), com Nuh descartando o diapasão de renanthao na bacia de bronze seca e indo embora mais de duas horas antes da chegada de Benjamim.
+- **Destino**: aplicado em `Livro 1/epilogo.md:9-33` (PR `#61`).
 - **Relação com o cânone**: `personagens/nuh-dteraghar.md` ("Final do L1: choque teológico: Vonos não estava no controle. Some."); `insights/nolan-cobra-nuh-informacao-negada.md` (a cobrança de Nolan, já feita no cap. 49); `conceitos/sinal-de-vonos.md` (mudo e definitivo desde o cap. 30); cap. 4 (o hegraliano: "O Sinal perdeu o eixo, Juiz. Vonos já não confirma este reino.").
 
 1. O que muda? Uma cena curta de Nuh e Nolan. No cap. 49, Nolan cobra Nuh. Aqui Nuh vira o jogo e pergunta a Nolan. Hoje Nuh não reaparece depois do cap. 49, e o beat dele ("choque teológico: Vonos não estava no controle. Some.") não está escrito.

@@ -27,7 +27,7 @@ Plyshar faz parte do mesmo arquipélago ao norte que Vitysh (decisão do autor, 
 ## Aparência Canônica
 
 - **Idade**: Velho, mas com vitalidade antinatural
-- **Estrutura**: Curvado, mas ágil; no POV de Nolan, anda com a **"leveza de corvo velho"** (plantado em `prologo.md:27` e `capitulo48.md:135`, retomado em `epilogo.md:11`)
+- **Estrutura**: Curvado, mas ágil; no POV de Nolan, anda com a **"leveza de corvo velho"** (plantado em `prologo.md:27` e `capitulo48.md:135`, retomado em `epilogo.md:41`)
 - **Rosto**: Enrugado como pergaminho (nunca pele amarelada — amarelados são os **dentes**, `48:139`), olhos que parecem enxergar através da Miakhed
 - **Detalhe marcante**: Mãos ossudas sempre escondidas nas mangas púrpuras; oferece a Nolan o sinete de prata fosca com a **serpente entrelaçada** de Terbs (sem frasco de tinta, `epilogo.md:21`)
 
