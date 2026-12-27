@@ -73,6 +73,12 @@ timestamp: 2026-07-24T12:00:00-03:00
 
 - **Aparência e movimento:** visto de relance de costas — barra de seda roxa e vulto curvado deslizando sem pressa e sem olhar para trás pela porta estreita de serviço da escada secreta na antecâmara da tribuna, deixando para trás o incensário de prata tombado e Gan Orthov (`L89`).
 
+## Epílogo — O Sacrário Morto e o Terraço dos Astrônomos (Mini-INGEST, 2026-12-27)
+
+- **Roupa e acessórios:** túnicas púrpuras com poeira de cal nas bainhas (passagens fechadas na fuga do castelo); tira uma mão ossuda de dentro da manga comprida e abre a palma enrugada exibindo o **sinete de prata fosca de Terbs** (serpente entrelaçada, sem frasco).
+- **Estado e movimento:** surge à noite de trás de uma coluna de mármore com a **leveza de corvo velho** (`L41`); olhar límpido e calculista sob as pálpebras enrugadas.
+- **Fundo:** arcadas escuras da Praça Central vazia, duas horas ou mais após a saída de Nuh.
+
 ## Histórico por Capítulo
 
 <!-- Atualizado a cada INGEST de capítulo -->

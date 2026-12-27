@@ -95,7 +95,9 @@ timestamp: 2026-09-10T12:00:00-03:00
 | 66       | Final (inferido)                    | Nolan        | —                      | ~118,7% (c/ interl.) | 2.900    |
 | 67       | Final (inferido)                    | Kate         | —                      | ~120,6% (c/ interl.) | 2.610    |
 | 68       | Final (inferido)                    | Mário        | —                      | ~122,2% (c/ interl.) | 2.247    |
-| epílogo  | Imagem Final (inferido)             | Nolan e Kate | —                      | a recalcular         | 883      |
+| epílogo  | Imagem Final                        | Nolan + Orval | —                      | ~123,7% (c/ interl.) | 2.038    |
+
+> **Atualização 2026-12-27 — Mini-INGEST do Epílogo.** Contagem por tokens separados por espaço: `epílogo` (Nolan + Orval, pós-merge de `Livro#61` `0f1ee30`), **2.038 palavras** (acumulado direto `prólogo–epílogo + interlúdio`: **170.111 palavras / ~123,7%**; sem interlúdio: **168.052 / ~122,2%** na régua de 137.500), fecha em **decisão silenciosa + imagem aberta** e corte **D** (Nuh abandona o diapasão de renanthao na bacia seca após pagar `cap. 27:141`; Nolan aceita o sinete de Terbs; Piet e Orval ligam as três horas de brilho enfraquecido nas duas luas até o azul ao *"Está consumado"*, e as luas voltam ao prata costumeiro enquanto o Monólito segue mudo; Pendência `#43` resolvida). *(L1 fechado em rascunho; gatilho de checkpoint/congelamento aberto desde o cap. 46.)*
 
 > **Atualização 2026-12-26 — Mini-INGEST do cap. 68.** Contagem por tokens separados por espaço: cap. 68 (Mário), **2.247 palavras** (acumulado direto `prólogo–68 + interlúdio`: **168.073 palavras / ~122,2%**; sem interlúdio: **166.014 / ~120,7%** na régua de 137.500), fecha em **desastre / inversão irônica** e corte **D** (a coroa imposta por pavor da morte vira prisão; Mathias morto, 5 da Mina fechados `2+3`, Clãs recuando sem se ajoelhar e amigos distantes sob o crepúsculo frio; próximo capítulo: `epílogo`, retorno das luas ao prata `#43` e cena de Orval/Piet). *(Gatilho de checkpoint aberto desde o cap. 46.)*
 

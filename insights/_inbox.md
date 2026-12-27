@@ -26,8 +26,8 @@
 - **Data**: 2026-11-13
 - **Ideia (uma linha)**: nos capítulos finais, na Metrópole, Nuh d'Teraghar pergunta a Nolan se ele teve alguma parte no silêncio do Sinal, e Nolan dá a resposta mais adequada. Reforça que o Sinal está mudo e dá a Nuh o beat de arco que falta.
 - **Capítulos afetados**: epílogo (proposta); alternativa: cap. 53.
-- **Status**: aceito pelo autor em 2026-11-13: a ideia, o lugar (epílogo, cerca de 300 palavras) e a resposta de Nolan, já corrigida pela cronologia do autor (ver abaixo).
-- **Destino**: epílogo, na revisão (rascunho ainda não revisado). **Atualização (2026-11-20):** se o epílogo ficar só com Orval e Piet, esta cena entra no cap. 67 (POV de Nolan), antes da chegada de Benjamim; a confirmar.
+- **Status**: **aplicada na Rodada Epílogo (2026-12-27, PR `#61` / `epi-15`)** — reescrita na **Praça Central** diante do Monólito apagado (sem a pergunta sobre os hegralianos), pagando `cap. 27:141` (`"Vonos queria o Estrangeiro naquele trono"`), com Nuh descartando o diapasão de renanthao na bacia de bronze seca e indo embora mais de duas horas antes da chegada de Benjamim.
+- **Destino**: aplicado em `Livro 1/epilogo.md:9-33` (PR `#61`).
 - **Relação com o cânone**: `personagens/nuh-dteraghar.md` ("Final do L1: choque teológico: Vonos não estava no controle. Some."); `insights/nolan-cobra-nuh-informacao-negada.md` (a cobrança de Nolan, já feita no cap. 49); `conceitos/sinal-de-vonos.md` (mudo e definitivo desde o cap. 30); cap. 4 (o hegraliano: "O Sinal perdeu o eixo, Juiz. Vonos já não confirma este reino.").
 
 1. O que muda? Uma cena curta de Nuh e Nolan. No cap. 49, Nolan cobra Nuh. Aqui Nuh vira o jogo e pergunta a Nolan. Hoje Nuh não reaparece depois do cap. 49, e o beat dele ("choque teológico: Vonos não estava no controle. Some.") não está escrito.
@@ -269,9 +269,9 @@
 - **Data**: 2026-11-17
 - **Ideia (uma linha)**: O epílogo termina com Orval e Piet Brö conversando sobre astronomia; Orval conta que Mário vem de outro planeta, Piet liga isso à observação da noite em que o Sinal falhou e conclui que algo ocorrido no mundo de Mário (o Está Consumado de Cristo) viajou pelo espaço e afetou o Sinal. Resolve a distância de 12 anos entre a observação e o L2.
 - **Capítulos afetados**: epílogo (não revisado); prólogo (semente de Piet na Praça, aplicada); cap. 6 (recebe a caçada de Kate, vinda do prólogo); cap. 67 (novo, proposto); L2 (Piet e a Soteriologia Cósmica).
-- **Status**: estrutura aceita pelo autor em conversa (2026-11-20); a cena de Orval e Piet ainda não foi escrita
-- **Decidido (2026-11-20)**: o epílogo tem só esta cena e o prólogo uma cena só (a falha do Sinal, na Praça e no espasmo de Kate; a caçada de Kate foi para o fim do cap. 6, saída A); o gancho do fim do L1 é o cosmológico (relações entre Ornick e a Terra), e não a Guerra. Aplicado no livro: semente de Piet (`Livro 1/prologo.md`, linha 17), linha 85 e a mudança da caçada com a ligação no cap. 6. Em aberto: o destino da cena de Kate do epílogo. Ver `decisoes/2026-11-20-prologo-so-a-falha-e-epilogo-so-orval-e-piet.md`.
-- **Destino**: epílogo, com execução em etapas (decisão de 2026-11-20); depois L2
+- **Status**: **aplicada na Rodada Epílogo (2026-12-26, `ccr-ag-rodada-epilogo`)** — cena inserida como Parte 2 de `Livro 1/epilogo.md` (após Sacrário + Nolan/Benjamim, sem criar `cap. 69`, preservando o padrão de capítulos não numerados duplos; cena de Kate descartada), atualizada com a alta madrugada daquela mesma noite e os dois fios finos das luas minguantes voltando ao prata (`decisoes/2026-12-19`, Pendência `#43`). Seguem para pós-fechamento a validação teológica com `consultor-teologico` e as fichas de Orval e Piet (`epi-26` / `#52`).
+- **Decidido (2026-11-20, atualizado em 2026-12-26):** ver `decisoes/2026-11-20-prologo-so-a-falha-e-epilogo-so-orval-e-piet.md`.
+- **Destino**: aplicado no PR da Rodada Epílogo; depois L2 (Soteriologia Cósmica).
 - **Desenvolvimento**: [l1-epilogo-orval-e-piet-sinal-e-esta-consumado.md](l1-epilogo-orval-e-piet-sinal-e-esta-consumado.md). Alerta de Risco 4 (tema claro cedo demais); a cena muda o último gesto do L1 e quebra o espelho "Guerra." do prólogo (superado em 2026-11-20: o espelho passa a ser o do Sacrário).
 - **Relação com o cânone**: `conceitos/sinal-de-vonos.md` (2026-09-05); `conceitos/cosmologia.md` (o Está Consumado opera na imagem redimida que Mário carrega; distância da Terra pendente); `capitulos/capitulo-07.md` (Piet e as luas azuis); `temas/esquema-l2.md` (Jogos).
 
@@ -896,9 +896,9 @@
 
 - **Data**: 2026-12-22
 - **Ideia (uma linha)**: Definir de forma explícita a mecânica da brasa na nuca de Kate depois que Hícse foi solta (`cap. 30`) e apagada (`cap. 45:50`) — inclusive para o L2 e para `epilogo.md:41` (`"pressão antiga"`).
-- **Capítulos afetados**: `epilogo.md:41` (congelamento L1); L2 (arco de Kate e coalizão/confronto com Hícse).
-- **Status**: capturada (origem: nota do autor em `c65-33`, Rodada 65).
-- **Destino**: L2 e revisão do epílogo (no `cap. 65`, a adição de brasa foi rejeitada e a nota removida).
+- **Capítulos afetados**: L2 (arco de Kate e coalizão/confronto com Hícse; `epilogo.md:41` removido em 2026-12-26 com o descarte da cena de Kate na Rodada Epílogo).
+- **Status**: capturada (origem: nota do autor em `c65-33`, Rodada 65; sem conflito restante no L1 após `epi-14`).
+- **Destino**: L2 (registrado também em `Livro/docs/handoff/pendencias-adiadas.md`, `#53`).
 - **Relação com o cânone**: `conceitos/hicse.md:79–81` (a brasa nasce na falha do Sinal, **não sobe quando Kate mata**, sobe quando ela vê alguém matar por causa dela); `capitulo6.md:217` (ao matar o xamã que criava rampillas, a brasa *diminuiu/amansou*, `"como se a violência tivesse sido um analgésico, não a cura"`); `capitulo35.md:101` (quando ordena o homem a matar o rampilla, a brasa arde com `"voracidade súbita"`); `capitulo45.md:50` (`"apagou-se de repente. No lugar dela sobrou um frio oco"`).
 - **Pergunta aberta:** no L2, a brasa segue apagada enquanto Kate não comanda mortes em nome da vingança/Hícse, ou reacende diante de gatilhos específicos da aliança de Hícse?
 

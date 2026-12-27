@@ -22,14 +22,14 @@ a Terbs.
 
 Por decisão do autor (2026-12-10, Rodada 58, `c58-11` e `c58-27`), Benjamim é o **único** natural/clérigo de Plyshar presente no Reino; os clérigos e acólitos de túnica púrpura que o acompanham na Metrópole (`caps. 48, 58, 59`) são convertidos locais ao culto de [Terbs](/conceitos/terbs.md).
 
-Plyshar faz parte do mesmo arquipélago ao norte que Vitysh (decisão do autor, 2026-12-10). Os nativos de Plyshar adotam nomes falsos para se apresentar a quem não é da ilha — costume plantado na advertência de Nolan a Genocydo (`cap. 7:63`) e ecoado ironicamente quando o próprio Nolan aceita o sinete de Terbs de um homem cujo nome real nem conhece (`epílogo:29–31`).
+Plyshar faz parte do mesmo arquipélago ao norte que Vitysh (decisão do autor, 2026-12-10). Os nativos de Plyshar adotam nomes falsos para se apresentar a quem não é da ilha — costume plantado na advertência de Nolan a Genocydo (`cap. 7:63`) e ecoado ironicamente quando o próprio Nolan aceita o sinete de Terbs de um homem cujo nome real nem conhece (`epilogo.md:59`).
 
 ## Aparência Canônica
 
 - **Idade**: Velho, mas com vitalidade antinatural
-- **Estrutura**: Curvado, mas ágil
-- **Rosto**: Enrugado como pergaminho, olhos que parecem enxergar através da Miakhed
-- **Detalhe marcante**: Mãos ossudas sempre escondidas nas mangas púrpuras
+- **Estrutura**: Curvado, mas ágil; no POV de Nolan, anda com a **"leveza de corvo velho"** (plantado em `prologo.md:27` e `capitulo48.md:135`, retomado em `epilogo.md:41`)
+- **Rosto**: Enrugado como pergaminho (nunca pele amarelada — amarelados são os **dentes**, `48:139`), olhos que parecem enxergar através da Miakhed
+- **Detalhe marcante**: Mãos ossudas sempre escondidas nas mangas púrpuras; oferece a Nolan o sinete de prata fosca com a **serpente entrelaçada** de Terbs (sem frasco de tinta, `epilogo.md:51`)
 
 Ver timeline visual completa em [visuais/benjamim.md](/visuais/benjamim.md).
 
