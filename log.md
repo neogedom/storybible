@@ -1,5 +1,9 @@
 # Log de Atualizações
 
+## 2026-12-27 (ingest — Mini-INGEST do Epílogo, O Sacrário Morto e o Terraço dos Astrônomos)
+
+- **Criado [capitulos/epilogo.md](capitulos/epilogo.md):** Dia 109, entardecer até a alta madrugada (POV Nolan + Orval; **2.038 palavras**; acumulado direto `prólogo–epílogo + interlúdio`: **170.111 / ~123,7%**; sem interlúdio: **168.052 / ~122,2%** na régua de 137.500; pós-merge de `Livro#61`, commit `0f1ee30`). Fronteira: fecha em **decisão silenciosa + imagem aberta**, corte **D** (`#43` resolvida: retorno das luas ao prata costumeiro; próximo: **Livro 2**). Atualizados [visuais/nolan.md](visuais/nolan.md), [visuais/benjamim.md](visuais/benjamim.md), [visuais/kate.md](visuais/kate.md) (`_não aparece_`), [visuais/mario.md](visuais/mario.md) (`_não aparece em cena_`), [temas/esquema-l1.md](temas/esquema-l1.md) e [index.md](index.md). *(L1 fechado em rascunho; gatilho de checkpoint aberto desde o cap. 46.)*
+
 ## 2026-12-26 / 2026-12-27 (rodada epílogo — /fechar-rodada: epílogo duplo, Nuh na Praça Central, corvo velho e rejeição `epi-16`)
 
 - **Fechamento da Rodada Epílogo (`ccr-ag-rodada-epilogo`, atualizada em 2026-12-27 com `epi-15`):** aplicadas **24** decisões (`epi-01`–`epi-15`, `epi-17`–`epi-25`) em `Livro/Livro 1/epilogo.md`, `Livro/Livro 1/prologo.md:27` e `Livro/Livro 1/capitulo48.md:135`, **1** rejeitada (`epi-16`), **1** adiada (`epi-26`, registrada como Pendência `#52`) e **0** dúvidas em aberto (**26/26** tratadas).

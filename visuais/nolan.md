@@ -271,6 +271,12 @@ timestamp: 2026-11-25T13:34:00-03:00
 
 - _Não aparece._ (Capítulo em POV Mário.)
 
+## Epílogo — O Sacrário Morto e o Terraço dos Astrônomos (Mini-INGEST, 2026-12-27)
+
+- **Roupa e acessórios:** casaco preto desabotoado com cheiro acre de resina queimada e mancha seca de sangue na manga esquerda; sem lenço de seda; **lente direita dos óculos de armação de ébano trincada** numa teia fina; três folhas dobradas de editais no bolso; guarda no bolso o **sinete de prata fosca de Terbs** (serpente entrelaçada, sem frasco).
+- **Estado e postura:** dedos finos tocando a trinca dos óculos; fica diante da bacia seca do Monólito apagado, depois senta-se num degrau baixo da praça por mais de duas horas até anoitecer; fecha os dedos sobre a prata ao aceitar o sinete do clérigo.
+- **Fundo:** Praça Central vazia ao entardecer e depois no escuro, Monólito opaco e cinzento, cálices e livros derrubados, bacia seca com o diapasão de renanthao descartado por Nuh.
+
 ## Histórico por Capítulo
 
 <!-- Atualizado a cada INGEST de capítulo -->
