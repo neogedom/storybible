@@ -101,7 +101,7 @@ Devour.
 
 - **`cap. 65` (Kate):** hesita no próprio setor do cordão durante o resgate de Mário, abrindo brecha curta para Kate e os artífices ganharem terreno.
 - **`cap. 67` (Kate, novo):** diante da invasão alavriana na praça, lidera resistência real com a Técnica da Chama e conquista uma **vitória tática curta e custosa** (derruba um oficial e lanceiros inimigos junto à frente da cisterna), saindo ferido e de mãos queimadas.
-- **`cap. 68` (Mário, ex-67):** rompe o cerco no **vão** logo após a prece de 2 Cr 20:12 (`"Mário terminou, e nada respondeu"`), tenta acender a espada enfraquecida (*"o fogo responde, mas não obedece"*) e **morre sem atrasar o machado do gigante**. Só depois disso o zumbido para ([decisão 2026-12-20](../decisoes/2026-12-20-expansao-batalha-climax-65-68.md)).
+- **`cap. 68` (Mário, ex-67 — atualizado na Rodada 68, 2026-12-26):** investe quando o gigante arma o machado logo após a oração de despedida de Mário (`c68-25` Opção B), acende chama instável até a metade da espada e **consegue impor um atraso físico mínimo** (forçando o gigante a girar o corpo e travar o golpe com o antebraço chapeado, `c68-28` Opção B) antes de ser atingido por duas flechas no peito e na barriga e morrer ao lado de Mário — sem ligação causal com o juízo divino (`c68-27` rejeitada: sem `"para dar tempo"` na narração; *"o fogo responde, mas não obedece"* removida do POV de Mário por pertencer a `22:31`). Só quando o gigante retoma o golpe o zumbido para ([decisão 2026-12-20](../decisoes/2026-12-20-expansao-batalha-climax-65-68.md)).
 
 ## Relações
 
