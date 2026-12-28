@@ -1,5 +1,10 @@
 # Log de Atualizações
 
+## 2026-12-28 (insight + glossário — Mesmia forma de loba e arco lexical de `künerv`)
+
+- **Criado [insights/mesmia-forma-de-loba-presas.md](insights/mesmia-forma-de-loba-presas.md):** registra a ideia levantada na revisão de `Livro#63` (`capitulo11.md:41`, troca de `"Cascos de sátiro!"` por `"Presas de Mesmia!"`) de Mesmia assumir forma de loba (ambiguidade preservada no L1; candidato ao L2).
+- **Atualizado [conceitos/glossario.md](conceitos/glossario.md):** registra que `künerv` também é usado por **gornads** (`Estruzzo` em `caps. 12 e 43`, mostrando de onde **Kate** herdou o termo) e por **Kate** até `cap. 23:95`, antes de passar a vê-los como gente (alinhado ao `esquema-l1.md` e ao commit `b1029bf` em `Livro#63`). Grafia de `Gondor` já ajustada para `Gondar` nesta linha.
+
 ## 2026-12-27 (ingest — Mini-INGEST do Epílogo, O Sacrário Morto e o Terraço dos Astrônomos)
 
 - **Criado [capitulos/epilogo.md](capitulos/epilogo.md):** Dia 109, entardecer até a alta madrugada (POV Nolan + Orval; **2.038 palavras**; acumulado direto `prólogo–epílogo + interlúdio`: **170.111 / ~123,7%**; sem interlúdio: **168.052 / ~122,2%** na régua de 137.500; pós-merge de `Livro#61`, commit `0f1ee30`). Fronteira: fecha em **decisão silenciosa + imagem aberta**, corte **D** (`#43` resolvida: retorno das luas ao prata costumeiro; próximo: **Livro 2**). Atualizados [visuais/nolan.md](visuais/nolan.md), [visuais/benjamim.md](visuais/benjamim.md), [visuais/kate.md](visuais/kate.md) (`_não aparece_`), [visuais/mario.md](visuais/mario.md) (`_não aparece em cena_`), [temas/esquema-l1.md](temas/esquema-l1.md) e [index.md](index.md). *(L1 fechado em rascunho; gatilho de checkpoint aberto desde o cap. 46.)*
