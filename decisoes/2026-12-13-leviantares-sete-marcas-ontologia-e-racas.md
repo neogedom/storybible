@@ -4,7 +4,7 @@ title: "Leviantares: Sete Marcas, ontologia, Dardëglers, gnocks e raças (2026-
 description: Decisão do autor (2026-12-13) substituindo "Dez Elementos" pelas Sete Marcas, fechando ontologia (Imago Dei), distinção Marca vs. Técnica (incluindo correção sobre Varek/Renath e xilomagia dos d'Tirath), definição de gnock e Dardëgler, origem de Gondor pelo Estreito Ocidental, Celsius de Nicomédia e inibidor entomológico de Rifte, escala do L2 em anos ornickenhos, estratificação social continental, e raças/marcas do elenco (incluindo Benjamim leviantar).
 tags: [decisao, leviantares, cosmologia, sete-marcas, dardegler, gnock, segregacao, racas, nicomedia, rifte]
 resource: https://github.com/neogedom/storybible/blob/main/decisoes/2026-12-13-leviantares-sete-marcas-ontologia-e-racas.md
-timestamp: 2026-12-13T20:00:00-03:00
+timestamp: 2026-12-31T18:40:00-03:00
 ---
 
 # Leviantares: Sete Marcas, ontologia, Dardëglers, gnocks e raças (2026-12-13)
@@ -36,6 +36,7 @@ A herança no sangue é a **Marca**; o modo sofisticado de empregá-la é **Téc
 - **Xilomagia:** é técnica da casa **d'Tirath** sobre a marca da **Flora** (nem todo leviantar de Flora é xilomago — caso de [Koda Deltëra](../personagens/koda.md), `cap. 7:189`).
 - **Incendiar armas / contra-fogo:** é técnica militar da linhagem **Addorbek** (e das Espadas da Lei) sobre a marca da **Chama**.
 - **Condução galvânica (cobre/bronze):** é técnica militar dos **alavrianos** (sob [Renath](../conceitos/renath.md)), que combina a afinidade elétrica do sangue leviantar (**marca do Relâmpago**) com engenharia metalúrgica de condução. Corrige o erro anterior em [renath.md](../conceitos/renath.md) e [varek.md](../personagens/varek.md), que negava magia no sangue de [Varek d'Alavr](../personagens/varek.md) (já descrita no texto em `cap. 64:63` como *"a têmpera elétrica do sangue de Varek"*).
+- **Gelo (canonizado em 2026-12-31):** não possui Marca própria — é uma técnica específica da marca da **Água** (no mesmo modelo da xilomagia dos d'Tirath sobre Flora e do fogo nas armas dos Addorbek sobre Chama).
 
 ### 4. Gnock, Dardëglers, Longevidade e Maturação
 
