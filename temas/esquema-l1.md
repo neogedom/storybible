@@ -412,7 +412,7 @@ o Kate observa os refugiados se ajoelhando e sente a confirmação do plano. Má
 
 o **O desprezo antigo:** Kate ainda sente nojo deles — corpos frágeis, cheiro de pobreza, olhos de quem nunca lutou. Antes, ela os desprezava por isso. Agora, começa a ver algo mais: **potencial.** "Com o sofrimento na medida certa e a esperança na medida certa, aquilo virava aço." Ela só precisa descobrir como ensinar isso sem que eles soubessem que estavam aprendendo.
 
-o **A mudança sutil:** Pela primeira vez, Kate não pensa neles como "künerv" inúteis. Pensa como matéria-prima. Ainda não é empatia — mas já não é desprezo puro. É o começo de algo.
+o **A mudança sutil:** Kate ainda os chama de "künervs" (até a virada de Gus, cap. 45; decisão 2026-12-31), mas deixa de vê-los só como inúteis e passa a vê-los como matéria-prima / aço. Ainda não é empatia — só deixa de ser desprezo puro.
 
 o **Lakand (canon 2026-08-22 — primeira fala pós-endurecimento):** Lakand fala pela primeira vez desde o endurecimento (caps. 20 - 21 = fera silenciosa): "O que ele está fazendo?" / "Ele... curou? Com magia?" — falas curtas, funcionais, de testemunha. Não quebra o endurecimento (não é confissão emocional), mas o cap. 25 ("Saramant é cinza") não deve repetir o "primeiro som".
 

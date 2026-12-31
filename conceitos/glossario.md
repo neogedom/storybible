@@ -3,7 +3,7 @@ type: Concept
 title: Glossário de Ornick
 description: Termos, nomes e conceitos do universo. Referência para ortografia e consistência terminológica.
 tags: [conceito, glossario, termos, ortografia]
-timestamp: 2026-12-13T18:00:00-03:00
+timestamp: 2026-12-31T18:55:00-03:00
 ---
 
 # Glossário de Ornick
@@ -50,7 +50,7 @@ timestamp: 2026-12-13T18:00:00-03:00
 | **Miakhed**             | O mundo dos vivos                                                                                                                                                                                               |
 | **Rohdis**              | O mundo dos mortos                                                                                                                                                                                              |
 | **Limbo**               | A terra dos deuses                                                                                                                                                                                              |
-| **Künerv**              | Termo pejorativo para humanos (usado por vampiros, lobisomens, gornads como Estruzzo e por Kate até `cap. 23:95`, antes de ela passar a vê-los como gente). Origem (canon 2026-08-12): os humanos simpatizantes de Gondar que doavam sangue aos vampiros nas festas da era de ouro; o termo generalizou-se para todos os humanos — ver `lordes-defuntos.md` |
+| **Künerv**              | Termo pejorativo para humanos (usado por vampiros, lobisomens, gornads como Estruzzo e por Kate enquanto os trata com desprezo ou como massa de guerra, até `cap. 32:17`; ela só abandona o termo e passa a usar "humano(s)" após reconhecê-los de fato como gente na virada de Gus, `cap. 45` — primeiro uso em `cap. 46:7, 73` e fechamento emocional em `cap. 55:11–19`; decisão do autor em 2026-12-31). Origem (canon 2026-08-12): os humanos simpatizantes de Gondar que doavam sangue aos vampiros nas festas da era de ouro; o termo generalizou-se para todos os humanos — ver `lordes-defuntos.md` |
 | **Vembra**              | Árvore nativa de Ornick (nome traduzido); casca com efeito emenagogo/embriotóxico cumulativo. NÃO é o ulmeiro da Terra                                                                                          |
 
 ## Nomes — Ortografia Correta

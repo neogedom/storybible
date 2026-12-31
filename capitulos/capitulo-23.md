@@ -42,7 +42,7 @@ Mário não come. Não ora. Fica sentado perto das crianças, as mãos paradas, 
 - POV. Observa Mário com atenção nova
 - Faz o pitch da Mina em duas fases — mapa → recusa → negociação pela cura
 - Usa o nome de Mário pela primeira vez ("Mário, seu nome, não é?")
-- Sente o antigo desprezo por humanos, mas começa a ver "potencial" em vez de "künerv" (metáfora do aço)
+- Sente o antigo desprezo e continua pensando neles como "künervs" (L93, L95, L129, L135), mas muda do desprezo puro para o uso instrumental ("potencial" / metáfora do aço); a passagem definitiva para "humanos" só ocorre após a virada de Gus (cap. 45 → caps. 46, 55)
 - Aperta o pulso quando a transação se fecha (tique)
 - Decisão interna: manter Mário vivo e funcionando; depois, o caminho é dela — para o bem da guerra dela
 
@@ -73,7 +73,7 @@ Mário não come. Não ora. Fica sentado perto das crianças, as mãos paradas, 
 
 ## Sementes e conexões
 
-Kate começa a ver humanos como "potencial" em vez de "künerv" — ainda não é empatia, mas já não é desprezo puro (metáfora do aço)
+Kate passa do desprezo puro ao uso instrumental ("potencial" / aço), mas ainda os chama de "künervs" — só usa "humanos" após reconhecê-los como gente na virada de Gus (cap. 45 → caps. 46, 55)
 Mário não ora — o silêncio da Voz pesa; ele espera uma carta que não chega
 O tique do pulso de Kate (aperta o próprio pulso quando a transação se fecha)
 Kate usa o nome de Mário pela primeira vez ("Mário, seu nome, não é?") — humaniza a transação
