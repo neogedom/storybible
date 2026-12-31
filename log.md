@@ -1,5 +1,9 @@
 # Log de Atualizações
 
+## 2026-12-31 (decisão + personagem — "doença dos humanos" como contágio geral na leitura de Nolan)
+
+- **Criado [decisoes/2026-12-31-doenca-dos-humanos-contagio-nolan.md](decisoes/2026-12-31-doenca-dos-humanos-contagio-nolan.md)** e atualizado **[personagens/nolan.md](personagens/nolan.md)** (mais [index.md](index.md)): remove `"doença venérea"` da ficha de Nolan e confirma que Tyott contraiu a doença nos bordéis humanos, mas Nolan a lê como contágio geral por contato, proximidade e ar (coerente com `caps. 4:13, 4:71, 10:89, 22:61, 22:91` e `49:141`). Branch `ccr-ag-sync-pos-lote` preparada para o PR de sincronia pós-merge dos lotes do Livro.
+
 ## 2026-12-28 (insight + glossário — Mesmia forma de loba e arco lexical de `künerv`)
 
 - **Criado [insights/mesmia-forma-de-loba-presas.md](insights/mesmia-forma-de-loba-presas.md):** registra a ideia levantada na revisão de `Livro#63` (`capitulo11.md:41`, troca de `"Cascos de sátiro!"` por `"Presas de Mesmia!"`) de Mesmia assumir forma de loba (ambiguidade preservada no L1; candidato ao L2).

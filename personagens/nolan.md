@@ -4,7 +4,7 @@ title: Nolan
 description: Juiz da Metrópole, conselheiro do Rei, estrategista e conspirador. Antagonista intelectual.
 tags: [antagonista, juiz, leviantar, estrategista, L1]
 resource: https://github.com/neogedom/storybible/blob/main/personagens/nolan.md
-timestamp: 2026-12-12T09:00:00-03:00
+timestamp: 2026-12-31T17:00:00-03:00
 ---
 
 ## Visão Geral
@@ -65,8 +65,9 @@ Tyott Guenayer, pai de Nolan, traiu o sonho da linhagem: em vez da firmeza
 dos antepassados na remontagem do Reino, passou a vida envolvido com humanas.
 Foi Tyott quem encontrou Kraviam, acreditou que era a reencarnação do Antigo
 Rei e o colocou no trono — **escolhendo um estranho em vez do próprio filho**
-como herdeiro do sonho Guenayer. Tyott morreu de doença venérea ("doença dos
-humanos", na leitura de Nolan). O filho preterido passou a vida provando que
+como herdeiro do sonho Guenayer. Tyott contraiu uma doença contagiosa nos
+bordéis humanos — que Nolan lê como "doença dos humanos", transmitida por
+contato, proximidade e ar, sem restrição a contágio venéreo ([decisão 2026-12-31](/decisoes/2026-12-31-doenca-dos-humanos-contagio-nolan.md)). O filho preterido passou a vida provando que
 era o herdeiro que o pai nunca reconheceu.
 
 ### Crença Fundacional (o que ele QUER)
