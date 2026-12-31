@@ -3,6 +3,7 @@
 ## 2026-12-31 (decisão + personagem — "doença dos humanos" como contágio geral na leitura de Nolan)
 
 - **Criado [decisoes/2026-12-31-doenca-dos-humanos-contagio-nolan.md](decisoes/2026-12-31-doenca-dos-humanos-contagio-nolan.md)** e atualizado **[personagens/nolan.md](personagens/nolan.md)** (mais [index.md](index.md)): remove `"doença venérea"` da ficha de Nolan e confirma que Tyott contraiu a doença nos bordéis humanos, mas Nolan a lê como contágio geral por contato, proximidade e ar (coerente com `caps. 4:13, 4:71, 10:89, 22:61, 22:91` e `49:141`). Branch `ccr-ag-sync-pos-lote` preparada para o PR de sincronia pós-merge dos lotes do Livro.
+- **Atualizado [temas/tom-e-voz.md](temas/tom-e-voz.md):** registradas duas preferências de sintaxe do autor apontadas na revisão do `cap. 23` (PR `Livro#65`): coordenação com `"e"` (ou `"ou"`) no último elemento das enumerações, e corte de `", e "` mecânico e de retomadas em espelho (`"X, e o X"`).
 
 ## 2026-12-28 (insight + glossário — Mesmia forma de loba e arco lexical de `künerv`)
 

@@ -3,7 +3,7 @@ type: Theme
 title: Tom e Voz Narrativa
 description: Diretrizes de tom, gênero e voz por POV — inclui a voz-base do autor (calibração de estilo). Referência para agentes de revisão, escrita e anti-slop.
 tags: [tema, tom, voz, estilo, revisao, anti-slop]
-timestamp: 2026-09-13T12:00:00-03:00
+timestamp: 2026-12-31T18:20:00-03:00
 ---
 
 # Tom e Voz Narrativa
@@ -143,6 +143,8 @@ cadeia, fuga) — casa com Kate e com o Templo.
 - "Olhar/olhos" é instrumento do autor — dosar concentração, não zerar.
 - Léxico subido ("vicissitudes") não é vício: é tempero por POV — nunca no
   Mário (registro moderno); Kate concreta; registro régio onde couber.
+- **Enumerações coordenadas com "e" (estilo do autor, 2026-12-31):** em enumerações de itens ou ações, o último elemento entra com "e" (ou "ou"), evitando assíndeto seco apenas com vírgula ("o rosto, os braços e a ferida", não "o rosto, os braços, a ferida").
+- **Evitar ", e " mecânico e espelho "X, e o X" (estilo do autor, 2026-12-31):** cortar vírgula antes de "e" quando não há mudança de sujeito/pausa real e evitar retomadas em espelho ("olhar para o fogo, e o fogo...").
 
 Teste rápido: se o corte deixa a frase "mais lisa" e o texto mais genérico,
 provavelmente está cortando voz, não slop.
