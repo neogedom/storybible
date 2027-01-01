@@ -3,7 +3,7 @@ type: Decision
 title: Tradução da substituição penal pela ponte da dívida (pregação da Feira de Tronk, cap. 25)
 description: Decisão de traduzir a substituição penal para a linguagem contratual de Ornick na pregação de Mário na feira. "Vocês herdaram uma dívida que não assinaram" substitui "vocês mereciam a morte" — evita o eco da linguagem do carrasco (Metrópole/Mina) e ancora a condenação na dívida herdada que a audiência entende.
 tags: [decisao, L1, cap-25, teologia, pregação, substituicao-penal, divida, mario]
-timestamp: 2026-11-24T12:00:00-03:00
+timestamp: 2027-01-01T12:05:00-03:00
 ---
 
 # Tradução da Substituição Penal pela Ponte da Dívida (cap. 25, hoje cap. 24)
@@ -32,17 +32,17 @@ de Mário (acadêmico de Direito) e a linguagem universal de Ornick (a dívida).
 > A vida que vocês não conquistaram, ele dá. De graça. Não porque vocês
 > merecem. Mas porque ele é assim. Porque ele é Deus.
 
-### Versão vigente (decisão de 2026-11-22, aplicada em 2026-11-24, cap. 24, L85)
+### Versão vigente (decisão de 2026-11-22, aplicada em 2026-11-24; ajustada em 2027-01-01, cap. 24, L85)
 
 > — Uma dívida não desaparece porque o devedor chora. Ela é paga ou é
 > perdoada. E quem perdoa, paga o preço. Vocês herdaram uma dívida que não
 > assinaram, que não escolheram, e que nenhum trabalho paga. E cada um fez a
-> sua também, com as próprias mãos. Não é à Coroa nem ao Templo que ela é
-> devida: é a Quem fez vocês. Foi toda essa dívida que ele assumiu no próprio
-> nome. Ele assinou por todo aquele que vier a ele. E pagou com a vida.
-> Larguem os deuses que cobram e venham a ele, de mãos vazias. A vida que vocês não conquistaram,
-> ele dá. De graça. Não porque vocês merecem. Mas porque ele é assim. Porque
-> ele é Deus. O Eu Sou. O que está acima do Limbo, acima dos deuses que pedem
+> sua também, com as próprias mãos. Não é à Metrópole nem aos deuses do Limbo que ela é
+> devida: é a Quem fez vocês. Foi toda essa dívida que Ele assumiu no próprio
+> nome. Ele assinou por todo aquele que vier a Ele. E pagou com a vida.
+> Larguem os deuses que cobram e venham a Ele, de mãos vazias. A vida que vocês não conquistaram,
+> Ele dá. De graça. Não porque vocês merecem. Mas porque Ele é assim. Porque
+> Ele é Deus. O Eu Sou. O que está acima do Limbo, acima dos deuses que pedem
 > sangue.
 
 **Por que a ponte foi ampliada.** Sozinha, a dívida herdada (Rm 5 sem Rm 1 a
@@ -50,7 +50,7 @@ de Mário (acadêmico de Direito) e a linguagem universal de Ornick (a dívida).
 nomeado. Isso abriu a confusão dos caps. 36 e 37, em que Mário aplica ao barão
 o "credor" da cruz (ver [Evangelho em Ornick](2026-11-22-evangelho-em-ornick-rodada-do-consultor-teologico.md)).
 A versão vigente acrescenta: (1) a **culpa própria**; (2) o **credor nomeado**
-(Quem fez vocês, não a Coroa nem o Templo); (3) o **chamado** (largar os deuses
+(Quem fez vocês, não a Metrópole nem os deuses do Limbo — ajustado em 2027-01-01 para respeitar o que Mário já conhecia nos caps. 13, 18, 20, 23 e 24:55, sem mencionar Coroa nem Templo); (3) o **chamado** (largar os deuses
 que cobram e vir de mãos vazias). Cristo, Cruz e Ressurreição seguem **sem
 nome** em Tronk (fundamentos primeiro, cap. 36, L19); são ditos a Gunad no
 cap. 52. **Decidido em 2026-11-24:** "Ele assinou por vocês" vira "Ele assinou

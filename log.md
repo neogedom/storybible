@@ -1,5 +1,9 @@
 # Log de Atualizações
 
+## 2027-01-01 (decisão — pregação de Tronk sem Coroa/Templo no POV de Mário)
+
+- **Atualizado [decisoes/traducao-substituicao-penal-ponte-divida.md](decisoes/traducao-substituicao-penal-ponte-divida.md):** na pregação da Feira de Tronk (`Livro 1/capitulo24.md:85`, PR `Livro#65`), `"à Coroa nem ao Templo"` foi substituído por `"à Metrópole nem aos deuses do Limbo"` (e pronome `Ele` padronizado), preservando o credor nomeado sem violar o que Mário conhecia até ali (`caps. 13, 18, 20, 23 e 24:55`).
+
 ## 2026-12-31 (decisão + personagem — "doença dos humanos" como contágio geral na leitura de Nolan)
 
 - **Criado [decisoes/2026-12-31-doenca-dos-humanos-contagio-nolan.md](decisoes/2026-12-31-doenca-dos-humanos-contagio-nolan.md)** e atualizado **[personagens/nolan.md](personagens/nolan.md)** (mais [index.md](index.md)): remove `"doença venérea"` da ficha de Nolan e confirma que Tyott contraiu a doença nos bordéis humanos, mas Nolan a lê como contágio geral por contato, proximidade e ar (coerente com `caps. 4:13, 4:71, 10:89, 22:61, 22:91` e `49:141`). Branch `ccr-ag-sync-pos-lote` preparada para o PR de sincronia pós-merge dos lotes do Livro.
